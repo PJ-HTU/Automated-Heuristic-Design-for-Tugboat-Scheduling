@@ -2,8 +2,6 @@
 
 This repository contains the official implementation of the **DACHE** framework, a two-stage LLM-driven framework for automated heuristic design on novel combinatorial optimization problems.
 
-\---
-
 ## Overview
 
 Seaports handle over 80% of world trade by volume, and tugboat scheduling sits at the intersection of operational efficiency and carbon reduction. Existing work on tugboat scheduling suffers from a fundamental **one-model-one-algorithm** paradigm: every problem variant demands its own purpose-built algorithm with no reuse across variants. Manually crafting effective heuristics requires deep domain expertise, and any modification to the underlying model renders existing algorithms inapplicable.
