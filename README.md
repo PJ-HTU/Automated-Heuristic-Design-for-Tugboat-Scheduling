@@ -66,6 +66,8 @@ Extends MTRSP to a multi-depot structure where each tugboat must both depart fro
 
 ## DACHE Framework
 
+![DACHE Framework](figures/framework.png)
+
 DACHE operates in two stages. For any CO problem, the solving process can be abstracted into four problem-agnostic steps: representing the solution state, defining executable operations, invoking domain-specific tools, and generating a decision strategy. DACHE decomposes algorithm design into four standardized modules forming the $(\\mathcal{P}, \\mathcal{O}, \\mathcal{D}, \\mathcal{H})$ interface.
 
 ```
