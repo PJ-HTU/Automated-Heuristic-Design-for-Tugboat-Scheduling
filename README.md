@@ -237,7 +237,7 @@ Stage Two: Evolutionary Refinement
 ## Repository Structure
 
 ```
-MACE/
+DACHE/
 ├── src/
 │   ├── pipeline/                          # Stage One: (P, O, D, H) Interface
 │   │   ├── problem\_state\_modeler.py       # P: Generates problem\_state.py
@@ -245,11 +245,8 @@ MACE/
 │   │   ├── domain\_primitive\_library.py    # D: Generates tool\_library.py
 │   │   ├── heuristic\_designer.py          # H: Generates heuristic .py files
 │   │   └── hyper\_heuristics/              # Runtime heuristic selection strategies
-│   │       ├── single.py                  #   Single heuristic (baseline)
-│   │       ├── random.py                  #   Random selection (baseline)
-│   │       ├── llm\_selection.py           #   LLM-guided dynamic selection
-│   │       ├── perturbation.py            #   Perturbation-based selection
-│   │       └── single\_construct\_single\_improve.py
+│   │       ├── single.py                  #   Single best heuristic
+│   │       └── single\_construct\_single\_improve.py  # Two-phase construct+improve
 │   │
 │   ├── run\_hyper\_heuristic/               # Stage Two: Evolution Engine
 │   │   ├── DACHEEvolver.py                # Main evolution controller (Algorithm 1)
@@ -261,6 +258,7 @@ MACE/
 │   │   ├── o6\_error\_driven\_repair.py      # O6: Reactive repair (not a main operator)
 │   │   ├── complementary\_selection\_simple.py  # MILP-based portfolio selection
 │   │   ├── run\_hyper\_heuristic.py         # Heuristic evaluation on instances
+│   │   ├── helper\_function.py             # Utility functions
 │   │   └── smoke\_test.py                  # Executability validation
 │   │
 │   ├── problems/
@@ -271,9 +269,10 @@ MACE/
 │   │   ├── mtrsp/                         # MTRSP: single depot, fixed speed
 │   │   │   ├── components.py              # Solution, AppendTaskOperator, InsertTaskOperator
 │   │   │   ├── env.py                     # Env (loads JSON, computes objective)
-│   │   │   ├── heuristics/basic\_heuristics/   # Human-designed heuristics (Appendix A)
-│   │   │   ├── heuristics/evovled\_heuristics/ # DACHE-generated heuristics
-│   │   │   └── instances/                 # Test instances (10\_2 to 290\_58)
+│   │   │   ├── task\_description.txt       # Complete mathematical formulation
+│   │   │   ├── instance\_generation.ipynb  # Instance generation notebook
+│   │   │   ├── heuristics/basic\_heuristics/   # Human-designed heuristics
+│   │   │   └── heuristics/evovled\_heuristics/ # DACHE-generated heuristics
 │   │   ├── mtrsp\_vs/                      # MTRSP-VS: variable speed
 │   │   └── mtrsp\_md/                      # MTRSP-MD: multi-depot
 │   │
@@ -287,16 +286,19 @@ MACE/
 │
 ├── output/
 │   ├── llm\_config/                        # LLM configuration files (JSON)
-│   └── {problem}/
+│   └── {problem}/                         # One directory per problem variant
+│       ├── data/
+│       │   ├── test\_data/                 # Test instances (E\_10\_2\_v1.json, ...)
+│       │   └── smoke\_data/               # Small instances for validation
 │       ├── generate\_problem\_state/        # P outputs: problem\_state.py
 │       ├── generate\_action\_space/         # O outputs: action\_space.py
 │       ├── generate\_tool\_library/         # D outputs: tool\_library.py
 │       ├── generate\_heuristic/            # H outputs: generated heuristic .py files
-│       └── result/                        # Evaluation results
+│       └── result/                        # Evaluation results per instance
 │
 ├── generate\_problem\_state.ipynb           # Step 1: Run P module
-├── generate\_action\_space.ipynb            # Step 2: Run O module
-├── generate\_tool\_library.ipynb            # Step 3: Run D module
+├── generate\_operation\_space.ipynb         # Step 2: Run O module
+├── generate\_domain\_primitive\_library.ipynb # Step 3: Run D module
 ├── generate\_basic\_heuristic.ipynb         # Step 4: Run H module
 ├── evolve\_heuristic.ipynb                 # Step 5: Run Stage Two evolution
 └── final\_result.ipynb                     # Step 6: Evaluate and summarize results
@@ -342,10 +344,10 @@ Run the following notebooks in sequence for your target problem variant (`mtrsp`
 jupyter notebook generate\_problem\_state.ipynb
 
 # Step 2: Generate action/operation space (O)
-jupyter notebook generate\_action\_space.ipynb
+jupyter notebook generate\_operation\_space.ipynb
 
 # Step 3: Generate domain primitive library (D)
-jupyter notebook generate\_tool\_library.ipynb
+jupyter notebook generate\_domain\_primitive\_library.ipynb
 
 # Step 4: Generate initial heuristic portfolio (H)
 jupyter notebook generate\_basic\_heuristic.ipynb
@@ -412,7 +414,7 @@ Instance files are JSON with the following structure:
 }
 ```
 
-Instance generation notebooks are provided in `src/problems/{variant}/数据生成.ipynb`. Instances are named by scale as `{tasks}\_{tugboats}` (e.g., `30\_6`, `150\_30`, `290\_58`).
+Instance generation notebooks are provided in `src/problems/{variant}/instance_generation.ipynb`. Instances are stored in `output/{variant}/data/test_data/` and named as `E_{tasks}_{tugboats}_v{version}.json` (e.g., `E_30_6_v1.json`, `E_150_30_v1.json`, `E_290_58_v1.json`).
 
 \---
 
