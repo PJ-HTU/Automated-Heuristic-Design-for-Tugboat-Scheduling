@@ -1,0 +1,47 @@
+-data: src\problems\mtrsp\instances\X_15_6_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task1 -> Task3 -> Task7 -> Task9 -> Task12 -> Depot
+  Tugboat 1: Depot -> Task2 -> Task13 -> Depot
+  Tugboat 2: Depot -> Task5 -> Depot
+  Tugboat 3: Depot -> Task1 -> Task3 -> Task6 -> Task8 -> Task11 -> Task14 -> Depot
+  Tugboat 4: Depot -> Task2 -> Task6 -> Task11 -> Depot
+  Tugboat 5: Depot -> Task2 -> Task9 -> Depot
+
+Task Assignments:
+  Task 1: Served by [Tugboat0, Tugboat3] at 1.89h [COLLABORATIVE]
+  Task 2: Served by [Tugboat1, Tugboat4, Tugboat5] at 1.98h [COLLABORATIVE]
+  Task 3: Served by [Tugboat0, Tugboat3] at 4.18h [COLLABORATIVE]
+  Task 5: Served by [Tugboat2] at 6.37h
+  Task 6: Served by [Tugboat3, Tugboat4] at 9.28h [COLLABORATIVE]
+  Task 7: Served by [Tugboat0] at 9.30h
+  Task 8: Served by [Tugboat3] at 12.16h
+  Task 9: Served by [Tugboat0, Tugboat5] at 12.76h [COLLABORATIVE]
+  Task 11: Served by [Tugboat3, Tugboat4] at 16.60h [COLLABORATIVE]
+  Task 12: Served by [Tugboat0] at 17.37h
+  Task 13: Served by [Tugboat1] at 18.10h
+  Task 14: Served by [Tugboat3] at 19.57h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 72435.4048103
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0, 3], task_id=1, start_time=1.8907)	entropy_guided_bottleneck_matching_x7q2
+1	AppendTaskOperator(tugboat_ids=[0, 3], task_id=3, start_time=4.1791)	entropy_guided_bottleneck_matching_x7q2
+2	AppendTaskOperator(tugboat_ids=[2], task_id=5, start_time=6.37)	entropy_guided_bottleneck_matching_x7q2
+3	AppendTaskOperator(tugboat_ids=[1, 4, 5], task_id=2, start_time=1.982)	entropy_guided_bottleneck_matching_x7q2
+4	AppendTaskOperator(tugboat_ids=[0], task_id=7, start_time=9.3)	entropy_guided_bottleneck_matching_x7q2
+5	AppendTaskOperator(tugboat_ids=[3, 4], task_id=6, start_time=9.2765)	entropy_guided_bottleneck_matching_x7q2
+6	AppendTaskOperator(tugboat_ids=[3], task_id=8, start_time=12.1649)	entropy_guided_bottleneck_matching_x7q2
+7	AppendTaskOperator(tugboat_ids=[3, 4], task_id=11, start_time=16.596)	entropy_guided_bottleneck_matching_x7q2
+8	AppendTaskOperator(tugboat_ids=[1], task_id=13, start_time=18.1)	entropy_guided_bottleneck_matching_x7q2
+9	AppendTaskOperator(tugboat_ids=[0, 5], task_id=9, start_time=12.763200000000001)	entropy_guided_bottleneck_matching_x7q2
+10	AppendTaskOperator(tugboat_ids=[0], task_id=12, start_time=17.3738)	entropy_guided_bottleneck_matching_x7q2
+11	AppendTaskOperator(tugboat_ids=[3], task_id=14, start_time=19.57)	entropy_guided_bottleneck_matching_x7q2
+12	None	entropy_guided_bottleneck_matching_x7q2
+13	None	entropy_guided_bottleneck_matching_x7q2
+14	None	entropy_guided_bottleneck_matching_x7q2
+15	None	entropy_guided_bottleneck_matching_x7q2

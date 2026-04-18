@@ -1,0 +1,84 @@
+-data: src\problems\mtrsp_vs\instances_model2_vs\VS_X_40_10_v3.json
+-current_solution:
+MTRSP-VS Solution:
+================================================================================
+Tugboat Routes (with transit speeds):
+  Tugboat 0: Depot -[Fast]-> Task2 -[Slow]-> Task38 -[Fast]-> Depot
+  Tugboat 1: Depot -[Slow]-> Task30 -[Slow]-> Depot
+  Tugboat 2: Depot -[Fast]-> Task3 -[Fast]-> Task6 -[Fast]-> Task8 -[Medium]-> Task13 -[Fast]-> Task16 -[Medium]-> Task19 -[Slow]-> Depot
+  Tugboat 3: Depot -[Medium]-> Task4 -[Slow]-> Task12 -[Slow]-> Task17 -[Slow]-> Task21 -[Slow]-> Task23 -[Medium]-> Task29 -[Slow]-> Depot
+  Tugboat 4: Depot -[Fast]-> Task3 -[Fast]-> Task6 -[Slow]-> Task25 -[Slow]-> Depot
+  Tugboat 5: Depot -[Slow]-> Task30 -[Slow]-> Depot
+  Tugboat 6: Depot -[Fast]-> Task2 -[Slow]-> Task38 -[Fast]-> Depot
+  Tugboat 7: Depot -[Slow]-> Task37 -[Fast]-> Depot
+  Tugboat 8: Depot -[Slow]-> Task27 -[Slow]-> Task32 -[Slow]-> Depot
+  Tugboat 9: Depot -[Slow]-> Task27 -[Medium]-> Task31 -[Slow]-> Depot
+
+Task Assignments (with service speeds and start times):
+  Task 2: [Tugboat0, Tugboat6] at 1.35h, Service Speed: Slow [COLLABORATIVE]
+  Task 3: [Tugboat2, Tugboat4] at 1.60h, Service Speed: Slow [COLLABORATIVE]
+  Task 4: [Tugboat3] at 2.15h, Service Speed: Slow
+  Task 6: [Tugboat2, Tugboat4] at 3.49h, Service Speed: Slow [COLLABORATIVE]
+  Task 8: [Tugboat2] at 4.82h, Service Speed: Slow
+  Task 12: [Tugboat3] at 6.55h, Service Speed: Slow
+  Task 13: [Tugboat2] at 7.10h, Service Speed: Slow
+  Task 16: [Tugboat2] at 9.32h, Service Speed: Slow
+  Task 17: [Tugboat3] at 9.30h, Service Speed: Slow
+  Task 19: [Tugboat2] at 10.73h, Service Speed: Slow
+  Task 21: [Tugboat3] at 11.50h, Service Speed: Slow
+  Task 23: [Tugboat3] at 13.02h, Service Speed: Slow
+  Task 25: [Tugboat4] at 13.70h, Service Speed: Slow
+  Task 27: [Tugboat8, Tugboat9] at 14.80h, Service Speed: Slow [COLLABORATIVE]
+  Task 29: [Tugboat3] at 15.90h, Service Speed: Slow
+  Task 30: [Tugboat1, Tugboat5] at 16.45h, Service Speed: Slow [COLLABORATIVE]
+  Task 31: [Tugboat9] at 17.30h, Service Speed: Slow
+  Task 32: [Tugboat8] at 17.94h, Service Speed: Slow
+  Task 37: [Tugboat7] at 20.30h, Service Speed: Slow
+  Task 38: [Tugboat0, Tugboat6] at 20.85h, Service Speed: Slow [COLLABORATIVE]
+================================================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 2029039.0943474956
+-trajectory:
+operation_id	operator	heuristic
+0	InsertTaskOperator(tugboat_ids=[6, 0], positions=[0, 0], transit_speeds_to=[2, 2], transit_speeds_from=[0, 0], task_id=2, start_time=1.3506783024861226, service_speed=0)	dynamic_regret_spatial_clustering_v9b2
+1	InsertTaskOperator(tugboat_ids=[4, 2], positions=[0, 0], transit_speeds_to=[2, 2], transit_speeds_from=[0, 0], task_id=3, start_time=1.6, service_speed=0)	dynamic_regret_spatial_clustering_v9b2
+2	InsertTaskOperator(tugboat_ids=[0, 6], positions=[1, 1], transit_speeds_to=[0, 0], transit_speeds_from=[2, 2], task_id=38, start_time=20.85, service_speed=0)	dynamic_regret_spatial_clustering_v9b2
+3	InsertTaskOperator(tugboat_ids=[1, 5], positions=[0, 0], transit_speeds_to=[0, 0], transit_speeds_from=[0, 0], task_id=30, start_time=16.45, service_speed=0)	dynamic_regret_spatial_clustering_v9b2
+4	InsertTaskOperator(tugboat_ids=[7], positions=[0], transit_speeds_to=[0], transit_speeds_from=[2], task_id=37, start_time=20.3, service_speed=0)	dynamic_regret_spatial_clustering_v9b2
+5	InsertTaskOperator(tugboat_ids=[9, 8], positions=[0, 0], transit_speeds_to=[0, 0], transit_speeds_from=[0, 0], task_id=27, start_time=14.8, service_speed=0)	dynamic_regret_spatial_clustering_v9b2
+6	InsertTaskOperator(tugboat_ids=[3], positions=[0], transit_speeds_to=[1], transit_speeds_from=[0], task_id=4, start_time=2.15, service_speed=0)	dynamic_regret_spatial_clustering_v9b2
+7	InsertTaskOperator(tugboat_ids=[3], positions=[1], transit_speeds_to=[0], transit_speeds_from=[0], task_id=12, start_time=6.55, service_speed=0)	dynamic_regret_spatial_clustering_v9b2
+8	InsertTaskOperator(tugboat_ids=[4, 2], positions=[1, 1], transit_speeds_to=[2, 2], transit_speeds_from=[0, 0], task_id=6, start_time=3.4900181827974937, service_speed=0)	dynamic_regret_spatial_clustering_v9b2
+9	InsertTaskOperator(tugboat_ids=[3], positions=[2], transit_speeds_to=[0], transit_speeds_from=[0], task_id=17, start_time=9.3, service_speed=0)	dynamic_regret_spatial_clustering_v9b2
+10	InsertTaskOperator(tugboat_ids=[3], positions=[3], transit_speeds_to=[0], transit_speeds_from=[0], task_id=21, start_time=11.5, service_speed=0)	dynamic_regret_spatial_clustering_v9b2
+11	InsertTaskOperator(tugboat_ids=[3], positions=[4], transit_speeds_to=[0], transit_speeds_from=[0], task_id=23, start_time=13.016356945250694, service_speed=0)	dynamic_regret_spatial_clustering_v9b2
+12	InsertTaskOperator(tugboat_ids=[4], positions=[2], transit_speeds_to=[0], transit_speeds_from=[0], task_id=25, start_time=13.7, service_speed=0)	dynamic_regret_spatial_clustering_v9b2
+13	InsertTaskOperator(tugboat_ids=[2], positions=[2], transit_speeds_to=[2], transit_speeds_from=[0], task_id=8, start_time=4.823890397676061, service_speed=0)	dynamic_regret_spatial_clustering_v9b2
+14	InsertTaskOperator(tugboat_ids=[2], positions=[3], transit_speeds_to=[1], transit_speeds_from=[0], task_id=13, start_time=7.1, service_speed=0)	dynamic_regret_spatial_clustering_v9b2
+15	InsertTaskOperator(tugboat_ids=[2], positions=[4], transit_speeds_to=[2], transit_speeds_from=[0], task_id=16, start_time=9.316218583946164, service_speed=0)	dynamic_regret_spatial_clustering_v9b2
+16	InsertTaskOperator(tugboat_ids=[2], positions=[5], transit_speeds_to=[1], transit_speeds_from=[0], task_id=19, start_time=10.732828768773883, service_speed=0)	dynamic_regret_spatial_clustering_v9b2
+17	InsertTaskOperator(tugboat_ids=[3], positions=[5], transit_speeds_to=[1], transit_speeds_from=[0], task_id=29, start_time=15.9, service_speed=0)	dynamic_regret_spatial_clustering_v9b2
+18	InsertTaskOperator(tugboat_ids=[9], positions=[1], transit_speeds_to=[1], transit_speeds_from=[0], task_id=31, start_time=17.29614772204238, service_speed=0)	dynamic_regret_spatial_clustering_v9b2
+19	InsertTaskOperator(tugboat_ids=[8], positions=[1], transit_speeds_to=[0], transit_speeds_from=[0], task_id=32, start_time=17.944584736851986, service_speed=0)	dynamic_regret_spatial_clustering_v9b2
+20	None	dynamic_regret_spatial_clustering_v9b2
+21	None	dynamic_regret_spatial_clustering_v9b2
+22	None	dynamic_regret_spatial_clustering_v9b2
+23	None	dynamic_regret_spatial_clustering_v9b2
+24	None	dynamic_regret_spatial_clustering_v9b2
+25	None	dynamic_regret_spatial_clustering_v9b2
+26	None	dynamic_regret_spatial_clustering_v9b2
+27	None	dynamic_regret_spatial_clustering_v9b2
+28	None	dynamic_regret_spatial_clustering_v9b2
+29	None	dynamic_regret_spatial_clustering_v9b2
+30	None	dynamic_regret_spatial_clustering_v9b2
+31	None	dynamic_regret_spatial_clustering_v9b2
+32	None	dynamic_regret_spatial_clustering_v9b2
+33	None	dynamic_regret_spatial_clustering_v9b2
+34	None	dynamic_regret_spatial_clustering_v9b2
+35	None	dynamic_regret_spatial_clustering_v9b2
+36	None	dynamic_regret_spatial_clustering_v9b2
+37	None	dynamic_regret_spatial_clustering_v9b2
+38	None	dynamic_regret_spatial_clustering_v9b2
+39	None	dynamic_regret_spatial_clustering_v9b2
+40	None	dynamic_regret_spatial_clustering_v9b2

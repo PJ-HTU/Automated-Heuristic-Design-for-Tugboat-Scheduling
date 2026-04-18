@@ -1,0 +1,37 @@
+-data: output\mtrsp\data\test_data\M_15_4_v2.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task10 -> Depot
+  Tugboat 1: Depot -> Task10 -> Task13 -> Depot
+  Tugboat 2: Depot -> Task10 -> Task12 -> Task14 -> Depot
+  Tugboat 3: Depot -> Task13 -> Depot
+
+Task Assignments:
+  Task 10: Served by [Tugboat0, Tugboat1, Tugboat2] at 13.70h [COLLABORATIVE]
+  Task 12: Served by [Tugboat2] at 16.63h
+  Task 13: Served by [Tugboat1, Tugboat3] at 18.10h [COLLABORATIVE]
+  Task 14: Served by [Tugboat2] at 20.30h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 122252.2035359
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0, 1, 2], task_id=10, start_time=13.7)	pareto_compact_lookahead_x9k4
+1	AppendTaskOperator(tugboat_ids=[1, 3], task_id=13, start_time=18.1)	pareto_compact_lookahead_x9k4
+2	AppendTaskOperator(tugboat_ids=[2], task_id=12, start_time=16.63)	pareto_compact_lookahead_x9k4
+3	AppendTaskOperator(tugboat_ids=[2], task_id=14, start_time=20.300800000000002)	pareto_compact_lookahead_x9k4
+4	None	pareto_compact_lookahead_x9k4
+5	None	pareto_compact_lookahead_x9k4
+6	None	pareto_compact_lookahead_x9k4
+7	None	pareto_compact_lookahead_x9k4
+8	None	pareto_compact_lookahead_x9k4
+9	None	pareto_compact_lookahead_x9k4
+10	None	pareto_compact_lookahead_x9k4
+11	None	pareto_compact_lookahead_x9k4
+12	None	pareto_compact_lookahead_x9k4
+13	None	pareto_compact_lookahead_x9k4
+14	None	pareto_compact_lookahead_x9k4
+15	None	pareto_compact_lookahead_x9k4

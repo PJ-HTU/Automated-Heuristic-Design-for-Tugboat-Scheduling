@@ -1,0 +1,45 @@
+-data: output\mtrsp\data\test_data\X_20_5_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task6 -> Task12 -> Task19 -> Depot
+  Tugboat 1: Depot -> Task6 -> Task12 -> Task19 -> Depot
+  Tugboat 2: Depot -> Task6 -> Task12 -> Task14 -> Task17 -> Depot
+  Tugboat 3: Depot -> Task8 -> Task14 -> Task17 -> Depot
+  Tugboat 4: Depot -> Task6 -> Task12 -> Task19 -> Depot
+
+Task Assignments:
+  Task 6: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat4] at 6.00h [COLLABORATIVE]
+  Task 8: Served by [Tugboat3] at 8.20h
+  Task 12: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat4] at 12.60h [COLLABORATIVE]
+  Task 14: Served by [Tugboat2, Tugboat3] at 15.31h [COLLABORATIVE]
+  Task 17: Served by [Tugboat2, Tugboat3] at 19.14h [COLLABORATIVE]
+  Task 19: Served by [Tugboat0, Tugboat1, Tugboat4] at 20.30h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 173689.3673152
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0, 1, 2, 4], task_id=6, start_time=6.0)	regret_temporal_synergy_x2j8
+1	AppendTaskOperator(tugboat_ids=[0, 1, 2, 4], task_id=12, start_time=12.6)	regret_temporal_synergy_x2j8
+2	AppendTaskOperator(tugboat_ids=[3], task_id=8, start_time=8.2)	regret_temporal_synergy_x2j8
+3	AppendTaskOperator(tugboat_ids=[0, 1, 4], task_id=19, start_time=20.3)	regret_temporal_synergy_x2j8
+4	AppendTaskOperator(tugboat_ids=[2, 3], task_id=14, start_time=15.3123)	regret_temporal_synergy_x2j8
+5	AppendTaskOperator(tugboat_ids=[2, 3], task_id=17, start_time=19.139300000000002)	regret_temporal_synergy_x2j8
+6	None	regret_temporal_synergy_x2j8
+7	None	regret_temporal_synergy_x2j8
+8	None	regret_temporal_synergy_x2j8
+9	None	regret_temporal_synergy_x2j8
+10	None	regret_temporal_synergy_x2j8
+11	None	regret_temporal_synergy_x2j8
+12	None	regret_temporal_synergy_x2j8
+13	None	regret_temporal_synergy_x2j8
+14	None	regret_temporal_synergy_x2j8
+15	None	regret_temporal_synergy_x2j8
+16	None	regret_temporal_synergy_x2j8
+17	None	regret_temporal_synergy_x2j8
+18	None	regret_temporal_synergy_x2j8
+19	None	regret_temporal_synergy_x2j8
+20	None	regret_temporal_synergy_x2j8

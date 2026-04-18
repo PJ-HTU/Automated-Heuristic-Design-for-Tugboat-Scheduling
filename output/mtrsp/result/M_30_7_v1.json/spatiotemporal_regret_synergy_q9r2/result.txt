@@ -1,0 +1,54 @@
+-data: output\mtrsp\data\test_data\M_30_7_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task30 -> Depot
+  Tugboat 1: Depot -> Task30 -> Depot
+  Tugboat 2: Depot -> Task30 -> Depot
+  Tugboat 3: Depot -> Task27 -> Depot
+  Tugboat 4: Depot -> Task29 -> Depot
+  Tugboat 5: Depot -> Task29 -> Depot
+  Tugboat 6: Depot -> Task30 -> Depot
+
+Task Assignments:
+  Task 27: Served by [Tugboat3] at 19.57h
+  Task 29: Served by [Tugboat4, Tugboat5] at 21.03h [COLLABORATIVE]
+  Task 30: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat6] at 21.43h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 289960.5247024
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0, 1, 2, 6], task_id=30, start_time=21.43)	spatiotemporal_regret_synergy_q9r2
+1	AppendTaskOperator(tugboat_ids=[4, 5], task_id=29, start_time=21.03)	spatiotemporal_regret_synergy_q9r2
+2	AppendTaskOperator(tugboat_ids=[3], task_id=27, start_time=19.57)	spatiotemporal_regret_synergy_q9r2
+3	None	spatiotemporal_regret_synergy_q9r2
+4	None	spatiotemporal_regret_synergy_q9r2
+5	None	spatiotemporal_regret_synergy_q9r2
+6	None	spatiotemporal_regret_synergy_q9r2
+7	None	spatiotemporal_regret_synergy_q9r2
+8	None	spatiotemporal_regret_synergy_q9r2
+9	None	spatiotemporal_regret_synergy_q9r2
+10	None	spatiotemporal_regret_synergy_q9r2
+11	None	spatiotemporal_regret_synergy_q9r2
+12	None	spatiotemporal_regret_synergy_q9r2
+13	None	spatiotemporal_regret_synergy_q9r2
+14	None	spatiotemporal_regret_synergy_q9r2
+15	None	spatiotemporal_regret_synergy_q9r2
+16	None	spatiotemporal_regret_synergy_q9r2
+17	None	spatiotemporal_regret_synergy_q9r2
+18	None	spatiotemporal_regret_synergy_q9r2
+19	None	spatiotemporal_regret_synergy_q9r2
+20	None	spatiotemporal_regret_synergy_q9r2
+21	None	spatiotemporal_regret_synergy_q9r2
+22	None	spatiotemporal_regret_synergy_q9r2
+23	None	spatiotemporal_regret_synergy_q9r2
+24	None	spatiotemporal_regret_synergy_q9r2
+25	None	spatiotemporal_regret_synergy_q9r2
+26	None	spatiotemporal_regret_synergy_q9r2
+27	None	spatiotemporal_regret_synergy_q9r2
+28	None	spatiotemporal_regret_synergy_q9r2
+29	None	spatiotemporal_regret_synergy_q9r2
+30	None	spatiotemporal_regret_synergy_q9r2

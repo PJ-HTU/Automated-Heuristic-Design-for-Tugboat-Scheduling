@@ -1,0 +1,42 @@
+-data: output\mtrsp\data\test_data\X_15_4_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task3 -> Task8 -> Task12 -> Depot
+  Tugboat 1: Depot -> Task1 -> Task3 -> Task8 -> Task12 -> Depot
+  Tugboat 2: Depot -> Task1 -> Task3 -> Task6 -> Task8 -> Task11 -> Task14 -> Depot
+  Tugboat 3: Depot -> Task6 -> Task7 -> Task10 -> Task11 -> Depot
+
+Task Assignments:
+  Task 1: Served by [Tugboat1, Tugboat2] at 1.89h [COLLABORATIVE]
+  Task 3: Served by [Tugboat0, Tugboat1, Tugboat2] at 4.18h [COLLABORATIVE]
+  Task 6: Served by [Tugboat2, Tugboat3] at 8.40h [COLLABORATIVE]
+  Task 7: Served by [Tugboat3] at 10.20h
+  Task 8: Served by [Tugboat0, Tugboat1, Tugboat2] at 11.34h [COLLABORATIVE]
+  Task 10: Served by [Tugboat3] at 13.95h
+  Task 11: Served by [Tugboat2, Tugboat3] at 16.51h [COLLABORATIVE]
+  Task 12: Served by [Tugboat0, Tugboat1] at 16.63h [COLLABORATIVE]
+  Task 14: Served by [Tugboat2] at 19.57h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 96955.6001333
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[1, 2], task_id=1, start_time=1.8907)	bottleneck_aware_resource_matching_v9p4
+1	AppendTaskOperator(tugboat_ids=[0, 1, 2], task_id=3, start_time=4.1791)	bottleneck_aware_resource_matching_v9p4
+2	AppendTaskOperator(tugboat_ids=[2, 3], task_id=6, start_time=8.4024)	bottleneck_aware_resource_matching_v9p4
+3	AppendTaskOperator(tugboat_ids=[0, 1, 2], task_id=8, start_time=11.3403)	bottleneck_aware_resource_matching_v9p4
+4	AppendTaskOperator(tugboat_ids=[3], task_id=7, start_time=10.2005)	bottleneck_aware_resource_matching_v9p4
+5	AppendTaskOperator(tugboat_ids=[3], task_id=10, start_time=13.9456)	bottleneck_aware_resource_matching_v9p4
+6	AppendTaskOperator(tugboat_ids=[2, 3], task_id=11, start_time=16.513)	bottleneck_aware_resource_matching_v9p4
+7	AppendTaskOperator(tugboat_ids=[0, 1], task_id=12, start_time=16.63)	bottleneck_aware_resource_matching_v9p4
+8	AppendTaskOperator(tugboat_ids=[2], task_id=14, start_time=19.57)	bottleneck_aware_resource_matching_v9p4
+9	None	bottleneck_aware_resource_matching_v9p4
+10	None	bottleneck_aware_resource_matching_v9p4
+11	None	bottleneck_aware_resource_matching_v9p4
+12	None	bottleneck_aware_resource_matching_v9p4
+13	None	bottleneck_aware_resource_matching_v9p4
+14	None	bottleneck_aware_resource_matching_v9p4
+15	None	bottleneck_aware_resource_matching_v9p4

@@ -1,0 +1,31 @@
+-data: output\mtrsp\data\test_data\X_10_3_v2.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task9 -> Depot
+  Tugboat 1: Depot -> Task2 -> Task8 -> Task10 -> Depot
+  Tugboat 2: Depot -> Task2 -> Task9 -> Task10 -> Depot
+
+Task Assignments:
+  Task 2: Served by [Tugboat1, Tugboat2] at 2.70h [COLLABORATIVE]
+  Task 8: Served by [Tugboat1] at 15.90h
+  Task 9: Served by [Tugboat0, Tugboat2] at 18.10h [COLLABORATIVE]
+  Task 10: Served by [Tugboat1, Tugboat2] at 21.17h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 73831.648563
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[1, 2], task_id=2, start_time=2.7)	adaptive_greedy_collaborative_insertion_i31_x8q2
+1	AppendTaskOperator(tugboat_ids=[0, 2], task_id=9, start_time=18.1)	adaptive_greedy_collaborative_insertion_i31_x8q2
+2	AppendTaskOperator(tugboat_ids=[1], task_id=8, start_time=15.9)	adaptive_greedy_collaborative_insertion_i31_x8q2
+3	AppendTaskOperator(tugboat_ids=[1, 2], task_id=10, start_time=21.169400000000003)	adaptive_greedy_collaborative_insertion_i31_x8q2
+4	None	adaptive_greedy_collaborative_insertion_i31_x8q2
+5	None	adaptive_greedy_collaborative_insertion_i31_x8q2
+6	None	adaptive_greedy_collaborative_insertion_i31_x8q2
+7	None	adaptive_greedy_collaborative_insertion_i31_x8q2
+8	None	adaptive_greedy_collaborative_insertion_i31_x8q2
+9	None	adaptive_greedy_collaborative_insertion_i31_x8q2
+10	None	adaptive_greedy_collaborative_insertion_i31_x8q2

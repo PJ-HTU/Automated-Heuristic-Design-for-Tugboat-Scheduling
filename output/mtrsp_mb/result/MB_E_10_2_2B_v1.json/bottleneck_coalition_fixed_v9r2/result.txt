@@ -1,0 +1,31 @@
+-data: src\problems\mtrsp_mb\instances_model3_mb\MB_E_10_2_2B_v1.json
+-current_solution:
+MTRSP-MB Solution (Multi-Base):
+============================================================
+Base Assignments:
+  Base -2: [Tugboat1]
+  Base -1: [Tugboat0]
+
+Tugboat Routes:
+  Tugboat 0 (Base -1): -1 -> Task9 -> 11
+  Tugboat 1 (Base -2): -2 -> Task9 -> 12
+
+Task Assignments:
+  Task 9: Served by [Tugboat0, Tugboat1] from Base-2, Base-1 at 18.10h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 95948.8786836
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0, 1], task_id=9, start_time=18.1)	bottleneck_coalition_fixed_v9r2
+1	None	bottleneck_coalition_fixed_v9r2
+2	None	bottleneck_coalition_fixed_v9r2
+3	None	bottleneck_coalition_fixed_v9r2
+4	None	bottleneck_coalition_fixed_v9r2
+5	None	bottleneck_coalition_fixed_v9r2
+6	None	bottleneck_coalition_fixed_v9r2
+7	None	bottleneck_coalition_fixed_v9r2
+8	None	bottleneck_coalition_fixed_v9r2
+9	None	bottleneck_coalition_fixed_v9r2
+10	None	bottleneck_coalition_fixed_v9r2

@@ -1,0 +1,48 @@
+-data: output\mtrsp\data\test_data\X_20_5_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task10 -> Task13 -> Task17 -> Task19 -> Depot
+  Tugboat 1: Depot -> Task2 -> Task5 -> Task9 -> Task13 -> Task17 -> Task19 -> Depot
+  Tugboat 2: Depot -> Task2 -> Task5 -> Task13 -> Task16 -> Depot
+  Tugboat 3: Depot -> Task2 -> Task13 -> Task16 -> Depot
+  Tugboat 4: Depot -> Task2 -> Task8 -> Task19 -> Depot
+
+Task Assignments:
+  Task 2: Served by [Tugboat1, Tugboat2, Tugboat3, Tugboat4] at 1.61h [COLLABORATIVE]
+  Task 5: Served by [Tugboat1, Tugboat2] at 5.73h [COLLABORATIVE]
+  Task 8: Served by [Tugboat4] at 8.20h
+  Task 9: Served by [Tugboat1] at 9.76h
+  Task 10: Served by [Tugboat0] at 10.40h
+  Task 13: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 13.87h [COLLABORATIVE]
+  Task 16: Served by [Tugboat2, Tugboat3] at 18.24h [COLLABORATIVE]
+  Task 17: Served by [Tugboat0, Tugboat1] at 18.10h [COLLABORATIVE]
+  Task 19: Served by [Tugboat0, Tugboat1, Tugboat4] at 20.96h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 154827.8429558
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0], task_id=10, start_time=10.4)	bottleneck_aware_dual_opportunity_r7p2
+1	AppendTaskOperator(tugboat_ids=[1, 2, 3, 4], task_id=2, start_time=1.6099)	bottleneck_aware_dual_opportunity_r7p2
+2	AppendTaskOperator(tugboat_ids=[1, 2], task_id=5, start_time=5.7292000000000005)	bottleneck_aware_dual_opportunity_r7p2
+3	AppendTaskOperator(tugboat_ids=[1], task_id=9, start_time=9.7637)	bottleneck_aware_dual_opportunity_r7p2
+4	AppendTaskOperator(tugboat_ids=[0, 1, 2, 3], task_id=13, start_time=13.8706)	bottleneck_aware_dual_opportunity_r7p2
+5	AppendTaskOperator(tugboat_ids=[0, 1], task_id=17, start_time=18.1)	bottleneck_aware_dual_opportunity_r7p2
+6	AppendTaskOperator(tugboat_ids=[4], task_id=8, start_time=8.2)	bottleneck_aware_dual_opportunity_r7p2
+7	AppendTaskOperator(tugboat_ids=[2, 3], task_id=16, start_time=18.237000000000002)	bottleneck_aware_dual_opportunity_r7p2
+8	AppendTaskOperator(tugboat_ids=[0, 1, 4], task_id=19, start_time=20.9557)	bottleneck_aware_dual_opportunity_r7p2
+9	None	bottleneck_aware_dual_opportunity_r7p2
+10	None	bottleneck_aware_dual_opportunity_r7p2
+11	None	bottleneck_aware_dual_opportunity_r7p2
+12	None	bottleneck_aware_dual_opportunity_r7p2
+13	None	bottleneck_aware_dual_opportunity_r7p2
+14	None	bottleneck_aware_dual_opportunity_r7p2
+15	None	bottleneck_aware_dual_opportunity_r7p2
+16	None	bottleneck_aware_dual_opportunity_r7p2
+17	None	bottleneck_aware_dual_opportunity_r7p2
+18	None	bottleneck_aware_dual_opportunity_r7p2
+19	None	bottleneck_aware_dual_opportunity_r7p2
+20	None	bottleneck_aware_dual_opportunity_r7p2

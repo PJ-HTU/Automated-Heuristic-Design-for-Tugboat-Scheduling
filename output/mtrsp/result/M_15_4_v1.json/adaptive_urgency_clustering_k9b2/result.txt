@@ -1,0 +1,46 @@
+-data: output\mtrsp\data\test_data\M_15_4_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task1 -> Task2 -> Task4 -> Task5 -> Task8 -> Task11 -> Task12 -> Task13 -> Depot
+  Tugboat 1: Depot -> Task6 -> Depot
+  Tugboat 2: Depot -> Task2 -> Task6 -> Task7 -> Task9 -> Task14 -> Depot
+  Tugboat 3: Depot -> Task3 -> Task6 -> Depot
+
+Task Assignments:
+  Task 1: Served by [Tugboat0] at 1.66h
+  Task 2: Served by [Tugboat0, Tugboat2] at 3.81h [COLLABORATIVE]
+  Task 3: Served by [Tugboat3] at 3.43h
+  Task 4: Served by [Tugboat0] at 7.14h
+  Task 5: Served by [Tugboat0] at 8.82h
+  Task 6: Served by [Tugboat1, Tugboat2, Tugboat3] at 7.83h [COLLABORATIVE]
+  Task 7: Served by [Tugboat2] at 10.55h
+  Task 8: Served by [Tugboat0] at 12.67h
+  Task 9: Served by [Tugboat2] at 13.94h
+  Task 11: Served by [Tugboat0] at 15.17h
+  Task 12: Served by [Tugboat0] at 18.11h
+  Task 13: Served by [Tugboat0] at 20.03h
+  Task 14: Served by [Tugboat2] at 19.57h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 49790.172427800004
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0], task_id=1, start_time=1.6605)	adaptive_urgency_clustering_k9b2
+1	AppendTaskOperator(tugboat_ids=[0, 2], task_id=2, start_time=3.8117)	adaptive_urgency_clustering_k9b2
+2	AppendTaskOperator(tugboat_ids=[0], task_id=4, start_time=7.1401)	adaptive_urgency_clustering_k9b2
+3	AppendTaskOperator(tugboat_ids=[0], task_id=5, start_time=8.8162)	adaptive_urgency_clustering_k9b2
+4	AppendTaskOperator(tugboat_ids=[0], task_id=8, start_time=12.672600000000001)	adaptive_urgency_clustering_k9b2
+5	AppendTaskOperator(tugboat_ids=[0], task_id=11, start_time=15.17)	adaptive_urgency_clustering_k9b2
+6	AppendTaskOperator(tugboat_ids=[0], task_id=12, start_time=18.1137)	adaptive_urgency_clustering_k9b2
+7	AppendTaskOperator(tugboat_ids=[0], task_id=13, start_time=20.029000000000003)	adaptive_urgency_clustering_k9b2
+8	AppendTaskOperator(tugboat_ids=[3], task_id=3, start_time=3.43)	adaptive_urgency_clustering_k9b2
+9	AppendTaskOperator(tugboat_ids=[1, 2, 3], task_id=6, start_time=7.83)	adaptive_urgency_clustering_k9b2
+10	AppendTaskOperator(tugboat_ids=[2], task_id=7, start_time=10.55)	adaptive_urgency_clustering_k9b2
+11	AppendTaskOperator(tugboat_ids=[2], task_id=9, start_time=13.936100000000001)	adaptive_urgency_clustering_k9b2
+12	AppendTaskOperator(tugboat_ids=[2], task_id=14, start_time=19.57)	adaptive_urgency_clustering_k9b2
+13	None	adaptive_urgency_clustering_k9b2
+14	None	adaptive_urgency_clustering_k9b2
+15	None	adaptive_urgency_clustering_k9b2

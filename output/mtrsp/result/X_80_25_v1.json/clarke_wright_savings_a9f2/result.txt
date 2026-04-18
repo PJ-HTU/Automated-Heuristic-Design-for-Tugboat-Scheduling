@@ -1,0 +1,121 @@
+-data: src\problems\mtrsp\instances\X_80_25_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Not used
+  Tugboat 1: Not used
+  Tugboat 2: Depot -> Task20 -> Depot
+  Tugboat 3: Not used
+  Tugboat 4: Depot -> Task34 -> Depot
+  Tugboat 5: Not used
+  Tugboat 6: Not used
+  Tugboat 7: Not used
+  Tugboat 8: Not used
+  Tugboat 9: Not used
+  Tugboat 10: Not used
+  Tugboat 11: Not used
+  Tugboat 12: Not used
+  Tugboat 13: Not used
+  Tugboat 14: Not used
+  Tugboat 15: Not used
+  Tugboat 16: Not used
+  Tugboat 17: Not used
+  Tugboat 18: Not used
+  Tugboat 19: Not used
+  Tugboat 20: Not used
+  Tugboat 21: Not used
+  Tugboat 22: Not used
+  Tugboat 23: Not used
+  Tugboat 24: Not used
+
+Task Assignments:
+  Task 20: Served by [Tugboat2] at 5.73h
+  Task 34: Served by [Tugboat4] at 9.58h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 790601.6501792
+-trajectory:
+operation_id	operator	heuristic
+0	InsertTaskOperator(tugboat_ids=[2], positions=[0], task_id=20, start_time=5.73)	clarke_wright_savings_a9f2
+1	InsertTaskOperator(tugboat_ids=[4], positions=[0], task_id=34, start_time=9.58)	clarke_wright_savings_a9f2
+2	None	clarke_wright_savings_a9f2
+3	None	clarke_wright_savings_a9f2
+4	None	clarke_wright_savings_a9f2
+5	None	clarke_wright_savings_a9f2
+6	None	clarke_wright_savings_a9f2
+7	None	clarke_wright_savings_a9f2
+8	None	clarke_wright_savings_a9f2
+9	None	clarke_wright_savings_a9f2
+10	None	clarke_wright_savings_a9f2
+11	None	clarke_wright_savings_a9f2
+12	None	clarke_wright_savings_a9f2
+13	None	clarke_wright_savings_a9f2
+14	None	clarke_wright_savings_a9f2
+15	None	clarke_wright_savings_a9f2
+16	None	clarke_wright_savings_a9f2
+17	None	clarke_wright_savings_a9f2
+18	None	clarke_wright_savings_a9f2
+19	None	clarke_wright_savings_a9f2
+20	None	clarke_wright_savings_a9f2
+21	None	clarke_wright_savings_a9f2
+22	None	clarke_wright_savings_a9f2
+23	None	clarke_wright_savings_a9f2
+24	None	clarke_wright_savings_a9f2
+25	None	clarke_wright_savings_a9f2
+26	None	clarke_wright_savings_a9f2
+27	None	clarke_wright_savings_a9f2
+28	None	clarke_wright_savings_a9f2
+29	None	clarke_wright_savings_a9f2
+30	None	clarke_wright_savings_a9f2
+31	None	clarke_wright_savings_a9f2
+32	None	clarke_wright_savings_a9f2
+33	None	clarke_wright_savings_a9f2
+34	None	clarke_wright_savings_a9f2
+35	None	clarke_wright_savings_a9f2
+36	None	clarke_wright_savings_a9f2
+37	None	clarke_wright_savings_a9f2
+38	None	clarke_wright_savings_a9f2
+39	None	clarke_wright_savings_a9f2
+40	None	clarke_wright_savings_a9f2
+41	None	clarke_wright_savings_a9f2
+42	None	clarke_wright_savings_a9f2
+43	None	clarke_wright_savings_a9f2
+44	None	clarke_wright_savings_a9f2
+45	None	clarke_wright_savings_a9f2
+46	None	clarke_wright_savings_a9f2
+47	None	clarke_wright_savings_a9f2
+48	None	clarke_wright_savings_a9f2
+49	None	clarke_wright_savings_a9f2
+50	None	clarke_wright_savings_a9f2
+51	None	clarke_wright_savings_a9f2
+52	None	clarke_wright_savings_a9f2
+53	None	clarke_wright_savings_a9f2
+54	None	clarke_wright_savings_a9f2
+55	None	clarke_wright_savings_a9f2
+56	None	clarke_wright_savings_a9f2
+57	None	clarke_wright_savings_a9f2
+58	None	clarke_wright_savings_a9f2
+59	None	clarke_wright_savings_a9f2
+60	None	clarke_wright_savings_a9f2
+61	None	clarke_wright_savings_a9f2
+62	None	clarke_wright_savings_a9f2
+63	None	clarke_wright_savings_a9f2
+64	None	clarke_wright_savings_a9f2
+65	None	clarke_wright_savings_a9f2
+66	None	clarke_wright_savings_a9f2
+67	None	clarke_wright_savings_a9f2
+68	None	clarke_wright_savings_a9f2
+69	None	clarke_wright_savings_a9f2
+70	None	clarke_wright_savings_a9f2
+71	None	clarke_wright_savings_a9f2
+72	None	clarke_wright_savings_a9f2
+73	None	clarke_wright_savings_a9f2
+74	None	clarke_wright_savings_a9f2
+75	None	clarke_wright_savings_a9f2
+76	None	clarke_wright_savings_a9f2
+77	None	clarke_wright_savings_a9f2
+78	None	clarke_wright_savings_a9f2
+79	None	clarke_wright_savings_a9f2
+80	None	clarke_wright_savings_a9f2

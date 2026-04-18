@@ -1,0 +1,30 @@
+-data: output\mtrsp\data\test_data\X_10_3_v2.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task3 -> Task9 -> Task10 -> Depot
+  Tugboat 1: Depot -> Task9 -> Task10 -> Depot
+  Tugboat 2: Depot -> Task3 -> Depot
+
+Task Assignments:
+  Task 3: Served by [Tugboat0, Tugboat2] at 4.90h [COLLABORATIVE]
+  Task 9: Served by [Tugboat0, Tugboat1] at 18.10h [COLLABORATIVE]
+  Task 10: Served by [Tugboat0, Tugboat1] at 21.17h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 80675.1835742
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0, 2], task_id=3, start_time=4.9)	tight_window_lookahead_p8q3
+1	AppendTaskOperator(tugboat_ids=[0, 1], task_id=9, start_time=18.1)	tight_window_lookahead_p8q3
+2	AppendTaskOperator(tugboat_ids=[0, 1], task_id=10, start_time=21.169400000000003)	tight_window_lookahead_p8q3
+3	None	tight_window_lookahead_p8q3
+4	None	tight_window_lookahead_p8q3
+5	None	tight_window_lookahead_p8q3
+6	None	tight_window_lookahead_p8q3
+7	None	tight_window_lookahead_p8q3
+8	None	tight_window_lookahead_p8q3
+9	None	tight_window_lookahead_p8q3
+10	None	tight_window_lookahead_p8q3

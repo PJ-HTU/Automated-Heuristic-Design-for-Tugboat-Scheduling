@@ -1,0 +1,58 @@
+-data: output\mtrsp\data\test_data\X_30_7_v2.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task5 -> Task18 -> Depot
+  Tugboat 1: Depot -> Task5 -> Task18 -> Task25 -> Depot
+  Tugboat 2: Depot -> Task5 -> Task19 -> Depot
+  Tugboat 3: Depot -> Task9 -> Task23 -> Task27 -> Depot
+  Tugboat 4: Depot -> Task9 -> Task19 -> Depot
+  Tugboat 5: Depot -> Task9 -> Task19 -> Depot
+  Tugboat 6: Depot -> Task5 -> Task19 -> Depot
+
+Task Assignments:
+  Task 5: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat6] at 3.43h [COLLABORATIVE]
+  Task 9: Served by [Tugboat3, Tugboat4, Tugboat5] at 6.37h [COLLABORATIVE]
+  Task 18: Served by [Tugboat0, Tugboat1] at 12.97h [COLLABORATIVE]
+  Task 19: Served by [Tugboat2, Tugboat4, Tugboat5, Tugboat6] at 13.70h [COLLABORATIVE]
+  Task 23: Served by [Tugboat3] at 16.63h
+  Task 25: Served by [Tugboat1] at 18.80h
+  Task 27: Served by [Tugboat3] at 19.57h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 275120.718444
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[3, 4, 5], task_id=9, start_time=6.37)	regret_based_insertion_v2a9
+1	AppendTaskOperator(tugboat_ids=[0, 1, 2, 6], task_id=5, start_time=3.43)	regret_based_insertion_v2a9
+2	AppendTaskOperator(tugboat_ids=[3], task_id=23, start_time=16.63)	regret_based_insertion_v2a9
+3	AppendTaskOperator(tugboat_ids=[3], task_id=27, start_time=19.57)	regret_based_insertion_v2a9
+4	AppendTaskOperator(tugboat_ids=[2, 4, 5, 6], task_id=19, start_time=13.7)	regret_based_insertion_v2a9
+5	AppendTaskOperator(tugboat_ids=[0, 1], task_id=18, start_time=12.97)	regret_based_insertion_v2a9
+6	AppendTaskOperator(tugboat_ids=[1], task_id=25, start_time=18.8032)	regret_based_insertion_v2a9
+7	None	regret_based_insertion_v2a9
+8	None	regret_based_insertion_v2a9
+9	None	regret_based_insertion_v2a9
+10	None	regret_based_insertion_v2a9
+11	None	regret_based_insertion_v2a9
+12	None	regret_based_insertion_v2a9
+13	None	regret_based_insertion_v2a9
+14	None	regret_based_insertion_v2a9
+15	None	regret_based_insertion_v2a9
+16	None	regret_based_insertion_v2a9
+17	None	regret_based_insertion_v2a9
+18	None	regret_based_insertion_v2a9
+19	None	regret_based_insertion_v2a9
+20	None	regret_based_insertion_v2a9
+21	None	regret_based_insertion_v2a9
+22	None	regret_based_insertion_v2a9
+23	None	regret_based_insertion_v2a9
+24	None	regret_based_insertion_v2a9
+25	None	regret_based_insertion_v2a9
+26	None	regret_based_insertion_v2a9
+27	None	regret_based_insertion_v2a9
+28	None	regret_based_insertion_v2a9
+29	None	regret_based_insertion_v2a9
+30	None	regret_based_insertion_v2a9

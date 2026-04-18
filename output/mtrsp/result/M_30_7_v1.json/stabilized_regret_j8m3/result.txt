@@ -1,0 +1,57 @@
+-data: output\mtrsp\data\test_data\M_30_7_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task30 -> Depot
+  Tugboat 1: Depot -> Task15 -> Task18 -> Task24 -> Depot
+  Tugboat 2: Depot -> Task15 -> Task25 -> Depot
+  Tugboat 3: Depot -> Task29 -> Depot
+  Tugboat 4: Depot -> Task30 -> Depot
+  Tugboat 5: Depot -> Task30 -> Depot
+  Tugboat 6: Depot -> Task29 -> Depot
+
+Task Assignments:
+  Task 15: Served by [Tugboat1, Tugboat2] at 10.77h [COLLABORATIVE]
+  Task 18: Served by [Tugboat1] at 13.99h
+  Task 24: Served by [Tugboat1] at 19.65h
+  Task 25: Served by [Tugboat2] at 18.10h
+  Task 29: Served by [Tugboat3, Tugboat6] at 21.03h [COLLABORATIVE]
+  Task 30: Served by [Tugboat0, Tugboat4, Tugboat5] at 21.43h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 266042.3132549
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0, 4, 5], task_id=30, start_time=21.43)	stabilized_regret_j8m3
+1	AppendTaskOperator(tugboat_ids=[3, 6], task_id=29, start_time=21.03)	stabilized_regret_j8m3
+2	AppendTaskOperator(tugboat_ids=[1, 2], task_id=15, start_time=10.77)	stabilized_regret_j8m3
+3	AppendTaskOperator(tugboat_ids=[2], task_id=25, start_time=18.1)	stabilized_regret_j8m3
+4	AppendTaskOperator(tugboat_ids=[1], task_id=18, start_time=13.9866)	stabilized_regret_j8m3
+5	AppendTaskOperator(tugboat_ids=[1], task_id=24, start_time=19.6452)	stabilized_regret_j8m3
+6	None	stabilized_regret_j8m3
+7	None	stabilized_regret_j8m3
+8	None	stabilized_regret_j8m3
+9	None	stabilized_regret_j8m3
+10	None	stabilized_regret_j8m3
+11	None	stabilized_regret_j8m3
+12	None	stabilized_regret_j8m3
+13	None	stabilized_regret_j8m3
+14	None	stabilized_regret_j8m3
+15	None	stabilized_regret_j8m3
+16	None	stabilized_regret_j8m3
+17	None	stabilized_regret_j8m3
+18	None	stabilized_regret_j8m3
+19	None	stabilized_regret_j8m3
+20	None	stabilized_regret_j8m3
+21	None	stabilized_regret_j8m3
+22	None	stabilized_regret_j8m3
+23	None	stabilized_regret_j8m3
+24	None	stabilized_regret_j8m3
+25	None	stabilized_regret_j8m3
+26	None	stabilized_regret_j8m3
+27	None	stabilized_regret_j8m3
+28	None	stabilized_regret_j8m3
+29	None	stabilized_regret_j8m3
+30	None	stabilized_regret_j8m3

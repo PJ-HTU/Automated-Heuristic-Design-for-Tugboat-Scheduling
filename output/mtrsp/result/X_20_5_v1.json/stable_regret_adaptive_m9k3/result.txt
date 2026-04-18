@@ -1,0 +1,44 @@
+-data: output\mtrsp\data\test_data\X_20_5_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task13 -> Task19 -> Depot
+  Tugboat 1: Depot -> Task13 -> Task17 -> Task20 -> Depot
+  Tugboat 2: Depot -> Task13 -> Task19 -> Depot
+  Tugboat 3: Depot -> Task10 -> Task19 -> Depot
+  Tugboat 4: Depot -> Task13 -> Task17 -> Task20 -> Depot
+
+Task Assignments:
+  Task 10: Served by [Tugboat3] at 10.40h
+  Task 13: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat4] at 13.70h [COLLABORATIVE]
+  Task 17: Served by [Tugboat1, Tugboat4] at 18.10h [COLLABORATIVE]
+  Task 19: Served by [Tugboat0, Tugboat2, Tugboat3] at 20.30h [COLLABORATIVE]
+  Task 20: Served by [Tugboat1, Tugboat4] at 21.55h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 175195.4062132
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0, 1, 2, 4], task_id=13, start_time=13.7)	stable_regret_adaptive_m9k3
+1	AppendTaskOperator(tugboat_ids=[3], task_id=10, start_time=10.4)	stable_regret_adaptive_m9k3
+2	AppendTaskOperator(tugboat_ids=[1, 4], task_id=17, start_time=18.1)	stable_regret_adaptive_m9k3
+3	AppendTaskOperator(tugboat_ids=[1, 4], task_id=20, start_time=21.5532)	stable_regret_adaptive_m9k3
+4	AppendTaskOperator(tugboat_ids=[0, 2, 3], task_id=19, start_time=20.3)	stable_regret_adaptive_m9k3
+5	None	stable_regret_adaptive_m9k3
+6	None	stable_regret_adaptive_m9k3
+7	None	stable_regret_adaptive_m9k3
+8	None	stable_regret_adaptive_m9k3
+9	None	stable_regret_adaptive_m9k3
+10	None	stable_regret_adaptive_m9k3
+11	None	stable_regret_adaptive_m9k3
+12	None	stable_regret_adaptive_m9k3
+13	None	stable_regret_adaptive_m9k3
+14	None	stable_regret_adaptive_m9k3
+15	None	stable_regret_adaptive_m9k3
+16	None	stable_regret_adaptive_m9k3
+17	None	stable_regret_adaptive_m9k3
+18	None	stable_regret_adaptive_m9k3
+19	None	stable_regret_adaptive_m9k3
+20	None	stable_regret_adaptive_m9k3

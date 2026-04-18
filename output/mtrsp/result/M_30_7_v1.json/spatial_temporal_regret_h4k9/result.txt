@@ -1,0 +1,61 @@
+-data: output\mtrsp\data\test_data\M_30_7_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task18 -> Task25 -> Depot
+  Tugboat 1: Depot -> Task29 -> Depot
+  Tugboat 2: Depot -> Task29 -> Depot
+  Tugboat 3: Depot -> Task27 -> Depot
+  Tugboat 4: Depot -> Task15 -> Task19 -> Task20 -> Depot
+  Tugboat 5: Depot -> Task15 -> Task24 -> Depot
+  Tugboat 6: Depot -> Task17 -> Task26 -> Depot
+
+Task Assignments:
+  Task 15: Served by [Tugboat4, Tugboat5] at 10.77h [COLLABORATIVE]
+  Task 17: Served by [Tugboat6] at 12.23h
+  Task 18: Served by [Tugboat0] at 12.97h
+  Task 19: Served by [Tugboat4] at 13.78h
+  Task 20: Served by [Tugboat4] at 16.15h
+  Task 24: Served by [Tugboat5] at 17.37h
+  Task 25: Served by [Tugboat0] at 18.10h
+  Task 26: Served by [Tugboat6] at 18.83h
+  Task 27: Served by [Tugboat3] at 19.57h
+  Task 29: Served by [Tugboat1, Tugboat2] at 21.03h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 229744.5489003
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[3], task_id=27, start_time=19.57)	spatial_temporal_regret_h4k9
+1	AppendTaskOperator(tugboat_ids=[1, 2], task_id=29, start_time=21.03)	spatial_temporal_regret_h4k9
+2	AppendTaskOperator(tugboat_ids=[6], task_id=17, start_time=12.23)	spatial_temporal_regret_h4k9
+3	AppendTaskOperator(tugboat_ids=[6], task_id=26, start_time=18.83)	spatial_temporal_regret_h4k9
+4	AppendTaskOperator(tugboat_ids=[0], task_id=18, start_time=12.97)	spatial_temporal_regret_h4k9
+5	AppendTaskOperator(tugboat_ids=[4, 5], task_id=15, start_time=10.77)	spatial_temporal_regret_h4k9
+6	AppendTaskOperator(tugboat_ids=[0], task_id=25, start_time=18.1)	spatial_temporal_regret_h4k9
+7	AppendTaskOperator(tugboat_ids=[5], task_id=24, start_time=17.37)	spatial_temporal_regret_h4k9
+8	AppendTaskOperator(tugboat_ids=[4], task_id=19, start_time=13.776)	spatial_temporal_regret_h4k9
+9	AppendTaskOperator(tugboat_ids=[4], task_id=20, start_time=16.154)	spatial_temporal_regret_h4k9
+10	None	spatial_temporal_regret_h4k9
+11	None	spatial_temporal_regret_h4k9
+12	None	spatial_temporal_regret_h4k9
+13	None	spatial_temporal_regret_h4k9
+14	None	spatial_temporal_regret_h4k9
+15	None	spatial_temporal_regret_h4k9
+16	None	spatial_temporal_regret_h4k9
+17	None	spatial_temporal_regret_h4k9
+18	None	spatial_temporal_regret_h4k9
+19	None	spatial_temporal_regret_h4k9
+20	None	spatial_temporal_regret_h4k9
+21	None	spatial_temporal_regret_h4k9
+22	None	spatial_temporal_regret_h4k9
+23	None	spatial_temporal_regret_h4k9
+24	None	spatial_temporal_regret_h4k9
+25	None	spatial_temporal_regret_h4k9
+26	None	spatial_temporal_regret_h4k9
+27	None	spatial_temporal_regret_h4k9
+28	None	spatial_temporal_regret_h4k9
+29	None	spatial_temporal_regret_h4k9
+30	None	spatial_temporal_regret_h4k9

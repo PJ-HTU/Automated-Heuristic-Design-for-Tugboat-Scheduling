@@ -1,0 +1,81 @@
+-data: src\problems\mtrsp_vs\instances_model2_vs\VS_X_40_10_v3.json
+-current_solution:
+MTRSP-VS Solution:
+================================================================================
+Tugboat Routes (with transit speeds):
+  Tugboat 0: Depot -[Fast]-> Task2 -[Fast]-> Task8 -[Fast]-> Task11 -[Medium]-> Depot
+  Tugboat 1: Depot -[Fast]-> Task6 -[Fast]-> Task12 -[Fast]-> Task15 -[Fast]-> Task18 -[Medium]-> Depot
+  Tugboat 2: Depot -[Fast]-> Task3 -[Fast]-> Task22 -[Medium]-> Depot
+  Tugboat 3: Depot -[Fast]-> Task22 -[Medium]-> Depot
+  Tugboat 4: Depot -[Fast]-> Task3 -[Fast]-> Task22 -[Medium]-> Depot
+  Tugboat 5: Depot -[Fast]-> Task14 -[Fast]-> Task20 -[Medium]-> Depot
+  Tugboat 6: Depot -[Fast]-> Task2 -[Fast]-> Task13 -[Fast]-> Task17 -[Medium]-> Depot
+  Tugboat 7: Depot -[Fast]-> Task14 -[Fast]-> Task19 -[Medium]-> Depot
+  Tugboat 8: Depot -[Fast]-> Task14 -[Fast]-> Task23 -[Medium]-> Depot
+  Tugboat 9: Depot -[Fast]-> Task6 -[Fast]-> Task16 -[Fast]-> Task21 -[Medium]-> Depot
+
+Task Assignments (with service speeds and start times):
+  Task 2: [Tugboat0, Tugboat6] at 1.35h, Service Speed: Slow [COLLABORATIVE]
+  Task 3: [Tugboat2, Tugboat4] at 1.60h, Service Speed: Slow [COLLABORATIVE]
+  Task 6: [Tugboat1, Tugboat9] at 3.25h, Service Speed: Slow [COLLABORATIVE]
+  Task 8: [Tugboat0] at 4.35h, Service Speed: Slow
+  Task 11: [Tugboat0] at 6.14h, Service Speed: Slow
+  Task 12: [Tugboat1] at 6.55h, Service Speed: Slow
+  Task 13: [Tugboat6] at 7.10h, Service Speed: Slow
+  Task 14: [Tugboat5, Tugboat7, Tugboat8] at 7.65h, Service Speed: Slow [COLLABORATIVE]
+  Task 15: [Tugboat1] at 8.20h, Service Speed: Slow
+  Task 16: [Tugboat9] at 8.75h, Service Speed: Slow
+  Task 17: [Tugboat6] at 9.69h, Service Speed: Slow
+  Task 18: [Tugboat1] at 10.12h, Service Speed: Slow
+  Task 19: [Tugboat7] at 10.40h, Service Speed: Slow
+  Task 20: [Tugboat5] at 10.95h, Service Speed: Slow
+  Task 21: [Tugboat9] at 11.50h, Service Speed: Slow
+  Task 22: [Tugboat2, Tugboat3, Tugboat4] at 12.05h, Service Speed: Slow [COLLABORATIVE]
+  Task 23: [Tugboat8] at 12.60h, Service Speed: Slow
+================================================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 2347306.3296465115
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[2, 4], transit_speeds_to=[2, 2], transit_speeds_from=[1, 1], task_id=3, start_time=1.6, service_speed=0)	spatial_temporal_sync_priority_m4j2
+1	AppendTaskOperator(tugboat_ids=[2, 3, 4], transit_speeds_to=[2, 2, 2], transit_speeds_from=[1, 1, 1], task_id=22, start_time=12.05, service_speed=0)	spatial_temporal_sync_priority_m4j2
+2	AppendTaskOperator(tugboat_ids=[5, 7, 8], transit_speeds_to=[2, 2, 2], transit_speeds_from=[1, 1, 1], task_id=14, start_time=7.65, service_speed=0)	spatial_temporal_sync_priority_m4j2
+3	AppendTaskOperator(tugboat_ids=[1, 9], transit_speeds_to=[2, 2], transit_speeds_from=[1, 1], task_id=6, start_time=3.25, service_speed=0)	spatial_temporal_sync_priority_m4j2
+4	AppendTaskOperator(tugboat_ids=[0, 6], transit_speeds_to=[2, 2], transit_speeds_from=[1, 1], task_id=2, start_time=1.3506783024861226, service_speed=0)	spatial_temporal_sync_priority_m4j2
+5	AppendTaskOperator(tugboat_ids=[8], transit_speeds_to=[2], transit_speeds_from=[1], task_id=23, start_time=12.6, service_speed=0)	spatial_temporal_sync_priority_m4j2
+6	AppendTaskOperator(tugboat_ids=[5], transit_speeds_to=[2], transit_speeds_from=[1], task_id=20, start_time=10.95, service_speed=0)	spatial_temporal_sync_priority_m4j2
+7	AppendTaskOperator(tugboat_ids=[9], transit_speeds_to=[2], transit_speeds_from=[1], task_id=16, start_time=8.75, service_speed=0)	spatial_temporal_sync_priority_m4j2
+8	AppendTaskOperator(tugboat_ids=[7], transit_speeds_to=[2], transit_speeds_from=[1], task_id=19, start_time=10.4, service_speed=0)	spatial_temporal_sync_priority_m4j2
+9	AppendTaskOperator(tugboat_ids=[1], transit_speeds_to=[2], transit_speeds_from=[1], task_id=12, start_time=6.55, service_speed=0)	spatial_temporal_sync_priority_m4j2
+10	AppendTaskOperator(tugboat_ids=[6], transit_speeds_to=[2], transit_speeds_from=[1], task_id=13, start_time=7.1, service_speed=0)	spatial_temporal_sync_priority_m4j2
+11	AppendTaskOperator(tugboat_ids=[1], transit_speeds_to=[2], transit_speeds_from=[1], task_id=15, start_time=8.2, service_speed=0)	spatial_temporal_sync_priority_m4j2
+12	AppendTaskOperator(tugboat_ids=[0], transit_speeds_to=[2], transit_speeds_from=[1], task_id=8, start_time=4.35, service_speed=0)	spatial_temporal_sync_priority_m4j2
+13	AppendTaskOperator(tugboat_ids=[0], transit_speeds_to=[2], transit_speeds_from=[1], task_id=11, start_time=6.135926969044618, service_speed=0)	spatial_temporal_sync_priority_m4j2
+14	AppendTaskOperator(tugboat_ids=[9], transit_speeds_to=[2], transit_speeds_from=[1], task_id=21, start_time=11.5, service_speed=0)	spatial_temporal_sync_priority_m4j2
+15	AppendTaskOperator(tugboat_ids=[1], transit_speeds_to=[2], transit_speeds_from=[1], task_id=18, start_time=10.120504841389215, service_speed=0)	spatial_temporal_sync_priority_m4j2
+16	AppendTaskOperator(tugboat_ids=[6], transit_speeds_to=[2], transit_speeds_from=[1], task_id=17, start_time=9.6942778641226, service_speed=0)	spatial_temporal_sync_priority_m4j2
+17	None	spatial_temporal_sync_priority_m4j2
+18	None	spatial_temporal_sync_priority_m4j2
+19	None	spatial_temporal_sync_priority_m4j2
+20	None	spatial_temporal_sync_priority_m4j2
+21	None	spatial_temporal_sync_priority_m4j2
+22	None	spatial_temporal_sync_priority_m4j2
+23	None	spatial_temporal_sync_priority_m4j2
+24	None	spatial_temporal_sync_priority_m4j2
+25	None	spatial_temporal_sync_priority_m4j2
+26	None	spatial_temporal_sync_priority_m4j2
+27	None	spatial_temporal_sync_priority_m4j2
+28	None	spatial_temporal_sync_priority_m4j2
+29	None	spatial_temporal_sync_priority_m4j2
+30	None	spatial_temporal_sync_priority_m4j2
+31	None	spatial_temporal_sync_priority_m4j2
+32	None	spatial_temporal_sync_priority_m4j2
+33	None	spatial_temporal_sync_priority_m4j2
+34	None	spatial_temporal_sync_priority_m4j2
+35	None	spatial_temporal_sync_priority_m4j2
+36	None	spatial_temporal_sync_priority_m4j2
+37	None	spatial_temporal_sync_priority_m4j2
+38	None	spatial_temporal_sync_priority_m4j2
+39	None	spatial_temporal_sync_priority_m4j2
+40	None	spatial_temporal_sync_priority_m4j2

@@ -1,0 +1,63 @@
+-data: output\mtrsp\data\test_data\X_30_7_v2.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task3 -> Task6 -> Task11 -> Task30 -> Depot
+  Tugboat 1: Depot -> Task29 -> Depot
+  Tugboat 2: Depot -> Task3 -> Task6 -> Task11 -> Task30 -> Depot
+  Tugboat 3: Depot -> Task29 -> Depot
+  Tugboat 4: Depot -> Task4 -> Task10 -> Task17 -> Task20 -> Task23 -> Task27 -> Depot
+  Tugboat 5: Depot -> Task4 -> Task10 -> Task17 -> Task21 -> Depot
+  Tugboat 6: Depot -> Task3 -> Task6 -> Task11 -> Task30 -> Depot
+
+Task Assignments:
+  Task 3: Served by [Tugboat0, Tugboat2, Tugboat6] at 2.20h [COLLABORATIVE]
+  Task 4: Served by [Tugboat4, Tugboat5] at 2.70h [COLLABORATIVE]
+  Task 6: Served by [Tugboat0, Tugboat2, Tugboat6] at 5.20h [COLLABORATIVE]
+  Task 10: Served by [Tugboat4, Tugboat5] at 7.10h [COLLABORATIVE]
+  Task 11: Served by [Tugboat0, Tugboat2, Tugboat6] at 9.21h [COLLABORATIVE]
+  Task 17: Served by [Tugboat4, Tugboat5] at 12.23h [COLLABORATIVE]
+  Task 20: Served by [Tugboat4] at 14.43h
+  Task 21: Served by [Tugboat5] at 16.25h
+  Task 23: Served by [Tugboat4] at 17.55h
+  Task 27: Served by [Tugboat4] at 20.12h
+  Task 29: Served by [Tugboat1, Tugboat3] at 21.03h [COLLABORATIVE]
+  Task 30: Served by [Tugboat0, Tugboat2, Tugboat6] at 20.80h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 232920.38143160002
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[1, 3], task_id=29, start_time=21.03)	regret_fuel_balance_r8m3
+1	AppendTaskOperator(tugboat_ids=[0, 2, 6], task_id=3, start_time=2.1972)	regret_fuel_balance_r8m3
+2	AppendTaskOperator(tugboat_ids=[4, 5], task_id=4, start_time=2.7)	regret_fuel_balance_r8m3
+3	AppendTaskOperator(tugboat_ids=[0, 2, 6], task_id=6, start_time=5.1992)	regret_fuel_balance_r8m3
+4	AppendTaskOperator(tugboat_ids=[4, 5], task_id=10, start_time=7.1)	regret_fuel_balance_r8m3
+5	AppendTaskOperator(tugboat_ids=[0, 2, 6], task_id=11, start_time=9.207799999999999)	regret_fuel_balance_r8m3
+6	AppendTaskOperator(tugboat_ids=[4, 5], task_id=17, start_time=12.23)	regret_fuel_balance_r8m3
+7	AppendTaskOperator(tugboat_ids=[0, 2, 6], task_id=30, start_time=20.8)	regret_fuel_balance_r8m3
+8	AppendTaskOperator(tugboat_ids=[5], task_id=21, start_time=16.2454)	regret_fuel_balance_r8m3
+9	AppendTaskOperator(tugboat_ids=[4], task_id=20, start_time=14.43)	regret_fuel_balance_r8m3
+10	AppendTaskOperator(tugboat_ids=[4], task_id=23, start_time=17.549)	regret_fuel_balance_r8m3
+11	AppendTaskOperator(tugboat_ids=[4], task_id=27, start_time=20.1216)	regret_fuel_balance_r8m3
+12	None	regret_fuel_balance_r8m3
+13	None	regret_fuel_balance_r8m3
+14	None	regret_fuel_balance_r8m3
+15	None	regret_fuel_balance_r8m3
+16	None	regret_fuel_balance_r8m3
+17	None	regret_fuel_balance_r8m3
+18	None	regret_fuel_balance_r8m3
+19	None	regret_fuel_balance_r8m3
+20	None	regret_fuel_balance_r8m3
+21	None	regret_fuel_balance_r8m3
+22	None	regret_fuel_balance_r8m3
+23	None	regret_fuel_balance_r8m3
+24	None	regret_fuel_balance_r8m3
+25	None	regret_fuel_balance_r8m3
+26	None	regret_fuel_balance_r8m3
+27	None	regret_fuel_balance_r8m3
+28	None	regret_fuel_balance_r8m3
+29	None	regret_fuel_balance_r8m3
+30	None	regret_fuel_balance_r8m3

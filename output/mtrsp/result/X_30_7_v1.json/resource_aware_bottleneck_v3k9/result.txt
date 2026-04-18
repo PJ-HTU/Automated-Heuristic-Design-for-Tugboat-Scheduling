@@ -1,0 +1,72 @@
+-data: output\mtrsp\data\test_data\X_30_7_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task4 -> Task6 -> Task15 -> Task19 -> Task23 -> Depot
+  Tugboat 1: Depot -> Task4 -> Task8 -> Task12 -> Task19 -> Task28 -> Depot
+  Tugboat 2: Depot -> Task4 -> Task8 -> Task14 -> Task24 -> Task28 -> Depot
+  Tugboat 3: Depot -> Task5 -> Task11 -> Task13 -> Task18 -> Task20 -> Task23 -> Depot
+  Tugboat 4: Depot -> Task2 -> Task3 -> Task14 -> Task24 -> Task29 -> Depot
+  Tugboat 5: Depot -> Task5 -> Task13 -> Task19 -> Task25 -> Task28 -> Depot
+  Tugboat 6: Depot -> Task7 -> Task26 -> Depot
+
+Task Assignments:
+  Task 2: Served by [Tugboat4] at 1.23h
+  Task 3: Served by [Tugboat4] at 3.26h
+  Task 4: Served by [Tugboat0, Tugboat1, Tugboat2] at 2.70h [COLLABORATIVE]
+  Task 5: Served by [Tugboat3, Tugboat5] at 3.43h [COLLABORATIVE]
+  Task 6: Served by [Tugboat0] at 5.59h
+  Task 7: Served by [Tugboat6] at 4.90h
+  Task 8: Served by [Tugboat1, Tugboat2] at 5.63h [COLLABORATIVE]
+  Task 11: Served by [Tugboat3] at 7.83h
+  Task 12: Served by [Tugboat1] at 8.62h
+  Task 13: Served by [Tugboat3, Tugboat5] at 9.82h [COLLABORATIVE]
+  Task 14: Served by [Tugboat2, Tugboat4] at 10.03h [COLLABORATIVE]
+  Task 15: Served by [Tugboat0] at 10.77h
+  Task 18: Served by [Tugboat3] at 13.24h
+  Task 19: Served by [Tugboat0, Tugboat1, Tugboat5] at 13.70h [COLLABORATIVE]
+  Task 20: Served by [Tugboat3] at 15.77h
+  Task 23: Served by [Tugboat0, Tugboat3] at 18.04h [COLLABORATIVE]
+  Task 24: Served by [Tugboat2, Tugboat4] at 17.37h [COLLABORATIVE]
+  Task 25: Served by [Tugboat5] at 18.10h
+  Task 26: Served by [Tugboat6] at 18.83h
+  Task 28: Served by [Tugboat1, Tugboat2, Tugboat5] at 21.43h [COLLABORATIVE]
+  Task 29: Served by [Tugboat4] at 21.35h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 153903.646411
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[4], task_id=2, start_time=1.23)	resource_aware_bottleneck_v3k9
+1	AppendTaskOperator(tugboat_ids=[0, 1, 2], task_id=4, start_time=2.7)	resource_aware_bottleneck_v3k9
+2	AppendTaskOperator(tugboat_ids=[4], task_id=3, start_time=3.2611999999999997)	resource_aware_bottleneck_v3k9
+3	AppendTaskOperator(tugboat_ids=[3, 5], task_id=5, start_time=3.43)	resource_aware_bottleneck_v3k9
+4	AppendTaskOperator(tugboat_ids=[6], task_id=7, start_time=4.9)	resource_aware_bottleneck_v3k9
+5	AppendTaskOperator(tugboat_ids=[0], task_id=6, start_time=5.589300000000001)	resource_aware_bottleneck_v3k9
+6	AppendTaskOperator(tugboat_ids=[1, 2], task_id=8, start_time=5.63)	resource_aware_bottleneck_v3k9
+7	AppendTaskOperator(tugboat_ids=[3], task_id=11, start_time=7.83)	resource_aware_bottleneck_v3k9
+8	AppendTaskOperator(tugboat_ids=[1], task_id=12, start_time=8.621)	resource_aware_bottleneck_v3k9
+9	AppendTaskOperator(tugboat_ids=[2, 4], task_id=14, start_time=10.03)	resource_aware_bottleneck_v3k9
+10	AppendTaskOperator(tugboat_ids=[3, 5], task_id=13, start_time=9.824000000000002)	resource_aware_bottleneck_v3k9
+11	AppendTaskOperator(tugboat_ids=[0], task_id=15, start_time=10.77)	resource_aware_bottleneck_v3k9
+12	AppendTaskOperator(tugboat_ids=[3], task_id=18, start_time=13.237700000000002)	resource_aware_bottleneck_v3k9
+13	AppendTaskOperator(tugboat_ids=[0, 1, 5], task_id=19, start_time=13.7007)	resource_aware_bottleneck_v3k9
+14	AppendTaskOperator(tugboat_ids=[3], task_id=20, start_time=15.765700000000002)	resource_aware_bottleneck_v3k9
+15	AppendTaskOperator(tugboat_ids=[5], task_id=25, start_time=18.1)	resource_aware_bottleneck_v3k9
+16	AppendTaskOperator(tugboat_ids=[0, 3], task_id=23, start_time=18.039800000000003)	resource_aware_bottleneck_v3k9
+17	AppendTaskOperator(tugboat_ids=[2, 4], task_id=24, start_time=17.37)	resource_aware_bottleneck_v3k9
+18	AppendTaskOperator(tugboat_ids=[6], task_id=26, start_time=18.83)	resource_aware_bottleneck_v3k9
+19	AppendTaskOperator(tugboat_ids=[4], task_id=29, start_time=21.3494)	resource_aware_bottleneck_v3k9
+20	AppendTaskOperator(tugboat_ids=[1, 2, 5], task_id=28, start_time=21.4296)	resource_aware_bottleneck_v3k9
+21	None	resource_aware_bottleneck_v3k9
+22	None	resource_aware_bottleneck_v3k9
+23	None	resource_aware_bottleneck_v3k9
+24	None	resource_aware_bottleneck_v3k9
+25	None	resource_aware_bottleneck_v3k9
+26	None	resource_aware_bottleneck_v3k9
+27	None	resource_aware_bottleneck_v3k9
+28	None	resource_aware_bottleneck_v3k9
+29	None	resource_aware_bottleneck_v3k9
+30	None	resource_aware_bottleneck_v3k9

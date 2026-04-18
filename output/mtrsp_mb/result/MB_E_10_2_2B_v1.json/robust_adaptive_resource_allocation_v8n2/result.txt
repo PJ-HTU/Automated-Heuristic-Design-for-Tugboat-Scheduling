@@ -1,0 +1,34 @@
+-data: src\problems\mtrsp_mb\instances_model3_mb\MB_E_10_2_2B_v1.json
+-current_solution:
+MTRSP-MB Solution (Multi-Base):
+============================================================
+Base Assignments:
+  Base -2: [Tugboat1]
+  Base -1: [Tugboat0]
+
+Tugboat Routes:
+  Tugboat 0 (Base -1): -1 -> Task10 -> 11
+  Tugboat 1 (Base -2): -2 -> Task4 -> Task7 -> Task8 -> 12
+
+Task Assignments:
+  Task 4: Served by [Tugboat1] from Base-2 at 7.10h
+  Task 7: Served by [Tugboat1] from Base-2 at 13.70h
+  Task 8: Served by [Tugboat1] from Base-2 at 17.14h
+  Task 10: Served by [Tugboat0] from Base-1 at 20.30h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 68723.4206769
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0], task_id=10, start_time=20.3)	robust_adaptive_resource_allocation_v8n2
+1	AppendTaskOperator(tugboat_ids=[1], task_id=4, start_time=7.1)	robust_adaptive_resource_allocation_v8n2
+2	AppendTaskOperator(tugboat_ids=[1], task_id=7, start_time=13.7)	robust_adaptive_resource_allocation_v8n2
+3	AppendTaskOperator(tugboat_ids=[1], task_id=8, start_time=17.1417)	robust_adaptive_resource_allocation_v8n2
+4	None	robust_adaptive_resource_allocation_v8n2
+5	None	robust_adaptive_resource_allocation_v8n2
+6	None	robust_adaptive_resource_allocation_v8n2
+7	None	robust_adaptive_resource_allocation_v8n2
+8	None	robust_adaptive_resource_allocation_v8n2
+9	None	robust_adaptive_resource_allocation_v8n2
+10	None	robust_adaptive_resource_allocation_v8n2

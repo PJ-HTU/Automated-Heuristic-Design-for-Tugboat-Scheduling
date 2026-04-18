@@ -1,0 +1,48 @@
+-data: output\mtrsp\data\test_data\M_20_5_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task10 -> Task17 -> Depot
+  Tugboat 1: Depot -> Task1 -> Task8 -> Depot
+  Tugboat 2: Depot -> Task3 -> Task7 -> Task13 -> Depot
+  Tugboat 3: Depot -> Task9 -> Task13 -> Depot
+  Tugboat 4: Depot -> Task4 -> Task7 -> Task13 -> Depot
+
+Task Assignments:
+  Task 1: Served by [Tugboat1] at 1.58h
+  Task 3: Served by [Tugboat2] at 2.70h
+  Task 4: Served by [Tugboat4] at 3.80h
+  Task 7: Served by [Tugboat2, Tugboat4] at 8.54h [COLLABORATIVE]
+  Task 8: Served by [Tugboat1] at 8.20h
+  Task 9: Served by [Tugboat3] at 9.30h
+  Task 10: Served by [Tugboat0] at 10.40h
+  Task 13: Served by [Tugboat2, Tugboat3, Tugboat4] at 13.70h [COLLABORATIVE]
+  Task 17: Served by [Tugboat0] at 18.10h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 134750.4091425
+-trajectory:
+operation_id	operator	heuristic
+0	InsertTaskOperator(tugboat_ids=[0], positions=[0], task_id=10, start_time=10.4)	clarke_wright_savings_a9f2
+1	InsertTaskOperator(tugboat_ids=[4], positions=[0], task_id=4, start_time=3.8)	clarke_wright_savings_a9f2
+2	InsertTaskOperator(tugboat_ids=[2], positions=[0], task_id=3, start_time=2.7)	clarke_wright_savings_a9f2
+3	InsertTaskOperator(tugboat_ids=[4, 2], positions=[1, 1], task_id=7, start_time=8.5364)	clarke_wright_savings_a9f2
+4	InsertTaskOperator(tugboat_ids=[3], positions=[0], task_id=9, start_time=9.3)	clarke_wright_savings_a9f2
+5	InsertTaskOperator(tugboat_ids=[1], positions=[0], task_id=1, start_time=1.5769)	clarke_wright_savings_a9f2
+6	InsertTaskOperator(tugboat_ids=[0], positions=[1], task_id=17, start_time=18.1)	clarke_wright_savings_a9f2
+7	InsertTaskOperator(tugboat_ids=[4, 2, 3], positions=[2, 2, 1], task_id=13, start_time=13.7)	clarke_wright_savings_a9f2
+8	InsertTaskOperator(tugboat_ids=[1], positions=[1], task_id=8, start_time=8.2)	clarke_wright_savings_a9f2
+9	None	clarke_wright_savings_a9f2
+10	None	clarke_wright_savings_a9f2
+11	None	clarke_wright_savings_a9f2
+12	None	clarke_wright_savings_a9f2
+13	None	clarke_wright_savings_a9f2
+14	None	clarke_wright_savings_a9f2
+15	None	clarke_wright_savings_a9f2
+16	None	clarke_wright_savings_a9f2
+17	None	clarke_wright_savings_a9f2
+18	None	clarke_wright_savings_a9f2
+19	None	clarke_wright_savings_a9f2
+20	None	clarke_wright_savings_a9f2

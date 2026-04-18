@@ -1,0 +1,31 @@
+-data: src\problems\mtrsp\instances\X_10_5_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Not used
+  Tugboat 1: Depot -> Task7 -> Task10 -> Depot
+  Tugboat 2: Depot -> Task7 -> Depot
+  Tugboat 3: Not used
+  Tugboat 4: Depot -> Task7 -> Depot
+
+Task Assignments:
+  Task 7: Served by [Tugboat1, Tugboat2, Tugboat4] at 13.70h [COLLABORATIVE]
+  Task 10: Served by [Tugboat1] at 20.30h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 88957.4849632
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[1, 2, 4], task_id=7, start_time=13.7)	greedy_fuel_efficiency_dd9c
+1	AppendTaskOperator(tugboat_ids=[1], task_id=10, start_time=20.3)	greedy_fuel_efficiency_dd9c
+2	None	greedy_fuel_efficiency_dd9c
+3	None	greedy_fuel_efficiency_dd9c
+4	None	greedy_fuel_efficiency_dd9c
+5	None	greedy_fuel_efficiency_dd9c
+6	None	greedy_fuel_efficiency_dd9c
+7	None	greedy_fuel_efficiency_dd9c
+8	None	greedy_fuel_efficiency_dd9c
+9	None	greedy_fuel_efficiency_dd9c
+10	None	greedy_fuel_efficiency_dd9c

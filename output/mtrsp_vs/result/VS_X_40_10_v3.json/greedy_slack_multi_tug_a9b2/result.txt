@@ -1,0 +1,65 @@
+-data: src\problems\mtrsp_vs\instances_model2_vs\VS_X_40_10_v3.json
+-current_solution:
+MTRSP-VS Solution:
+================================================================================
+Tugboat Routes (with transit speeds):
+  Tugboat 0: Not used
+  Tugboat 1: Not used
+  Tugboat 2: Not used
+  Tugboat 3: Not used
+  Tugboat 4: Not used
+  Tugboat 5: Not used
+  Tugboat 6: Not used
+  Tugboat 7: Not used
+  Tugboat 8: Not used
+  Tugboat 9: Not used
+
+Task Assignments (with service speeds and start times):
+  No tasks executed
+================================================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 4000000.0
+-trajectory:
+operation_id	operator	heuristic
+0	<src.util.util.greedy_slack_multi_tug_a9b2.<locals>.AppendTaskOperator object at 0x000002AA1CBFFB90>	greedy_slack_multi_tug_a9b2
+1	<src.util.util.greedy_slack_multi_tug_a9b2.<locals>.AppendTaskOperator object at 0x000002AA1CBFDCD0>	greedy_slack_multi_tug_a9b2
+2	<src.util.util.greedy_slack_multi_tug_a9b2.<locals>.AppendTaskOperator object at 0x000002AA1D0BA690>	greedy_slack_multi_tug_a9b2
+3	<src.util.util.greedy_slack_multi_tug_a9b2.<locals>.AppendTaskOperator object at 0x000002AA1D0BBC50>	greedy_slack_multi_tug_a9b2
+4	<src.util.util.greedy_slack_multi_tug_a9b2.<locals>.AppendTaskOperator object at 0x000002AA1D0BAA10>	greedy_slack_multi_tug_a9b2
+5	<src.util.util.greedy_slack_multi_tug_a9b2.<locals>.AppendTaskOperator object at 0x000002AA1D0BA810>	greedy_slack_multi_tug_a9b2
+6	<src.util.util.greedy_slack_multi_tug_a9b2.<locals>.AppendTaskOperator object at 0x000002AA1D0B9F10>	greedy_slack_multi_tug_a9b2
+7	<src.util.util.greedy_slack_multi_tug_a9b2.<locals>.AppendTaskOperator object at 0x000002AA1ADAAF90>	greedy_slack_multi_tug_a9b2
+8	<src.util.util.greedy_slack_multi_tug_a9b2.<locals>.AppendTaskOperator object at 0x000002AA1D0BA110>	greedy_slack_multi_tug_a9b2
+9	<src.util.util.greedy_slack_multi_tug_a9b2.<locals>.AppendTaskOperator object at 0x000002AA1D0BA850>	greedy_slack_multi_tug_a9b2
+10	<src.util.util.greedy_slack_multi_tug_a9b2.<locals>.AppendTaskOperator object at 0x000002AA1D0B9F50>	greedy_slack_multi_tug_a9b2
+11	<src.util.util.greedy_slack_multi_tug_a9b2.<locals>.AppendTaskOperator object at 0x000002AA1CC65150>	greedy_slack_multi_tug_a9b2
+12	<src.util.util.greedy_slack_multi_tug_a9b2.<locals>.AppendTaskOperator object at 0x000002AA1D0BAC10>	greedy_slack_multi_tug_a9b2
+13	<src.util.util.greedy_slack_multi_tug_a9b2.<locals>.AppendTaskOperator object at 0x000002AA1C052ED0>	greedy_slack_multi_tug_a9b2
+14	<src.util.util.greedy_slack_multi_tug_a9b2.<locals>.AppendTaskOperator object at 0x000002AA1CF06110>	greedy_slack_multi_tug_a9b2
+15	<src.util.util.greedy_slack_multi_tug_a9b2.<locals>.AppendTaskOperator object at 0x000002AA1CF06C10>	greedy_slack_multi_tug_a9b2
+16	<src.util.util.greedy_slack_multi_tug_a9b2.<locals>.AppendTaskOperator object at 0x000002AA1CF073D0>	greedy_slack_multi_tug_a9b2
+17	<src.util.util.greedy_slack_multi_tug_a9b2.<locals>.AppendTaskOperator object at 0x000002AA1CFEAD90>	greedy_slack_multi_tug_a9b2
+18	<src.util.util.greedy_slack_multi_tug_a9b2.<locals>.AppendTaskOperator object at 0x000002AA1CFE9F90>	greedy_slack_multi_tug_a9b2
+19	<src.util.util.greedy_slack_multi_tug_a9b2.<locals>.AppendTaskOperator object at 0x000002AA1CFE9E90>	greedy_slack_multi_tug_a9b2
+20	<src.util.util.greedy_slack_multi_tug_a9b2.<locals>.AppendTaskOperator object at 0x000002AA1CFEA750>	greedy_slack_multi_tug_a9b2
+21	<src.util.util.greedy_slack_multi_tug_a9b2.<locals>.AppendTaskOperator object at 0x000002AA1CFEAD50>	greedy_slack_multi_tug_a9b2
+22	<src.util.util.greedy_slack_multi_tug_a9b2.<locals>.AppendTaskOperator object at 0x000002AA1CFE9F10>	greedy_slack_multi_tug_a9b2
+23	<src.util.util.greedy_slack_multi_tug_a9b2.<locals>.AppendTaskOperator object at 0x000002AA1C5E2F50>	greedy_slack_multi_tug_a9b2
+24	<src.util.util.greedy_slack_multi_tug_a9b2.<locals>.AppendTaskOperator object at 0x000002AA1CFEA4D0>	greedy_slack_multi_tug_a9b2
+25	<src.util.util.greedy_slack_multi_tug_a9b2.<locals>.AppendTaskOperator object at 0x000002AA1CFEB790>	greedy_slack_multi_tug_a9b2
+26	<src.util.util.greedy_slack_multi_tug_a9b2.<locals>.AppendTaskOperator object at 0x000002AA1CFE98D0>	greedy_slack_multi_tug_a9b2
+27	<src.util.util.greedy_slack_multi_tug_a9b2.<locals>.AppendTaskOperator object at 0x000002AA1CC5D0D0>	greedy_slack_multi_tug_a9b2
+28	<src.util.util.greedy_slack_multi_tug_a9b2.<locals>.AppendTaskOperator object at 0x000002AA1CFEB3D0>	greedy_slack_multi_tug_a9b2
+29	<src.util.util.greedy_slack_multi_tug_a9b2.<locals>.AppendTaskOperator object at 0x000002AA1CFEAA90>	greedy_slack_multi_tug_a9b2
+30	<src.util.util.greedy_slack_multi_tug_a9b2.<locals>.AppendTaskOperator object at 0x000002AA1AE84790>	greedy_slack_multi_tug_a9b2
+31	<src.util.util.greedy_slack_multi_tug_a9b2.<locals>.AppendTaskOperator object at 0x000002AA1CFEB410>	greedy_slack_multi_tug_a9b2
+32	<src.util.util.greedy_slack_multi_tug_a9b2.<locals>.AppendTaskOperator object at 0x000002AA1CFEB250>	greedy_slack_multi_tug_a9b2
+33	<src.util.util.greedy_slack_multi_tug_a9b2.<locals>.AppendTaskOperator object at 0x000002AA1CFE9B50>	greedy_slack_multi_tug_a9b2
+34	<src.util.util.greedy_slack_multi_tug_a9b2.<locals>.AppendTaskOperator object at 0x000002AA1CFEBB50>	greedy_slack_multi_tug_a9b2
+35	<src.util.util.greedy_slack_multi_tug_a9b2.<locals>.AppendTaskOperator object at 0x000002AA1CFEA710>	greedy_slack_multi_tug_a9b2
+36	<src.util.util.greedy_slack_multi_tug_a9b2.<locals>.AppendTaskOperator object at 0x000002AA1CFEB9D0>	greedy_slack_multi_tug_a9b2
+37	<src.util.util.greedy_slack_multi_tug_a9b2.<locals>.AppendTaskOperator object at 0x000002AA1CFEA250>	greedy_slack_multi_tug_a9b2
+38	<src.util.util.greedy_slack_multi_tug_a9b2.<locals>.AppendTaskOperator object at 0x000002AA1CFE9C90>	greedy_slack_multi_tug_a9b2
+39	<src.util.util.greedy_slack_multi_tug_a9b2.<locals>.AppendTaskOperator object at 0x000002AA1CFEB010>	greedy_slack_multi_tug_a9b2
+40	<src.util.util.greedy_slack_multi_tug_a9b2.<locals>.AppendTaskOperator object at 0x000002AA1CFEB190>	greedy_slack_multi_tug_a9b2

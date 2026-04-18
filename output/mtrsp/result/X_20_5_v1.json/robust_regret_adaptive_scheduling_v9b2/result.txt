@@ -1,0 +1,46 @@
+-data: output\mtrsp\data\test_data\X_20_5_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task8 -> Task16 -> Depot
+  Tugboat 1: Depot -> Task9 -> Task20 -> Depot
+  Tugboat 2: Depot -> Task7 -> Task16 -> Depot
+  Tugboat 3: Depot -> Task7 -> Depot
+  Tugboat 4: Depot -> Task10 -> Task15 -> Task20 -> Depot
+
+Task Assignments:
+  Task 7: Served by [Tugboat2, Tugboat3] at 7.10h [COLLABORATIVE]
+  Task 8: Served by [Tugboat0] at 8.20h
+  Task 9: Served by [Tugboat1] at 9.30h
+  Task 10: Served by [Tugboat4] at 10.40h
+  Task 15: Served by [Tugboat4] at 15.90h
+  Task 16: Served by [Tugboat0, Tugboat2] at 17.00h [COLLABORATIVE]
+  Task 20: Served by [Tugboat1, Tugboat4] at 20.64h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 154759.3353156
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[4], task_id=10, start_time=10.4)	robust_regret_adaptive_scheduling_v9b2
+1	AppendTaskOperator(tugboat_ids=[1], task_id=9, start_time=9.3)	robust_regret_adaptive_scheduling_v9b2
+2	AppendTaskOperator(tugboat_ids=[4], task_id=15, start_time=15.9)	robust_regret_adaptive_scheduling_v9b2
+3	AppendTaskOperator(tugboat_ids=[0], task_id=8, start_time=8.2)	robust_regret_adaptive_scheduling_v9b2
+4	AppendTaskOperator(tugboat_ids=[2, 3], task_id=7, start_time=7.1)	robust_regret_adaptive_scheduling_v9b2
+5	AppendTaskOperator(tugboat_ids=[1, 4], task_id=20, start_time=20.64)	robust_regret_adaptive_scheduling_v9b2
+6	AppendTaskOperator(tugboat_ids=[0, 2], task_id=16, start_time=17.0)	robust_regret_adaptive_scheduling_v9b2
+7	None	robust_regret_adaptive_scheduling_v9b2
+8	None	robust_regret_adaptive_scheduling_v9b2
+9	None	robust_regret_adaptive_scheduling_v9b2
+10	None	robust_regret_adaptive_scheduling_v9b2
+11	None	robust_regret_adaptive_scheduling_v9b2
+12	None	robust_regret_adaptive_scheduling_v9b2
+13	None	robust_regret_adaptive_scheduling_v9b2
+14	None	robust_regret_adaptive_scheduling_v9b2
+15	None	robust_regret_adaptive_scheduling_v9b2
+16	None	robust_regret_adaptive_scheduling_v9b2
+17	None	robust_regret_adaptive_scheduling_v9b2
+18	None	robust_regret_adaptive_scheduling_v9b2
+19	None	robust_regret_adaptive_scheduling_v9b2
+20	None	robust_regret_adaptive_scheduling_v9b2

@@ -1,0 +1,36 @@
+-data: output\mtrsp\data\test_data\M_15_4_v2.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task13 -> Depot
+  Tugboat 1: Depot -> Task6 -> Task15 -> Depot
+  Tugboat 2: Depot -> Task6 -> Task15 -> Depot
+  Tugboat 3: Depot -> Task13 -> Depot
+
+Task Assignments:
+  Task 6: Served by [Tugboat1, Tugboat2] at 7.83h [COLLABORATIVE]
+  Task 13: Served by [Tugboat0, Tugboat3] at 18.10h [COLLABORATIVE]
+  Task 15: Served by [Tugboat1, Tugboat2] at 21.03h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 132004.0981399
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[1, 2], task_id=6, start_time=7.83)	stable_regret_cluster_m9k4
+1	AppendTaskOperator(tugboat_ids=[1, 2], task_id=15, start_time=21.03)	stable_regret_cluster_m9k4
+2	AppendTaskOperator(tugboat_ids=[0, 3], task_id=13, start_time=18.1)	stable_regret_cluster_m9k4
+3	None	stable_regret_cluster_m9k4
+4	None	stable_regret_cluster_m9k4
+5	None	stable_regret_cluster_m9k4
+6	None	stable_regret_cluster_m9k4
+7	None	stable_regret_cluster_m9k4
+8	None	stable_regret_cluster_m9k4
+9	None	stable_regret_cluster_m9k4
+10	None	stable_regret_cluster_m9k4
+11	None	stable_regret_cluster_m9k4
+12	None	stable_regret_cluster_m9k4
+13	None	stable_regret_cluster_m9k4
+14	None	stable_regret_cluster_m9k4
+15	None	stable_regret_cluster_m9k4

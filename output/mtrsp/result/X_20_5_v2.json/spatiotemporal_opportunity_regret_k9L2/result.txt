@@ -1,0 +1,45 @@
+-data: output\mtrsp\data\test_data\X_20_5_v2.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task1 -> Task13 -> Task18 -> Depot
+  Tugboat 1: Depot -> Task1 -> Task13 -> Task18 -> Depot
+  Tugboat 2: Depot -> Task3 -> Task12 -> Task17 -> Depot
+  Tugboat 3: Depot -> Task3 -> Task12 -> Task17 -> Depot
+  Tugboat 4: Depot -> Task1 -> Task13 -> Task18 -> Depot
+
+Task Assignments:
+  Task 1: Served by [Tugboat0, Tugboat1, Tugboat4] at 1.99h [COLLABORATIVE]
+  Task 3: Served by [Tugboat2, Tugboat3] at 2.70h [COLLABORATIVE]
+  Task 12: Served by [Tugboat2, Tugboat3] at 12.60h [COLLABORATIVE]
+  Task 13: Served by [Tugboat0, Tugboat1, Tugboat4] at 13.70h [COLLABORATIVE]
+  Task 17: Served by [Tugboat2, Tugboat3] at 18.10h [COLLABORATIVE]
+  Task 18: Served by [Tugboat0, Tugboat1, Tugboat4] at 19.22h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 175741.892352
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0, 1, 4], task_id=1, start_time=1.9913)	spatiotemporal_opportunity_regret_k9L2
+1	AppendTaskOperator(tugboat_ids=[2, 3], task_id=3, start_time=2.7)	spatiotemporal_opportunity_regret_k9L2
+2	AppendTaskOperator(tugboat_ids=[0, 1, 4], task_id=13, start_time=13.7)	spatiotemporal_opportunity_regret_k9L2
+3	AppendTaskOperator(tugboat_ids=[2, 3], task_id=12, start_time=12.6)	spatiotemporal_opportunity_regret_k9L2
+4	AppendTaskOperator(tugboat_ids=[0, 1, 4], task_id=18, start_time=19.218799999999998)	spatiotemporal_opportunity_regret_k9L2
+5	AppendTaskOperator(tugboat_ids=[2, 3], task_id=17, start_time=18.1)	spatiotemporal_opportunity_regret_k9L2
+6	None	spatiotemporal_opportunity_regret_k9L2
+7	None	spatiotemporal_opportunity_regret_k9L2
+8	None	spatiotemporal_opportunity_regret_k9L2
+9	None	spatiotemporal_opportunity_regret_k9L2
+10	None	spatiotemporal_opportunity_regret_k9L2
+11	None	spatiotemporal_opportunity_regret_k9L2
+12	None	spatiotemporal_opportunity_regret_k9L2
+13	None	spatiotemporal_opportunity_regret_k9L2
+14	None	spatiotemporal_opportunity_regret_k9L2
+15	None	spatiotemporal_opportunity_regret_k9L2
+16	None	spatiotemporal_opportunity_regret_k9L2
+17	None	spatiotemporal_opportunity_regret_k9L2
+18	None	spatiotemporal_opportunity_regret_k9L2
+19	None	spatiotemporal_opportunity_regret_k9L2
+20	None	spatiotemporal_opportunity_regret_k9L2

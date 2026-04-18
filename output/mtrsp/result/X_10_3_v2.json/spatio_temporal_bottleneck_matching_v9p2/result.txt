@@ -1,0 +1,29 @@
+-data: output\mtrsp\data\test_data\X_10_3_v2.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task10 -> Depot
+  Tugboat 1: Depot -> Task10 -> Depot
+  Tugboat 2: Depot -> Task8 -> Depot
+
+Task Assignments:
+  Task 8: Served by [Tugboat2] at 15.90h
+  Task 10: Served by [Tugboat0, Tugboat1] at 20.30h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 85331.7109204
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0, 1], task_id=10, start_time=20.3)	spatio_temporal_bottleneck_matching_v9p2
+1	AppendTaskOperator(tugboat_ids=[2], task_id=8, start_time=15.9)	spatio_temporal_bottleneck_matching_v9p2
+2	None	spatio_temporal_bottleneck_matching_v9p2
+3	None	spatio_temporal_bottleneck_matching_v9p2
+4	None	spatio_temporal_bottleneck_matching_v9p2
+5	None	spatio_temporal_bottleneck_matching_v9p2
+6	None	spatio_temporal_bottleneck_matching_v9p2
+7	None	spatio_temporal_bottleneck_matching_v9p2
+8	None	spatio_temporal_bottleneck_matching_v9p2
+9	None	spatio_temporal_bottleneck_matching_v9p2
+10	None	spatio_temporal_bottleneck_matching_v9p2

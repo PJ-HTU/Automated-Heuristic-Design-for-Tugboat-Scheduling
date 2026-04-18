@@ -1,0 +1,47 @@
+-data: output\mtrsp\data\test_data\M_20_5_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task12 -> Task13 -> Task16 -> Depot
+  Tugboat 1: Depot -> Task7 -> Task10 -> Task20 -> Depot
+  Tugboat 2: Depot -> Task12 -> Task13 -> Task16 -> Depot
+  Tugboat 3: Depot -> Task7 -> Task15 -> Task18 -> Depot
+  Tugboat 4: Depot -> Task12 -> Task13 -> Task18 -> Depot
+
+Task Assignments:
+  Task 7: Served by [Tugboat1, Tugboat3] at 7.10h [COLLABORATIVE]
+  Task 10: Served by [Tugboat1] at 11.78h
+  Task 12: Served by [Tugboat0, Tugboat2, Tugboat4] at 12.60h [COLLABORATIVE]
+  Task 13: Served by [Tugboat0, Tugboat2, Tugboat4] at 15.89h [COLLABORATIVE]
+  Task 15: Served by [Tugboat3] at 15.90h
+  Task 16: Served by [Tugboat0, Tugboat2] at 18.92h [COLLABORATIVE]
+  Task 18: Served by [Tugboat3, Tugboat4] at 19.38h [COLLABORATIVE]
+  Task 20: Served by [Tugboat1] at 21.40h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 150453.8017845
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[1, 3], task_id=7, start_time=7.1)	regret_fuel_balance_r8m3
+1	AppendTaskOperator(tugboat_ids=[0, 2, 4], task_id=12, start_time=12.6)	regret_fuel_balance_r8m3
+2	AppendTaskOperator(tugboat_ids=[1], task_id=10, start_time=11.777999999999999)	regret_fuel_balance_r8m3
+3	AppendTaskOperator(tugboat_ids=[1], task_id=20, start_time=21.4)	regret_fuel_balance_r8m3
+4	AppendTaskOperator(tugboat_ids=[3], task_id=15, start_time=15.9)	regret_fuel_balance_r8m3
+5	AppendTaskOperator(tugboat_ids=[0, 2, 4], task_id=13, start_time=15.8934)	regret_fuel_balance_r8m3
+6	AppendTaskOperator(tugboat_ids=[3, 4], task_id=18, start_time=19.3814)	regret_fuel_balance_r8m3
+7	AppendTaskOperator(tugboat_ids=[0, 2], task_id=16, start_time=18.9178)	regret_fuel_balance_r8m3
+8	None	regret_fuel_balance_r8m3
+9	None	regret_fuel_balance_r8m3
+10	None	regret_fuel_balance_r8m3
+11	None	regret_fuel_balance_r8m3
+12	None	regret_fuel_balance_r8m3
+13	None	regret_fuel_balance_r8m3
+14	None	regret_fuel_balance_r8m3
+15	None	regret_fuel_balance_r8m3
+16	None	regret_fuel_balance_r8m3
+17	None	regret_fuel_balance_r8m3
+18	None	regret_fuel_balance_r8m3
+19	None	regret_fuel_balance_r8m3
+20	None	regret_fuel_balance_r8m3

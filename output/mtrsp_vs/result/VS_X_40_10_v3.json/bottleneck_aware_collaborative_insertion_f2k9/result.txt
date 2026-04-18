@@ -1,0 +1,95 @@
+-data: src\problems\mtrsp_vs\instances_model2_vs\VS_X_40_10_v3.json
+-current_solution:
+MTRSP-VS Solution:
+================================================================================
+Tugboat Routes (with transit speeds):
+  Tugboat 0: Depot -[Medium]-> Task4 -[Slow]-> Task10 -[Slow]-> Task18 -[Slow]-> Task24 -[Slow]-> Task29 -[Slow]-> Depot
+  Tugboat 1: Depot -[Slow]-> Task11 -[Slow]-> Task17 -[Slow]-> Task21 -[Slow]-> Task26 -[Slow]-> Depot
+  Tugboat 2: Depot -[Slow]-> Task6 -[Slow]-> Task25 -[Slow]-> Depot
+  Tugboat 3: Depot -[Fast]-> Task2 -[Slow]-> Task19 -[Slow]-> Depot
+  Tugboat 4: Depot -[Medium]-> Task5 -[Slow]-> Task20 -[Medium]-> Task23 -[Slow]-> Task36 -[Slow]-> Depot
+  Tugboat 5: Depot -[Slow]-> Task9 -[Medium]-> Task16 -[Slow]-> Task28 -[Medium]-> Task33 -[Slow]-> Depot
+  Tugboat 6: Depot -[Slow]-> Task8 -[Medium]-> Task12 -[Slow]-> Task15 -[Slow]-> Task32 -[Slow]-> Depot
+  Tugboat 7: Depot -[Fast]-> Task2 -[Slow]-> Task27 -[Slow]-> Task34 -[Slow]-> Depot
+  Tugboat 8: Depot -[Slow]-> Task6 -[Slow]-> Task13 -[Slow]-> Task31 -[Slow]-> Depot
+  Tugboat 9: Depot -[Slow]-> Task7 -[Slow]-> Task27 -[Slow]-> Task35 -[Slow]-> Depot
+
+Task Assignments (with service speeds and start times):
+  Task 2: [Tugboat3, Tugboat7] at 1.35h, Service Speed: Slow [COLLABORATIVE]
+  Task 4: [Tugboat0] at 2.15h, Service Speed: Slow
+  Task 5: [Tugboat4] at 2.70h, Service Speed: Slow
+  Task 6: [Tugboat2, Tugboat8] at 3.25h, Service Speed: Slow [COLLABORATIVE]
+  Task 7: [Tugboat9] at 3.80h, Service Speed: Slow
+  Task 8: [Tugboat6] at 4.35h, Service Speed: Slow
+  Task 9: [Tugboat5] at 4.90h, Service Speed: Slow
+  Task 10: [Tugboat0] at 5.45h, Service Speed: Slow
+  Task 11: [Tugboat1] at 6.00h, Service Speed: Slow
+  Task 12: [Tugboat6] at 6.55h, Service Speed: Slow
+  Task 13: [Tugboat8] at 7.10h, Service Speed: Slow
+  Task 15: [Tugboat6] at 8.29h, Service Speed: Slow
+  Task 16: [Tugboat5] at 8.75h, Service Speed: Slow
+  Task 17: [Tugboat1] at 9.30h, Service Speed: Slow
+  Task 18: [Tugboat0] at 9.85h, Service Speed: Slow
+  Task 19: [Tugboat3] at 10.40h, Service Speed: Slow
+  Task 20: [Tugboat4] at 10.95h, Service Speed: Slow
+  Task 21: [Tugboat1] at 11.50h, Service Speed: Medium
+  Task 23: [Tugboat4] at 12.60h, Service Speed: Slow
+  Task 24: [Tugboat0] at 13.43h, Service Speed: Slow
+  Task 25: [Tugboat2] at 13.70h, Service Speed: Slow
+  Task 26: [Tugboat1] at 14.25h, Service Speed: Slow
+  Task 27: [Tugboat7, Tugboat9] at 14.80h, Service Speed: Slow [COLLABORATIVE]
+  Task 28: [Tugboat5] at 15.35h, Service Speed: Slow
+  Task 29: [Tugboat0] at 16.17h, Service Speed: Slow
+  Task 31: [Tugboat8] at 17.00h, Service Speed: Slow
+  Task 32: [Tugboat6] at 17.55h, Service Speed: Slow
+  Task 33: [Tugboat5] at 18.10h, Service Speed: Slow
+  Task 34: [Tugboat7] at 18.65h, Service Speed: Slow
+  Task 35: [Tugboat9] at 19.20h, Service Speed: Slow
+  Task 36: [Tugboat4] at 19.75h, Service Speed: Fast
+================================================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 925531.2232704012
+-trajectory:
+operation_id	operator	heuristic
+0	InsertTaskOperator(tugboat_ids=[0], positions=[0], transit_speeds_to=[0], transit_speeds_from=[0], task_id=10, start_time=5.45, service_speed=0)	bottleneck_aware_collaborative_insertion_f2k9
+1	InsertTaskOperator(tugboat_ids=[0], positions=[0], transit_speeds_to=[1], transit_speeds_from=[0], task_id=4, start_time=2.15, service_speed=0)	bottleneck_aware_collaborative_insertion_f2k9
+2	InsertTaskOperator(tugboat_ids=[6], positions=[0], transit_speeds_to=[0], transit_speeds_from=[0], task_id=12, start_time=6.55, service_speed=0)	bottleneck_aware_collaborative_insertion_f2k9
+3	InsertTaskOperator(tugboat_ids=[6], positions=[0], transit_speeds_to=[0], transit_speeds_from=[1], task_id=8, start_time=4.35, service_speed=0)	bottleneck_aware_collaborative_insertion_f2k9
+4	InsertTaskOperator(tugboat_ids=[6], positions=[2], transit_speeds_to=[0], transit_speeds_from=[0], task_id=15, start_time=8.288949439836685, service_speed=0)	bottleneck_aware_collaborative_insertion_f2k9
+5	InsertTaskOperator(tugboat_ids=[0], positions=[2], transit_speeds_to=[0], transit_speeds_from=[0], task_id=18, start_time=9.85, service_speed=0)	bottleneck_aware_collaborative_insertion_f2k9
+6	InsertTaskOperator(tugboat_ids=[1], positions=[0], transit_speeds_to=[0], transit_speeds_from=[0], task_id=26, start_time=14.25, service_speed=0)	bottleneck_aware_collaborative_insertion_f2k9
+7	InsertTaskOperator(tugboat_ids=[1], positions=[0], transit_speeds_to=[0], transit_speeds_from=[0], task_id=17, start_time=9.3, service_speed=0)	bottleneck_aware_collaborative_insertion_f2k9
+8	InsertTaskOperator(tugboat_ids=[1], positions=[0], transit_speeds_to=[0], transit_speeds_from=[0], task_id=11, start_time=6.0, service_speed=0)	bottleneck_aware_collaborative_insertion_f2k9
+9	InsertTaskOperator(tugboat_ids=[1], positions=[2], transit_speeds_to=[0], transit_speeds_from=[0], task_id=21, start_time=11.5, service_speed=1)	bottleneck_aware_collaborative_insertion_f2k9
+10	InsertTaskOperator(tugboat_ids=[0], positions=[3], transit_speeds_to=[0], transit_speeds_from=[0], task_id=24, start_time=13.432823366837601, service_speed=0)	bottleneck_aware_collaborative_insertion_f2k9
+11	InsertTaskOperator(tugboat_ids=[0], positions=[4], transit_speeds_to=[0], transit_speeds_from=[0], task_id=29, start_time=16.174544278593686, service_speed=0)	bottleneck_aware_collaborative_insertion_f2k9
+12	InsertTaskOperator(tugboat_ids=[5], positions=[0], transit_speeds_to=[0], transit_speeds_from=[0], task_id=33, start_time=18.1, service_speed=0)	bottleneck_aware_collaborative_insertion_f2k9
+13	InsertTaskOperator(tugboat_ids=[5], positions=[0], transit_speeds_to=[0], transit_speeds_from=[1], task_id=28, start_time=15.35, service_speed=0)	bottleneck_aware_collaborative_insertion_f2k9
+14	InsertTaskOperator(tugboat_ids=[5], positions=[0], transit_speeds_to=[0], transit_speeds_from=[0], task_id=16, start_time=8.75, service_speed=0)	bottleneck_aware_collaborative_insertion_f2k9
+15	InsertTaskOperator(tugboat_ids=[5], positions=[0], transit_speeds_to=[0], transit_speeds_from=[1], task_id=9, start_time=4.9, service_speed=0)	bottleneck_aware_collaborative_insertion_f2k9
+16	InsertTaskOperator(tugboat_ids=[4], positions=[0], transit_speeds_to=[0], transit_speeds_from=[0], task_id=23, start_time=12.6, service_speed=0)	bottleneck_aware_collaborative_insertion_f2k9
+17	InsertTaskOperator(tugboat_ids=[4], positions=[0], transit_speeds_to=[0], transit_speeds_from=[1], task_id=20, start_time=10.95, service_speed=0)	bottleneck_aware_collaborative_insertion_f2k9
+18	InsertTaskOperator(tugboat_ids=[4], positions=[0], transit_speeds_to=[1], transit_speeds_from=[0], task_id=5, start_time=2.7, service_speed=0)	bottleneck_aware_collaborative_insertion_f2k9
+19	InsertTaskOperator(tugboat_ids=[9], positions=[0], transit_speeds_to=[0], transit_speeds_from=[0], task_id=35, start_time=19.2, service_speed=0)	bottleneck_aware_collaborative_insertion_f2k9
+20	InsertTaskOperator(tugboat_ids=[9], positions=[0], transit_speeds_to=[0], transit_speeds_from=[0], task_id=7, start_time=3.8, service_speed=0)	bottleneck_aware_collaborative_insertion_f2k9
+21	InsertTaskOperator(tugboat_ids=[6], positions=[3], transit_speeds_to=[0], transit_speeds_from=[0], task_id=32, start_time=17.55, service_speed=0)	bottleneck_aware_collaborative_insertion_f2k9
+22	InsertTaskOperator(tugboat_ids=[8], positions=[0], transit_speeds_to=[0], transit_speeds_from=[0], task_id=31, start_time=17.0, service_speed=0)	bottleneck_aware_collaborative_insertion_f2k9
+23	InsertTaskOperator(tugboat_ids=[8], positions=[0], transit_speeds_to=[0], transit_speeds_from=[0], task_id=13, start_time=7.1, service_speed=0)	bottleneck_aware_collaborative_insertion_f2k9
+24	InsertTaskOperator(tugboat_ids=[2, 8], positions=[0, 0], transit_speeds_to=[0, 0], transit_speeds_from=[0, 0], task_id=6, start_time=3.25, service_speed=0)	bottleneck_aware_collaborative_insertion_f2k9
+25	InsertTaskOperator(tugboat_ids=[7], positions=[0], transit_speeds_to=[0], transit_speeds_from=[0], task_id=34, start_time=18.65, service_speed=0)	bottleneck_aware_collaborative_insertion_f2k9
+26	InsertTaskOperator(tugboat_ids=[7, 9], positions=[0, 1], transit_speeds_to=[0, 0], transit_speeds_from=[0, 0], task_id=27, start_time=14.8, service_speed=0)	bottleneck_aware_collaborative_insertion_f2k9
+27	InsertTaskOperator(tugboat_ids=[3], positions=[0], transit_speeds_to=[0], transit_speeds_from=[0], task_id=19, start_time=10.4, service_speed=0)	bottleneck_aware_collaborative_insertion_f2k9
+28	InsertTaskOperator(tugboat_ids=[2], positions=[1], transit_speeds_to=[0], transit_speeds_from=[0], task_id=25, start_time=13.7, service_speed=0)	bottleneck_aware_collaborative_insertion_f2k9
+29	InsertTaskOperator(tugboat_ids=[4], positions=[3], transit_speeds_to=[0], transit_speeds_from=[0], task_id=36, start_time=19.75, service_speed=2)	bottleneck_aware_collaborative_insertion_f2k9
+30	InsertTaskOperator(tugboat_ids=[3, 7], positions=[0, 0], transit_speeds_to=[2, 2], transit_speeds_from=[0, 0], task_id=2, start_time=1.3506783024861226, service_speed=0)	bottleneck_aware_collaborative_insertion_f2k9
+31	None	bottleneck_aware_collaborative_insertion_f2k9
+32	None	bottleneck_aware_collaborative_insertion_f2k9
+33	None	bottleneck_aware_collaborative_insertion_f2k9
+34	None	bottleneck_aware_collaborative_insertion_f2k9
+35	None	bottleneck_aware_collaborative_insertion_f2k9
+36	None	bottleneck_aware_collaborative_insertion_f2k9
+37	None	bottleneck_aware_collaborative_insertion_f2k9
+38	None	bottleneck_aware_collaborative_insertion_f2k9
+39	None	bottleneck_aware_collaborative_insertion_f2k9
+40	None	bottleneck_aware_collaborative_insertion_f2k9

@@ -1,0 +1,47 @@
+-data: src\problems\mtrsp\instances\X_15_6_v2.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task15 -> Depot
+  Tugboat 1: Depot -> Task1 -> Task11 -> Task12 -> Task14 -> Depot
+  Tugboat 2: Depot -> Task3 -> Task6 -> Task8 -> Task13 -> Depot
+  Tugboat 3: Depot -> Task5 -> Depot
+  Tugboat 4: Depot -> Task15 -> Depot
+  Tugboat 5: Depot -> Task3 -> Task5 -> Task7 -> Task10 -> Depot
+
+Task Assignments:
+  Task 1: Served by [Tugboat1] at 0.92h
+  Task 3: Served by [Tugboat2, Tugboat5] at 3.43h [COLLABORATIVE]
+  Task 5: Served by [Tugboat3, Tugboat5] at 7.14h [COLLABORATIVE]
+  Task 6: Served by [Tugboat2] at 7.83h
+  Task 7: Served by [Tugboat5] at 9.59h
+  Task 8: Served by [Tugboat2] at 10.77h
+  Task 10: Served by [Tugboat5] at 13.70h
+  Task 11: Served by [Tugboat1] at 15.17h
+  Task 12: Served by [Tugboat1] at 17.22h
+  Task 13: Served by [Tugboat2] at 18.10h
+  Task 14: Served by [Tugboat1] at 19.89h
+  Task 15: Served by [Tugboat0, Tugboat4] at 20.64h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 58532.8940648
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[1], task_id=1, start_time=0.9216)	fuel_urgent_safe_m9x4
+1	AppendTaskOperator(tugboat_ids=[1], task_id=11, start_time=15.17)	fuel_urgent_safe_m9x4
+2	AppendTaskOperator(tugboat_ids=[1], task_id=12, start_time=17.2247)	fuel_urgent_safe_m9x4
+3	AppendTaskOperator(tugboat_ids=[1], task_id=14, start_time=19.8909)	fuel_urgent_safe_m9x4
+4	AppendTaskOperator(tugboat_ids=[0, 4], task_id=15, start_time=20.64)	fuel_urgent_safe_m9x4
+5	AppendTaskOperator(tugboat_ids=[2, 5], task_id=3, start_time=3.43)	fuel_urgent_safe_m9x4
+6	AppendTaskOperator(tugboat_ids=[3, 5], task_id=5, start_time=7.1381)	fuel_urgent_safe_m9x4
+7	AppendTaskOperator(tugboat_ids=[5], task_id=7, start_time=9.594399999999998)	fuel_urgent_safe_m9x4
+8	AppendTaskOperator(tugboat_ids=[2], task_id=6, start_time=7.83)	fuel_urgent_safe_m9x4
+9	AppendTaskOperator(tugboat_ids=[5], task_id=10, start_time=13.7)	fuel_urgent_safe_m9x4
+10	AppendTaskOperator(tugboat_ids=[2], task_id=8, start_time=10.77)	fuel_urgent_safe_m9x4
+11	AppendTaskOperator(tugboat_ids=[2], task_id=13, start_time=18.1)	fuel_urgent_safe_m9x4
+12	None	fuel_urgent_safe_m9x4
+13	None	fuel_urgent_safe_m9x4
+14	None	fuel_urgent_safe_m9x4
+15	None	fuel_urgent_safe_m9x4

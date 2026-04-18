@@ -1,0 +1,37 @@
+-data: output\mtrsp\data\test_data\X_15_4_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task2 -> Task13 -> Depot
+  Tugboat 1: Depot -> Task2 -> Task13 -> Depot
+  Tugboat 2: Depot -> Task2 -> Task15 -> Depot
+  Tugboat 3: Depot -> Task2 -> Task14 -> Depot
+
+Task Assignments:
+  Task 2: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 1.98h [COLLABORATIVE]
+  Task 13: Served by [Tugboat0, Tugboat1] at 18.10h [COLLABORATIVE]
+  Task 14: Served by [Tugboat3] at 19.57h
+  Task 15: Served by [Tugboat2] at 21.03h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 129278.2065926
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0, 1, 2, 3], task_id=2, start_time=1.982)	robust_adaptive_slack_priority_v9b2
+1	AppendTaskOperator(tugboat_ids=[2], task_id=15, start_time=21.03)	robust_adaptive_slack_priority_v9b2
+2	AppendTaskOperator(tugboat_ids=[0, 1], task_id=13, start_time=18.1)	robust_adaptive_slack_priority_v9b2
+3	AppendTaskOperator(tugboat_ids=[3], task_id=14, start_time=19.57)	robust_adaptive_slack_priority_v9b2
+4	None	robust_adaptive_slack_priority_v9b2
+5	None	robust_adaptive_slack_priority_v9b2
+6	None	robust_adaptive_slack_priority_v9b2
+7	None	robust_adaptive_slack_priority_v9b2
+8	None	robust_adaptive_slack_priority_v9b2
+9	None	robust_adaptive_slack_priority_v9b2
+10	None	robust_adaptive_slack_priority_v9b2
+11	None	robust_adaptive_slack_priority_v9b2
+12	None	robust_adaptive_slack_priority_v9b2
+13	None	robust_adaptive_slack_priority_v9b2
+14	None	robust_adaptive_slack_priority_v9b2
+15	None	robust_adaptive_slack_priority_v9b2

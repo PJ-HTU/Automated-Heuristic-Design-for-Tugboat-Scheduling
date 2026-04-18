@@ -1,0 +1,57 @@
+-data: output\mtrsp\data\test_data\X_30_7_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task16 -> Depot
+  Tugboat 1: Depot -> Task10 -> Task21 -> Depot
+  Tugboat 2: Depot -> Task3 -> Task16 -> Depot
+  Tugboat 3: Depot -> Task4 -> Task16 -> Depot
+  Tugboat 4: Depot -> Task4 -> Task10 -> Task21 -> Depot
+  Tugboat 5: Depot -> Task2 -> Task10 -> Task16 -> Task21 -> Depot
+  Tugboat 6: Depot -> Task4 -> Task10 -> Task21 -> Depot
+
+Task Assignments:
+  Task 2: Served by [Tugboat5] at 1.23h
+  Task 3: Served by [Tugboat2] at 1.97h
+  Task 4: Served by [Tugboat3, Tugboat4, Tugboat6] at 2.70h [COLLABORATIVE]
+  Task 10: Served by [Tugboat1, Tugboat4, Tugboat5, Tugboat6] at 7.10h [COLLABORATIVE]
+  Task 16: Served by [Tugboat0, Tugboat2, Tugboat3, Tugboat5] at 12.02h [COLLABORATIVE]
+  Task 21: Served by [Tugboat1, Tugboat4, Tugboat5, Tugboat6] at 16.13h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 279222.0178168
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[5], task_id=2, start_time=1.23)	collaborative_tight_window_first_f8s2
+1	AppendTaskOperator(tugboat_ids=[3, 4, 6], task_id=4, start_time=2.7)	collaborative_tight_window_first_f8s2
+2	AppendTaskOperator(tugboat_ids=[2], task_id=3, start_time=1.97)	collaborative_tight_window_first_f8s2
+3	AppendTaskOperator(tugboat_ids=[1, 4, 5, 6], task_id=10, start_time=7.1)	collaborative_tight_window_first_f8s2
+4	AppendTaskOperator(tugboat_ids=[0, 2, 3, 5], task_id=16, start_time=12.0231)	collaborative_tight_window_first_f8s2
+5	AppendTaskOperator(tugboat_ids=[1, 4, 5, 6], task_id=21, start_time=16.129199999999997)	collaborative_tight_window_first_f8s2
+6	None	collaborative_tight_window_first_f8s2
+7	None	collaborative_tight_window_first_f8s2
+8	None	collaborative_tight_window_first_f8s2
+9	None	collaborative_tight_window_first_f8s2
+10	None	collaborative_tight_window_first_f8s2
+11	None	collaborative_tight_window_first_f8s2
+12	None	collaborative_tight_window_first_f8s2
+13	None	collaborative_tight_window_first_f8s2
+14	None	collaborative_tight_window_first_f8s2
+15	None	collaborative_tight_window_first_f8s2
+16	None	collaborative_tight_window_first_f8s2
+17	None	collaborative_tight_window_first_f8s2
+18	None	collaborative_tight_window_first_f8s2
+19	None	collaborative_tight_window_first_f8s2
+20	None	collaborative_tight_window_first_f8s2
+21	None	collaborative_tight_window_first_f8s2
+22	None	collaborative_tight_window_first_f8s2
+23	None	collaborative_tight_window_first_f8s2
+24	None	collaborative_tight_window_first_f8s2
+25	None	collaborative_tight_window_first_f8s2
+26	None	collaborative_tight_window_first_f8s2
+27	None	collaborative_tight_window_first_f8s2
+28	None	collaborative_tight_window_first_f8s2
+29	None	collaborative_tight_window_first_f8s2
+30	None	collaborative_tight_window_first_f8s2

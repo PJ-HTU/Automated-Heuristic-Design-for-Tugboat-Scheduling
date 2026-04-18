@@ -1,0 +1,60 @@
+-data: output\mtrsp\data\test_data\M_30_7_v2.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task28 -> Depot
+  Tugboat 1: Depot -> Task5 -> Task8 -> Task14 -> Task21 -> Task25 -> Task27 -> Depot
+  Tugboat 2: Depot -> Task28 -> Depot
+  Tugboat 3: Depot -> Task28 -> Depot
+  Tugboat 4: Depot -> Task28 -> Depot
+  Tugboat 5: Depot -> Task29 -> Depot
+  Tugboat 6: Depot -> Task30 -> Depot
+
+Task Assignments:
+  Task 5: Served by [Tugboat1] at 3.43h
+  Task 8: Served by [Tugboat1] at 7.78h
+  Task 14: Served by [Tugboat1] at 12.25h
+  Task 21: Served by [Tugboat1] at 16.27h
+  Task 25: Served by [Tugboat1] at 19.65h
+  Task 27: Served by [Tugboat1] at 21.72h
+  Task 28: Served by [Tugboat0, Tugboat2, Tugboat3, Tugboat4] at 20.30h [COLLABORATIVE]
+  Task 29: Served by [Tugboat5] at 21.03h
+  Task 30: Served by [Tugboat6] at 21.65h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 236592.9995112
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[5], task_id=29, start_time=21.03)	adaptive_regret_min_r7k2
+1	AppendTaskOperator(tugboat_ids=[0, 2, 3, 4], task_id=28, start_time=20.3)	adaptive_regret_min_r7k2
+2	AppendTaskOperator(tugboat_ids=[6], task_id=30, start_time=21.65)	adaptive_regret_min_r7k2
+3	AppendTaskOperator(tugboat_ids=[1], task_id=5, start_time=3.43)	adaptive_regret_min_r7k2
+4	AppendTaskOperator(tugboat_ids=[1], task_id=8, start_time=7.784800000000001)	adaptive_regret_min_r7k2
+5	AppendTaskOperator(tugboat_ids=[1], task_id=14, start_time=12.252)	adaptive_regret_min_r7k2
+6	AppendTaskOperator(tugboat_ids=[1], task_id=21, start_time=16.2672)	adaptive_regret_min_r7k2
+7	AppendTaskOperator(tugboat_ids=[1], task_id=25, start_time=19.6513)	adaptive_regret_min_r7k2
+8	AppendTaskOperator(tugboat_ids=[1], task_id=27, start_time=21.7229)	adaptive_regret_min_r7k2
+9	None	adaptive_regret_min_r7k2
+10	None	adaptive_regret_min_r7k2
+11	None	adaptive_regret_min_r7k2
+12	None	adaptive_regret_min_r7k2
+13	None	adaptive_regret_min_r7k2
+14	None	adaptive_regret_min_r7k2
+15	None	adaptive_regret_min_r7k2
+16	None	adaptive_regret_min_r7k2
+17	None	adaptive_regret_min_r7k2
+18	None	adaptive_regret_min_r7k2
+19	None	adaptive_regret_min_r7k2
+20	None	adaptive_regret_min_r7k2
+21	None	adaptive_regret_min_r7k2
+22	None	adaptive_regret_min_r7k2
+23	None	adaptive_regret_min_r7k2
+24	None	adaptive_regret_min_r7k2
+25	None	adaptive_regret_min_r7k2
+26	None	adaptive_regret_min_r7k2
+27	None	adaptive_regret_min_r7k2
+28	None	adaptive_regret_min_r7k2
+29	None	adaptive_regret_min_r7k2
+30	None	adaptive_regret_min_r7k2

@@ -1,0 +1,31 @@
+-data: output\mtrsp\data\test_data\M_10_3_v2.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task10 -> Depot
+  Tugboat 1: Depot -> Task10 -> Depot
+  Tugboat 2: Depot -> Task2 -> Task5 -> Task8 -> Depot
+
+Task Assignments:
+  Task 2: Served by [Tugboat2] at 2.70h
+  Task 5: Served by [Tugboat2] at 9.30h
+  Task 8: Served by [Tugboat2] at 15.90h
+  Task 10: Served by [Tugboat0, Tugboat1] at 20.30h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 67992.780113
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0, 1], task_id=10, start_time=20.3)	spatiotemporal_regret_affinity_x7r2
+1	AppendTaskOperator(tugboat_ids=[2], task_id=2, start_time=2.7)	spatiotemporal_regret_affinity_x7r2
+2	AppendTaskOperator(tugboat_ids=[2], task_id=5, start_time=9.3)	spatiotemporal_regret_affinity_x7r2
+3	AppendTaskOperator(tugboat_ids=[2], task_id=8, start_time=15.9)	spatiotemporal_regret_affinity_x7r2
+4	None	spatiotemporal_regret_affinity_x7r2
+5	None	spatiotemporal_regret_affinity_x7r2
+6	None	spatiotemporal_regret_affinity_x7r2
+7	None	spatiotemporal_regret_affinity_x7r2
+8	None	spatiotemporal_regret_affinity_x7r2
+9	None	spatiotemporal_regret_affinity_x7r2
+10	None	spatiotemporal_regret_affinity_x7r2

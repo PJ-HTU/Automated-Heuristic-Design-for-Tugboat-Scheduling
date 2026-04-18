@@ -1,0 +1,65 @@
+-data: src\problems\mtrsp_vs\instances_model2_vs\VS_X_40_10_v3.json
+-current_solution:
+MTRSP-VS Solution:
+================================================================================
+Tugboat Routes (with transit speeds):
+  Tugboat 0: Not used
+  Tugboat 1: Not used
+  Tugboat 2: Not used
+  Tugboat 3: Not used
+  Tugboat 4: Not used
+  Tugboat 5: Not used
+  Tugboat 6: Not used
+  Tugboat 7: Not used
+  Tugboat 8: Not used
+  Tugboat 9: Not used
+
+Task Assignments (with service speeds and start times):
+  No tasks executed
+================================================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 4000000.0
+-trajectory:
+operation_id	operator	heuristic
+0	<src.util.util.AppendTaskOperator object at 0x000002AA1CFE5310>	bottleneck_collaborative_greedy_x9r2
+1	<src.util.util.AppendTaskOperator object at 0x000002AA1D22BFD0>	bottleneck_collaborative_greedy_x9r2
+2	<src.util.util.AppendTaskOperator object at 0x000002AA1C949B50>	bottleneck_collaborative_greedy_x9r2
+3	<src.util.util.AppendTaskOperator object at 0x000002AA1C94A0D0>	bottleneck_collaborative_greedy_x9r2
+4	<src.util.util.AppendTaskOperator object at 0x000002AA1C94A490>	bottleneck_collaborative_greedy_x9r2
+5	<src.util.util.AppendTaskOperator object at 0x000002AA1C94A750>	bottleneck_collaborative_greedy_x9r2
+6	<src.util.util.AppendTaskOperator object at 0x000002AA1C9F1150>	bottleneck_collaborative_greedy_x9r2
+7	<src.util.util.AppendTaskOperator object at 0x000002AA1CC42F10>	bottleneck_collaborative_greedy_x9r2
+8	<src.util.util.AppendTaskOperator object at 0x000002AA1C539610>	bottleneck_collaborative_greedy_x9r2
+9	<src.util.util.AppendTaskOperator object at 0x000002AA1C94A610>	bottleneck_collaborative_greedy_x9r2
+10	<src.util.util.AppendTaskOperator object at 0x000002AA1C94A250>	bottleneck_collaborative_greedy_x9r2
+11	<src.util.util.AppendTaskOperator object at 0x000002AA1C949A10>	bottleneck_collaborative_greedy_x9r2
+12	<src.util.util.AppendTaskOperator object at 0x000002AA1C949DD0>	bottleneck_collaborative_greedy_x9r2
+13	<src.util.util.AppendTaskOperator object at 0x000002AA1C94A910>	bottleneck_collaborative_greedy_x9r2
+14	<src.util.util.AppendTaskOperator object at 0x000002AA1D689C90>	bottleneck_collaborative_greedy_x9r2
+15	<src.util.util.AppendTaskOperator object at 0x000002AA1D688110>	bottleneck_collaborative_greedy_x9r2
+16	<src.util.util.AppendTaskOperator object at 0x000002AA1D688450>	bottleneck_collaborative_greedy_x9r2
+17	<src.util.util.AppendTaskOperator object at 0x000002AA1D68AB10>	bottleneck_collaborative_greedy_x9r2
+18	<src.util.util.AppendTaskOperator object at 0x000002AA1D689350>	bottleneck_collaborative_greedy_x9r2
+19	<src.util.util.AppendTaskOperator object at 0x000002AA1D688B50>	bottleneck_collaborative_greedy_x9r2
+20	<src.util.util.AppendTaskOperator object at 0x000002AA1D68ABD0>	bottleneck_collaborative_greedy_x9r2
+21	<src.util.util.AppendTaskOperator object at 0x000002AA1D688750>	bottleneck_collaborative_greedy_x9r2
+22	<src.util.util.AppendTaskOperator object at 0x000002AA1D68AC10>	bottleneck_collaborative_greedy_x9r2
+23	<src.util.util.AppendTaskOperator object at 0x000002AA1D68B3D0>	bottleneck_collaborative_greedy_x9r2
+24	<src.util.util.AppendTaskOperator object at 0x000002AA1D688590>	bottleneck_collaborative_greedy_x9r2
+25	<src.util.util.AppendTaskOperator object at 0x000002AA1D688E90>	bottleneck_collaborative_greedy_x9r2
+26	<src.util.util.AppendTaskOperator object at 0x000002AA1D689650>	bottleneck_collaborative_greedy_x9r2
+27	<src.util.util.AppendTaskOperator object at 0x000002AA1D688DD0>	bottleneck_collaborative_greedy_x9r2
+28	<src.util.util.AppendTaskOperator object at 0x000002AA1D68BC50>	bottleneck_collaborative_greedy_x9r2
+29	<src.util.util.AppendTaskOperator object at 0x000002AA1D68A590>	bottleneck_collaborative_greedy_x9r2
+30	<src.util.util.AppendTaskOperator object at 0x000002AA1D68B2D0>	bottleneck_collaborative_greedy_x9r2
+31	<src.util.util.AppendTaskOperator object at 0x000002AA1D689B10>	bottleneck_collaborative_greedy_x9r2
+32	<src.util.util.AppendTaskOperator object at 0x000002AA1D689990>	bottleneck_collaborative_greedy_x9r2
+33	<src.util.util.AppendTaskOperator object at 0x000002AA1D68B5D0>	bottleneck_collaborative_greedy_x9r2
+34	<src.util.util.AppendTaskOperator object at 0x000002AA1D68B8D0>	bottleneck_collaborative_greedy_x9r2
+35	<src.util.util.AppendTaskOperator object at 0x000002AA1D68A9D0>	bottleneck_collaborative_greedy_x9r2
+36	<src.util.util.AppendTaskOperator object at 0x000002AA1D689B50>	bottleneck_collaborative_greedy_x9r2
+37	<src.util.util.AppendTaskOperator object at 0x000002AA1D68A6D0>	bottleneck_collaborative_greedy_x9r2
+38	<src.util.util.AppendTaskOperator object at 0x000002AA1D68A290>	bottleneck_collaborative_greedy_x9r2
+39	<src.util.util.AppendTaskOperator object at 0x000002AA1D68BB50>	bottleneck_collaborative_greedy_x9r2
+40	<src.util.util.AppendTaskOperator object at 0x000002AA1D6889D0>	bottleneck_collaborative_greedy_x9r2

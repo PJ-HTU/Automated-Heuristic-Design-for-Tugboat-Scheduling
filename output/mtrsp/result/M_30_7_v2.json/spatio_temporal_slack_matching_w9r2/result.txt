@@ -1,0 +1,58 @@
+-data: output\mtrsp\data\test_data\M_30_7_v2.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task1 -> Task28 -> Depot
+  Tugboat 1: Depot -> Task1 -> Task28 -> Depot
+  Tugboat 2: Depot -> Task2 -> Task28 -> Depot
+  Tugboat 3: Depot -> Task22 -> Task25 -> Depot
+  Tugboat 4: Depot -> Task30 -> Depot
+  Tugboat 5: Depot -> Task29 -> Depot
+  Tugboat 6: Depot -> Task28 -> Depot
+
+Task Assignments:
+  Task 1: Served by [Tugboat0, Tugboat1] at 1.45h [COLLABORATIVE]
+  Task 2: Served by [Tugboat2] at 2.22h
+  Task 22: Served by [Tugboat3] at 15.90h
+  Task 25: Served by [Tugboat3] at 20.37h
+  Task 28: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat6] at 20.30h [COLLABORATIVE]
+  Task 29: Served by [Tugboat5] at 21.03h
+  Task 30: Served by [Tugboat4] at 21.65h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 252469.0702853
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[4], task_id=30, start_time=21.65)	spatio_temporal_slack_matching_w9r2
+1	AppendTaskOperator(tugboat_ids=[5], task_id=29, start_time=21.03)	spatio_temporal_slack_matching_w9r2
+2	AppendTaskOperator(tugboat_ids=[2], task_id=2, start_time=2.2169)	spatio_temporal_slack_matching_w9r2
+3	AppendTaskOperator(tugboat_ids=[0, 1], task_id=1, start_time=1.4456)	spatio_temporal_slack_matching_w9r2
+4	AppendTaskOperator(tugboat_ids=[0, 1, 2, 6], task_id=28, start_time=20.3)	spatio_temporal_slack_matching_w9r2
+5	AppendTaskOperator(tugboat_ids=[3], task_id=22, start_time=15.9)	spatio_temporal_slack_matching_w9r2
+6	AppendTaskOperator(tugboat_ids=[3], task_id=25, start_time=20.374200000000002)	spatio_temporal_slack_matching_w9r2
+7	None	spatio_temporal_slack_matching_w9r2
+8	None	spatio_temporal_slack_matching_w9r2
+9	None	spatio_temporal_slack_matching_w9r2
+10	None	spatio_temporal_slack_matching_w9r2
+11	None	spatio_temporal_slack_matching_w9r2
+12	None	spatio_temporal_slack_matching_w9r2
+13	None	spatio_temporal_slack_matching_w9r2
+14	None	spatio_temporal_slack_matching_w9r2
+15	None	spatio_temporal_slack_matching_w9r2
+16	None	spatio_temporal_slack_matching_w9r2
+17	None	spatio_temporal_slack_matching_w9r2
+18	None	spatio_temporal_slack_matching_w9r2
+19	None	spatio_temporal_slack_matching_w9r2
+20	None	spatio_temporal_slack_matching_w9r2
+21	None	spatio_temporal_slack_matching_w9r2
+22	None	spatio_temporal_slack_matching_w9r2
+23	None	spatio_temporal_slack_matching_w9r2
+24	None	spatio_temporal_slack_matching_w9r2
+25	None	spatio_temporal_slack_matching_w9r2
+26	None	spatio_temporal_slack_matching_w9r2
+27	None	spatio_temporal_slack_matching_w9r2
+28	None	spatio_temporal_slack_matching_w9r2
+29	None	spatio_temporal_slack_matching_w9r2
+30	None	spatio_temporal_slack_matching_w9r2

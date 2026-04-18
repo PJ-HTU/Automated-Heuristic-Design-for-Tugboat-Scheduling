@@ -1,0 +1,72 @@
+-data: output\mtrsp\data\test_data\X_30_7_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task7 -> Task16 -> Task24 -> Task28 -> Depot
+  Tugboat 1: Depot -> Task4 -> Task9 -> Task16 -> Task24 -> Task28 -> Depot
+  Tugboat 2: Depot -> Task4 -> Task9 -> Task16 -> Task23 -> Task27 -> Depot
+  Tugboat 3: Depot -> Task4 -> Task8 -> Task13 -> Task23 -> Task27 -> Depot
+  Tugboat 4: Depot -> Task3 -> Task8 -> Task12 -> Task18 -> Task25 -> Task28 -> Depot
+  Tugboat 5: Depot -> Task2 -> Task11 -> Task13 -> Task20 -> Task29 -> Depot
+  Tugboat 6: Depot -> Task6 -> Task15 -> Task26 -> Depot
+
+Task Assignments:
+  Task 2: Served by [Tugboat5] at 1.23h
+  Task 3: Served by [Tugboat4] at 1.97h
+  Task 4: Served by [Tugboat1, Tugboat2, Tugboat3] at 2.70h [COLLABORATIVE]
+  Task 6: Served by [Tugboat6] at 4.17h
+  Task 7: Served by [Tugboat0] at 4.90h
+  Task 8: Served by [Tugboat3, Tugboat4] at 5.63h [COLLABORATIVE]
+  Task 9: Served by [Tugboat1, Tugboat2] at 6.37h [COLLABORATIVE]
+  Task 11: Served by [Tugboat5] at 7.83h
+  Task 12: Served by [Tugboat4] at 8.62h
+  Task 13: Served by [Tugboat3, Tugboat5] at 9.82h [COLLABORATIVE]
+  Task 15: Served by [Tugboat6] at 10.77h
+  Task 16: Served by [Tugboat0, Tugboat1, Tugboat2] at 11.50h [COLLABORATIVE]
+  Task 18: Served by [Tugboat4] at 12.97h
+  Task 20: Served by [Tugboat5] at 14.43h
+  Task 23: Served by [Tugboat2, Tugboat3] at 16.63h [COLLABORATIVE]
+  Task 24: Served by [Tugboat0, Tugboat1] at 17.37h [COLLABORATIVE]
+  Task 25: Served by [Tugboat4] at 18.10h
+  Task 26: Served by [Tugboat6] at 18.83h
+  Task 27: Served by [Tugboat2, Tugboat3] at 20.08h [COLLABORATIVE]
+  Task 28: Served by [Tugboat0, Tugboat1, Tugboat4] at 21.43h [COLLABORATIVE]
+  Task 29: Served by [Tugboat5] at 20.89h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 156562.5379022
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[5], task_id=2, start_time=1.23)	opportunity_cost_guided_p2n8
+1	AppendTaskOperator(tugboat_ids=[4], task_id=3, start_time=1.97)	opportunity_cost_guided_p2n8
+2	AppendTaskOperator(tugboat_ids=[6], task_id=6, start_time=4.17)	opportunity_cost_guided_p2n8
+3	AppendTaskOperator(tugboat_ids=[1, 2, 3], task_id=4, start_time=2.7)	opportunity_cost_guided_p2n8
+4	AppendTaskOperator(tugboat_ids=[0], task_id=7, start_time=4.9)	opportunity_cost_guided_p2n8
+5	AppendTaskOperator(tugboat_ids=[5], task_id=11, start_time=7.83)	opportunity_cost_guided_p2n8
+6	AppendTaskOperator(tugboat_ids=[3, 4], task_id=8, start_time=5.63)	opportunity_cost_guided_p2n8
+7	AppendTaskOperator(tugboat_ids=[4], task_id=12, start_time=8.621)	opportunity_cost_guided_p2n8
+8	AppendTaskOperator(tugboat_ids=[1, 2], task_id=9, start_time=6.37)	opportunity_cost_guided_p2n8
+9	AppendTaskOperator(tugboat_ids=[6], task_id=15, start_time=10.77)	opportunity_cost_guided_p2n8
+10	AppendTaskOperator(tugboat_ids=[3, 5], task_id=13, start_time=9.824000000000002)	opportunity_cost_guided_p2n8
+11	AppendTaskOperator(tugboat_ids=[4], task_id=18, start_time=12.97)	opportunity_cost_guided_p2n8
+12	AppendTaskOperator(tugboat_ids=[5], task_id=20, start_time=14.43)	opportunity_cost_guided_p2n8
+13	AppendTaskOperator(tugboat_ids=[0, 1, 2], task_id=16, start_time=11.5)	opportunity_cost_guided_p2n8
+14	AppendTaskOperator(tugboat_ids=[4], task_id=25, start_time=18.1)	opportunity_cost_guided_p2n8
+15	AppendTaskOperator(tugboat_ids=[5], task_id=29, start_time=20.89)	opportunity_cost_guided_p2n8
+16	AppendTaskOperator(tugboat_ids=[6], task_id=26, start_time=18.83)	opportunity_cost_guided_p2n8
+17	AppendTaskOperator(tugboat_ids=[2, 3], task_id=23, start_time=16.63)	opportunity_cost_guided_p2n8
+18	AppendTaskOperator(tugboat_ids=[0, 1], task_id=24, start_time=17.37)	opportunity_cost_guided_p2n8
+19	AppendTaskOperator(tugboat_ids=[2, 3], task_id=27, start_time=20.08)	opportunity_cost_guided_p2n8
+20	AppendTaskOperator(tugboat_ids=[0, 1, 4], task_id=28, start_time=21.4296)	opportunity_cost_guided_p2n8
+21	None	opportunity_cost_guided_p2n8
+22	None	opportunity_cost_guided_p2n8
+23	None	opportunity_cost_guided_p2n8
+24	None	opportunity_cost_guided_p2n8
+25	None	opportunity_cost_guided_p2n8
+26	None	opportunity_cost_guided_p2n8
+27	None	opportunity_cost_guided_p2n8
+28	None	opportunity_cost_guided_p2n8
+29	None	opportunity_cost_guided_p2n8
+30	None	opportunity_cost_guided_p2n8

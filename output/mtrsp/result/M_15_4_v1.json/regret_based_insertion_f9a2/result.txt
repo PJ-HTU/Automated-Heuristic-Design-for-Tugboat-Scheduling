@@ -1,0 +1,43 @@
+-data: output\mtrsp\data\test_data\M_15_4_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task6 -> Task15 -> Depot
+  Tugboat 1: Depot -> Task6 -> Task7 -> Task9 -> Task11 -> Task12 -> Task13 -> Depot
+  Tugboat 2: Depot -> Task1 -> Task4 -> Task5 -> Task15 -> Depot
+  Tugboat 3: Depot -> Task6 -> Task15 -> Depot
+
+Task Assignments:
+  Task 1: Served by [Tugboat2] at 1.66h
+  Task 4: Served by [Tugboat2] at 6.47h
+  Task 5: Served by [Tugboat2] at 8.15h
+  Task 6: Served by [Tugboat0, Tugboat1, Tugboat3] at 7.83h [COLLABORATIVE]
+  Task 7: Served by [Tugboat1] at 10.55h
+  Task 9: Served by [Tugboat1] at 13.94h
+  Task 11: Served by [Tugboat1] at 15.36h
+  Task 12: Served by [Tugboat1] at 18.30h
+  Task 13: Served by [Tugboat1] at 20.21h
+  Task 15: Served by [Tugboat0, Tugboat2, Tugboat3] at 21.03h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 76781.9313613
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0, 1, 3], task_id=6, start_time=7.83)	regret_based_insertion_f9a2
+1	AppendTaskOperator(tugboat_ids=[2], task_id=1, start_time=1.6605)	regret_based_insertion_f9a2
+2	AppendTaskOperator(tugboat_ids=[2], task_id=4, start_time=6.4726)	regret_based_insertion_f9a2
+3	AppendTaskOperator(tugboat_ids=[2], task_id=5, start_time=8.1487)	regret_based_insertion_f9a2
+4	AppendTaskOperator(tugboat_ids=[0, 2, 3], task_id=15, start_time=21.03)	regret_based_insertion_f9a2
+5	AppendTaskOperator(tugboat_ids=[1], task_id=7, start_time=10.55)	regret_based_insertion_f9a2
+6	AppendTaskOperator(tugboat_ids=[1], task_id=9, start_time=13.936100000000001)	regret_based_insertion_f9a2
+7	AppendTaskOperator(tugboat_ids=[1], task_id=11, start_time=15.355900000000002)	regret_based_insertion_f9a2
+8	AppendTaskOperator(tugboat_ids=[1], task_id=12, start_time=18.2996)	regret_based_insertion_f9a2
+9	AppendTaskOperator(tugboat_ids=[1], task_id=13, start_time=20.214900000000004)	regret_based_insertion_f9a2
+10	None	regret_based_insertion_f9a2
+11	None	regret_based_insertion_f9a2
+12	None	regret_based_insertion_f9a2
+13	None	regret_based_insertion_f9a2
+14	None	regret_based_insertion_f9a2
+15	None	regret_based_insertion_f9a2

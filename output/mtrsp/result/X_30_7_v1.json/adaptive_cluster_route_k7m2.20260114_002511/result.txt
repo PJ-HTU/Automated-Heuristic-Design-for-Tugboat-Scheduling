@@ -1,0 +1,57 @@
+-data: output\mtrsp\data\test_data\X_30_7_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task16 -> Depot
+  Tugboat 1: Depot -> Task16 -> Depot
+  Tugboat 2: Depot -> Task16 -> Depot
+  Tugboat 3: Depot -> Task21 -> Depot
+  Tugboat 4: Depot -> Task21 -> Task24 -> Task30 -> Depot
+  Tugboat 5: Depot -> Task3 -> Task8 -> Task21 -> Task24 -> Task30 -> Depot
+  Tugboat 6: Depot -> Task8 -> Task21 -> Task30 -> Depot
+
+Task Assignments:
+  Task 3: Served by [Tugboat5] at 1.97h
+  Task 8: Served by [Tugboat5, Tugboat6] at 5.63h [COLLABORATIVE]
+  Task 16: Served by [Tugboat0, Tugboat1, Tugboat2] at 11.50h [COLLABORATIVE]
+  Task 21: Served by [Tugboat3, Tugboat4, Tugboat5, Tugboat6] at 15.17h [COLLABORATIVE]
+  Task 24: Served by [Tugboat4, Tugboat5] at 17.42h [COLLABORATIVE]
+  Task 30: Served by [Tugboat4, Tugboat5, Tugboat6] at 21.06h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 269288.5184695
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[5], task_id=3, start_time=1.97)	adaptive_cluster_route_k7m2
+1	AppendTaskOperator(tugboat_ids=[5, 6], task_id=8, start_time=5.63)	adaptive_cluster_route_k7m2
+2	AppendTaskOperator(tugboat_ids=[3, 4, 5, 6], task_id=21, start_time=15.17)	adaptive_cluster_route_k7m2
+3	AppendTaskOperator(tugboat_ids=[4, 5], task_id=24, start_time=17.4173)	adaptive_cluster_route_k7m2
+4	AppendTaskOperator(tugboat_ids=[4, 5, 6], task_id=30, start_time=21.06)	adaptive_cluster_route_k7m2
+5	AppendTaskOperator(tugboat_ids=[0, 1, 2], task_id=16, start_time=11.5)	adaptive_cluster_route_k7m2
+6	None	adaptive_cluster_route_k7m2
+7	None	adaptive_cluster_route_k7m2
+8	None	adaptive_cluster_route_k7m2
+9	None	adaptive_cluster_route_k7m2
+10	None	adaptive_cluster_route_k7m2
+11	None	adaptive_cluster_route_k7m2
+12	None	adaptive_cluster_route_k7m2
+13	None	adaptive_cluster_route_k7m2
+14	None	adaptive_cluster_route_k7m2
+15	None	adaptive_cluster_route_k7m2
+16	None	adaptive_cluster_route_k7m2
+17	None	adaptive_cluster_route_k7m2
+18	None	adaptive_cluster_route_k7m2
+19	None	adaptive_cluster_route_k7m2
+20	None	adaptive_cluster_route_k7m2
+21	None	adaptive_cluster_route_k7m2
+22	None	adaptive_cluster_route_k7m2
+23	None	adaptive_cluster_route_k7m2
+24	None	adaptive_cluster_route_k7m2
+25	None	adaptive_cluster_route_k7m2
+26	None	adaptive_cluster_route_k7m2
+27	None	adaptive_cluster_route_k7m2
+28	None	adaptive_cluster_route_k7m2
+29	None	adaptive_cluster_route_k7m2
+30	None	adaptive_cluster_route_k7m2

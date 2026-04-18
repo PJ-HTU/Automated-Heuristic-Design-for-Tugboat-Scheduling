@@ -1,0 +1,71 @@
+-data: src\problems\mtrsp_vs\instances_model2_vs\VS_X_40_10_v3.json
+-current_solution:
+MTRSP-VS Solution:
+================================================================================
+Tugboat Routes (with transit speeds):
+  Tugboat 0: Not used
+  Tugboat 1: Not used
+  Tugboat 2: Depot -[Slow]-> Task10 -[Slow]-> Task15 -[Slow]-> Depot
+  Tugboat 3: Depot -[Slow]-> Task17 -[Slow]-> Task21 -[Medium]-> Task24 -[Slow]-> Depot
+  Tugboat 4: Depot -[Medium]-> Task4 -[Slow]-> Task8 -[Slow]-> Depot
+  Tugboat 5: Not used
+  Tugboat 6: Not used
+  Tugboat 7: Not used
+  Tugboat 8: Not used
+  Tugboat 9: Not used
+
+Task Assignments (with service speeds and start times):
+  Task 4: [Tugboat4] at 2.15h, Service Speed: Slow
+  Task 8: [Tugboat4] at 4.35h, Service Speed: Slow
+  Task 10: [Tugboat2] at 5.45h, Service Speed: Slow
+  Task 15: [Tugboat2] at 8.21h, Service Speed: Slow
+  Task 17: [Tugboat3] at 9.30h, Service Speed: Slow
+  Task 21: [Tugboat3] at 11.50h, Service Speed: Slow
+  Task 24: [Tugboat3] at 13.15h, Service Speed: Slow
+================================================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 3303676.0281042974
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[2], transit_speeds_to=[0], transit_speeds_from=[0], task_id=10, start_time=5.45, service_speed=0)	tw_fuel_adaptive_append_e8b2
+1	AppendTaskOperator(tugboat_ids=[2], transit_speeds_to=[0], transit_speeds_from=[0], task_id=15, start_time=8.214879287018936, service_speed=0)	tw_fuel_adaptive_append_e8b2
+2	AppendTaskOperator(tugboat_ids=[4], transit_speeds_to=[1], transit_speeds_from=[0], task_id=4, start_time=2.15, service_speed=0)	tw_fuel_adaptive_append_e8b2
+3	AppendTaskOperator(tugboat_ids=[4], transit_speeds_to=[0], transit_speeds_from=[0], task_id=8, start_time=4.35, service_speed=0)	tw_fuel_adaptive_append_e8b2
+4	AppendTaskOperator(tugboat_ids=[3], transit_speeds_to=[0], transit_speeds_from=[0], task_id=17, start_time=9.3, service_speed=0)	tw_fuel_adaptive_append_e8b2
+5	AppendTaskOperator(tugboat_ids=[3], transit_speeds_to=[0], transit_speeds_from=[0], task_id=21, start_time=11.5, service_speed=0)	tw_fuel_adaptive_append_e8b2
+6	AppendTaskOperator(tugboat_ids=[3], transit_speeds_to=[1], transit_speeds_from=[0], task_id=24, start_time=13.15, service_speed=0)	tw_fuel_adaptive_append_e8b2
+7	None	tw_fuel_adaptive_append_e8b2
+8	None	tw_fuel_adaptive_append_e8b2
+9	None	tw_fuel_adaptive_append_e8b2
+10	None	tw_fuel_adaptive_append_e8b2
+11	None	tw_fuel_adaptive_append_e8b2
+12	None	tw_fuel_adaptive_append_e8b2
+13	None	tw_fuel_adaptive_append_e8b2
+14	None	tw_fuel_adaptive_append_e8b2
+15	None	tw_fuel_adaptive_append_e8b2
+16	None	tw_fuel_adaptive_append_e8b2
+17	None	tw_fuel_adaptive_append_e8b2
+18	None	tw_fuel_adaptive_append_e8b2
+19	None	tw_fuel_adaptive_append_e8b2
+20	None	tw_fuel_adaptive_append_e8b2
+21	None	tw_fuel_adaptive_append_e8b2
+22	None	tw_fuel_adaptive_append_e8b2
+23	None	tw_fuel_adaptive_append_e8b2
+24	None	tw_fuel_adaptive_append_e8b2
+25	None	tw_fuel_adaptive_append_e8b2
+26	None	tw_fuel_adaptive_append_e8b2
+27	None	tw_fuel_adaptive_append_e8b2
+28	None	tw_fuel_adaptive_append_e8b2
+29	None	tw_fuel_adaptive_append_e8b2
+30	None	tw_fuel_adaptive_append_e8b2
+31	None	tw_fuel_adaptive_append_e8b2
+32	None	tw_fuel_adaptive_append_e8b2
+33	None	tw_fuel_adaptive_append_e8b2
+34	None	tw_fuel_adaptive_append_e8b2
+35	None	tw_fuel_adaptive_append_e8b2
+36	None	tw_fuel_adaptive_append_e8b2
+37	None	tw_fuel_adaptive_append_e8b2
+38	None	tw_fuel_adaptive_append_e8b2
+39	None	tw_fuel_adaptive_append_e8b2
+40	None	tw_fuel_adaptive_append_e8b2

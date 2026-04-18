@@ -1,0 +1,50 @@
+-data: output\mtrsp\data\test_data\X_20_5_v2.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task3 -> Task6 -> Task8 -> Task14 -> Task17 -> Depot
+  Tugboat 1: Depot -> Task1 -> Task5 -> Task10 -> Task13 -> Task18 -> Depot
+  Tugboat 2: Depot -> Task1 -> Task5 -> Task10 -> Task13 -> Task18 -> Depot
+  Tugboat 3: Depot -> Task3 -> Task6 -> Task9 -> Task14 -> Task17 -> Depot
+  Tugboat 4: Depot -> Task1 -> Task5 -> Task10 -> Task13 -> Task18 -> Depot
+
+Task Assignments:
+  Task 1: Served by [Tugboat1, Tugboat2, Tugboat4] at 1.99h [COLLABORATIVE]
+  Task 3: Served by [Tugboat0, Tugboat3] at 2.70h [COLLABORATIVE]
+  Task 5: Served by [Tugboat1, Tugboat2, Tugboat4] at 4.90h [COLLABORATIVE]
+  Task 6: Served by [Tugboat0, Tugboat3] at 6.00h [COLLABORATIVE]
+  Task 8: Served by [Tugboat0] at 9.15h
+  Task 9: Served by [Tugboat3] at 9.41h
+  Task 10: Served by [Tugboat1, Tugboat2, Tugboat4] at 10.40h [COLLABORATIVE]
+  Task 13: Served by [Tugboat1, Tugboat2, Tugboat4] at 13.70h [COLLABORATIVE]
+  Task 14: Served by [Tugboat0, Tugboat3] at 14.80h [COLLABORATIVE]
+  Task 17: Served by [Tugboat0, Tugboat3] at 18.10h [COLLABORATIVE]
+  Task 18: Served by [Tugboat1, Tugboat2, Tugboat4] at 19.22h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 145384.6196304
+-trajectory:
+operation_id	operator	heuristic
+0	InsertTaskOperator(tugboat_ids=[1, 2, 4], positions=[0, 0, 0], task_id=1, start_time=1.9913)	hybrid_urgency_fuel_m8r4
+1	InsertTaskOperator(tugboat_ids=[0, 3], positions=[0, 0], task_id=6, start_time=6.0)	hybrid_urgency_fuel_m8r4
+2	InsertTaskOperator(tugboat_ids=[0, 3], positions=[0, 0], task_id=3, start_time=2.7)	hybrid_urgency_fuel_m8r4
+3	InsertTaskOperator(tugboat_ids=[1, 2, 4], positions=[1, 1, 1], task_id=13, start_time=13.7)	hybrid_urgency_fuel_m8r4
+4	InsertTaskOperator(tugboat_ids=[0], positions=[2], task_id=8, start_time=9.1537)	hybrid_urgency_fuel_m8r4
+5	InsertTaskOperator(tugboat_ids=[3], positions=[2], task_id=9, start_time=9.4116)	hybrid_urgency_fuel_m8r4
+6	InsertTaskOperator(tugboat_ids=[1, 2, 4], positions=[1, 1, 1], task_id=5, start_time=4.9)	hybrid_urgency_fuel_m8r4
+7	InsertTaskOperator(tugboat_ids=[1, 2, 4], positions=[2, 2, 2], task_id=10, start_time=10.4)	hybrid_urgency_fuel_m8r4
+8	InsertTaskOperator(tugboat_ids=[0, 3], positions=[3, 3], task_id=17, start_time=18.1)	hybrid_urgency_fuel_m8r4
+9	InsertTaskOperator(tugboat_ids=[0, 3], positions=[3, 3], task_id=14, start_time=14.8)	hybrid_urgency_fuel_m8r4
+10	InsertTaskOperator(tugboat_ids=[1, 2, 4], positions=[4, 4, 4], task_id=18, start_time=19.218799999999998)	hybrid_urgency_fuel_m8r4
+11	None	hybrid_urgency_fuel_m8r4
+12	None	hybrid_urgency_fuel_m8r4
+13	None	hybrid_urgency_fuel_m8r4
+14	None	hybrid_urgency_fuel_m8r4
+15	None	hybrid_urgency_fuel_m8r4
+16	None	hybrid_urgency_fuel_m8r4
+17	None	hybrid_urgency_fuel_m8r4
+18	None	hybrid_urgency_fuel_m8r4
+19	None	hybrid_urgency_fuel_m8r4
+20	None	hybrid_urgency_fuel_m8r4

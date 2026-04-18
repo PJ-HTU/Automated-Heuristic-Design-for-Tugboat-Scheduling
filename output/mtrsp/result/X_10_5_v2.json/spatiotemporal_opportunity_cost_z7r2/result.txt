@@ -1,0 +1,39 @@
+-data: src\problems\mtrsp\instances\X_10_5_v2.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task1 -> Task4 -> Task10 -> Depot
+  Tugboat 1: Depot -> Task1 -> Task6 -> Task7 -> Task9 -> Depot
+  Tugboat 2: Depot -> Task2 -> Task5 -> Task8 -> Task10 -> Depot
+  Tugboat 3: Depot -> Task2 -> Task5 -> Task8 -> Depot
+  Tugboat 4: Depot -> Task3 -> Task6 -> Task7 -> Task9 -> Depot
+
+Task Assignments:
+  Task 1: Served by [Tugboat0, Tugboat1] at 1.39h [COLLABORATIVE]
+  Task 2: Served by [Tugboat2, Tugboat3] at 2.70h [COLLABORATIVE]
+  Task 3: Served by [Tugboat4] at 4.90h
+  Task 4: Served by [Tugboat0] at 7.10h
+  Task 5: Served by [Tugboat2, Tugboat3] at 9.30h [COLLABORATIVE]
+  Task 6: Served by [Tugboat1, Tugboat4] at 11.50h [COLLABORATIVE]
+  Task 7: Served by [Tugboat1, Tugboat4] at 13.70h [COLLABORATIVE]
+  Task 8: Served by [Tugboat2, Tugboat3] at 15.90h [COLLABORATIVE]
+  Task 9: Served by [Tugboat1, Tugboat4] at 18.10h [COLLABORATIVE]
+  Task 10: Served by [Tugboat0, Tugboat2] at 20.30h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 34358.44663679999
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0, 1], task_id=1, start_time=1.3865)	spatiotemporal_opportunity_cost_z7r2
+1	AppendTaskOperator(tugboat_ids=[2, 3], task_id=2, start_time=2.7)	spatiotemporal_opportunity_cost_z7r2
+2	AppendTaskOperator(tugboat_ids=[4], task_id=3, start_time=4.9)	spatiotemporal_opportunity_cost_z7r2
+3	AppendTaskOperator(tugboat_ids=[2, 3], task_id=5, start_time=9.3)	spatiotemporal_opportunity_cost_z7r2
+4	AppendTaskOperator(tugboat_ids=[0], task_id=4, start_time=7.1)	spatiotemporal_opportunity_cost_z7r2
+5	AppendTaskOperator(tugboat_ids=[1, 4], task_id=6, start_time=11.5)	spatiotemporal_opportunity_cost_z7r2
+6	AppendTaskOperator(tugboat_ids=[2, 3], task_id=8, start_time=15.9)	spatiotemporal_opportunity_cost_z7r2
+7	AppendTaskOperator(tugboat_ids=[1, 4], task_id=7, start_time=13.7)	spatiotemporal_opportunity_cost_z7r2
+8	AppendTaskOperator(tugboat_ids=[1, 4], task_id=9, start_time=18.1)	spatiotemporal_opportunity_cost_z7r2
+9	AppendTaskOperator(tugboat_ids=[0, 2], task_id=10, start_time=20.3)	spatiotemporal_opportunity_cost_z7r2
+10	None	spatiotemporal_opportunity_cost_z7r2

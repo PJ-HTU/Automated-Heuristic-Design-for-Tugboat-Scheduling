@@ -1,0 +1,53 @@
+-data: output\mtrsp\data\test_data\X_30_7_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task16 -> Task28 -> Depot
+  Tugboat 1: Depot -> Task16 -> Task28 -> Depot
+  Tugboat 2: Depot -> Task16 -> Task28 -> Depot
+  Tugboat 3: Not used
+  Tugboat 4: Not used
+  Tugboat 5: Not used
+  Tugboat 6: Not used
+
+Task Assignments:
+  Task 16: Served by [Tugboat0, Tugboat1, Tugboat2] at 11.50h [COLLABORATIVE]
+  Task 28: Served by [Tugboat0, Tugboat1, Tugboat2] at 20.30h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 298254.041924
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0, 1, 2], task_id=16, start_time=11.5)	greedy_fuel_efficiency_dd9c
+1	AppendTaskOperator(tugboat_ids=[0, 1, 2], task_id=28, start_time=20.3)	greedy_fuel_efficiency_dd9c
+2	None	greedy_fuel_efficiency_dd9c
+3	None	greedy_fuel_efficiency_dd9c
+4	None	greedy_fuel_efficiency_dd9c
+5	None	greedy_fuel_efficiency_dd9c
+6	None	greedy_fuel_efficiency_dd9c
+7	None	greedy_fuel_efficiency_dd9c
+8	None	greedy_fuel_efficiency_dd9c
+9	None	greedy_fuel_efficiency_dd9c
+10	None	greedy_fuel_efficiency_dd9c
+11	None	greedy_fuel_efficiency_dd9c
+12	None	greedy_fuel_efficiency_dd9c
+13	None	greedy_fuel_efficiency_dd9c
+14	None	greedy_fuel_efficiency_dd9c
+15	None	greedy_fuel_efficiency_dd9c
+16	None	greedy_fuel_efficiency_dd9c
+17	None	greedy_fuel_efficiency_dd9c
+18	None	greedy_fuel_efficiency_dd9c
+19	None	greedy_fuel_efficiency_dd9c
+20	None	greedy_fuel_efficiency_dd9c
+21	None	greedy_fuel_efficiency_dd9c
+22	None	greedy_fuel_efficiency_dd9c
+23	None	greedy_fuel_efficiency_dd9c
+24	None	greedy_fuel_efficiency_dd9c
+25	None	greedy_fuel_efficiency_dd9c
+26	None	greedy_fuel_efficiency_dd9c
+27	None	greedy_fuel_efficiency_dd9c
+28	None	greedy_fuel_efficiency_dd9c
+29	None	greedy_fuel_efficiency_dd9c
+30	None	greedy_fuel_efficiency_dd9c

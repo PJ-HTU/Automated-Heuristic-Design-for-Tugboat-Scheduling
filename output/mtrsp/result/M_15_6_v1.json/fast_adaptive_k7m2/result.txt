@@ -1,0 +1,23 @@
+-data: src\problems\mtrsp\instances\M_15_6_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task4 -> Depot
+  Tugboat 1: Not used
+  Tugboat 2: Depot -> Task13 -> Depot
+  Tugboat 3: Not used
+  Tugboat 4: Depot -> Task13 -> Depot
+  Tugboat 5: Not used
+
+Task Assignments:
+  Task 4: Served by [Tugboat0] at 4.90h
+  Task 13: Served by [Tugboat2, Tugboat4] at 18.10h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 135844.3237003
+-trajectory:
+operation_id	operator	heuristic
+0	InsertTaskOperator(tugboat_ids=[4, 2], positions=[0, 0], task_id=13, start_time=18.1)	fast_adaptive_k7m2
+1	InsertTaskOperator(tugboat_ids=[0], positions=[0], task_id=4, start_time=4.9)	fast_adaptive_k7m2

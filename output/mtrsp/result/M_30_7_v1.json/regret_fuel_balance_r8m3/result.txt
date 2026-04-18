@@ -1,0 +1,60 @@
+-data: output\mtrsp\data\test_data\M_30_7_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task28 -> Depot
+  Tugboat 1: Depot -> Task28 -> Depot
+  Tugboat 2: Depot -> Task28 -> Depot
+  Tugboat 3: Depot -> Task24 -> Task27 -> Depot
+  Tugboat 4: Depot -> Task15 -> Task18 -> Task23 -> Depot
+  Tugboat 5: Depot -> Task15 -> Task29 -> Depot
+  Tugboat 6: Depot -> Task17 -> Task26 -> Task29 -> Depot
+
+Task Assignments:
+  Task 15: Served by [Tugboat4, Tugboat5] at 10.77h [COLLABORATIVE]
+  Task 17: Served by [Tugboat6] at 12.23h
+  Task 18: Served by [Tugboat4] at 13.99h
+  Task 23: Served by [Tugboat4] at 18.85h
+  Task 24: Served by [Tugboat3] at 17.37h
+  Task 26: Served by [Tugboat6] at 18.83h
+  Task 27: Served by [Tugboat3] at 20.27h
+  Task 28: Served by [Tugboat0, Tugboat1, Tugboat2] at 20.30h [COLLABORATIVE]
+  Task 29: Served by [Tugboat5, Tugboat6] at 21.05h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 242869.26192770002
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[3], task_id=24, start_time=17.37)	regret_fuel_balance_r8m3
+1	AppendTaskOperator(tugboat_ids=[6], task_id=17, start_time=12.23)	regret_fuel_balance_r8m3
+2	AppendTaskOperator(tugboat_ids=[6], task_id=26, start_time=18.83)	regret_fuel_balance_r8m3
+3	AppendTaskOperator(tugboat_ids=[3], task_id=27, start_time=20.2674)	regret_fuel_balance_r8m3
+4	AppendTaskOperator(tugboat_ids=[0, 1, 2], task_id=28, start_time=20.3)	regret_fuel_balance_r8m3
+5	AppendTaskOperator(tugboat_ids=[4, 5], task_id=15, start_time=10.77)	regret_fuel_balance_r8m3
+6	AppendTaskOperator(tugboat_ids=[5, 6], task_id=29, start_time=21.045499999999997)	regret_fuel_balance_r8m3
+7	AppendTaskOperator(tugboat_ids=[4], task_id=18, start_time=13.9866)	regret_fuel_balance_r8m3
+8	AppendTaskOperator(tugboat_ids=[4], task_id=23, start_time=18.854499999999998)	regret_fuel_balance_r8m3
+9	None	regret_fuel_balance_r8m3
+10	None	regret_fuel_balance_r8m3
+11	None	regret_fuel_balance_r8m3
+12	None	regret_fuel_balance_r8m3
+13	None	regret_fuel_balance_r8m3
+14	None	regret_fuel_balance_r8m3
+15	None	regret_fuel_balance_r8m3
+16	None	regret_fuel_balance_r8m3
+17	None	regret_fuel_balance_r8m3
+18	None	regret_fuel_balance_r8m3
+19	None	regret_fuel_balance_r8m3
+20	None	regret_fuel_balance_r8m3
+21	None	regret_fuel_balance_r8m3
+22	None	regret_fuel_balance_r8m3
+23	None	regret_fuel_balance_r8m3
+24	None	regret_fuel_balance_r8m3
+25	None	regret_fuel_balance_r8m3
+26	None	regret_fuel_balance_r8m3
+27	None	regret_fuel_balance_r8m3
+28	None	regret_fuel_balance_r8m3
+29	None	regret_fuel_balance_r8m3
+30	None	regret_fuel_balance_r8m3

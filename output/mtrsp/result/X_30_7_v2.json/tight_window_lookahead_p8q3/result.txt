@@ -1,0 +1,53 @@
+-data: output\mtrsp\data\test_data\X_30_7_v2.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task30 -> Depot
+  Tugboat 1: Depot -> Task29 -> Depot
+  Tugboat 2: Depot -> Task30 -> Depot
+  Tugboat 3: Depot -> Task29 -> Depot
+  Tugboat 4: Not used
+  Tugboat 5: Not used
+  Tugboat 6: Depot -> Task30 -> Depot
+
+Task Assignments:
+  Task 29: Served by [Tugboat1, Tugboat3] at 21.03h [COLLABORATIVE]
+  Task 30: Served by [Tugboat0, Tugboat2, Tugboat6] at 20.80h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 293609.5784404
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[1, 3], task_id=29, start_time=21.03)	tight_window_lookahead_p8q3
+1	AppendTaskOperator(tugboat_ids=[0, 2, 6], task_id=30, start_time=20.8)	tight_window_lookahead_p8q3
+2	None	tight_window_lookahead_p8q3
+3	None	tight_window_lookahead_p8q3
+4	None	tight_window_lookahead_p8q3
+5	None	tight_window_lookahead_p8q3
+6	None	tight_window_lookahead_p8q3
+7	None	tight_window_lookahead_p8q3
+8	None	tight_window_lookahead_p8q3
+9	None	tight_window_lookahead_p8q3
+10	None	tight_window_lookahead_p8q3
+11	None	tight_window_lookahead_p8q3
+12	None	tight_window_lookahead_p8q3
+13	None	tight_window_lookahead_p8q3
+14	None	tight_window_lookahead_p8q3
+15	None	tight_window_lookahead_p8q3
+16	None	tight_window_lookahead_p8q3
+17	None	tight_window_lookahead_p8q3
+18	None	tight_window_lookahead_p8q3
+19	None	tight_window_lookahead_p8q3
+20	None	tight_window_lookahead_p8q3
+21	None	tight_window_lookahead_p8q3
+22	None	tight_window_lookahead_p8q3
+23	None	tight_window_lookahead_p8q3
+24	None	tight_window_lookahead_p8q3
+25	None	tight_window_lookahead_p8q3
+26	None	tight_window_lookahead_p8q3
+27	None	tight_window_lookahead_p8q3
+28	None	tight_window_lookahead_p8q3
+29	None	tight_window_lookahead_p8q3
+30	None	tight_window_lookahead_p8q3

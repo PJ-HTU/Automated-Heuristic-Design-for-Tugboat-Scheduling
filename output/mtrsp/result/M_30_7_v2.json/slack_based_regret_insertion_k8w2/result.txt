@@ -1,0 +1,61 @@
+-data: output\mtrsp\data\test_data\M_30_7_v2.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task28 -> Depot
+  Tugboat 1: Depot -> Task28 -> Depot
+  Tugboat 2: Depot -> Task2 -> Task6 -> Task8 -> Task28 -> Depot
+  Tugboat 3: Depot -> Task28 -> Depot
+  Tugboat 4: Depot -> Task29 -> Depot
+  Tugboat 5: Depot -> Task30 -> Depot
+  Tugboat 6: Depot -> Task6 -> Task14 -> Task20 -> Task25 -> Task27 -> Depot
+
+Task Assignments:
+  Task 2: Served by [Tugboat2] at 2.22h
+  Task 6: Served by [Tugboat2, Tugboat6] at 6.01h [COLLABORATIVE]
+  Task 8: Served by [Tugboat2] at 7.82h
+  Task 14: Served by [Tugboat6] at 11.00h
+  Task 20: Served by [Tugboat6] at 16.45h
+  Task 25: Served by [Tugboat6] at 19.44h
+  Task 27: Served by [Tugboat6] at 21.51h
+  Task 28: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 20.30h [COLLABORATIVE]
+  Task 29: Served by [Tugboat4] at 21.03h
+  Task 30: Served by [Tugboat5] at 21.65h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 229220.78506
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[5], task_id=30, start_time=21.65)	slack_based_regret_insertion_k8w2
+1	AppendTaskOperator(tugboat_ids=[4], task_id=29, start_time=21.03)	slack_based_regret_insertion_k8w2
+2	AppendTaskOperator(tugboat_ids=[2], task_id=2, start_time=2.2169)	slack_based_regret_insertion_k8w2
+3	AppendTaskOperator(tugboat_ids=[2, 6], task_id=6, start_time=6.005599999999999)	slack_based_regret_insertion_k8w2
+4	AppendTaskOperator(tugboat_ids=[2], task_id=8, start_time=7.8206999999999995)	slack_based_regret_insertion_k8w2
+5	AppendTaskOperator(tugboat_ids=[0, 1, 2, 3], task_id=28, start_time=20.3)	slack_based_regret_insertion_k8w2
+6	AppendTaskOperator(tugboat_ids=[6], task_id=14, start_time=11.0012)	slack_based_regret_insertion_k8w2
+7	AppendTaskOperator(tugboat_ids=[6], task_id=20, start_time=16.4499)	slack_based_regret_insertion_k8w2
+8	AppendTaskOperator(tugboat_ids=[6], task_id=25, start_time=19.440199999999997)	slack_based_regret_insertion_k8w2
+9	AppendTaskOperator(tugboat_ids=[6], task_id=27, start_time=21.511799999999997)	slack_based_regret_insertion_k8w2
+10	None	slack_based_regret_insertion_k8w2
+11	None	slack_based_regret_insertion_k8w2
+12	None	slack_based_regret_insertion_k8w2
+13	None	slack_based_regret_insertion_k8w2
+14	None	slack_based_regret_insertion_k8w2
+15	None	slack_based_regret_insertion_k8w2
+16	None	slack_based_regret_insertion_k8w2
+17	None	slack_based_regret_insertion_k8w2
+18	None	slack_based_regret_insertion_k8w2
+19	None	slack_based_regret_insertion_k8w2
+20	None	slack_based_regret_insertion_k8w2
+21	None	slack_based_regret_insertion_k8w2
+22	None	slack_based_regret_insertion_k8w2
+23	None	slack_based_regret_insertion_k8w2
+24	None	slack_based_regret_insertion_k8w2
+25	None	slack_based_regret_insertion_k8w2
+26	None	slack_based_regret_insertion_k8w2
+27	None	slack_based_regret_insertion_k8w2
+28	None	slack_based_regret_insertion_k8w2
+29	None	slack_based_regret_insertion_k8w2
+30	None	slack_based_regret_insertion_k8w2

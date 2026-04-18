@@ -1,0 +1,101 @@
+-data: src\problems\mtrsp_vs\instances_model2_vs\VS_X_40_10_v3.json
+-current_solution:
+MTRSP-VS Solution:
+================================================================================
+Tugboat Routes (with transit speeds):
+  Tugboat 0: Depot -[Fast]-> Task2 -[Medium]-> Task6 -[Fast]-> Task9 -[Medium]-> Task13 -[Medium]-> Task22 -[Medium]-> Task27 -[Medium]-> Task31 -[Medium]-> Depot
+  Tugboat 1: Depot -[Fast]-> Task3 -[Medium]-> Task30 -[Medium]-> Depot
+  Tugboat 2: Depot -[Medium]-> Task14 -[Fast]-> Task17 -[Medium]-> Task21 -[Medium]-> Task23 -[Medium]-> Task28 -[Medium]-> Task32 -[Medium]-> Task36 -[Medium]-> Depot
+  Tugboat 3: Depot -[Medium]-> Task10 -[Fast]-> Task12 -[Medium]-> Task15 -[Medium]-> Task22 -[Medium]-> Task27 -[Medium]-> Task33 -[Medium]-> Depot
+  Tugboat 4: Depot -[Medium]-> Task11 -[Medium]-> Task14 -[Medium]-> Task19 -[Medium]-> Task30 -[Medium]-> Depot
+  Tugboat 5: Depot -[Medium]-> Task4 -[Fast]-> Task6 -[Medium]-> Task16 -[Medium]-> Task18 -[Medium]-> Task24 -[Fast]-> Task26 -[Medium]-> Task34 -[Medium]-> Depot
+  Tugboat 6: Depot -[Fast]-> Task2 -[Medium]-> Task7 -[Medium]-> Task22 -[Medium]-> Task25 -[Medium]-> Depot
+  Tugboat 7: Depot -[Fast]-> Task3 -[Medium]-> Task38 -[Medium]-> Task40 -[Medium]-> Depot
+  Tugboat 8: Depot -[Medium]-> Task5 -[Fast]-> Task8 -[Medium]-> Task14 -[Medium]-> Task20 -[Medium]-> Task29 -[Medium]-> Depot
+  Tugboat 9: Depot -[Fast]-> Task3 -[Medium]-> Task38 -[Fast]-> Task39 -[Medium]-> Depot
+
+Task Assignments (with service speeds and start times):
+  Task 2: [Tugboat0, Tugboat6] at 1.35h, Service Speed: Slow [COLLABORATIVE]
+  Task 3: [Tugboat1, Tugboat7, Tugboat9] at 1.60h, Service Speed: Slow [COLLABORATIVE]
+  Task 4: [Tugboat5] at 2.15h, Service Speed: Slow
+  Task 5: [Tugboat8] at 2.70h, Service Speed: Slow
+  Task 6: [Tugboat0, Tugboat5] at 3.68h, Service Speed: Slow [COLLABORATIVE]
+  Task 7: [Tugboat6] at 4.39h, Service Speed: Slow
+  Task 8: [Tugboat8] at 4.84h, Service Speed: Slow
+  Task 9: [Tugboat0] at 5.46h, Service Speed: Slow
+  Task 10: [Tugboat3] at 5.45h, Service Speed: Slow
+  Task 11: [Tugboat4] at 6.00h, Service Speed: Slow
+  Task 12: [Tugboat3] at 7.00h, Service Speed: Slow
+  Task 13: [Tugboat0] at 7.52h, Service Speed: Slow
+  Task 14: [Tugboat2, Tugboat4, Tugboat8] at 7.98h, Service Speed: Slow [COLLABORATIVE]
+  Task 15: [Tugboat3] at 8.42h, Service Speed: Slow
+  Task 16: [Tugboat5] at 8.75h, Service Speed: Slow
+  Task 17: [Tugboat2] at 9.84h, Service Speed: Slow
+  Task 18: [Tugboat5] at 10.34h, Service Speed: Slow
+  Task 19: [Tugboat4] at 10.40h, Service Speed: Slow
+  Task 20: [Tugboat8] at 10.95h, Service Speed: Slow
+  Task 21: [Tugboat2] at 11.50h, Service Speed: Slow
+  Task 22: [Tugboat0, Tugboat3, Tugboat6] at 12.07h, Service Speed: Slow [COLLABORATIVE]
+  Task 23: [Tugboat2] at 12.78h, Service Speed: Slow
+  Task 24: [Tugboat5] at 13.15h, Service Speed: Slow
+  Task 25: [Tugboat6] at 14.25h, Service Speed: Slow
+  Task 26: [Tugboat5] at 14.71h, Service Speed: Slow
+  Task 27: [Tugboat0, Tugboat3] at 14.80h, Service Speed: Slow [COLLABORATIVE]
+  Task 28: [Tugboat2] at 15.91h, Service Speed: Slow
+  Task 29: [Tugboat8] at 15.90h, Service Speed: Slow
+  Task 30: [Tugboat1, Tugboat4] at 16.45h, Service Speed: Slow [COLLABORATIVE]
+  Task 31: [Tugboat0] at 17.30h, Service Speed: Slow
+  Task 32: [Tugboat2] at 17.88h, Service Speed: Slow
+  Task 33: [Tugboat3] at 18.10h, Service Speed: Slow
+  Task 34: [Tugboat5] at 19.05h, Service Speed: Slow
+  Task 36: [Tugboat2] at 20.32h, Service Speed: Slow
+  Task 38: [Tugboat7, Tugboat9] at 20.85h, Service Speed: Slow [COLLABORATIVE]
+  Task 39: [Tugboat9] at 21.96h, Service Speed: Slow
+  Task 40: [Tugboat7] at 22.14h, Service Speed: Slow
+================================================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 352503.8191025442
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0, 6], transit_speeds_to=[2, 2], transit_speeds_from=[1, 1], task_id=2, start_time=1.3506783024861226, service_speed=0)	adaptive_priority_scheduling_r8w2
+1	AppendTaskOperator(tugboat_ids=[1, 7, 9], transit_speeds_to=[2, 2, 2], transit_speeds_from=[1, 1, 1], task_id=3, start_time=1.6, service_speed=0)	adaptive_priority_scheduling_r8w2
+2	AppendTaskOperator(tugboat_ids=[5], transit_speeds_to=[1], transit_speeds_from=[1], task_id=4, start_time=2.15, service_speed=0)	adaptive_priority_scheduling_r8w2
+3	AppendTaskOperator(tugboat_ids=[8], transit_speeds_to=[1], transit_speeds_from=[1], task_id=5, start_time=2.7, service_speed=0)	adaptive_priority_scheduling_r8w2
+4	AppendTaskOperator(tugboat_ids=[0, 5], transit_speeds_to=[1, 2], transit_speeds_from=[1, 1], task_id=6, start_time=3.683579871464267, service_speed=0)	adaptive_priority_scheduling_r8w2
+5	AppendTaskOperator(tugboat_ids=[6], transit_speeds_to=[1], transit_speeds_from=[1], task_id=7, start_time=4.390436583198209, service_speed=0)	adaptive_priority_scheduling_r8w2
+6	AppendTaskOperator(tugboat_ids=[8], transit_speeds_to=[2], transit_speeds_from=[1], task_id=8, start_time=4.841203185313163, service_speed=0)	adaptive_priority_scheduling_r8w2
+7	AppendTaskOperator(tugboat_ids=[0], transit_speeds_to=[2], transit_speeds_from=[1], task_id=9, start_time=5.456211255494538, service_speed=0)	adaptive_priority_scheduling_r8w2
+8	AppendTaskOperator(tugboat_ids=[3], transit_speeds_to=[1], transit_speeds_from=[1], task_id=10, start_time=5.45, service_speed=0)	adaptive_priority_scheduling_r8w2
+9	AppendTaskOperator(tugboat_ids=[4], transit_speeds_to=[1], transit_speeds_from=[1], task_id=11, start_time=6.0, service_speed=0)	adaptive_priority_scheduling_r8w2
+10	AppendTaskOperator(tugboat_ids=[3], transit_speeds_to=[2], transit_speeds_from=[1], task_id=12, start_time=7.000534034655195, service_speed=0)	adaptive_priority_scheduling_r8w2
+11	AppendTaskOperator(tugboat_ids=[0], transit_speeds_to=[1], transit_speeds_from=[1], task_id=13, start_time=7.521055351433008, service_speed=0)	adaptive_priority_scheduling_r8w2
+12	AppendTaskOperator(tugboat_ids=[2, 4, 8], transit_speeds_to=[1, 1, 1], transit_speeds_from=[1, 1, 1], task_id=14, start_time=7.984190720886192, service_speed=0)	adaptive_priority_scheduling_r8w2
+13	AppendTaskOperator(tugboat_ids=[3], transit_speeds_to=[1], transit_speeds_from=[1], task_id=15, start_time=8.416570365223873, service_speed=0)	adaptive_priority_scheduling_r8w2
+14	AppendTaskOperator(tugboat_ids=[5], transit_speeds_to=[1], transit_speeds_from=[1], task_id=16, start_time=8.75, service_speed=0)	adaptive_priority_scheduling_r8w2
+15	AppendTaskOperator(tugboat_ids=[2], transit_speeds_to=[2], transit_speeds_from=[1], task_id=17, start_time=9.837046174285588, service_speed=0)	adaptive_priority_scheduling_r8w2
+16	AppendTaskOperator(tugboat_ids=[5], transit_speeds_to=[1], transit_speeds_from=[1], task_id=18, start_time=10.33745417955162, service_speed=0)	adaptive_priority_scheduling_r8w2
+17	AppendTaskOperator(tugboat_ids=[4], transit_speeds_to=[1], transit_speeds_from=[1], task_id=19, start_time=10.4, service_speed=0)	adaptive_priority_scheduling_r8w2
+18	AppendTaskOperator(tugboat_ids=[8], transit_speeds_to=[1], transit_speeds_from=[1], task_id=20, start_time=10.95, service_speed=0)	adaptive_priority_scheduling_r8w2
+19	AppendTaskOperator(tugboat_ids=[2], transit_speeds_to=[1], transit_speeds_from=[1], task_id=21, start_time=11.5, service_speed=0)	adaptive_priority_scheduling_r8w2
+20	AppendTaskOperator(tugboat_ids=[2], transit_speeds_to=[1], transit_speeds_from=[1], task_id=23, start_time=12.781814167150415, service_speed=0)	adaptive_priority_scheduling_r8w2
+21	AppendTaskOperator(tugboat_ids=[5], transit_speeds_to=[1], transit_speeds_from=[1], task_id=24, start_time=13.15, service_speed=0)	adaptive_priority_scheduling_r8w2
+22	AppendTaskOperator(tugboat_ids=[0, 3, 6], transit_speeds_to=[1, 1, 1], transit_speeds_from=[1, 1, 1], task_id=22, start_time=12.072693959253408, service_speed=0)	adaptive_priority_scheduling_r8w2
+23	AppendTaskOperator(tugboat_ids=[6], transit_speeds_to=[1], transit_speeds_from=[1], task_id=25, start_time=14.251107471243818, service_speed=0)	adaptive_priority_scheduling_r8w2
+24	AppendTaskOperator(tugboat_ids=[5], transit_speeds_to=[2], transit_speeds_from=[1], task_id=26, start_time=14.706718932249434, service_speed=0)	adaptive_priority_scheduling_r8w2
+25	AppendTaskOperator(tugboat_ids=[0, 3], transit_speeds_to=[1, 1], transit_speeds_from=[1, 1], task_id=27, start_time=14.8, service_speed=0)	adaptive_priority_scheduling_r8w2
+26	AppendTaskOperator(tugboat_ids=[2], transit_speeds_to=[1], transit_speeds_from=[1], task_id=28, start_time=15.905662065015687, service_speed=0)	adaptive_priority_scheduling_r8w2
+27	AppendTaskOperator(tugboat_ids=[8], transit_speeds_to=[1], transit_speeds_from=[1], task_id=29, start_time=15.9, service_speed=0)	adaptive_priority_scheduling_r8w2
+28	AppendTaskOperator(tugboat_ids=[1, 4], transit_speeds_to=[1, 1], transit_speeds_from=[1, 1], task_id=30, start_time=16.45, service_speed=0)	adaptive_priority_scheduling_r8w2
+29	AppendTaskOperator(tugboat_ids=[0], transit_speeds_to=[1], transit_speeds_from=[1], task_id=31, start_time=17.29614772204238, service_speed=0)	adaptive_priority_scheduling_r8w2
+30	AppendTaskOperator(tugboat_ids=[2], transit_speeds_to=[1], transit_speeds_from=[1], task_id=32, start_time=17.876819787181, service_speed=0)	adaptive_priority_scheduling_r8w2
+31	AppendTaskOperator(tugboat_ids=[3], transit_speeds_to=[1], transit_speeds_from=[1], task_id=33, start_time=18.1, service_speed=0)	adaptive_priority_scheduling_r8w2
+32	AppendTaskOperator(tugboat_ids=[5], transit_speeds_to=[1], transit_speeds_from=[1], task_id=34, start_time=19.046096251804386, service_speed=0)	adaptive_priority_scheduling_r8w2
+33	AppendTaskOperator(tugboat_ids=[2], transit_speeds_to=[1], transit_speeds_from=[1], task_id=36, start_time=20.322993034731088, service_speed=0)	adaptive_priority_scheduling_r8w2
+34	AppendTaskOperator(tugboat_ids=[7, 9], transit_speeds_to=[1, 1], transit_speeds_from=[1, 1], task_id=38, start_time=20.85, service_speed=0)	adaptive_priority_scheduling_r8w2
+35	AppendTaskOperator(tugboat_ids=[9], transit_speeds_to=[2], transit_speeds_from=[1], task_id=39, start_time=21.961206302028987, service_speed=0)	adaptive_priority_scheduling_r8w2
+36	AppendTaskOperator(tugboat_ids=[7], transit_speeds_to=[1], transit_speeds_from=[1], task_id=40, start_time=22.1360936114629, service_speed=0)	adaptive_priority_scheduling_r8w2
+37	None	adaptive_priority_scheduling_r8w2
+38	None	adaptive_priority_scheduling_r8w2
+39	None	adaptive_priority_scheduling_r8w2
+40	None	adaptive_priority_scheduling_r8w2

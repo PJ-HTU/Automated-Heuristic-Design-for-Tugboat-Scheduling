@@ -1,0 +1,46 @@
+-data: src\problems\mtrsp\instances\X_15_6_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task2 -> Task6 -> Task9 -> Task11 -> Depot
+  Tugboat 1: Depot -> Task1 -> Task3 -> Task10 -> Task13 -> Depot
+  Tugboat 2: Depot -> Task2 -> Task6 -> Task9 -> Task11 -> Depot
+  Tugboat 3: Depot -> Task12 -> Depot
+  Tugboat 4: Depot -> Task2 -> Task5 -> Task14 -> Depot
+  Tugboat 5: Depot -> Task1 -> Task3 -> Task10 -> Depot
+
+Task Assignments:
+  Task 1: Served by [Tugboat1, Tugboat5] at 1.89h [COLLABORATIVE]
+  Task 2: Served by [Tugboat0, Tugboat2, Tugboat4] at 1.98h [COLLABORATIVE]
+  Task 3: Served by [Tugboat1, Tugboat5] at 4.18h [COLLABORATIVE]
+  Task 5: Served by [Tugboat4] at 6.37h
+  Task 6: Served by [Tugboat0, Tugboat2] at 7.83h [COLLABORATIVE]
+  Task 9: Served by [Tugboat0, Tugboat2] at 12.23h [COLLABORATIVE]
+  Task 10: Served by [Tugboat1, Tugboat5] at 13.70h [COLLABORATIVE]
+  Task 11: Served by [Tugboat0, Tugboat2] at 16.01h [COLLABORATIVE]
+  Task 12: Served by [Tugboat3] at 16.63h
+  Task 13: Served by [Tugboat1] at 18.10h
+  Task 14: Served by [Tugboat4] at 19.57h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 82394.9206286
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[3], task_id=12, start_time=16.63)	bottleneck_aware_regret_scheduler_x7r2
+1	AppendTaskOperator(tugboat_ids=[0, 2, 4], task_id=2, start_time=1.982)	bottleneck_aware_regret_scheduler_x7r2
+2	AppendTaskOperator(tugboat_ids=[1, 5], task_id=1, start_time=1.8907)	bottleneck_aware_regret_scheduler_x7r2
+3	AppendTaskOperator(tugboat_ids=[1, 5], task_id=3, start_time=4.1791)	bottleneck_aware_regret_scheduler_x7r2
+4	AppendTaskOperator(tugboat_ids=[4], task_id=5, start_time=6.37)	bottleneck_aware_regret_scheduler_x7r2
+5	AppendTaskOperator(tugboat_ids=[4], task_id=14, start_time=19.57)	bottleneck_aware_regret_scheduler_x7r2
+6	AppendTaskOperator(tugboat_ids=[0, 2], task_id=6, start_time=7.83)	bottleneck_aware_regret_scheduler_x7r2
+7	AppendTaskOperator(tugboat_ids=[0, 2], task_id=9, start_time=12.23)	bottleneck_aware_regret_scheduler_x7r2
+8	AppendTaskOperator(tugboat_ids=[1, 5], task_id=10, start_time=13.7)	bottleneck_aware_regret_scheduler_x7r2
+9	AppendTaskOperator(tugboat_ids=[0, 2], task_id=11, start_time=16.009999999999998)	bottleneck_aware_regret_scheduler_x7r2
+10	AppendTaskOperator(tugboat_ids=[1], task_id=13, start_time=18.1)	bottleneck_aware_regret_scheduler_x7r2
+11	None	bottleneck_aware_regret_scheduler_x7r2
+12	None	bottleneck_aware_regret_scheduler_x7r2
+13	None	bottleneck_aware_regret_scheduler_x7r2
+14	None	bottleneck_aware_regret_scheduler_x7r2
+15	None	bottleneck_aware_regret_scheduler_x7r2

@@ -1,0 +1,43 @@
+-data: output\mtrsp\data\test_data\X_20_5_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task13 -> Task19 -> Depot
+  Tugboat 1: Depot -> Task13 -> Task19 -> Depot
+  Tugboat 2: Depot -> Task13 -> Task19 -> Depot
+  Tugboat 3: Depot -> Task13 -> Task20 -> Depot
+  Tugboat 4: Depot -> Task10 -> Task20 -> Depot
+
+Task Assignments:
+  Task 10: Served by [Tugboat4] at 10.40h
+  Task 13: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 13.70h [COLLABORATIVE]
+  Task 19: Served by [Tugboat0, Tugboat1, Tugboat2] at 20.30h [COLLABORATIVE]
+  Task 20: Served by [Tugboat3, Tugboat4] at 20.64h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 181596.1015286
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0, 1, 2, 3], task_id=13, start_time=13.7)	temporal_bottleneck_synergy_v4k9
+1	AppendTaskOperator(tugboat_ids=[0, 1, 2], task_id=19, start_time=20.3)	temporal_bottleneck_synergy_v4k9
+2	AppendTaskOperator(tugboat_ids=[4], task_id=10, start_time=10.4)	temporal_bottleneck_synergy_v4k9
+3	AppendTaskOperator(tugboat_ids=[3, 4], task_id=20, start_time=20.64)	temporal_bottleneck_synergy_v4k9
+4	None	temporal_bottleneck_synergy_v4k9
+5	None	temporal_bottleneck_synergy_v4k9
+6	None	temporal_bottleneck_synergy_v4k9
+7	None	temporal_bottleneck_synergy_v4k9
+8	None	temporal_bottleneck_synergy_v4k9
+9	None	temporal_bottleneck_synergy_v4k9
+10	None	temporal_bottleneck_synergy_v4k9
+11	None	temporal_bottleneck_synergy_v4k9
+12	None	temporal_bottleneck_synergy_v4k9
+13	None	temporal_bottleneck_synergy_v4k9
+14	None	temporal_bottleneck_synergy_v4k9
+15	None	temporal_bottleneck_synergy_v4k9
+16	None	temporal_bottleneck_synergy_v4k9
+17	None	temporal_bottleneck_synergy_v4k9
+18	None	temporal_bottleneck_synergy_v4k9
+19	None	temporal_bottleneck_synergy_v4k9
+20	None	temporal_bottleneck_synergy_v4k9

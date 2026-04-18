@@ -1,0 +1,44 @@
+-data: output\mtrsp\data\test_data\X_20_5_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task4 -> Task16 -> Depot
+  Tugboat 1: Depot -> Task4 -> Task13 -> Task16 -> Depot
+  Tugboat 2: Depot -> Task4 -> Task13 -> Task18 -> Depot
+  Tugboat 3: Depot -> Task4 -> Task13 -> Task18 -> Depot
+  Tugboat 4: Depot -> Task13 -> Task15 -> Depot
+
+Task Assignments:
+  Task 4: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 3.80h [COLLABORATIVE]
+  Task 13: Served by [Tugboat1, Tugboat2, Tugboat3, Tugboat4] at 13.70h [COLLABORATIVE]
+  Task 15: Served by [Tugboat4] at 16.89h
+  Task 16: Served by [Tugboat0, Tugboat1] at 18.07h [COLLABORATIVE]
+  Task 18: Served by [Tugboat2, Tugboat3] at 19.20h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 184587.716637
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0, 1, 2, 3], task_id=4, start_time=3.8)	robust_adaptive_regret_v2n8
+1	AppendTaskOperator(tugboat_ids=[1, 2, 3, 4], task_id=13, start_time=13.7)	robust_adaptive_regret_v2n8
+2	AppendTaskOperator(tugboat_ids=[0, 1], task_id=16, start_time=18.0664)	robust_adaptive_regret_v2n8
+3	AppendTaskOperator(tugboat_ids=[2, 3], task_id=18, start_time=19.2)	robust_adaptive_regret_v2n8
+4	AppendTaskOperator(tugboat_ids=[4], task_id=15, start_time=16.8882)	robust_adaptive_regret_v2n8
+5	None	robust_adaptive_regret_v2n8
+6	None	robust_adaptive_regret_v2n8
+7	None	robust_adaptive_regret_v2n8
+8	None	robust_adaptive_regret_v2n8
+9	None	robust_adaptive_regret_v2n8
+10	None	robust_adaptive_regret_v2n8
+11	None	robust_adaptive_regret_v2n8
+12	None	robust_adaptive_regret_v2n8
+13	None	robust_adaptive_regret_v2n8
+14	None	robust_adaptive_regret_v2n8
+15	None	robust_adaptive_regret_v2n8
+16	None	robust_adaptive_regret_v2n8
+17	None	robust_adaptive_regret_v2n8
+18	None	robust_adaptive_regret_v2n8
+19	None	robust_adaptive_regret_v2n8
+20	None	robust_adaptive_regret_v2n8

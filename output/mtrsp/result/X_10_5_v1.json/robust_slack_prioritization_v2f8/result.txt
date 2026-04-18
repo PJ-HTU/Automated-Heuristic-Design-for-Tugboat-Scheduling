@@ -1,0 +1,38 @@
+-data: src\problems\mtrsp\instances\X_10_5_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task1 -> Task7 -> Task9 -> Depot
+  Tugboat 1: Depot -> Task7 -> Depot
+  Tugboat 2: Depot -> Task6 -> Task8 -> Depot
+  Tugboat 3: Depot -> Task2 -> Task3 -> Task5 -> Task6 -> Task8 -> Task10 -> Depot
+  Tugboat 4: Depot -> Task1 -> Task7 -> Depot
+
+Task Assignments:
+  Task 1: Served by [Tugboat0, Tugboat4] at 1.13h [COLLABORATIVE]
+  Task 2: Served by [Tugboat3] at 2.70h
+  Task 3: Served by [Tugboat3] at 6.37h
+  Task 5: Served by [Tugboat3] at 9.79h
+  Task 6: Served by [Tugboat2, Tugboat3] at 12.83h [COLLABORATIVE]
+  Task 7: Served by [Tugboat0, Tugboat1, Tugboat4] at 13.70h [COLLABORATIVE]
+  Task 8: Served by [Tugboat2, Tugboat3] at 16.56h [COLLABORATIVE]
+  Task 9: Served by [Tugboat0] at 18.10h
+  Task 10: Served by [Tugboat3] at 20.30h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 37874.10253550001
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0, 4], task_id=1, start_time=1.129)	robust_slack_prioritization_v2f8
+1	AppendTaskOperator(tugboat_ids=[3], task_id=2, start_time=2.7)	robust_slack_prioritization_v2f8
+2	AppendTaskOperator(tugboat_ids=[3], task_id=3, start_time=6.3673)	robust_slack_prioritization_v2f8
+3	AppendTaskOperator(tugboat_ids=[3], task_id=5, start_time=9.7865)	robust_slack_prioritization_v2f8
+4	AppendTaskOperator(tugboat_ids=[2, 3], task_id=6, start_time=12.8343)	robust_slack_prioritization_v2f8
+5	AppendTaskOperator(tugboat_ids=[2, 3], task_id=8, start_time=16.5624)	robust_slack_prioritization_v2f8
+6	AppendTaskOperator(tugboat_ids=[3], task_id=10, start_time=20.3)	robust_slack_prioritization_v2f8
+7	AppendTaskOperator(tugboat_ids=[0, 1, 4], task_id=7, start_time=13.7)	robust_slack_prioritization_v2f8
+8	AppendTaskOperator(tugboat_ids=[0], task_id=9, start_time=18.1)	robust_slack_prioritization_v2f8
+9	None	robust_slack_prioritization_v2f8
+10	None	robust_slack_prioritization_v2f8

@@ -1,0 +1,29 @@
+-data: output\mtrsp\data\test_data\X_10_3_v2.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task10 -> Depot
+  Tugboat 1: Depot -> Task9 -> Depot
+  Tugboat 2: Depot -> Task9 -> Task10 -> Depot
+
+Task Assignments:
+  Task 9: Served by [Tugboat1, Tugboat2] at 18.10h [COLLABORATIVE]
+  Task 10: Served by [Tugboat0, Tugboat2] at 21.17h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 86898.0499708
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[1, 2], task_id=9, start_time=18.1)	high_horsepower_collaborative_greedy_x9a2
+1	AppendTaskOperator(tugboat_ids=[0, 2], task_id=10, start_time=21.169400000000003)	high_horsepower_collaborative_greedy_x9a2
+2	None	high_horsepower_collaborative_greedy_x9a2
+3	None	high_horsepower_collaborative_greedy_x9a2
+4	None	high_horsepower_collaborative_greedy_x9a2
+5	None	high_horsepower_collaborative_greedy_x9a2
+6	None	high_horsepower_collaborative_greedy_x9a2
+7	None	high_horsepower_collaborative_greedy_x9a2
+8	None	high_horsepower_collaborative_greedy_x9a2
+9	None	high_horsepower_collaborative_greedy_x9a2
+10	None	high_horsepower_collaborative_greedy_x9a2

@@ -1,0 +1,83 @@
+-data: src\problems\mtrsp_vs\instances_model2_vs\VS_X_40_10_v3.json
+-current_solution:
+MTRSP-VS Solution:
+================================================================================
+Tugboat Routes (with transit speeds):
+  Tugboat 0: Depot -[Fast]-> Task34 -[Medium]-> Depot
+  Tugboat 1: Depot -[Fast]-> Task17 -[Fast]-> Task23 -[Fast]-> Task40 -[Medium]-> Depot
+  Tugboat 2: Depot -[Fast]-> Task11 -[Fast]-> Task22 -[Fast]-> Task33 -[Medium]-> Depot
+  Tugboat 3: Depot -[Fast]-> Task22 -[Fast]-> Task24 -[Fast]-> Task37 -[Medium]-> Depot
+  Tugboat 4: Depot -[Fast]-> Task4 -[Fast]-> Task22 -[Fast]-> Task26 -[Medium]-> Depot
+  Tugboat 5: Depot -[Fast]-> Task15 -[Fast]-> Task35 -[Medium]-> Depot
+  Tugboat 6: Depot -[Fast]-> Task21 -[Fast]-> Task28 -[Fast]-> Task32 -[Medium]-> Depot
+  Tugboat 7: Depot -[Fast]-> Task29 -[Medium]-> Depot
+  Tugboat 8: Depot -[Fast]-> Task27 -[Fast]-> Task38 -[Medium]-> Depot
+  Tugboat 9: Depot -[Fast]-> Task27 -[Fast]-> Task38 -[Medium]-> Depot
+
+Task Assignments (with service speeds and start times):
+  Task 4: [Tugboat4] at 2.15h, Service Speed: Slow
+  Task 11: [Tugboat2] at 6.00h, Service Speed: Slow
+  Task 15: [Tugboat5] at 8.20h, Service Speed: Slow
+  Task 17: [Tugboat1] at 9.30h, Service Speed: Slow
+  Task 21: [Tugboat6] at 11.50h, Service Speed: Slow
+  Task 22: [Tugboat2, Tugboat3, Tugboat4] at 12.05h, Service Speed: Slow [COLLABORATIVE]
+  Task 23: [Tugboat1] at 12.60h, Service Speed: Slow
+  Task 24: [Tugboat3] at 13.44h, Service Speed: Slow
+  Task 26: [Tugboat4] at 14.25h, Service Speed: Slow
+  Task 27: [Tugboat8, Tugboat9] at 14.80h, Service Speed: Slow [COLLABORATIVE]
+  Task 28: [Tugboat6] at 15.35h, Service Speed: Slow
+  Task 29: [Tugboat7] at 15.90h, Service Speed: Slow
+  Task 32: [Tugboat6] at 17.55h, Service Speed: Slow
+  Task 33: [Tugboat2] at 18.10h, Service Speed: Slow
+  Task 34: [Tugboat0] at 18.65h, Service Speed: Slow
+  Task 35: [Tugboat5] at 19.20h, Service Speed: Slow
+  Task 37: [Tugboat3] at 20.30h, Service Speed: Slow
+  Task 38: [Tugboat8, Tugboat9] at 20.85h, Service Speed: Slow [COLLABORATIVE]
+  Task 40: [Tugboat1] at 21.95h, Service Speed: Slow
+================================================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 2148366.5259206113
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[6], transit_speeds_to=[2], transit_speeds_from=[1], task_id=21, start_time=11.5, service_speed=0)	fuel_economic_spatio_temporal_insertion_x9r2
+1	AppendTaskOperator(tugboat_ids=[0], transit_speeds_to=[2], transit_speeds_from=[1], task_id=34, start_time=18.65, service_speed=0)	fuel_economic_spatio_temporal_insertion_x9r2
+2	AppendTaskOperator(tugboat_ids=[5], transit_speeds_to=[2], transit_speeds_from=[1], task_id=15, start_time=8.2, service_speed=0)	fuel_economic_spatio_temporal_insertion_x9r2
+3	AppendTaskOperator(tugboat_ids=[4], transit_speeds_to=[2], transit_speeds_from=[1], task_id=4, start_time=2.15, service_speed=0)	fuel_economic_spatio_temporal_insertion_x9r2
+4	AppendTaskOperator(tugboat_ids=[1], transit_speeds_to=[2], transit_speeds_from=[1], task_id=17, start_time=9.3, service_speed=0)	fuel_economic_spatio_temporal_insertion_x9r2
+5	AppendTaskOperator(tugboat_ids=[8, 9], transit_speeds_to=[2, 2], transit_speeds_from=[1, 1], task_id=27, start_time=14.8, service_speed=0)	fuel_economic_spatio_temporal_insertion_x9r2
+6	AppendTaskOperator(tugboat_ids=[2], transit_speeds_to=[2], transit_speeds_from=[1], task_id=11, start_time=6.0, service_speed=0)	fuel_economic_spatio_temporal_insertion_x9r2
+7	AppendTaskOperator(tugboat_ids=[7], transit_speeds_to=[2], transit_speeds_from=[1], task_id=29, start_time=15.9, service_speed=0)	fuel_economic_spatio_temporal_insertion_x9r2
+8	AppendTaskOperator(tugboat_ids=[2, 3, 4], transit_speeds_to=[2, 2, 2], transit_speeds_from=[1, 1, 1], task_id=22, start_time=12.05, service_speed=0)	fuel_economic_spatio_temporal_insertion_x9r2
+9	AppendTaskOperator(tugboat_ids=[5], transit_speeds_to=[2], transit_speeds_from=[1], task_id=35, start_time=19.2, service_speed=0)	fuel_economic_spatio_temporal_insertion_x9r2
+10	AppendTaskOperator(tugboat_ids=[1], transit_speeds_to=[2], transit_speeds_from=[1], task_id=23, start_time=12.6, service_speed=0)	fuel_economic_spatio_temporal_insertion_x9r2
+11	AppendTaskOperator(tugboat_ids=[6], transit_speeds_to=[2], transit_speeds_from=[1], task_id=28, start_time=15.35, service_speed=0)	fuel_economic_spatio_temporal_insertion_x9r2
+12	AppendTaskOperator(tugboat_ids=[4], transit_speeds_to=[2], transit_speeds_from=[1], task_id=26, start_time=14.25, service_speed=0)	fuel_economic_spatio_temporal_insertion_x9r2
+13	AppendTaskOperator(tugboat_ids=[2], transit_speeds_to=[2], transit_speeds_from=[1], task_id=33, start_time=18.1, service_speed=0)	fuel_economic_spatio_temporal_insertion_x9r2
+14	AppendTaskOperator(tugboat_ids=[3], transit_speeds_to=[2], transit_speeds_from=[1], task_id=24, start_time=13.439275717771169, service_speed=0)	fuel_economic_spatio_temporal_insertion_x9r2
+15	AppendTaskOperator(tugboat_ids=[1], transit_speeds_to=[2], transit_speeds_from=[1], task_id=40, start_time=21.95, service_speed=0)	fuel_economic_spatio_temporal_insertion_x9r2
+16	AppendTaskOperator(tugboat_ids=[3], transit_speeds_to=[2], transit_speeds_from=[1], task_id=37, start_time=20.3, service_speed=0)	fuel_economic_spatio_temporal_insertion_x9r2
+17	AppendTaskOperator(tugboat_ids=[8, 9], transit_speeds_to=[2, 2], transit_speeds_from=[1, 1], task_id=38, start_time=20.85, service_speed=0)	fuel_economic_spatio_temporal_insertion_x9r2
+18	AppendTaskOperator(tugboat_ids=[6], transit_speeds_to=[2], transit_speeds_from=[1], task_id=32, start_time=17.55, service_speed=0)	fuel_economic_spatio_temporal_insertion_x9r2
+19	None	fuel_economic_spatio_temporal_insertion_x9r2
+20	None	fuel_economic_spatio_temporal_insertion_x9r2
+21	None	fuel_economic_spatio_temporal_insertion_x9r2
+22	None	fuel_economic_spatio_temporal_insertion_x9r2
+23	None	fuel_economic_spatio_temporal_insertion_x9r2
+24	None	fuel_economic_spatio_temporal_insertion_x9r2
+25	None	fuel_economic_spatio_temporal_insertion_x9r2
+26	None	fuel_economic_spatio_temporal_insertion_x9r2
+27	None	fuel_economic_spatio_temporal_insertion_x9r2
+28	None	fuel_economic_spatio_temporal_insertion_x9r2
+29	None	fuel_economic_spatio_temporal_insertion_x9r2
+30	None	fuel_economic_spatio_temporal_insertion_x9r2
+31	None	fuel_economic_spatio_temporal_insertion_x9r2
+32	None	fuel_economic_spatio_temporal_insertion_x9r2
+33	None	fuel_economic_spatio_temporal_insertion_x9r2
+34	None	fuel_economic_spatio_temporal_insertion_x9r2
+35	None	fuel_economic_spatio_temporal_insertion_x9r2
+36	None	fuel_economic_spatio_temporal_insertion_x9r2
+37	None	fuel_economic_spatio_temporal_insertion_x9r2
+38	None	fuel_economic_spatio_temporal_insertion_x9r2
+39	None	fuel_economic_spatio_temporal_insertion_x9r2
+40	None	fuel_economic_spatio_temporal_insertion_x9r2

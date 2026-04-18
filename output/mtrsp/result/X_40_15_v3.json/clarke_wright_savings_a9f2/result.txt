@@ -1,0 +1,101 @@
+-data: src\problems\mtrsp\instances\X_40_15_v3.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task6 -> Depot
+  Tugboat 1: Depot -> Task5 -> Depot
+  Tugboat 2: Depot -> Task9 -> Task20 -> Task29 -> Task33 -> Depot
+  Tugboat 3: Depot -> Task14 -> Task24 -> Task27 -> Depot
+  Tugboat 4: Depot -> Task14 -> Task19 -> Task25 -> Task32 -> Depot
+  Tugboat 5: Depot -> Task3 -> Task12 -> Task28 -> Depot
+  Tugboat 6: Depot -> Task6 -> Depot
+  Tugboat 7: Depot -> Task3 -> Task15 -> Task21 -> Task30 -> Depot
+  Tugboat 8: Depot -> Task3 -> Task17 -> Task26 -> Depot
+  Tugboat 9: Depot -> Task1 -> Task7 -> Task22 -> Depot
+  Tugboat 10: Depot -> Task14 -> Task23 -> Task31 -> Depot
+  Tugboat 11: Depot -> Task2 -> Task11 -> Task22 -> Depot
+  Tugboat 12: Depot -> Task8 -> Task22 -> Depot
+  Tugboat 13: Depot -> Task2 -> Task10 -> Task16 -> Task30 -> Depot
+  Tugboat 14: Depot -> Task13 -> Task18 -> Task27 -> Depot
+
+Task Assignments:
+  Task 1: Served by [Tugboat9] at 1.82h
+  Task 2: Served by [Tugboat11, Tugboat13] at 2.33h [COLLABORATIVE]
+  Task 3: Served by [Tugboat5, Tugboat7, Tugboat8] at 2.43h [COLLABORATIVE]
+  Task 5: Served by [Tugboat1] at 2.70h
+  Task 6: Served by [Tugboat0, Tugboat6] at 3.25h [COLLABORATIVE]
+  Task 7: Served by [Tugboat9] at 5.16h
+  Task 8: Served by [Tugboat12] at 4.35h
+  Task 9: Served by [Tugboat2] at 4.90h
+  Task 10: Served by [Tugboat13] at 5.65h
+  Task 11: Served by [Tugboat11] at 6.60h
+  Task 12: Served by [Tugboat5] at 7.62h
+  Task 13: Served by [Tugboat14] at 7.10h
+  Task 14: Served by [Tugboat3, Tugboat4, Tugboat10] at 7.65h [COLLABORATIVE]
+  Task 15: Served by [Tugboat7] at 8.20h
+  Task 16: Served by [Tugboat13] at 8.75h
+  Task 17: Served by [Tugboat8] at 9.30h
+  Task 18: Served by [Tugboat14] at 10.34h
+  Task 19: Served by [Tugboat4] at 11.22h
+  Task 20: Served by [Tugboat2] at 10.95h
+  Task 21: Served by [Tugboat7] at 11.50h
+  Task 22: Served by [Tugboat9, Tugboat11, Tugboat12] at 12.05h [COLLABORATIVE]
+  Task 23: Served by [Tugboat10] at 12.60h
+  Task 24: Served by [Tugboat3] at 13.15h
+  Task 25: Served by [Tugboat4] at 13.70h
+  Task 26: Served by [Tugboat8] at 14.25h
+  Task 27: Served by [Tugboat3, Tugboat14] at 15.55h [COLLABORATIVE]
+  Task 28: Served by [Tugboat5] at 15.35h
+  Task 29: Served by [Tugboat2] at 15.90h
+  Task 30: Served by [Tugboat7, Tugboat13] at 16.45h [COLLABORATIVE]
+  Task 31: Served by [Tugboat10] at 17.00h
+  Task 32: Served by [Tugboat4] at 17.55h
+  Task 33: Served by [Tugboat2] at 19.14h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 174912.16723050002
+-trajectory:
+operation_id	operator	heuristic
+0	InsertTaskOperator(tugboat_ids=[2], positions=[0], task_id=9, start_time=4.9)	clarke_wright_savings_a9f2
+1	InsertTaskOperator(tugboat_ids=[2], positions=[1], task_id=20, start_time=10.95)	clarke_wright_savings_a9f2
+2	InsertTaskOperator(tugboat_ids=[2], positions=[2], task_id=29, start_time=15.9)	clarke_wright_savings_a9f2
+3	InsertTaskOperator(tugboat_ids=[10, 4, 3], positions=[0, 0, 0], task_id=14, start_time=7.65)	clarke_wright_savings_a9f2
+4	InsertTaskOperator(tugboat_ids=[14], positions=[0], task_id=13, start_time=7.1)	clarke_wright_savings_a9f2
+5	InsertTaskOperator(tugboat_ids=[8, 5, 7], positions=[0, 0, 0], task_id=3, start_time=2.4318)	clarke_wright_savings_a9f2
+6	InsertTaskOperator(tugboat_ids=[8], positions=[1], task_id=17, start_time=9.3)	clarke_wright_savings_a9f2
+7	InsertTaskOperator(tugboat_ids=[10], positions=[1], task_id=23, start_time=12.6)	clarke_wright_savings_a9f2
+8	InsertTaskOperator(tugboat_ids=[13, 11], positions=[0, 0], task_id=2, start_time=2.3325)	clarke_wright_savings_a9f2
+9	InsertTaskOperator(tugboat_ids=[14], positions=[1], task_id=18, start_time=10.3425)	clarke_wright_savings_a9f2
+10	InsertTaskOperator(tugboat_ids=[4], positions=[1], task_id=19, start_time=11.2205)	clarke_wright_savings_a9f2
+11	InsertTaskOperator(tugboat_ids=[13], positions=[1], task_id=10, start_time=5.6482)	clarke_wright_savings_a9f2
+12	InsertTaskOperator(tugboat_ids=[5], positions=[1], task_id=12, start_time=7.618399999999999)	clarke_wright_savings_a9f2
+13	InsertTaskOperator(tugboat_ids=[11], positions=[1], task_id=11, start_time=6.6015)	clarke_wright_savings_a9f2
+14	InsertTaskOperator(tugboat_ids=[3], positions=[1], task_id=24, start_time=13.15)	clarke_wright_savings_a9f2
+15	InsertTaskOperator(tugboat_ids=[9], positions=[0], task_id=1, start_time=1.8197)	clarke_wright_savings_a9f2
+16	InsertTaskOperator(tugboat_ids=[7], positions=[1], task_id=15, start_time=8.2)	clarke_wright_savings_a9f2
+17	InsertTaskOperator(tugboat_ids=[2], positions=[3], task_id=33, start_time=19.1447)	clarke_wright_savings_a9f2
+18	InsertTaskOperator(tugboat_ids=[3, 14], positions=[2, 2], task_id=27, start_time=15.5451)	clarke_wright_savings_a9f2
+19	InsertTaskOperator(tugboat_ids=[8], positions=[2], task_id=26, start_time=14.25)	clarke_wright_savings_a9f2
+20	InsertTaskOperator(tugboat_ids=[10], positions=[2], task_id=31, start_time=17.0)	clarke_wright_savings_a9f2
+21	InsertTaskOperator(tugboat_ids=[4], positions=[2], task_id=25, start_time=13.7)	clarke_wright_savings_a9f2
+22	InsertTaskOperator(tugboat_ids=[12], positions=[0], task_id=8, start_time=4.35)	clarke_wright_savings_a9f2
+23	InsertTaskOperator(tugboat_ids=[9], positions=[1], task_id=7, start_time=5.1583000000000006)	clarke_wright_savings_a9f2
+24	InsertTaskOperator(tugboat_ids=[5], positions=[2], task_id=28, start_time=15.35)	clarke_wright_savings_a9f2
+25	InsertTaskOperator(tugboat_ids=[4], positions=[3], task_id=32, start_time=17.55)	clarke_wright_savings_a9f2
+26	InsertTaskOperator(tugboat_ids=[7], positions=[2], task_id=21, start_time=11.5)	clarke_wright_savings_a9f2
+27	InsertTaskOperator(tugboat_ids=[1], positions=[0], task_id=5, start_time=2.7)	clarke_wright_savings_a9f2
+28	InsertTaskOperator(tugboat_ids=[13], positions=[2], task_id=16, start_time=8.75)	clarke_wright_savings_a9f2
+29	InsertTaskOperator(tugboat_ids=[7, 13], positions=[3, 3], task_id=30, start_time=16.45)	clarke_wright_savings_a9f2
+30	InsertTaskOperator(tugboat_ids=[6, 0], positions=[0, 0], task_id=6, start_time=3.25)	clarke_wright_savings_a9f2
+31	InsertTaskOperator(tugboat_ids=[11, 9, 12], positions=[2, 2, 1], task_id=22, start_time=12.05)	clarke_wright_savings_a9f2
+32	None	clarke_wright_savings_a9f2
+33	None	clarke_wright_savings_a9f2
+34	None	clarke_wright_savings_a9f2
+35	None	clarke_wright_savings_a9f2
+36	None	clarke_wright_savings_a9f2
+37	None	clarke_wright_savings_a9f2
+38	None	clarke_wright_savings_a9f2
+39	None	clarke_wright_savings_a9f2
+40	None	clarke_wright_savings_a9f2

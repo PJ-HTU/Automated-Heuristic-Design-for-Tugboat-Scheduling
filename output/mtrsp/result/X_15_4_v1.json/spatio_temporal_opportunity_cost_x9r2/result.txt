@@ -1,0 +1,42 @@
+-data: output\mtrsp\data\test_data\X_15_4_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task3 -> Task11 -> Task13 -> Depot
+  Tugboat 1: Depot -> Task1 -> Task3 -> Task6 -> Task7 -> Task11 -> Task13 -> Depot
+  Tugboat 2: Depot -> Task1 -> Task3 -> Task6 -> Task9 -> Task10 -> Task14 -> Depot
+  Tugboat 3: Not used
+
+Task Assignments:
+  Task 1: Served by [Tugboat1, Tugboat2] at 1.89h [COLLABORATIVE]
+  Task 3: Served by [Tugboat0, Tugboat1, Tugboat2] at 4.18h [COLLABORATIVE]
+  Task 6: Served by [Tugboat1, Tugboat2] at 8.40h [COLLABORATIVE]
+  Task 7: Served by [Tugboat1] at 10.20h
+  Task 9: Served by [Tugboat2] at 12.23h
+  Task 10: Served by [Tugboat2] at 14.18h
+  Task 11: Served by [Tugboat0, Tugboat1] at 15.17h [COLLABORATIVE]
+  Task 13: Served by [Tugboat0, Tugboat1] at 18.42h [COLLABORATIVE]
+  Task 14: Served by [Tugboat2] at 19.57h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 90992.4159239
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[1, 2], task_id=1, start_time=1.8907)	spatio_temporal_opportunity_cost_x9r2
+1	AppendTaskOperator(tugboat_ids=[0, 1, 2], task_id=3, start_time=4.1791)	spatio_temporal_opportunity_cost_x9r2
+2	AppendTaskOperator(tugboat_ids=[1, 2], task_id=6, start_time=8.4024)	spatio_temporal_opportunity_cost_x9r2
+3	AppendTaskOperator(tugboat_ids=[2], task_id=9, start_time=12.23)	spatio_temporal_opportunity_cost_x9r2
+4	AppendTaskOperator(tugboat_ids=[2], task_id=10, start_time=14.1757)	spatio_temporal_opportunity_cost_x9r2
+5	AppendTaskOperator(tugboat_ids=[1], task_id=7, start_time=10.2005)	spatio_temporal_opportunity_cost_x9r2
+6	AppendTaskOperator(tugboat_ids=[2], task_id=14, start_time=19.57)	spatio_temporal_opportunity_cost_x9r2
+7	AppendTaskOperator(tugboat_ids=[0, 1], task_id=11, start_time=15.17)	spatio_temporal_opportunity_cost_x9r2
+8	AppendTaskOperator(tugboat_ids=[0, 1], task_id=13, start_time=18.418200000000002)	spatio_temporal_opportunity_cost_x9r2
+9	None	spatio_temporal_opportunity_cost_x9r2
+10	None	spatio_temporal_opportunity_cost_x9r2
+11	None	spatio_temporal_opportunity_cost_x9r2
+12	None	spatio_temporal_opportunity_cost_x9r2
+13	None	spatio_temporal_opportunity_cost_x9r2
+14	None	spatio_temporal_opportunity_cost_x9r2
+15	None	spatio_temporal_opportunity_cost_x9r2

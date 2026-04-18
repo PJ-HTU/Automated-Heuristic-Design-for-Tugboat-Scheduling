@@ -1,0 +1,86 @@
+-data: src\problems\mtrsp_vs\instances_model2_vs\VS_X_40_10_v3.json
+-current_solution:
+MTRSP-VS Solution:
+================================================================================
+Tugboat Routes (with transit speeds):
+  Tugboat 0: Depot -[Fast]-> Task2 -[Slow]-> Task38 -[Fast]-> Task39 -[Medium]-> Depot
+  Tugboat 1: Depot -[Slow]-> Task30 -[Medium]-> Depot
+  Tugboat 2: Depot -[Fast]-> Task3 -[Medium]-> Task9 -[Medium]-> Task16 -[Slow]-> Task19 -[Fast]-> Task23 -[Medium]-> Depot
+  Tugboat 3: Depot -[Medium]-> Task5 -[Slow]-> Task12 -[Slow]-> Task18 -[Slow]-> Task24 -[Slow]-> Task29 -[Medium]-> Depot
+  Tugboat 4: Depot -[Fast]-> Task3 -[Medium]-> Task7 -[Slow]-> Task36 -[Medium]-> Depot
+  Tugboat 5: Depot -[Slow]-> Task30 -[Medium]-> Depot
+  Tugboat 6: Depot -[Fast]-> Task2 -[Slow]-> Task38 -[Slow]-> Task40 -[Medium]-> Depot
+  Tugboat 7: Depot -[Slow]-> Task25 -[Medium]-> Depot
+  Tugboat 8: Depot -[Slow]-> Task6 -[Slow]-> Task27 -[Slow]-> Task34 -[Medium]-> Depot
+  Tugboat 9: Depot -[Slow]-> Task6 -[Slow]-> Task27 -[Medium]-> Task31 -[Medium]-> Depot
+
+Task Assignments (with service speeds and start times):
+  Task 2: [Tugboat0, Tugboat6] at 1.35h, Service Speed: Slow [COLLABORATIVE]
+  Task 3: [Tugboat2, Tugboat4] at 1.60h, Service Speed: Slow [COLLABORATIVE]
+  Task 5: [Tugboat3] at 2.70h, Service Speed: Slow
+  Task 6: [Tugboat8, Tugboat9] at 3.25h, Service Speed: Slow [COLLABORATIVE]
+  Task 7: [Tugboat4] at 4.21h, Service Speed: Slow
+  Task 9: [Tugboat2] at 4.90h, Service Speed: Slow
+  Task 12: [Tugboat3] at 6.55h, Service Speed: Slow
+  Task 16: [Tugboat2] at 8.75h, Service Speed: Slow
+  Task 18: [Tugboat3] at 9.85h, Service Speed: Slow
+  Task 19: [Tugboat2] at 10.51h, Service Speed: Slow
+  Task 23: [Tugboat2] at 13.14h, Service Speed: Slow
+  Task 24: [Tugboat3] at 13.43h, Service Speed: Slow
+  Task 25: [Tugboat7] at 13.70h, Service Speed: Slow
+  Task 27: [Tugboat8, Tugboat9] at 14.80h, Service Speed: Slow [COLLABORATIVE]
+  Task 29: [Tugboat3] at 16.17h, Service Speed: Slow
+  Task 30: [Tugboat1, Tugboat5] at 16.45h, Service Speed: Slow [COLLABORATIVE]
+  Task 31: [Tugboat9] at 17.30h, Service Speed: Slow
+  Task 34: [Tugboat8] at 18.65h, Service Speed: Slow
+  Task 36: [Tugboat4] at 19.75h, Service Speed: Slow
+  Task 38: [Tugboat0, Tugboat6] at 20.85h, Service Speed: Slow [COLLABORATIVE]
+  Task 39: [Tugboat0] at 21.96h, Service Speed: Slow
+  Task 40: [Tugboat6] at 22.39h, Service Speed: Slow
+================================================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 1830623.8973548983
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[2, 4], transit_speeds_to=[2, 2], transit_speeds_from=[1, 1], task_id=3, start_time=1.6, service_speed=0)	teer_heuristic_v9b2
+1	AppendTaskOperator(tugboat_ids=[0, 6], transit_speeds_to=[2, 2], transit_speeds_from=[1, 1], task_id=2, start_time=1.3506783024861226, service_speed=0)	teer_heuristic_v9b2
+2	AppendTaskOperator(tugboat_ids=[0, 6], transit_speeds_to=[0, 0], transit_speeds_from=[1, 1], task_id=38, start_time=20.85, service_speed=0)	teer_heuristic_v9b2
+3	AppendTaskOperator(tugboat_ids=[1, 5], transit_speeds_to=[0, 0], transit_speeds_from=[1, 1], task_id=30, start_time=16.45, service_speed=0)	teer_heuristic_v9b2
+4	AppendTaskOperator(tugboat_ids=[8, 9], transit_speeds_to=[0, 0], transit_speeds_from=[1, 1], task_id=6, start_time=3.25, service_speed=0)	teer_heuristic_v9b2
+5	AppendTaskOperator(tugboat_ids=[7], transit_speeds_to=[0], transit_speeds_from=[1], task_id=25, start_time=13.7, service_speed=0)	teer_heuristic_v9b2
+6	AppendTaskOperator(tugboat_ids=[3], transit_speeds_to=[1], transit_speeds_from=[1], task_id=5, start_time=2.7, service_speed=0)	teer_heuristic_v9b2
+7	AppendTaskOperator(tugboat_ids=[3], transit_speeds_to=[0], transit_speeds_from=[1], task_id=12, start_time=6.55, service_speed=0)	teer_heuristic_v9b2
+8	AppendTaskOperator(tugboat_ids=[3], transit_speeds_to=[0], transit_speeds_from=[1], task_id=18, start_time=9.85, service_speed=0)	teer_heuristic_v9b2
+9	AppendTaskOperator(tugboat_ids=[4], transit_speeds_to=[1], transit_speeds_from=[1], task_id=7, start_time=4.2056108707917765, service_speed=0)	teer_heuristic_v9b2
+10	AppendTaskOperator(tugboat_ids=[4], transit_speeds_to=[0], transit_speeds_from=[1], task_id=36, start_time=19.75, service_speed=0)	teer_heuristic_v9b2
+11	AppendTaskOperator(tugboat_ids=[3], transit_speeds_to=[0], transit_speeds_from=[1], task_id=24, start_time=13.432823366837601, service_speed=0)	teer_heuristic_v9b2
+12	AppendTaskOperator(tugboat_ids=[3], transit_speeds_to=[0], transit_speeds_from=[1], task_id=29, start_time=16.174544278593686, service_speed=0)	teer_heuristic_v9b2
+13	AppendTaskOperator(tugboat_ids=[8, 9], transit_speeds_to=[0, 0], transit_speeds_from=[1, 1], task_id=27, start_time=14.8, service_speed=0)	teer_heuristic_v9b2
+14	AppendTaskOperator(tugboat_ids=[2], transit_speeds_to=[1], transit_speeds_from=[1], task_id=9, start_time=4.9, service_speed=0)	teer_heuristic_v9b2
+15	AppendTaskOperator(tugboat_ids=[2], transit_speeds_to=[1], transit_speeds_from=[1], task_id=16, start_time=8.75, service_speed=0)	teer_heuristic_v9b2
+16	AppendTaskOperator(tugboat_ids=[2], transit_speeds_to=[0], transit_speeds_from=[1], task_id=19, start_time=10.508794752490644, service_speed=0)	teer_heuristic_v9b2
+17	AppendTaskOperator(tugboat_ids=[2], transit_speeds_to=[2], transit_speeds_from=[1], task_id=23, start_time=13.139300793004242, service_speed=0)	teer_heuristic_v9b2
+18	AppendTaskOperator(tugboat_ids=[9], transit_speeds_to=[1], transit_speeds_from=[1], task_id=31, start_time=17.29614772204238, service_speed=0)	teer_heuristic_v9b2
+19	AppendTaskOperator(tugboat_ids=[8], transit_speeds_to=[0], transit_speeds_from=[1], task_id=34, start_time=18.65, service_speed=0)	teer_heuristic_v9b2
+20	AppendTaskOperator(tugboat_ids=[0], transit_speeds_to=[2], transit_speeds_from=[1], task_id=39, start_time=21.961206302028987, service_speed=0)	teer_heuristic_v9b2
+21	AppendTaskOperator(tugboat_ids=[6], transit_speeds_to=[0], transit_speeds_from=[1], task_id=40, start_time=22.394600463549274, service_speed=0)	teer_heuristic_v9b2
+22	None	teer_heuristic_v9b2
+23	None	teer_heuristic_v9b2
+24	None	teer_heuristic_v9b2
+25	None	teer_heuristic_v9b2
+26	None	teer_heuristic_v9b2
+27	None	teer_heuristic_v9b2
+28	None	teer_heuristic_v9b2
+29	None	teer_heuristic_v9b2
+30	None	teer_heuristic_v9b2
+31	None	teer_heuristic_v9b2
+32	None	teer_heuristic_v9b2
+33	None	teer_heuristic_v9b2
+34	None	teer_heuristic_v9b2
+35	None	teer_heuristic_v9b2
+36	None	teer_heuristic_v9b2
+37	None	teer_heuristic_v9b2
+38	None	teer_heuristic_v9b2
+39	None	teer_heuristic_v9b2
+40	None	teer_heuristic_v9b2

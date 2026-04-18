@@ -1,0 +1,41 @@
+-data: output\mtrsp\data\test_data\M_15_4_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task15 -> Depot
+  Tugboat 1: Depot -> Task3 -> Task5 -> Task7 -> Task9 -> Task11 -> Task12 -> Task13 -> Depot
+  Tugboat 2: Depot -> Task15 -> Depot
+  Tugboat 3: Depot -> Task15 -> Depot
+
+Task Assignments:
+  Task 3: Served by [Tugboat1] at 3.43h
+  Task 5: Served by [Tugboat1] at 7.17h
+  Task 7: Served by [Tugboat1] at 10.59h
+  Task 9: Served by [Tugboat1] at 13.98h
+  Task 11: Served by [Tugboat1] at 15.40h
+  Task 12: Served by [Tugboat1] at 18.34h
+  Task 13: Served by [Tugboat1] at 20.26h
+  Task 15: Served by [Tugboat0, Tugboat2, Tugboat3] at 21.03h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 88740.71515619999
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0, 2, 3], task_id=15, start_time=21.03)	spatial_temporal_regret_v8n2
+1	AppendTaskOperator(tugboat_ids=[1], task_id=3, start_time=3.43)	spatial_temporal_regret_v8n2
+2	AppendTaskOperator(tugboat_ids=[1], task_id=5, start_time=7.174300000000001)	spatial_temporal_regret_v8n2
+3	AppendTaskOperator(tugboat_ids=[1], task_id=7, start_time=10.5936)	spatial_temporal_regret_v8n2
+4	AppendTaskOperator(tugboat_ids=[1], task_id=9, start_time=13.979700000000001)	spatial_temporal_regret_v8n2
+5	AppendTaskOperator(tugboat_ids=[1], task_id=11, start_time=15.399500000000002)	spatial_temporal_regret_v8n2
+6	AppendTaskOperator(tugboat_ids=[1], task_id=12, start_time=18.343200000000003)	spatial_temporal_regret_v8n2
+7	AppendTaskOperator(tugboat_ids=[1], task_id=13, start_time=20.258500000000005)	spatial_temporal_regret_v8n2
+8	None	spatial_temporal_regret_v8n2
+9	None	spatial_temporal_regret_v8n2
+10	None	spatial_temporal_regret_v8n2
+11	None	spatial_temporal_regret_v8n2
+12	None	spatial_temporal_regret_v8n2
+13	None	spatial_temporal_regret_v8n2
+14	None	spatial_temporal_regret_v8n2
+15	None	spatial_temporal_regret_v8n2

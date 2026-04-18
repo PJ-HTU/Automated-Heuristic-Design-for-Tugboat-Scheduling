@@ -1,0 +1,50 @@
+-data: output\mtrsp\data\test_data\X_20_5_v2.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task3 -> Task12 -> Task19 -> Depot
+  Tugboat 1: Depot -> Task3 -> Task14 -> Depot
+  Tugboat 2: Depot -> Task4 -> Task8 -> Task14 -> Task17 -> Task20 -> Depot
+  Tugboat 3: Depot -> Task9 -> Task16 -> Task20 -> Depot
+  Tugboat 4: Depot -> Task2 -> Task12 -> Task17 -> Depot
+
+Task Assignments:
+  Task 2: Served by [Tugboat4] at 1.96h
+  Task 3: Served by [Tugboat0, Tugboat1] at 2.70h [COLLABORATIVE]
+  Task 4: Served by [Tugboat2] at 3.80h
+  Task 8: Served by [Tugboat2] at 8.49h
+  Task 9: Served by [Tugboat3] at 9.30h
+  Task 12: Served by [Tugboat0, Tugboat4] at 12.60h [COLLABORATIVE]
+  Task 14: Served by [Tugboat1, Tugboat2] at 14.80h [COLLABORATIVE]
+  Task 16: Served by [Tugboat3] at 17.00h
+  Task 17: Served by [Tugboat2, Tugboat4] at 18.10h [COLLABORATIVE]
+  Task 19: Served by [Tugboat0] at 20.30h
+  Task 20: Served by [Tugboat2, Tugboat3] at 20.64h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 128748.99512569999
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[3], task_id=9, start_time=9.3)	task_affinity_clustering_insertion_q9x2
+1	AppendTaskOperator(tugboat_ids=[2], task_id=4, start_time=3.8)	task_affinity_clustering_insertion_q9x2
+2	AppendTaskOperator(tugboat_ids=[3], task_id=16, start_time=17.0)	task_affinity_clustering_insertion_q9x2
+3	AppendTaskOperator(tugboat_ids=[4], task_id=2, start_time=1.964)	task_affinity_clustering_insertion_q9x2
+4	AppendTaskOperator(tugboat_ids=[2], task_id=8, start_time=8.4939)	task_affinity_clustering_insertion_q9x2
+5	AppendTaskOperator(tugboat_ids=[0, 1], task_id=3, start_time=2.7)	task_affinity_clustering_insertion_q9x2
+6	AppendTaskOperator(tugboat_ids=[0, 4], task_id=12, start_time=12.6)	task_affinity_clustering_insertion_q9x2
+7	AppendTaskOperator(tugboat_ids=[1, 2], task_id=14, start_time=14.8)	task_affinity_clustering_insertion_q9x2
+8	AppendTaskOperator(tugboat_ids=[2, 4], task_id=17, start_time=18.1)	task_affinity_clustering_insertion_q9x2
+9	AppendTaskOperator(tugboat_ids=[2, 3], task_id=20, start_time=20.64)	task_affinity_clustering_insertion_q9x2
+10	AppendTaskOperator(tugboat_ids=[0], task_id=19, start_time=20.3)	task_affinity_clustering_insertion_q9x2
+11	None	task_affinity_clustering_insertion_q9x2
+12	None	task_affinity_clustering_insertion_q9x2
+13	None	task_affinity_clustering_insertion_q9x2
+14	None	task_affinity_clustering_insertion_q9x2
+15	None	task_affinity_clustering_insertion_q9x2
+16	None	task_affinity_clustering_insertion_q9x2
+17	None	task_affinity_clustering_insertion_q9x2
+18	None	task_affinity_clustering_insertion_q9x2
+19	None	task_affinity_clustering_insertion_q9x2
+20	None	task_affinity_clustering_insertion_q9x2

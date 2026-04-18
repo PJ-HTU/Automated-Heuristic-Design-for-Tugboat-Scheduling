@@ -1,0 +1,70 @@
+-data: output\mtrsp\data\test_data\M_30_7_v2.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task12 -> Depot
+  Tugboat 1: Not used
+  Tugboat 2: Depot -> Task5 -> Task13 -> Task17 -> Task22 -> Depot
+  Tugboat 3: Depot -> Task27 -> Depot
+  Tugboat 4: Depot -> Task8 -> Task18 -> Task23 -> Task25 -> Task29 -> Depot
+  Tugboat 5: Depot -> Task2 -> Task11 -> Task20 -> Task21 -> Task26 -> Depot
+  Tugboat 6: Depot -> Task3 -> Task14 -> Task30 -> Depot
+
+Task Assignments:
+  Task 2: Served by [Tugboat5] at 2.22h
+  Task 3: Served by [Tugboat6] at 1.97h
+  Task 5: Served by [Tugboat2] at 3.43h
+  Task 8: Served by [Tugboat4] at 5.63h
+  Task 11: Served by [Tugboat5] at 7.83h
+  Task 12: Served by [Tugboat0] at 8.57h
+  Task 13: Served by [Tugboat2] at 9.30h
+  Task 14: Served by [Tugboat6] at 10.03h
+  Task 17: Served by [Tugboat2] at 12.23h
+  Task 18: Served by [Tugboat4] at 12.97h
+  Task 20: Served by [Tugboat5] at 14.43h
+  Task 21: Served by [Tugboat5] at 16.12h
+  Task 22: Served by [Tugboat2] at 15.90h
+  Task 23: Served by [Tugboat4] at 16.63h
+  Task 25: Served by [Tugboat4] at 19.12h
+  Task 26: Served by [Tugboat5] at 18.83h
+  Task 27: Served by [Tugboat3] at 19.57h
+  Task 29: Served by [Tugboat4] at 21.03h
+  Task 30: Served by [Tugboat6] at 21.65h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 144823.4604267
+-trajectory:
+operation_id	operator	heuristic
+0	InsertTaskOperator(tugboat_ids=[5], positions=[0], task_id=20, start_time=14.43)	regret_based_insertion_v8q2
+1	InsertTaskOperator(tugboat_ids=[5], positions=[1], task_id=26, start_time=18.83)	regret_based_insertion_v8q2
+2	InsertTaskOperator(tugboat_ids=[5], positions=[1], task_id=21, start_time=16.1208)	regret_based_insertion_v8q2
+3	InsertTaskOperator(tugboat_ids=[4], positions=[0], task_id=18, start_time=12.97)	regret_based_insertion_v8q2
+4	InsertTaskOperator(tugboat_ids=[4], positions=[1], task_id=23, start_time=16.63)	regret_based_insertion_v8q2
+5	InsertTaskOperator(tugboat_ids=[2], positions=[0], task_id=17, start_time=12.23)	regret_based_insertion_v8q2
+6	InsertTaskOperator(tugboat_ids=[2], positions=[1], task_id=22, start_time=15.9)	regret_based_insertion_v8q2
+7	InsertTaskOperator(tugboat_ids=[5], positions=[0], task_id=11, start_time=7.83)	regret_based_insertion_v8q2
+8	InsertTaskOperator(tugboat_ids=[4], positions=[2], task_id=25, start_time=19.118)	regret_based_insertion_v8q2
+9	InsertTaskOperator(tugboat_ids=[4], positions=[3], task_id=29, start_time=21.03)	regret_based_insertion_v8q2
+10	InsertTaskOperator(tugboat_ids=[2], positions=[0], task_id=13, start_time=9.3)	regret_based_insertion_v8q2
+11	InsertTaskOperator(tugboat_ids=[4], positions=[0], task_id=8, start_time=5.63)	regret_based_insertion_v8q2
+12	InsertTaskOperator(tugboat_ids=[5], positions=[0], task_id=2, start_time=2.2169)	regret_based_insertion_v8q2
+13	InsertTaskOperator(tugboat_ids=[2], positions=[0], task_id=5, start_time=3.43)	regret_based_insertion_v8q2
+14	InsertTaskOperator(tugboat_ids=[6], positions=[0], task_id=14, start_time=10.03)	regret_based_insertion_v8q2
+15	InsertTaskOperator(tugboat_ids=[0], positions=[0], task_id=12, start_time=8.57)	regret_based_insertion_v8q2
+16	InsertTaskOperator(tugboat_ids=[6], positions=[1], task_id=30, start_time=21.65)	regret_based_insertion_v8q2
+17	InsertTaskOperator(tugboat_ids=[3], positions=[0], task_id=27, start_time=19.57)	regret_based_insertion_v8q2
+18	InsertTaskOperator(tugboat_ids=[6], positions=[0], task_id=3, start_time=1.97)	regret_based_insertion_v8q2
+19	None	regret_based_insertion_v8q2
+20	None	regret_based_insertion_v8q2
+21	None	regret_based_insertion_v8q2
+22	None	regret_based_insertion_v8q2
+23	None	regret_based_insertion_v8q2
+24	None	regret_based_insertion_v8q2
+25	None	regret_based_insertion_v8q2
+26	None	regret_based_insertion_v8q2
+27	None	regret_based_insertion_v8q2
+28	None	regret_based_insertion_v8q2
+29	None	regret_based_insertion_v8q2
+30	None	regret_based_insertion_v8q2

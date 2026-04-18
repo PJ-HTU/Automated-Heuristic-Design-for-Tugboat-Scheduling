@@ -1,0 +1,52 @@
+-data: output\mtrsp\data\test_data\M_20_5_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task11 -> Task16 -> Task18 -> Depot
+  Tugboat 1: Depot -> Task15 -> Task19 -> Depot
+  Tugboat 2: Depot -> Task3 -> Task4 -> Task10 -> Task19 -> Depot
+  Tugboat 3: Depot -> Task9 -> Task17 -> Task20 -> Depot
+  Tugboat 4: Depot -> Task8 -> Task14 -> Task16 -> Task18 -> Depot
+
+Task Assignments:
+  Task 3: Served by [Tugboat2] at 2.70h
+  Task 4: Served by [Tugboat2] at 4.22h
+  Task 8: Served by [Tugboat4] at 8.20h
+  Task 9: Served by [Tugboat3] at 9.30h
+  Task 10: Served by [Tugboat2] at 10.40h
+  Task 11: Served by [Tugboat0] at 11.50h
+  Task 14: Served by [Tugboat4] at 14.80h
+  Task 15: Served by [Tugboat1] at 15.90h
+  Task 16: Served by [Tugboat0, Tugboat4] at 17.08h [COLLABORATIVE]
+  Task 17: Served by [Tugboat3] at 18.10h
+  Task 18: Served by [Tugboat0, Tugboat4] at 20.25h [COLLABORATIVE]
+  Task 19: Served by [Tugboat1, Tugboat2] at 20.30h [COLLABORATIVE]
+  Task 20: Served by [Tugboat3] at 21.40h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 99847.74838610001
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[3], task_id=9, start_time=9.3)	temporal_cluster_insert_x7k9
+1	AppendTaskOperator(tugboat_ids=[3], task_id=17, start_time=18.1)	temporal_cluster_insert_x7k9
+2	AppendTaskOperator(tugboat_ids=[1], task_id=15, start_time=15.9)	temporal_cluster_insert_x7k9
+3	AppendTaskOperator(tugboat_ids=[3], task_id=20, start_time=21.4)	temporal_cluster_insert_x7k9
+4	AppendTaskOperator(tugboat_ids=[4], task_id=8, start_time=8.2)	temporal_cluster_insert_x7k9
+5	AppendTaskOperator(tugboat_ids=[4], task_id=14, start_time=14.8)	temporal_cluster_insert_x7k9
+6	AppendTaskOperator(tugboat_ids=[0], task_id=11, start_time=11.5)	temporal_cluster_insert_x7k9
+7	AppendTaskOperator(tugboat_ids=[2], task_id=3, start_time=2.7)	temporal_cluster_insert_x7k9
+8	AppendTaskOperator(tugboat_ids=[2], task_id=4, start_time=4.2174000000000005)	temporal_cluster_insert_x7k9
+9	AppendTaskOperator(tugboat_ids=[2], task_id=10, start_time=10.4)	temporal_cluster_insert_x7k9
+10	AppendTaskOperator(tugboat_ids=[0, 4], task_id=16, start_time=17.0847)	temporal_cluster_insert_x7k9
+11	AppendTaskOperator(tugboat_ids=[1, 2], task_id=19, start_time=20.3)	temporal_cluster_insert_x7k9
+12	AppendTaskOperator(tugboat_ids=[0, 4], task_id=18, start_time=20.245600000000003)	temporal_cluster_insert_x7k9
+13	None	temporal_cluster_insert_x7k9
+14	None	temporal_cluster_insert_x7k9
+15	None	temporal_cluster_insert_x7k9
+16	None	temporal_cluster_insert_x7k9
+17	None	temporal_cluster_insert_x7k9
+18	None	temporal_cluster_insert_x7k9
+19	None	temporal_cluster_insert_x7k9
+20	None	temporal_cluster_insert_x7k9

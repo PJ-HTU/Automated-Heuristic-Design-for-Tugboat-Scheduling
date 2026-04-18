@@ -1,0 +1,73 @@
+-data: output\mtrsp\data\test_data\M_30_7_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task28 -> Depot
+  Tugboat 1: Depot -> Task8 -> Task20 -> Task25 -> Task28 -> Depot
+  Tugboat 2: Depot -> Task2 -> Task4 -> Task7 -> Task17 -> Task26 -> Task29 -> Depot
+  Tugboat 3: Depot -> Task19 -> Task22 -> Task23 -> Task27 -> Depot
+  Tugboat 4: Depot -> Task3 -> Task14 -> Task18 -> Task24 -> Depot
+  Tugboat 5: Depot -> Task1 -> Task11 -> Task15 -> Task29 -> Depot
+  Tugboat 6: Depot -> Task13 -> Task15 -> Task28 -> Depot
+
+Task Assignments:
+  Task 1: Served by [Tugboat5] at 0.80h
+  Task 2: Served by [Tugboat2] at 2.00h
+  Task 3: Served by [Tugboat4] at 1.97h
+  Task 4: Served by [Tugboat2] at 4.38h
+  Task 7: Served by [Tugboat2] at 7.05h
+  Task 8: Served by [Tugboat1] at 5.63h
+  Task 11: Served by [Tugboat5] at 7.83h
+  Task 13: Served by [Tugboat6] at 9.30h
+  Task 14: Served by [Tugboat4] at 10.03h
+  Task 15: Served by [Tugboat5, Tugboat6] at 11.73h [COLLABORATIVE]
+  Task 17: Served by [Tugboat2] at 12.23h
+  Task 18: Served by [Tugboat4] at 13.96h
+  Task 19: Served by [Tugboat3] at 13.70h
+  Task 20: Served by [Tugboat1] at 14.43h
+  Task 22: Served by [Tugboat3] at 16.17h
+  Task 23: Served by [Tugboat3] at 18.08h
+  Task 24: Served by [Tugboat4] at 19.62h
+  Task 25: Served by [Tugboat1] at 18.67h
+  Task 26: Served by [Tugboat2] at 18.83h
+  Task 27: Served by [Tugboat3] at 19.81h
+  Task 28: Served by [Tugboat0, Tugboat1, Tugboat6] at 22.28h [COLLABORATIVE]
+  Task 29: Served by [Tugboat2, Tugboat5] at 21.05h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 136030.3657911
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[3], task_id=19, start_time=13.7)	fuel_aware_feasible_m9x4
+1	AppendTaskOperator(tugboat_ids=[3], task_id=22, start_time=16.1659)	fuel_aware_feasible_m9x4
+2	AppendTaskOperator(tugboat_ids=[1], task_id=8, start_time=5.63)	fuel_aware_feasible_m9x4
+3	AppendTaskOperator(tugboat_ids=[3], task_id=23, start_time=18.0841)	fuel_aware_feasible_m9x4
+4	AppendTaskOperator(tugboat_ids=[1], task_id=20, start_time=14.43)	fuel_aware_feasible_m9x4
+5	AppendTaskOperator(tugboat_ids=[4], task_id=3, start_time=1.97)	fuel_aware_feasible_m9x4
+6	AppendTaskOperator(tugboat_ids=[4], task_id=14, start_time=10.03)	fuel_aware_feasible_m9x4
+7	AppendTaskOperator(tugboat_ids=[2], task_id=2, start_time=2.0032)	fuel_aware_feasible_m9x4
+8	AppendTaskOperator(tugboat_ids=[2], task_id=4, start_time=4.3804)	fuel_aware_feasible_m9x4
+9	AppendTaskOperator(tugboat_ids=[2], task_id=7, start_time=7.045299999999999)	fuel_aware_feasible_m9x4
+10	AppendTaskOperator(tugboat_ids=[1], task_id=25, start_time=18.669800000000002)	fuel_aware_feasible_m9x4
+11	AppendTaskOperator(tugboat_ids=[3], task_id=27, start_time=19.8136)	fuel_aware_feasible_m9x4
+12	AppendTaskOperator(tugboat_ids=[5], task_id=1, start_time=0.8037)	fuel_aware_feasible_m9x4
+13	AppendTaskOperator(tugboat_ids=[2], task_id=17, start_time=12.23)	fuel_aware_feasible_m9x4
+14	AppendTaskOperator(tugboat_ids=[5], task_id=11, start_time=7.83)	fuel_aware_feasible_m9x4
+15	AppendTaskOperator(tugboat_ids=[4], task_id=18, start_time=13.9647)	fuel_aware_feasible_m9x4
+16	AppendTaskOperator(tugboat_ids=[6], task_id=13, start_time=9.3)	fuel_aware_feasible_m9x4
+17	AppendTaskOperator(tugboat_ids=[4], task_id=24, start_time=19.6233)	fuel_aware_feasible_m9x4
+18	AppendTaskOperator(tugboat_ids=[2], task_id=26, start_time=18.83)	fuel_aware_feasible_m9x4
+19	AppendTaskOperator(tugboat_ids=[5, 6], task_id=15, start_time=11.7259)	fuel_aware_feasible_m9x4
+20	AppendTaskOperator(tugboat_ids=[2, 5], task_id=29, start_time=21.045499999999997)	fuel_aware_feasible_m9x4
+21	AppendTaskOperator(tugboat_ids=[0, 1, 6], task_id=28, start_time=22.2834)	fuel_aware_feasible_m9x4
+22	None	fuel_aware_feasible_m9x4
+23	None	fuel_aware_feasible_m9x4
+24	None	fuel_aware_feasible_m9x4
+25	None	fuel_aware_feasible_m9x4
+26	None	fuel_aware_feasible_m9x4
+27	None	fuel_aware_feasible_m9x4
+28	None	fuel_aware_feasible_m9x4
+29	None	fuel_aware_feasible_m9x4
+30	None	fuel_aware_feasible_m9x4

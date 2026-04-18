@@ -1,0 +1,49 @@
+-data: output\mtrsp\data\test_data\M_20_5_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task2 -> Task5 -> Task7 -> Task13 -> Task16 -> Task18 -> Depot
+  Tugboat 1: Depot -> Task2 -> Task5 -> Task7 -> Task13 -> Task16 -> Task18 -> Depot
+  Tugboat 2: Depot -> Task2 -> Task5 -> Task13 -> Task19 -> Depot
+  Tugboat 3: Depot -> Task2 -> Task5 -> Task19 -> Depot
+  Tugboat 4: Depot -> Task10 -> Task15 -> Task17 -> Depot
+
+Task Assignments:
+  Task 2: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 1.60h [COLLABORATIVE]
+  Task 5: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 4.90h [COLLABORATIVE]
+  Task 7: Served by [Tugboat0, Tugboat1] at 7.13h [COLLABORATIVE]
+  Task 10: Served by [Tugboat4] at 10.40h
+  Task 13: Served by [Tugboat0, Tugboat1, Tugboat2] at 13.70h [COLLABORATIVE]
+  Task 15: Served by [Tugboat4] at 15.90h
+  Task 16: Served by [Tugboat0, Tugboat1] at 17.00h [COLLABORATIVE]
+  Task 17: Served by [Tugboat4] at 20.12h
+  Task 18: Served by [Tugboat0, Tugboat1] at 20.16h [COLLABORATIVE]
+  Task 19: Served by [Tugboat2, Tugboat3] at 20.30h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 139486.62886360002
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0, 1, 2, 3], task_id=2, start_time=1.6)	spatiotemporal_bottleneck_matching_f2r9
+1	AppendTaskOperator(tugboat_ids=[0, 1, 2, 3], task_id=5, start_time=4.9)	spatiotemporal_bottleneck_matching_f2r9
+2	AppendTaskOperator(tugboat_ids=[0, 1], task_id=7, start_time=7.134)	spatiotemporal_bottleneck_matching_f2r9
+3	AppendTaskOperator(tugboat_ids=[0, 1, 2], task_id=13, start_time=13.7)	spatiotemporal_bottleneck_matching_f2r9
+4	AppendTaskOperator(tugboat_ids=[0, 1], task_id=16, start_time=17.0)	spatiotemporal_bottleneck_matching_f2r9
+5	AppendTaskOperator(tugboat_ids=[0, 1], task_id=18, start_time=20.1609)	spatiotemporal_bottleneck_matching_f2r9
+6	AppendTaskOperator(tugboat_ids=[2, 3], task_id=19, start_time=20.3)	spatiotemporal_bottleneck_matching_f2r9
+7	AppendTaskOperator(tugboat_ids=[4], task_id=10, start_time=10.4)	spatiotemporal_bottleneck_matching_f2r9
+8	AppendTaskOperator(tugboat_ids=[4], task_id=15, start_time=15.9)	spatiotemporal_bottleneck_matching_f2r9
+9	AppendTaskOperator(tugboat_ids=[4], task_id=17, start_time=20.1176)	spatiotemporal_bottleneck_matching_f2r9
+10	None	spatiotemporal_bottleneck_matching_f2r9
+11	None	spatiotemporal_bottleneck_matching_f2r9
+12	None	spatiotemporal_bottleneck_matching_f2r9
+13	None	spatiotemporal_bottleneck_matching_f2r9
+14	None	spatiotemporal_bottleneck_matching_f2r9
+15	None	spatiotemporal_bottleneck_matching_f2r9
+16	None	spatiotemporal_bottleneck_matching_f2r9
+17	None	spatiotemporal_bottleneck_matching_f2r9
+18	None	spatiotemporal_bottleneck_matching_f2r9
+19	None	spatiotemporal_bottleneck_matching_f2r9
+20	None	spatiotemporal_bottleneck_matching_f2r9

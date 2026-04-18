@@ -1,0 +1,60 @@
+-data: output\mtrsp\data\test_data\X_30_7_v2.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task2 -> Task7 -> Task13 -> Task20 -> Task26 -> Depot
+  Tugboat 1: Depot -> Task2 -> Task15 -> Task21 -> Depot
+  Tugboat 2: Depot -> Task22 -> Depot
+  Tugboat 3: Depot -> Task2 -> Task15 -> Task23 -> Depot
+  Tugboat 4: Depot -> Task15 -> Task26 -> Depot
+  Tugboat 5: Depot -> Task22 -> Depot
+  Tugboat 6: Depot -> Task22 -> Task26 -> Depot
+
+Task Assignments:
+  Task 2: Served by [Tugboat0, Tugboat1, Tugboat3] at 1.93h [COLLABORATIVE]
+  Task 7: Served by [Tugboat0] at 6.16h
+  Task 13: Served by [Tugboat0] at 10.50h
+  Task 15: Served by [Tugboat1, Tugboat3, Tugboat4] at 10.77h [COLLABORATIVE]
+  Task 20: Served by [Tugboat0] at 15.41h
+  Task 21: Served by [Tugboat1] at 15.85h
+  Task 22: Served by [Tugboat2, Tugboat5, Tugboat6] at 15.90h [COLLABORATIVE]
+  Task 23: Served by [Tugboat3] at 16.96h
+  Task 26: Served by [Tugboat0, Tugboat4, Tugboat6] at 18.83h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 249126.30940399997
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0, 1, 3], task_id=2, start_time=1.9349)	spatio_temporal_affinity_stash_v4m2
+1	AppendTaskOperator(tugboat_ids=[2, 5, 6], task_id=22, start_time=15.9)	spatio_temporal_affinity_stash_v4m2
+2	AppendTaskOperator(tugboat_ids=[1, 3, 4], task_id=15, start_time=10.77)	spatio_temporal_affinity_stash_v4m2
+3	AppendTaskOperator(tugboat_ids=[0], task_id=7, start_time=6.1602)	spatio_temporal_affinity_stash_v4m2
+4	AppendTaskOperator(tugboat_ids=[0], task_id=13, start_time=10.5038)	spatio_temporal_affinity_stash_v4m2
+5	AppendTaskOperator(tugboat_ids=[0], task_id=20, start_time=15.4123)	spatio_temporal_affinity_stash_v4m2
+6	AppendTaskOperator(tugboat_ids=[1], task_id=21, start_time=15.8458)	spatio_temporal_affinity_stash_v4m2
+7	AppendTaskOperator(tugboat_ids=[3], task_id=23, start_time=16.9604)	spatio_temporal_affinity_stash_v4m2
+8	AppendTaskOperator(tugboat_ids=[0, 4, 6], task_id=26, start_time=18.83)	spatio_temporal_affinity_stash_v4m2
+9	None	spatio_temporal_affinity_stash_v4m2
+10	None	spatio_temporal_affinity_stash_v4m2
+11	None	spatio_temporal_affinity_stash_v4m2
+12	None	spatio_temporal_affinity_stash_v4m2
+13	None	spatio_temporal_affinity_stash_v4m2
+14	None	spatio_temporal_affinity_stash_v4m2
+15	None	spatio_temporal_affinity_stash_v4m2
+16	None	spatio_temporal_affinity_stash_v4m2
+17	None	spatio_temporal_affinity_stash_v4m2
+18	None	spatio_temporal_affinity_stash_v4m2
+19	None	spatio_temporal_affinity_stash_v4m2
+20	None	spatio_temporal_affinity_stash_v4m2
+21	None	spatio_temporal_affinity_stash_v4m2
+22	None	spatio_temporal_affinity_stash_v4m2
+23	None	spatio_temporal_affinity_stash_v4m2
+24	None	spatio_temporal_affinity_stash_v4m2
+25	None	spatio_temporal_affinity_stash_v4m2
+26	None	spatio_temporal_affinity_stash_v4m2
+27	None	spatio_temporal_affinity_stash_v4m2
+28	None	spatio_temporal_affinity_stash_v4m2
+29	None	spatio_temporal_affinity_stash_v4m2
+30	None	spatio_temporal_affinity_stash_v4m2

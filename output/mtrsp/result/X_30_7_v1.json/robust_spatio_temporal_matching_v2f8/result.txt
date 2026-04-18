@@ -1,0 +1,70 @@
+-data: output\mtrsp\data\test_data\X_30_7_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task5 -> Task14 -> Task23 -> Task27 -> Depot
+  Tugboat 1: Depot -> Task5 -> Task14 -> Task20 -> Task23 -> Task27 -> Depot
+  Tugboat 2: Depot -> Task7 -> Task28 -> Depot
+  Tugboat 3: Depot -> Task4 -> Task9 -> Task19 -> Task28 -> Depot
+  Tugboat 4: Depot -> Task4 -> Task6 -> Task12 -> Task19 -> Task26 -> Depot
+  Tugboat 5: Depot -> Task2 -> Task3 -> Task11 -> Task15 -> Task18 -> Task25 -> Depot
+  Tugboat 6: Depot -> Task4 -> Task9 -> Task19 -> Task28 -> Depot
+
+Task Assignments:
+  Task 2: Served by [Tugboat5] at 1.23h
+  Task 3: Served by [Tugboat5] at 3.26h
+  Task 4: Served by [Tugboat3, Tugboat4, Tugboat6] at 2.70h [COLLABORATIVE]
+  Task 5: Served by [Tugboat0, Tugboat1] at 3.43h [COLLABORATIVE]
+  Task 6: Served by [Tugboat4] at 5.59h
+  Task 7: Served by [Tugboat2] at 4.90h
+  Task 9: Served by [Tugboat3, Tugboat6] at 6.37h [COLLABORATIVE]
+  Task 11: Served by [Tugboat5] at 7.83h
+  Task 12: Served by [Tugboat4] at 8.86h
+  Task 14: Served by [Tugboat0, Tugboat1] at 10.03h [COLLABORATIVE]
+  Task 15: Served by [Tugboat5] at 11.06h
+  Task 18: Served by [Tugboat5] at 13.55h
+  Task 19: Served by [Tugboat3, Tugboat4, Tugboat6] at 13.93h [COLLABORATIVE]
+  Task 20: Served by [Tugboat1] at 14.43h
+  Task 23: Served by [Tugboat0, Tugboat1] at 16.70h [COLLABORATIVE]
+  Task 25: Served by [Tugboat5] at 18.36h
+  Task 26: Served by [Tugboat4] at 19.15h
+  Task 27: Served by [Tugboat0, Tugboat1] at 20.15h [COLLABORATIVE]
+  Task 28: Served by [Tugboat2, Tugboat3, Tugboat6] at 20.30h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 178410.3326749
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[5], task_id=2, start_time=1.23)	robust_spatio_temporal_matching_v2f8
+1	AppendTaskOperator(tugboat_ids=[5], task_id=3, start_time=3.2611999999999997)	robust_spatio_temporal_matching_v2f8
+2	AppendTaskOperator(tugboat_ids=[5], task_id=11, start_time=7.83)	robust_spatio_temporal_matching_v2f8
+3	AppendTaskOperator(tugboat_ids=[5], task_id=15, start_time=11.060200000000002)	robust_spatio_temporal_matching_v2f8
+4	AppendTaskOperator(tugboat_ids=[5], task_id=18, start_time=13.5502)	robust_spatio_temporal_matching_v2f8
+5	AppendTaskOperator(tugboat_ids=[5], task_id=25, start_time=18.363300000000002)	robust_spatio_temporal_matching_v2f8
+6	AppendTaskOperator(tugboat_ids=[3, 4, 6], task_id=4, start_time=2.7)	robust_spatio_temporal_matching_v2f8
+7	AppendTaskOperator(tugboat_ids=[4], task_id=6, start_time=5.589300000000001)	robust_spatio_temporal_matching_v2f8
+8	AppendTaskOperator(tugboat_ids=[3, 6], task_id=9, start_time=6.37)	robust_spatio_temporal_matching_v2f8
+9	AppendTaskOperator(tugboat_ids=[4], task_id=12, start_time=8.857600000000001)	robust_spatio_temporal_matching_v2f8
+10	AppendTaskOperator(tugboat_ids=[0, 1], task_id=5, start_time=3.43)	robust_spatio_temporal_matching_v2f8
+11	AppendTaskOperator(tugboat_ids=[0, 1], task_id=14, start_time=10.03)	robust_spatio_temporal_matching_v2f8
+12	AppendTaskOperator(tugboat_ids=[1], task_id=20, start_time=14.43)	robust_spatio_temporal_matching_v2f8
+13	AppendTaskOperator(tugboat_ids=[0, 1], task_id=23, start_time=16.7041)	robust_spatio_temporal_matching_v2f8
+14	AppendTaskOperator(tugboat_ids=[0, 1], task_id=27, start_time=20.1541)	robust_spatio_temporal_matching_v2f8
+15	AppendTaskOperator(tugboat_ids=[3, 4, 6], task_id=19, start_time=13.934600000000001)	robust_spatio_temporal_matching_v2f8
+16	AppendTaskOperator(tugboat_ids=[4], task_id=26, start_time=19.150100000000002)	robust_spatio_temporal_matching_v2f8
+17	AppendTaskOperator(tugboat_ids=[2], task_id=7, start_time=4.9)	robust_spatio_temporal_matching_v2f8
+18	AppendTaskOperator(tugboat_ids=[2, 3, 6], task_id=28, start_time=20.3)	robust_spatio_temporal_matching_v2f8
+19	None	robust_spatio_temporal_matching_v2f8
+20	None	robust_spatio_temporal_matching_v2f8
+21	None	robust_spatio_temporal_matching_v2f8
+22	None	robust_spatio_temporal_matching_v2f8
+23	None	robust_spatio_temporal_matching_v2f8
+24	None	robust_spatio_temporal_matching_v2f8
+25	None	robust_spatio_temporal_matching_v2f8
+26	None	robust_spatio_temporal_matching_v2f8
+27	None	robust_spatio_temporal_matching_v2f8
+28	None	robust_spatio_temporal_matching_v2f8
+29	None	robust_spatio_temporal_matching_v2f8
+30	None	robust_spatio_temporal_matching_v2f8

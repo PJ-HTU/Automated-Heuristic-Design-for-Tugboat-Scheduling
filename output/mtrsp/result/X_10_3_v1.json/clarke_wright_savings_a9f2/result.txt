@@ -1,0 +1,28 @@
+-data: output\mtrsp\data\test_data\X_10_3_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task4 -> Depot
+  Tugboat 1: Depot -> Task4 -> Depot
+  Tugboat 2: Depot -> Task4 -> Depot
+
+Task Assignments:
+  Task 4: Served by [Tugboat0, Tugboat1, Tugboat2] at 7.10h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 98469.7183472
+-trajectory:
+operation_id	operator	heuristic
+0	InsertTaskOperator(tugboat_ids=[0, 1, 2], positions=[0, 0, 0], task_id=4, start_time=7.1)	clarke_wright_savings_a9f2
+1	None	clarke_wright_savings_a9f2
+2	None	clarke_wright_savings_a9f2
+3	None	clarke_wright_savings_a9f2
+4	None	clarke_wright_savings_a9f2
+5	None	clarke_wright_savings_a9f2
+6	None	clarke_wright_savings_a9f2
+7	None	clarke_wright_savings_a9f2
+8	None	clarke_wright_savings_a9f2
+9	None	clarke_wright_savings_a9f2
+10	None	clarke_wright_savings_a9f2

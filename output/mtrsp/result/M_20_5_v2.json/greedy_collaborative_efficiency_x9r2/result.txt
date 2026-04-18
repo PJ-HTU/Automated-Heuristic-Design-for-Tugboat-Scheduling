@@ -1,0 +1,48 @@
+-data: output\mtrsp\data\test_data\M_20_5_v2.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task12 -> Depot
+  Tugboat 1: Depot -> Task6 -> Task8 -> Task11 -> Depot
+  Tugboat 2: Depot -> Task9 -> Task20 -> Depot
+  Tugboat 3: Depot -> Task18 -> Depot
+  Tugboat 4: Depot -> Task15 -> Task16 -> Depot
+
+Task Assignments:
+  Task 6: Served by [Tugboat1] at 6.00h
+  Task 8: Served by [Tugboat1] at 8.20h
+  Task 9: Served by [Tugboat2] at 9.30h
+  Task 11: Served by [Tugboat1] at 13.82h
+  Task 12: Served by [Tugboat0] at 12.60h
+  Task 15: Served by [Tugboat4] at 15.90h
+  Task 16: Served by [Tugboat4] at 17.36h
+  Task 18: Served by [Tugboat3] at 19.20h
+  Task 20: Served by [Tugboat2] at 21.39h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 127544.4108235
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[2], task_id=9, start_time=9.3)	greedy_collaborative_efficiency_x9r2
+1	AppendTaskOperator(tugboat_ids=[2], task_id=20, start_time=21.39)	greedy_collaborative_efficiency_x9r2
+2	AppendTaskOperator(tugboat_ids=[4], task_id=15, start_time=15.9)	greedy_collaborative_efficiency_x9r2
+3	AppendTaskOperator(tugboat_ids=[4], task_id=16, start_time=17.3555)	greedy_collaborative_efficiency_x9r2
+4	AppendTaskOperator(tugboat_ids=[0], task_id=12, start_time=12.6)	greedy_collaborative_efficiency_x9r2
+5	AppendTaskOperator(tugboat_ids=[3], task_id=18, start_time=19.2)	greedy_collaborative_efficiency_x9r2
+6	AppendTaskOperator(tugboat_ids=[1], task_id=6, start_time=6.0)	greedy_collaborative_efficiency_x9r2
+7	AppendTaskOperator(tugboat_ids=[1], task_id=8, start_time=8.2)	greedy_collaborative_efficiency_x9r2
+8	AppendTaskOperator(tugboat_ids=[1], task_id=11, start_time=13.815399999999999)	greedy_collaborative_efficiency_x9r2
+9	None	greedy_collaborative_efficiency_x9r2
+10	None	greedy_collaborative_efficiency_x9r2
+11	None	greedy_collaborative_efficiency_x9r2
+12	None	greedy_collaborative_efficiency_x9r2
+13	None	greedy_collaborative_efficiency_x9r2
+14	None	greedy_collaborative_efficiency_x9r2
+15	None	greedy_collaborative_efficiency_x9r2
+16	None	greedy_collaborative_efficiency_x9r2
+17	None	greedy_collaborative_efficiency_x9r2
+18	None	greedy_collaborative_efficiency_x9r2
+19	None	greedy_collaborative_efficiency_x9r2
+20	None	greedy_collaborative_efficiency_x9r2

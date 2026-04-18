@@ -1,0 +1,55 @@
+-data: output\mtrsp\data\test_data\M_30_7_v2.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task16 -> Depot
+  Tugboat 1: Depot -> Task16 -> Depot
+  Tugboat 2: Depot -> Task16 -> Depot
+  Tugboat 3: Not used
+  Tugboat 4: Depot -> Task15 -> Task25 -> Depot
+  Tugboat 5: Depot -> Task15 -> Task29 -> Depot
+  Tugboat 6: Depot -> Task16 -> Depot
+
+Task Assignments:
+  Task 15: Served by [Tugboat4, Tugboat5] at 10.77h [COLLABORATIVE]
+  Task 16: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat6] at 11.50h [COLLABORATIVE]
+  Task 25: Served by [Tugboat4] at 18.10h
+  Task 29: Served by [Tugboat5] at 21.03h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 270526.804235
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[4, 5], task_id=15, start_time=10.77)	nearest_neighbor_insertion_48f7
+1	InsertTaskOperator(tugboat_ids=[5], positions=[1], task_id=29, start_time=21.03)	nearest_neighbor_insertion_48f7
+2	InsertTaskOperator(tugboat_ids=[4], positions=[1], task_id=25, start_time=18.1)	nearest_neighbor_insertion_48f7
+3	AppendTaskOperator(tugboat_ids=[0, 1, 2, 6], task_id=16, start_time=11.5)	nearest_neighbor_insertion_48f7
+4	None	nearest_neighbor_insertion_48f7
+5	None	nearest_neighbor_insertion_48f7
+6	None	nearest_neighbor_insertion_48f7
+7	None	nearest_neighbor_insertion_48f7
+8	None	nearest_neighbor_insertion_48f7
+9	None	nearest_neighbor_insertion_48f7
+10	None	nearest_neighbor_insertion_48f7
+11	None	nearest_neighbor_insertion_48f7
+12	None	nearest_neighbor_insertion_48f7
+13	None	nearest_neighbor_insertion_48f7
+14	None	nearest_neighbor_insertion_48f7
+15	None	nearest_neighbor_insertion_48f7
+16	None	nearest_neighbor_insertion_48f7
+17	None	nearest_neighbor_insertion_48f7
+18	None	nearest_neighbor_insertion_48f7
+19	None	nearest_neighbor_insertion_48f7
+20	None	nearest_neighbor_insertion_48f7
+21	None	nearest_neighbor_insertion_48f7
+22	None	nearest_neighbor_insertion_48f7
+23	None	nearest_neighbor_insertion_48f7
+24	None	nearest_neighbor_insertion_48f7
+25	None	nearest_neighbor_insertion_48f7
+26	None	nearest_neighbor_insertion_48f7
+27	None	nearest_neighbor_insertion_48f7
+28	None	nearest_neighbor_insertion_48f7
+29	None	nearest_neighbor_insertion_48f7
+30	None	nearest_neighbor_insertion_48f7

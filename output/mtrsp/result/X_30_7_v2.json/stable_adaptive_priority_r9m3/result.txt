@@ -1,0 +1,58 @@
+-data: output\mtrsp\data\test_data\X_30_7_v2.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task9 -> Task19 -> Task26 -> Depot
+  Tugboat 1: Depot -> Task15 -> Task30 -> Depot
+  Tugboat 2: Depot -> Task2 -> Task15 -> Task30 -> Depot
+  Tugboat 3: Depot -> Task9 -> Task19 -> Task27 -> Depot
+  Tugboat 4: Depot -> Task2 -> Task15 -> Task30 -> Depot
+  Tugboat 5: Depot -> Task2 -> Task19 -> Task26 -> Depot
+  Tugboat 6: Depot -> Task9 -> Task19 -> Task26 -> Depot
+
+Task Assignments:
+  Task 2: Served by [Tugboat2, Tugboat4, Tugboat5] at 1.93h [COLLABORATIVE]
+  Task 9: Served by [Tugboat0, Tugboat3, Tugboat6] at 6.37h [COLLABORATIVE]
+  Task 15: Served by [Tugboat1, Tugboat2, Tugboat4] at 10.77h [COLLABORATIVE]
+  Task 19: Served by [Tugboat0, Tugboat3, Tugboat5, Tugboat6] at 13.70h [COLLABORATIVE]
+  Task 26: Served by [Tugboat0, Tugboat5, Tugboat6] at 18.83h [COLLABORATIVE]
+  Task 27: Served by [Tugboat3] at 19.57h
+  Task 30: Served by [Tugboat1, Tugboat2, Tugboat4] at 20.80h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 275891.6243179
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[2, 4, 5], task_id=2, start_time=1.9349)	stable_adaptive_priority_r9m3
+1	AppendTaskOperator(tugboat_ids=[0, 3, 6], task_id=9, start_time=6.37)	stable_adaptive_priority_r9m3
+2	AppendTaskOperator(tugboat_ids=[1, 2, 4], task_id=15, start_time=10.77)	stable_adaptive_priority_r9m3
+3	AppendTaskOperator(tugboat_ids=[0, 3, 5, 6], task_id=19, start_time=13.7)	stable_adaptive_priority_r9m3
+4	AppendTaskOperator(tugboat_ids=[1, 2, 4], task_id=30, start_time=20.8)	stable_adaptive_priority_r9m3
+5	AppendTaskOperator(tugboat_ids=[0, 5, 6], task_id=26, start_time=18.83)	stable_adaptive_priority_r9m3
+6	AppendTaskOperator(tugboat_ids=[3], task_id=27, start_time=19.57)	stable_adaptive_priority_r9m3
+7	None	stable_adaptive_priority_r9m3
+8	None	stable_adaptive_priority_r9m3
+9	None	stable_adaptive_priority_r9m3
+10	None	stable_adaptive_priority_r9m3
+11	None	stable_adaptive_priority_r9m3
+12	None	stable_adaptive_priority_r9m3
+13	None	stable_adaptive_priority_r9m3
+14	None	stable_adaptive_priority_r9m3
+15	None	stable_adaptive_priority_r9m3
+16	None	stable_adaptive_priority_r9m3
+17	None	stable_adaptive_priority_r9m3
+18	None	stable_adaptive_priority_r9m3
+19	None	stable_adaptive_priority_r9m3
+20	None	stable_adaptive_priority_r9m3
+21	None	stable_adaptive_priority_r9m3
+22	None	stable_adaptive_priority_r9m3
+23	None	stable_adaptive_priority_r9m3
+24	None	stable_adaptive_priority_r9m3
+25	None	stable_adaptive_priority_r9m3
+26	None	stable_adaptive_priority_r9m3
+27	None	stable_adaptive_priority_r9m3
+28	None	stable_adaptive_priority_r9m3
+29	None	stable_adaptive_priority_r9m3
+30	None	stable_adaptive_priority_r9m3

@@ -1,0 +1,48 @@
+-data: output\mtrsp\data\test_data\M_20_5_v2.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task10 -> Task14 -> Task19 -> Depot
+  Tugboat 1: Depot -> Task10 -> Task14 -> Task19 -> Depot
+  Tugboat 2: Depot -> Task10 -> Task14 -> Task19 -> Depot
+  Tugboat 3: Depot -> Task10 -> Task14 -> Task19 -> Depot
+  Tugboat 4: Depot -> Task2 -> Task6 -> Task9 -> Task15 -> Task16 -> Task18 -> Depot
+
+Task Assignments:
+  Task 2: Served by [Tugboat4] at 2.53h
+  Task 6: Served by [Tugboat4] at 6.00h
+  Task 9: Served by [Tugboat4] at 10.08h
+  Task 10: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 10.40h [COLLABORATIVE]
+  Task 14: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 14.80h [COLLABORATIVE]
+  Task 15: Served by [Tugboat4] at 15.90h
+  Task 16: Served by [Tugboat4] at 17.36h
+  Task 18: Served by [Tugboat4] at 19.75h
+  Task 19: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 20.30h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 142597.3147768
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0, 1, 2, 3], task_id=10, start_time=10.4)	greedy_collaborative_sync_x7r2
+1	AppendTaskOperator(tugboat_ids=[0, 1, 2, 3], task_id=14, start_time=14.8)	greedy_collaborative_sync_x7r2
+2	AppendTaskOperator(tugboat_ids=[0, 1, 2, 3], task_id=19, start_time=20.3)	greedy_collaborative_sync_x7r2
+3	AppendTaskOperator(tugboat_ids=[4], task_id=2, start_time=2.5331)	greedy_collaborative_sync_x7r2
+4	AppendTaskOperator(tugboat_ids=[4], task_id=6, start_time=6.0)	greedy_collaborative_sync_x7r2
+5	AppendTaskOperator(tugboat_ids=[4], task_id=9, start_time=10.0842)	greedy_collaborative_sync_x7r2
+6	AppendTaskOperator(tugboat_ids=[4], task_id=15, start_time=15.9)	greedy_collaborative_sync_x7r2
+7	AppendTaskOperator(tugboat_ids=[4], task_id=16, start_time=17.3555)	greedy_collaborative_sync_x7r2
+8	AppendTaskOperator(tugboat_ids=[4], task_id=18, start_time=19.747999999999998)	greedy_collaborative_sync_x7r2
+9	None	greedy_collaborative_sync_x7r2
+10	None	greedy_collaborative_sync_x7r2
+11	None	greedy_collaborative_sync_x7r2
+12	None	greedy_collaborative_sync_x7r2
+13	None	greedy_collaborative_sync_x7r2
+14	None	greedy_collaborative_sync_x7r2
+15	None	greedy_collaborative_sync_x7r2
+16	None	greedy_collaborative_sync_x7r2
+17	None	greedy_collaborative_sync_x7r2
+18	None	greedy_collaborative_sync_x7r2
+19	None	greedy_collaborative_sync_x7r2
+20	None	greedy_collaborative_sync_x7r2

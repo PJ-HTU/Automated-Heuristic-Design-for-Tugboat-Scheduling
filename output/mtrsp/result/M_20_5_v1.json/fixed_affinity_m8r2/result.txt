@@ -1,0 +1,53 @@
+-data: output\mtrsp\data\test_data\M_20_5_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task2 -> Task3 -> Task4 -> Task10 -> Task15 -> Task16 -> Task18 -> Depot
+  Tugboat 1: Depot -> Task2 -> Task6 -> Task8 -> Task14 -> Task16 -> Task18 -> Depot
+  Tugboat 2: Depot -> Task2 -> Task9 -> Task20 -> Depot
+  Tugboat 3: Depot -> Task2 -> Task17 -> Task19 -> Depot
+  Tugboat 4: Depot -> Task19 -> Depot
+
+Task Assignments:
+  Task 2: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 1.60h [COLLABORATIVE]
+  Task 3: Served by [Tugboat0] at 4.18h
+  Task 4: Served by [Tugboat0] at 5.70h
+  Task 6: Served by [Tugboat1] at 6.00h
+  Task 8: Served by [Tugboat1] at 8.59h
+  Task 9: Served by [Tugboat2] at 9.30h
+  Task 10: Served by [Tugboat0] at 10.40h
+  Task 14: Served by [Tugboat1] at 14.80h
+  Task 15: Served by [Tugboat0] at 15.90h
+  Task 16: Served by [Tugboat0, Tugboat1] at 18.33h [COLLABORATIVE]
+  Task 17: Served by [Tugboat3] at 18.10h
+  Task 18: Served by [Tugboat0, Tugboat1] at 21.49h [COLLABORATIVE]
+  Task 19: Served by [Tugboat3, Tugboat4] at 20.30h [COLLABORATIVE]
+  Task 20: Served by [Tugboat2] at 21.40h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 93709.6814801
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0, 1, 2, 3], task_id=2, start_time=1.6)	fixed_affinity_m8r2
+1	AppendTaskOperator(tugboat_ids=[1], task_id=6, start_time=6.0)	fixed_affinity_m8r2
+2	AppendTaskOperator(tugboat_ids=[3], task_id=17, start_time=18.1)	fixed_affinity_m8r2
+3	AppendTaskOperator(tugboat_ids=[1], task_id=8, start_time=8.5889)	fixed_affinity_m8r2
+4	AppendTaskOperator(tugboat_ids=[1], task_id=14, start_time=14.8)	fixed_affinity_m8r2
+5	AppendTaskOperator(tugboat_ids=[3, 4], task_id=19, start_time=20.3)	fixed_affinity_m8r2
+6	AppendTaskOperator(tugboat_ids=[2], task_id=9, start_time=9.3)	fixed_affinity_m8r2
+7	AppendTaskOperator(tugboat_ids=[2], task_id=20, start_time=21.4)	fixed_affinity_m8r2
+8	AppendTaskOperator(tugboat_ids=[0], task_id=3, start_time=4.1845)	fixed_affinity_m8r2
+9	AppendTaskOperator(tugboat_ids=[0], task_id=4, start_time=5.7019)	fixed_affinity_m8r2
+10	AppendTaskOperator(tugboat_ids=[0], task_id=10, start_time=10.4)	fixed_affinity_m8r2
+11	AppendTaskOperator(tugboat_ids=[0], task_id=15, start_time=15.9)	fixed_affinity_m8r2
+12	AppendTaskOperator(tugboat_ids=[0, 1], task_id=16, start_time=18.3324)	fixed_affinity_m8r2
+13	AppendTaskOperator(tugboat_ids=[0, 1], task_id=18, start_time=21.4933)	fixed_affinity_m8r2
+14	None	fixed_affinity_m8r2
+15	None	fixed_affinity_m8r2
+16	None	fixed_affinity_m8r2
+17	None	fixed_affinity_m8r2
+18	None	fixed_affinity_m8r2
+19	None	fixed_affinity_m8r2
+20	None	fixed_affinity_m8r2

@@ -1,0 +1,56 @@
+-data: output\mtrsp\data\test_data\M_30_7_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task30 -> Depot
+  Tugboat 1: Depot -> Task19 -> Task20 -> Task24 -> Depot
+  Tugboat 2: Depot -> Task28 -> Depot
+  Tugboat 3: Depot -> Task28 -> Depot
+  Tugboat 4: Depot -> Task30 -> Depot
+  Tugboat 5: Depot -> Task30 -> Depot
+  Tugboat 6: Depot -> Task28 -> Depot
+
+Task Assignments:
+  Task 19: Served by [Tugboat1] at 13.70h
+  Task 20: Served by [Tugboat1] at 16.08h
+  Task 24: Served by [Tugboat1] at 19.12h
+  Task 28: Served by [Tugboat2, Tugboat3, Tugboat6] at 20.30h [COLLABORATIVE]
+  Task 30: Served by [Tugboat0, Tugboat4, Tugboat5] at 21.43h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 274253.5355285
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0, 4, 5], task_id=30, start_time=21.43)	stabilized_regret_s9m4
+1	AppendTaskOperator(tugboat_ids=[2, 3, 6], task_id=28, start_time=20.3)	stabilized_regret_s9m4
+2	AppendTaskOperator(tugboat_ids=[1], task_id=19, start_time=13.7)	stabilized_regret_s9m4
+3	AppendTaskOperator(tugboat_ids=[1], task_id=20, start_time=16.078)	stabilized_regret_s9m4
+4	AppendTaskOperator(tugboat_ids=[1], task_id=24, start_time=19.1171)	stabilized_regret_s9m4
+5	None	stabilized_regret_s9m4
+6	None	stabilized_regret_s9m4
+7	None	stabilized_regret_s9m4
+8	None	stabilized_regret_s9m4
+9	None	stabilized_regret_s9m4
+10	None	stabilized_regret_s9m4
+11	None	stabilized_regret_s9m4
+12	None	stabilized_regret_s9m4
+13	None	stabilized_regret_s9m4
+14	None	stabilized_regret_s9m4
+15	None	stabilized_regret_s9m4
+16	None	stabilized_regret_s9m4
+17	None	stabilized_regret_s9m4
+18	None	stabilized_regret_s9m4
+19	None	stabilized_regret_s9m4
+20	None	stabilized_regret_s9m4
+21	None	stabilized_regret_s9m4
+22	None	stabilized_regret_s9m4
+23	None	stabilized_regret_s9m4
+24	None	stabilized_regret_s9m4
+25	None	stabilized_regret_s9m4
+26	None	stabilized_regret_s9m4
+27	None	stabilized_regret_s9m4
+28	None	stabilized_regret_s9m4
+29	None	stabilized_regret_s9m4
+30	None	stabilized_regret_s9m4

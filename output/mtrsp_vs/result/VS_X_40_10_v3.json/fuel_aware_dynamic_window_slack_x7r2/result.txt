@@ -1,0 +1,65 @@
+-data: src\problems\mtrsp_vs\instances_model2_vs\VS_X_40_10_v3.json
+-current_solution:
+MTRSP-VS Solution:
+================================================================================
+Tugboat Routes (with transit speeds):
+  Tugboat 0: Not used
+  Tugboat 1: Not used
+  Tugboat 2: Not used
+  Tugboat 3: Not used
+  Tugboat 4: Not used
+  Tugboat 5: Not used
+  Tugboat 6: Not used
+  Tugboat 7: Not used
+  Tugboat 8: Not used
+  Tugboat 9: Not used
+
+Task Assignments (with service speeds and start times):
+  No tasks executed
+================================================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 4000000.0
+-trajectory:
+operation_id	operator	heuristic
+0	<src.util.util.AppendTaskOperator object at 0x000002AA1D5B5150>	fuel_aware_dynamic_window_slack_x7r2
+1	<src.util.util.AppendTaskOperator object at 0x000002AA1D59BB50>	fuel_aware_dynamic_window_slack_x7r2
+2	<src.util.util.AppendTaskOperator object at 0x000002AA1CC79690>	fuel_aware_dynamic_window_slack_x7r2
+3	<src.util.util.AppendTaskOperator object at 0x000002AA1AD19110>	fuel_aware_dynamic_window_slack_x7r2
+4	<src.util.util.AppendTaskOperator object at 0x000002AA1AD18210>	fuel_aware_dynamic_window_slack_x7r2
+5	<src.util.util.AppendTaskOperator object at 0x000002AA1AD18690>	fuel_aware_dynamic_window_slack_x7r2
+6	<src.util.util.AppendTaskOperator object at 0x000002AA1AD1B590>	fuel_aware_dynamic_window_slack_x7r2
+7	<src.util.util.AppendTaskOperator object at 0x000002AA1AD1AD10>	fuel_aware_dynamic_window_slack_x7r2
+8	<src.util.util.AppendTaskOperator object at 0x000002AA1AD180D0>	fuel_aware_dynamic_window_slack_x7r2
+9	<src.util.util.AppendTaskOperator object at 0x000002AA1AD18F50>	fuel_aware_dynamic_window_slack_x7r2
+10	<src.util.util.AppendTaskOperator object at 0x000002AA1AD19B90>	fuel_aware_dynamic_window_slack_x7r2
+11	<src.util.util.AppendTaskOperator object at 0x000002AA1AD1A210>	fuel_aware_dynamic_window_slack_x7r2
+12	<src.util.util.AppendTaskOperator object at 0x000002AA1AD1BA10>	fuel_aware_dynamic_window_slack_x7r2
+13	<src.util.util.AppendTaskOperator object at 0x000002AA1AD18E10>	fuel_aware_dynamic_window_slack_x7r2
+14	<src.util.util.AppendTaskOperator object at 0x000002AA1AD1A110>	fuel_aware_dynamic_window_slack_x7r2
+15	<src.util.util.AppendTaskOperator object at 0x000002AA1AD18190>	fuel_aware_dynamic_window_slack_x7r2
+16	<src.util.util.AppendTaskOperator object at 0x000002AA1AD1AB10>	fuel_aware_dynamic_window_slack_x7r2
+17	<src.util.util.AppendTaskOperator object at 0x000002AA1AD18910>	fuel_aware_dynamic_window_slack_x7r2
+18	<src.util.util.AppendTaskOperator object at 0x000002AA1AD18950>	fuel_aware_dynamic_window_slack_x7r2
+19	<src.util.util.AppendTaskOperator object at 0x000002AA1AD18E90>	fuel_aware_dynamic_window_slack_x7r2
+20	<src.util.util.AppendTaskOperator object at 0x000002AA1AD1A510>	fuel_aware_dynamic_window_slack_x7r2
+21	<src.util.util.AppendTaskOperator object at 0x000002AA1AD1B1D0>	fuel_aware_dynamic_window_slack_x7r2
+22	<src.util.util.AppendTaskOperator object at 0x000002AA1AD19010>	fuel_aware_dynamic_window_slack_x7r2
+23	<src.util.util.AppendTaskOperator object at 0x000002AA1AD1BD90>	fuel_aware_dynamic_window_slack_x7r2
+24	<src.util.util.AppendTaskOperator object at 0x000002AA1AD1B410>	fuel_aware_dynamic_window_slack_x7r2
+25	<src.util.util.AppendTaskOperator object at 0x000002AA1AD19FD0>	fuel_aware_dynamic_window_slack_x7r2
+26	<src.util.util.AppendTaskOperator object at 0x000002AA1AD1B810>	fuel_aware_dynamic_window_slack_x7r2
+27	<src.util.util.AppendTaskOperator object at 0x000002AA1AD19990>	fuel_aware_dynamic_window_slack_x7r2
+28	<src.util.util.AppendTaskOperator object at 0x000002AA1AD1B290>	fuel_aware_dynamic_window_slack_x7r2
+29	<src.util.util.AppendTaskOperator object at 0x000002AA1AD1B750>	fuel_aware_dynamic_window_slack_x7r2
+30	<src.util.util.AppendTaskOperator object at 0x000002AA1AD1AA50>	fuel_aware_dynamic_window_slack_x7r2
+31	<src.util.util.AppendTaskOperator object at 0x000002AA1AD1B850>	fuel_aware_dynamic_window_slack_x7r2
+32	<src.util.util.AppendTaskOperator object at 0x000002AA1AD18510>	fuel_aware_dynamic_window_slack_x7r2
+33	<src.util.util.AppendTaskOperator object at 0x000002AA1AD1A890>	fuel_aware_dynamic_window_slack_x7r2
+34	<src.util.util.AppendTaskOperator object at 0x000002AA1AD19290>	fuel_aware_dynamic_window_slack_x7r2
+35	<src.util.util.AppendTaskOperator object at 0x000002AA1AD19150>	fuel_aware_dynamic_window_slack_x7r2
+36	<src.util.util.AppendTaskOperator object at 0x000002AA1AD1A7D0>	fuel_aware_dynamic_window_slack_x7r2
+37	<src.util.util.AppendTaskOperator object at 0x000002AA1AD1BED0>	fuel_aware_dynamic_window_slack_x7r2
+38	<src.util.util.AppendTaskOperator object at 0x000002AA1AD185D0>	fuel_aware_dynamic_window_slack_x7r2
+39	<src.util.util.AppendTaskOperator object at 0x000002AA1C049B50>	fuel_aware_dynamic_window_slack_x7r2
+40	<src.util.util.AppendTaskOperator object at 0x000002AA1C04B950>	fuel_aware_dynamic_window_slack_x7r2

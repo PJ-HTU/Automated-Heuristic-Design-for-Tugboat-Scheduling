@@ -1,0 +1,39 @@
+-data: src\problems\mtrsp\instances\X_10_5_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task1 -> Task2 -> Task4 -> Task6 -> Task7 -> Task9 -> Depot
+  Tugboat 1: Depot -> Task8 -> Depot
+  Tugboat 2: Depot -> Task8 -> Depot
+  Tugboat 3: Depot -> Task7 -> Depot
+  Tugboat 4: Depot -> Task1 -> Task3 -> Task5 -> Task6 -> Task7 -> Task10 -> Depot
+
+Task Assignments:
+  Task 1: Served by [Tugboat0, Tugboat4] at 1.13h [COLLABORATIVE]
+  Task 2: Served by [Tugboat0] at 4.00h
+  Task 3: Served by [Tugboat4] at 4.90h
+  Task 4: Served by [Tugboat0] at 8.11h
+  Task 5: Served by [Tugboat4] at 9.30h
+  Task 6: Served by [Tugboat0, Tugboat4] at 12.35h [COLLABORATIVE]
+  Task 7: Served by [Tugboat0, Tugboat3, Tugboat4] at 14.98h [COLLABORATIVE]
+  Task 8: Served by [Tugboat1, Tugboat2] at 15.90h [COLLABORATIVE]
+  Task 9: Served by [Tugboat0] at 18.10h
+  Task 10: Served by [Tugboat4] at 20.30h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 30212.970368700007
+-trajectory:
+operation_id	operator	heuristic
+0	InsertTaskOperator(tugboat_ids=[0, 4], positions=[0, 0], task_id=1, start_time=1.129)	fuel_aware_feasible_m9x2
+1	InsertTaskOperator(tugboat_ids=[0], positions=[1], task_id=2, start_time=3.998)	fuel_aware_feasible_m9x2
+2	InsertTaskOperator(tugboat_ids=[4], positions=[1], task_id=3, start_time=4.9)	fuel_aware_feasible_m9x2
+3	InsertTaskOperator(tugboat_ids=[0], positions=[2], task_id=4, start_time=8.1125)	fuel_aware_feasible_m9x2
+4	InsertTaskOperator(tugboat_ids=[4], positions=[2], task_id=5, start_time=9.3)	fuel_aware_feasible_m9x2
+5	InsertTaskOperator(tugboat_ids=[0, 4], positions=[3, 3], task_id=6, start_time=12.347800000000001)	fuel_aware_feasible_m9x2
+6	InsertTaskOperator(tugboat_ids=[0, 3, 4], positions=[4, 0, 4], task_id=7, start_time=14.9844)	fuel_aware_feasible_m9x2
+7	InsertTaskOperator(tugboat_ids=[1, 2], positions=[0, 0], task_id=8, start_time=15.9)	fuel_aware_feasible_m9x2
+8	InsertTaskOperator(tugboat_ids=[0], positions=[5], task_id=9, start_time=18.1)	fuel_aware_feasible_m9x2
+9	InsertTaskOperator(tugboat_ids=[4], positions=[5], task_id=10, start_time=20.3)	fuel_aware_feasible_m9x2
+10	None	fuel_aware_feasible_m9x2

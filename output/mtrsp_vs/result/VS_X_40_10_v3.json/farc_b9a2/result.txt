@@ -1,0 +1,86 @@
+-data: src\problems\mtrsp_vs\instances_model2_vs\VS_X_40_10_v3.json
+-current_solution:
+MTRSP-VS Solution:
+================================================================================
+Tugboat Routes (with transit speeds):
+  Tugboat 0: Depot -[Fast]-> Task2 -[Slow]-> Task38 -[Medium]-> Depot
+  Tugboat 1: Depot -[Slow]-> Task30 -[Slow]-> Depot
+  Tugboat 2: Depot -[Fast]-> Task3 -[Medium]-> Task7 -[Fast]-> Task13 -[Slow]-> Task18 -[Medium]-> Task24 -[Slow]-> Task29 -[Slow]-> Depot
+  Tugboat 3: Depot -[Slow]-> Task27 -[Slow]-> Task33 -[Slow]-> Depot
+  Tugboat 4: Depot -[Fast]-> Task3 -[Slow]-> Task37 -[Medium]-> Depot
+  Tugboat 5: Depot -[Slow]-> Task30 -[Slow]-> Depot
+  Tugboat 6: Depot -[Fast]-> Task2 -[Slow]-> Task38 -[Medium]-> Depot
+  Tugboat 7: Depot -[Slow]-> Task27 -[Slow]-> Task36 -[Medium]-> Depot
+  Tugboat 8: Depot -[Slow]-> Task6 -[Medium]-> Task8 -[Fast]-> Task11 -[Slow]-> Task15 -[Fast]-> Task20 -[Medium]-> Task23 -[Medium]-> Task31 -[Slow]-> Depot
+  Tugboat 9: Depot -[Slow]-> Task6 -[Slow]-> Task25 -[Fast]-> Task32 -[Slow]-> Depot
+
+Task Assignments (with service speeds and start times):
+  Task 2: [Tugboat0, Tugboat6] at 1.35h, Service Speed: Slow [COLLABORATIVE]
+  Task 3: [Tugboat2, Tugboat4] at 1.60h, Service Speed: Slow [COLLABORATIVE]
+  Task 6: [Tugboat8, Tugboat9] at 3.25h, Service Speed: Slow [COLLABORATIVE]
+  Task 7: [Tugboat2] at 4.21h, Service Speed: Slow
+  Task 8: [Tugboat8] at 4.72h, Service Speed: Slow
+  Task 11: [Tugboat8] at 6.51h, Service Speed: Slow
+  Task 13: [Tugboat2] at 7.14h, Service Speed: Slow
+  Task 15: [Tugboat8] at 8.77h, Service Speed: Slow
+  Task 18: [Tugboat2] at 10.37h, Service Speed: Slow
+  Task 20: [Tugboat8] at 11.53h, Service Speed: Slow
+  Task 23: [Tugboat8] at 13.18h, Service Speed: Slow
+  Task 24: [Tugboat2] at 13.15h, Service Speed: Slow
+  Task 25: [Tugboat9] at 13.70h, Service Speed: Slow
+  Task 27: [Tugboat3, Tugboat7] at 14.80h, Service Speed: Slow [COLLABORATIVE]
+  Task 29: [Tugboat2] at 15.90h, Service Speed: Slow
+  Task 30: [Tugboat1, Tugboat5] at 16.45h, Service Speed: Slow [COLLABORATIVE]
+  Task 31: [Tugboat8] at 17.00h, Service Speed: Slow
+  Task 32: [Tugboat9] at 17.89h, Service Speed: Slow
+  Task 33: [Tugboat3] at 18.10h, Service Speed: Slow
+  Task 36: [Tugboat7] at 19.75h, Service Speed: Slow
+  Task 37: [Tugboat4] at 20.30h, Service Speed: Medium
+  Task 38: [Tugboat0, Tugboat6] at 20.85h, Service Speed: Fast [COLLABORATIVE]
+================================================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 1834200.818374322
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[2, 4], transit_speeds_to=[2, 2], transit_speeds_from=[0, 0], task_id=3, start_time=1.6, service_speed=0)	farc_b9a2
+1	AppendTaskOperator(tugboat_ids=[0, 6], transit_speeds_to=[2, 2], transit_speeds_from=[0, 0], task_id=2, start_time=1.3506783024861226, service_speed=0)	farc_b9a2
+2	AppendTaskOperator(tugboat_ids=[0, 6], transit_speeds_to=[0, 0], transit_speeds_from=[1, 1], task_id=38, start_time=20.85, service_speed=2)	farc_b9a2
+3	AppendTaskOperator(tugboat_ids=[1, 5], transit_speeds_to=[0, 0], transit_speeds_from=[0, 0], task_id=30, start_time=16.45, service_speed=0)	farc_b9a2
+4	AppendTaskOperator(tugboat_ids=[4], transit_speeds_to=[0], transit_speeds_from=[1], task_id=37, start_time=20.3, service_speed=1)	farc_b9a2
+5	AppendTaskOperator(tugboat_ids=[8, 9], transit_speeds_to=[0, 0], transit_speeds_from=[0, 0], task_id=6, start_time=3.25, service_speed=0)	farc_b9a2
+6	AppendTaskOperator(tugboat_ids=[3, 7], transit_speeds_to=[0, 0], transit_speeds_from=[0, 0], task_id=27, start_time=14.8, service_speed=0)	farc_b9a2
+7	AppendTaskOperator(tugboat_ids=[2], transit_speeds_to=[1], transit_speeds_from=[0], task_id=7, start_time=4.2056108707917765, service_speed=0)	farc_b9a2
+8	AppendTaskOperator(tugboat_ids=[7], transit_speeds_to=[0], transit_speeds_from=[1], task_id=36, start_time=19.75, service_speed=0)	farc_b9a2
+9	AppendTaskOperator(tugboat_ids=[3], transit_speeds_to=[0], transit_speeds_from=[0], task_id=33, start_time=18.1, service_speed=0)	farc_b9a2
+10	AppendTaskOperator(tugboat_ids=[9], transit_speeds_to=[0], transit_speeds_from=[0], task_id=25, start_time=13.7, service_speed=0)	farc_b9a2
+11	AppendTaskOperator(tugboat_ids=[8], transit_speeds_to=[1], transit_speeds_from=[0], task_id=8, start_time=4.7208083223178505, service_speed=0)	farc_b9a2
+12	AppendTaskOperator(tugboat_ids=[8], transit_speeds_to=[2], transit_speeds_from=[0], task_id=11, start_time=6.506735291362469, service_speed=0)	farc_b9a2
+13	AppendTaskOperator(tugboat_ids=[2], transit_speeds_to=[2], transit_speeds_from=[0], task_id=13, start_time=7.142656411012505, service_speed=0)	farc_b9a2
+14	AppendTaskOperator(tugboat_ids=[8], transit_speeds_to=[0], transit_speeds_from=[0], task_id=15, start_time=8.768259963608138, service_speed=0)	farc_b9a2
+15	AppendTaskOperator(tugboat_ids=[2], transit_speeds_to=[0], transit_speeds_from=[0], task_id=18, start_time=10.373087457053124, service_speed=0)	farc_b9a2
+16	AppendTaskOperator(tugboat_ids=[8], transit_speeds_to=[2], transit_speeds_from=[0], task_id=20, start_time=11.530634324919548, service_speed=0)	farc_b9a2
+17	AppendTaskOperator(tugboat_ids=[2], transit_speeds_to=[1], transit_speeds_from=[0], task_id=24, start_time=13.15, service_speed=0)	farc_b9a2
+18	AppendTaskOperator(tugboat_ids=[8], transit_speeds_to=[1], transit_speeds_from=[0], task_id=23, start_time=13.177676862331367, service_speed=0)	farc_b9a2
+19	AppendTaskOperator(tugboat_ids=[2], transit_speeds_to=[0], transit_speeds_from=[0], task_id=29, start_time=15.9, service_speed=0)	farc_b9a2
+20	AppendTaskOperator(tugboat_ids=[8], transit_speeds_to=[1], transit_speeds_from=[0], task_id=31, start_time=17.0, service_speed=0)	farc_b9a2
+21	AppendTaskOperator(tugboat_ids=[9], transit_speeds_to=[2], transit_speeds_from=[0], task_id=32, start_time=17.88832737120397, service_speed=0)	farc_b9a2
+22	None	farc_b9a2
+23	None	farc_b9a2
+24	None	farc_b9a2
+25	None	farc_b9a2
+26	None	farc_b9a2
+27	None	farc_b9a2
+28	None	farc_b9a2
+29	None	farc_b9a2
+30	None	farc_b9a2
+31	None	farc_b9a2
+32	None	farc_b9a2
+33	None	farc_b9a2
+34	None	farc_b9a2
+35	None	farc_b9a2
+36	None	farc_b9a2
+37	None	farc_b9a2
+38	None	farc_b9a2
+39	None	farc_b9a2
+40	None	farc_b9a2

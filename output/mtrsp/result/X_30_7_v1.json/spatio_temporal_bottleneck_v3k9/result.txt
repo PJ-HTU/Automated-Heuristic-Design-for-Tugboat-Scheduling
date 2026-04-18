@@ -1,0 +1,58 @@
+-data: output\mtrsp\data\test_data\X_30_7_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task10 -> Task16 -> Task30 -> Depot
+  Tugboat 1: Depot -> Task10 -> Task16 -> Task30 -> Depot
+  Tugboat 2: Depot -> Task10 -> Task16 -> Task20 -> Task26 -> Depot
+  Tugboat 3: Depot -> Task22 -> Task28 -> Depot
+  Tugboat 4: Depot -> Task22 -> Task28 -> Depot
+  Tugboat 5: Depot -> Task22 -> Task30 -> Depot
+  Tugboat 6: Depot -> Task22 -> Task28 -> Depot
+
+Task Assignments:
+  Task 10: Served by [Tugboat0, Tugboat1, Tugboat2] at 7.10h [COLLABORATIVE]
+  Task 16: Served by [Tugboat0, Tugboat1, Tugboat2] at 12.02h [COLLABORATIVE]
+  Task 20: Served by [Tugboat2] at 15.72h
+  Task 22: Served by [Tugboat3, Tugboat4, Tugboat5, Tugboat6] at 15.90h [COLLABORATIVE]
+  Task 26: Served by [Tugboat2] at 18.83h
+  Task 28: Served by [Tugboat3, Tugboat4, Tugboat6] at 20.30h [COLLABORATIVE]
+  Task 30: Served by [Tugboat0, Tugboat1, Tugboat5] at 21.06h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 273079.75170210004
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[3, 4, 5, 6], task_id=22, start_time=15.9)	spatio_temporal_bottleneck_v3k9
+1	AppendTaskOperator(tugboat_ids=[0, 1, 2], task_id=10, start_time=7.1)	spatio_temporal_bottleneck_v3k9
+2	AppendTaskOperator(tugboat_ids=[0, 1, 2], task_id=16, start_time=12.0231)	spatio_temporal_bottleneck_v3k9
+3	AppendTaskOperator(tugboat_ids=[3, 4, 6], task_id=28, start_time=20.3)	spatio_temporal_bottleneck_v3k9
+4	AppendTaskOperator(tugboat_ids=[0, 1, 5], task_id=30, start_time=21.06)	spatio_temporal_bottleneck_v3k9
+5	AppendTaskOperator(tugboat_ids=[2], task_id=20, start_time=15.7153)	spatio_temporal_bottleneck_v3k9
+6	AppendTaskOperator(tugboat_ids=[2], task_id=26, start_time=18.83)	spatio_temporal_bottleneck_v3k9
+7	None	spatio_temporal_bottleneck_v3k9
+8	None	spatio_temporal_bottleneck_v3k9
+9	None	spatio_temporal_bottleneck_v3k9
+10	None	spatio_temporal_bottleneck_v3k9
+11	None	spatio_temporal_bottleneck_v3k9
+12	None	spatio_temporal_bottleneck_v3k9
+13	None	spatio_temporal_bottleneck_v3k9
+14	None	spatio_temporal_bottleneck_v3k9
+15	None	spatio_temporal_bottleneck_v3k9
+16	None	spatio_temporal_bottleneck_v3k9
+17	None	spatio_temporal_bottleneck_v3k9
+18	None	spatio_temporal_bottleneck_v3k9
+19	None	spatio_temporal_bottleneck_v3k9
+20	None	spatio_temporal_bottleneck_v3k9
+21	None	spatio_temporal_bottleneck_v3k9
+22	None	spatio_temporal_bottleneck_v3k9
+23	None	spatio_temporal_bottleneck_v3k9
+24	None	spatio_temporal_bottleneck_v3k9
+25	None	spatio_temporal_bottleneck_v3k9
+26	None	spatio_temporal_bottleneck_v3k9
+27	None	spatio_temporal_bottleneck_v3k9
+28	None	spatio_temporal_bottleneck_v3k9
+29	None	spatio_temporal_bottleneck_v3k9
+30	None	spatio_temporal_bottleneck_v3k9

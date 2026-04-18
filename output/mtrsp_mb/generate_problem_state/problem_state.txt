@@ -1,0 +1,49 @@
+problem_state (dict): A dictionary containing the problem state information, organized into five categories of keys:
+1. Input Data:
+    - num_tasks (int): The total number of tasks in the problem.
+    - num_tugboats (int): The total number of tugboats available.
+    - num_bases (int): The total number of bases in the problem.
+    - task_max_tugs (list[int]): Maximum number of tugboats that can be assigned to each task.
+    - task_min_horsepower (list[float]): Minimum total horsepower required for each task (kW).
+    - task_time_window_lower (list[float]): Earliest allowable service start time for each task (hours).
+    - task_time_window_upper (list[float]): Latest allowable service start time for each task (hours).
+    - task_service_time (list[float]): Fixed service duration of each task (hours).
+    - tugboat_horsepower (list[float]): Horsepower of each tugboat (kW).
+    - tugboat_fuel_capacity (list[float]): Maximum fuel capacity of each tugboat (kg).
+    - tugboat_alpha (list[float]): Fuel consumption rate during service for each tugboat (kg per kW per hour).
+    - tugboat_beta (list[float]): Fuel consumption rate during travel for each tugboat (kg per kW per hour).
+    - tugboat_base_assignment (list[int]): Base assignment for each tugboat where tugboat_base_assignment[k] indicates which base tugboat k belongs to (base indices: -1, -2, ..., -num_bases).
+    - base_capacity (list[int]): Maximum number of tugboats that can depart from/return to each base.
+    - time_matrix (dict[str, float]): Travel time matrix stored as sparse dictionary with string keys in format 'i_j' representing travel time from node i to node j (hours).
+    Key format:
+    - 'b_j': base b → task j entrance (b = -1, -2, ..., -num_bases; j = 1, 2, ..., num_tasks)
+    - 'i_j': task i exit → task j entrance (i, j = 1, 2, ..., num_tasks, i ≠ j)
+    - 'i_{num_tasks+k}': task i exit → base -k end node (i = 1, 2, ..., num_tasks; k = 1, 2, ..., num_bases)
+    Note: Base -k has start node -k and end node num_tasks+k. Nodes 1 to num_tasks are task nodes. Each task has distinct start (entrance) and end (exit) locations, so completing a task changes the tugboat's position. All routing, timing, and fuel calculations must use this time_matrix.
+    - big_M (float): Large constant used in mathematical model constraints.
+    - planning_horizon (float): Total available time for all operations (hours).
+    - penalty_weight (float): Large penalty applied to each unexecuted task in the objective.
+2. Current Solution:
+    - current_solution (Solution): Current solution instance.
+    - total_cost (float): The total cost of the current solution, including fuel consumption and penalty for unexecuted tasks.
+3. Helper Functions (these Functions may help you to generation the following heuristic):
+    - get_problem_state (callable): def get_problem_state(solution: Solution) -> dict: The function to get the complete problem state for given solution without modifying it. Returns a dictionary containing state information (each state detailed in "4. Instance Statistics" and "5. Current Solution Statistics").
+    - validation_solution (callable): def validation_solution(solution: Solution = None) -> bool: The function to check whether the solution is valid according to all mathematical model constraints. If solution is None, checks current solution. Returns True if valid, False otherwise.
+4. Instance Statistics (these Instance Statistics may help you to generation the following heuristic):
+    - Task-Tugboat Power Ratio (float): Average task horsepower demand vs average tugboat supply.
+    - Time Window Tightness (float): Average normalized flexibility of task start times.
+    - Task Geographic Dispersion (float): Variance of travel times between tasks as a proxy for spread.
+    - Base-to-Task Accessibility (float): Average travel time from the closest base to tasks.
+    - Resource Slack Index (float): Ratio of total available horsepower-hours to required horsepower-hours.
+    - Task Overlap Density (float): Average number of tasks competing for the same time slots.
+    - Base Imbalance Factor (float): Standard deviation of tugboat capacities across bases.
+    - Fuel Constraint Severity (float): Estimated fuel consumption vs available capacity.
+5. Current Solution Statistics (these Solution Statistics may help you to generation the following heuristic):
+    - Task Completion Rate (float): Ratio of completed tasks to total tasks.
+    - Average Tugboat Utilization (float): Average ratio of time spent serving tasks vs planning horizon.
+    - Current Fuel Efficiency (float): Total fuel consumption divided by number of completed tasks.
+    - Remaining Horsepower Demand Ratio (float): Unmet horsepower demand vs total available horsepower.
+    - Mean Tugboat Idle Time (float): Average idle time between tasks across all tugboats.
+    - Spatial Bottleneck Factor (float): Variation in task assignment counts across different bases.
+    - Temporal Slack Consumption (float): Average remaining time before the latest allowable start time.
+    - Average Uncompleted Window Overlap (float): Average overlap density among uncompleted tasks.

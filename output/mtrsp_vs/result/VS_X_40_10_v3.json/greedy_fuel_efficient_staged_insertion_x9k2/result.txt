@@ -1,0 +1,65 @@
+-data: src\problems\mtrsp_vs\instances_model2_vs\VS_X_40_10_v3.json
+-current_solution:
+MTRSP-VS Solution:
+================================================================================
+Tugboat Routes (with transit speeds):
+  Tugboat 0: Not used
+  Tugboat 1: Not used
+  Tugboat 2: Not used
+  Tugboat 3: Not used
+  Tugboat 4: Not used
+  Tugboat 5: Not used
+  Tugboat 6: Not used
+  Tugboat 7: Not used
+  Tugboat 8: Not used
+  Tugboat 9: Not used
+
+Task Assignments (with service speeds and start times):
+  No tasks executed
+================================================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 4000000.0
+-trajectory:
+operation_id	operator	heuristic
+0	<src.util.util.AppendTaskOperator object at 0x000002AA1AE5C990>	greedy_fuel_efficient_staged_insertion_x9k2
+1	<src.util.util.AppendTaskOperator object at 0x000002AA1AE5D590>	greedy_fuel_efficient_staged_insertion_x9k2
+2	<src.util.util.AppendTaskOperator object at 0x000002AA1C4FD350>	greedy_fuel_efficient_staged_insertion_x9k2
+3	<src.util.util.AppendTaskOperator object at 0x000002AA1C4FE810>	greedy_fuel_efficient_staged_insertion_x9k2
+4	<src.util.util.AppendTaskOperator object at 0x000002AA1C4FC4D0>	greedy_fuel_efficient_staged_insertion_x9k2
+5	<src.util.util.AppendTaskOperator object at 0x000002AA1C4FDDD0>	greedy_fuel_efficient_staged_insertion_x9k2
+6	<src.util.util.AppendTaskOperator object at 0x000002AA1C4FFED0>	greedy_fuel_efficient_staged_insertion_x9k2
+7	<src.util.util.AppendTaskOperator object at 0x000002AA1C4FC410>	greedy_fuel_efficient_staged_insertion_x9k2
+8	<src.util.util.AppendTaskOperator object at 0x000002AA1C4FEA50>	greedy_fuel_efficient_staged_insertion_x9k2
+9	<src.util.util.AppendTaskOperator object at 0x000002AA1C4FC8D0>	greedy_fuel_efficient_staged_insertion_x9k2
+10	<src.util.util.AppendTaskOperator object at 0x000002AA1C4FDC50>	greedy_fuel_efficient_staged_insertion_x9k2
+11	<src.util.util.AppendTaskOperator object at 0x000002AA1C4FF490>	greedy_fuel_efficient_staged_insertion_x9k2
+12	<src.util.util.AppendTaskOperator object at 0x000002AA1C4FCB90>	greedy_fuel_efficient_staged_insertion_x9k2
+13	<src.util.util.AppendTaskOperator object at 0x000002AA1C4FE290>	greedy_fuel_efficient_staged_insertion_x9k2
+14	<src.util.util.AppendTaskOperator object at 0x000002AA1C4FEA10>	greedy_fuel_efficient_staged_insertion_x9k2
+15	<src.util.util.AppendTaskOperator object at 0x000002AA1C4FC210>	greedy_fuel_efficient_staged_insertion_x9k2
+16	<src.util.util.AppendTaskOperator object at 0x000002AA1C4FC350>	greedy_fuel_efficient_staged_insertion_x9k2
+17	<src.util.util.AppendTaskOperator object at 0x000002AA1C4FD190>	greedy_fuel_efficient_staged_insertion_x9k2
+18	<src.util.util.AppendTaskOperator object at 0x000002AA1C4FEF90>	greedy_fuel_efficient_staged_insertion_x9k2
+19	<src.util.util.AppendTaskOperator object at 0x000002AA1C4FE2D0>	greedy_fuel_efficient_staged_insertion_x9k2
+20	<src.util.util.AppendTaskOperator object at 0x000002AA1C4FFB10>	greedy_fuel_efficient_staged_insertion_x9k2
+21	<src.util.util.AppendTaskOperator object at 0x000002AA1C4FE510>	greedy_fuel_efficient_staged_insertion_x9k2
+22	<src.util.util.AppendTaskOperator object at 0x000002AA1C4FCD50>	greedy_fuel_efficient_staged_insertion_x9k2
+23	<src.util.util.AppendTaskOperator object at 0x000002AA1C4FE750>	greedy_fuel_efficient_staged_insertion_x9k2
+24	<src.util.util.AppendTaskOperator object at 0x000002AA1BEC1690>	greedy_fuel_efficient_staged_insertion_x9k2
+25	<src.util.util.AppendTaskOperator object at 0x000002AA1BEC1650>	greedy_fuel_efficient_staged_insertion_x9k2
+26	<src.util.util.AppendTaskOperator object at 0x000002AA1BEC1850>	greedy_fuel_efficient_staged_insertion_x9k2
+27	<src.util.util.AppendTaskOperator object at 0x000002AA1BEC1590>	greedy_fuel_efficient_staged_insertion_x9k2
+28	<src.util.util.AppendTaskOperator object at 0x000002AA1BEC14D0>	greedy_fuel_efficient_staged_insertion_x9k2
+29	<src.util.util.AppendTaskOperator object at 0x000002AA1BEC1190>	greedy_fuel_efficient_staged_insertion_x9k2
+30	<src.util.util.AppendTaskOperator object at 0x000002AA1BEC1010>	greedy_fuel_efficient_staged_insertion_x9k2
+31	<src.util.util.AppendTaskOperator object at 0x000002AA1BEC0F90>	greedy_fuel_efficient_staged_insertion_x9k2
+32	<src.util.util.AppendTaskOperator object at 0x000002AA1BEC0E50>	greedy_fuel_efficient_staged_insertion_x9k2
+33	<src.util.util.AppendTaskOperator object at 0x000002AA1BEC0C90>	greedy_fuel_efficient_staged_insertion_x9k2
+34	<src.util.util.AppendTaskOperator object at 0x000002AA1BEC0B50>	greedy_fuel_efficient_staged_insertion_x9k2
+35	<src.util.util.AppendTaskOperator object at 0x000002AA1BEC09D0>	greedy_fuel_efficient_staged_insertion_x9k2
+36	<src.util.util.AppendTaskOperator object at 0x000002AA1BEC0850>	greedy_fuel_efficient_staged_insertion_x9k2
+37	<src.util.util.AppendTaskOperator object at 0x000002AA1BEC0610>	greedy_fuel_efficient_staged_insertion_x9k2
+38	<src.util.util.AppendTaskOperator object at 0x000002AA1BEC0310>	greedy_fuel_efficient_staged_insertion_x9k2
+39	<src.util.util.AppendTaskOperator object at 0x000002AA1BEC0790>	greedy_fuel_efficient_staged_insertion_x9k2
+40	<src.util.util.AppendTaskOperator object at 0x000002AA1BEC0290>	greedy_fuel_efficient_staged_insertion_x9k2

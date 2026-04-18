@@ -1,0 +1,41 @@
+-data: output\mtrsp\data\test_data\X_15_4_v2.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task3 -> Task5 -> Task8 -> Task10 -> Task11 -> Depot
+  Tugboat 1: Depot -> Task3 -> Task5 -> Task8 -> Task10 -> Task11 -> Depot
+  Tugboat 2: Depot -> Task11 -> Depot
+  Tugboat 3: Depot -> Task2 -> Task12 -> Task15 -> Depot
+
+Task Assignments:
+  Task 2: Served by [Tugboat3] at 1.97h
+  Task 3: Served by [Tugboat0, Tugboat1] at 3.43h [COLLABORATIVE]
+  Task 5: Served by [Tugboat0, Tugboat1] at 6.91h [COLLABORATIVE]
+  Task 8: Served by [Tugboat0, Tugboat1] at 10.77h [COLLABORATIVE]
+  Task 10: Served by [Tugboat0, Tugboat1] at 14.76h [COLLABORATIVE]
+  Task 11: Served by [Tugboat0, Tugboat1, Tugboat2] at 16.54h [COLLABORATIVE]
+  Task 12: Served by [Tugboat3] at 16.63h
+  Task 15: Served by [Tugboat3] at 21.03h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 101312.5573897
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0, 1], task_id=3, start_time=3.43)	spatiotemporal_bottleneck_matching_f2r9
+1	AppendTaskOperator(tugboat_ids=[0, 1], task_id=5, start_time=6.9086)	spatiotemporal_bottleneck_matching_f2r9
+2	AppendTaskOperator(tugboat_ids=[0, 1], task_id=8, start_time=10.77)	spatiotemporal_bottleneck_matching_f2r9
+3	AppendTaskOperator(tugboat_ids=[0, 1], task_id=10, start_time=14.7609)	spatiotemporal_bottleneck_matching_f2r9
+4	AppendTaskOperator(tugboat_ids=[0, 1, 2], task_id=11, start_time=16.5365)	spatiotemporal_bottleneck_matching_f2r9
+5	AppendTaskOperator(tugboat_ids=[3], task_id=2, start_time=1.97)	spatiotemporal_bottleneck_matching_f2r9
+6	AppendTaskOperator(tugboat_ids=[3], task_id=12, start_time=16.63)	spatiotemporal_bottleneck_matching_f2r9
+7	AppendTaskOperator(tugboat_ids=[3], task_id=15, start_time=21.03)	spatiotemporal_bottleneck_matching_f2r9
+8	None	spatiotemporal_bottleneck_matching_f2r9
+9	None	spatiotemporal_bottleneck_matching_f2r9
+10	None	spatiotemporal_bottleneck_matching_f2r9
+11	None	spatiotemporal_bottleneck_matching_f2r9
+12	None	spatiotemporal_bottleneck_matching_f2r9
+13	None	spatiotemporal_bottleneck_matching_f2r9
+14	None	spatiotemporal_bottleneck_matching_f2r9
+15	None	spatiotemporal_bottleneck_matching_f2r9

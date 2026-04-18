@@ -1,0 +1,165 @@
+-data: src\problems\mtrsp\instances\X_80_25_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task30 -> Task43 -> Task56 -> Depot
+  Tugboat 1: Depot -> Task21 -> Task40 -> Task55 -> Task61 -> Depot
+  Tugboat 2: Depot -> Task48 -> Task65 -> Depot
+  Tugboat 3: Depot -> Task19 -> Task49 -> Depot
+  Tugboat 4: Depot -> Task48 -> Task65 -> Depot
+  Tugboat 5: Depot -> Task50 -> Task76 -> Depot
+  Tugboat 6: Depot -> Task77 -> Depot
+  Tugboat 7: Depot -> Task74 -> Depot
+  Tugboat 8: Depot -> Task50 -> Task66 -> Task80 -> Depot
+  Tugboat 9: Depot -> Task67 -> Depot
+  Tugboat 10: Depot -> Task32 -> Task62 -> Task73 -> Depot
+  Tugboat 11: Depot -> Task28 -> Task64 -> Task69 -> Depot
+  Tugboat 12: Depot -> Task70 -> Depot
+  Tugboat 13: Depot -> Task74 -> Depot
+  Tugboat 14: Depot -> Task21 -> Task37 -> Task55 -> Task61 -> Depot
+  Tugboat 15: Depot -> Task9 -> Task24 -> Task38 -> Task58 -> Task72 -> Depot
+  Tugboat 16: Depot -> Task14 -> Task78 -> Depot
+  Tugboat 17: Depot -> Task70 -> Depot
+  Tugboat 18: Depot -> Task30 -> Task54 -> Task69 -> Depot
+  Tugboat 19: Depot -> Task23 -> Task36 -> Task45 -> Depot
+  Tugboat 20: Depot -> Task44 -> Task63 -> Task75 -> Depot
+  Tugboat 21: Depot -> Task14 -> Task25 -> Task52 -> Task76 -> Depot
+  Tugboat 22: Depot -> Task68 -> Depot
+  Tugboat 23: Depot -> Task19 -> Task49 -> Task59 -> Depot
+  Tugboat 24: Depot -> Task53 -> Task71 -> Depot
+
+Task Assignments:
+  Task 9: Served by [Tugboat15] at 2.70h
+  Task 14: Served by [Tugboat16, Tugboat21] at 4.08h [COLLABORATIVE]
+  Task 19: Served by [Tugboat3, Tugboat23] at 5.45h [COLLABORATIVE]
+  Task 21: Served by [Tugboat1, Tugboat14] at 6.00h [COLLABORATIVE]
+  Task 23: Served by [Tugboat19] at 6.55h
+  Task 24: Served by [Tugboat15] at 6.83h
+  Task 25: Served by [Tugboat21] at 7.56h
+  Task 28: Served by [Tugboat11] at 7.93h
+  Task 30: Served by [Tugboat0, Tugboat18] at 8.48h [COLLABORATIVE]
+  Task 32: Served by [Tugboat10] at 9.03h
+  Task 36: Served by [Tugboat19] at 10.12h
+  Task 37: Served by [Tugboat14] at 10.40h
+  Task 38: Served by [Tugboat15] at 10.68h
+  Task 40: Served by [Tugboat1] at 11.23h
+  Task 43: Served by [Tugboat0] at 12.05h
+  Task 44: Served by [Tugboat20] at 12.33h
+  Task 45: Served by [Tugboat19] at 13.42h
+  Task 48: Served by [Tugboat2, Tugboat4] at 13.43h [COLLABORATIVE]
+  Task 49: Served by [Tugboat3, Tugboat23] at 13.70h [COLLABORATIVE]
+  Task 50: Served by [Tugboat5, Tugboat8] at 13.98h [COLLABORATIVE]
+  Task 52: Served by [Tugboat21] at 14.53h
+  Task 53: Served by [Tugboat24] at 14.80h
+  Task 54: Served by [Tugboat18] at 15.08h
+  Task 55: Served by [Tugboat1, Tugboat14] at 15.35h [COLLABORATIVE]
+  Task 56: Served by [Tugboat0] at 16.37h
+  Task 58: Served by [Tugboat15] at 16.18h
+  Task 59: Served by [Tugboat23] at 16.45h
+  Task 61: Served by [Tugboat1, Tugboat14] at 17.79h [COLLABORATIVE]
+  Task 62: Served by [Tugboat10] at 17.28h
+  Task 63: Served by [Tugboat20] at 17.55h
+  Task 64: Served by [Tugboat11] at 17.83h
+  Task 65: Served by [Tugboat2, Tugboat4] at 18.10h [COLLABORATIVE]
+  Task 66: Served by [Tugboat8] at 18.38h
+  Task 67: Served by [Tugboat9] at 18.65h
+  Task 68: Served by [Tugboat22] at 18.93h
+  Task 69: Served by [Tugboat11, Tugboat18] at 20.36h [COLLABORATIVE]
+  Task 70: Served by [Tugboat12, Tugboat17] at 19.48h [COLLABORATIVE]
+  Task 71: Served by [Tugboat24] at 19.75h
+  Task 72: Served by [Tugboat15] at 20.03h
+  Task 73: Served by [Tugboat10] at 21.11h
+  Task 74: Served by [Tugboat7, Tugboat13] at 20.58h [COLLABORATIVE]
+  Task 75: Served by [Tugboat20] at 21.08h
+  Task 76: Served by [Tugboat5, Tugboat21] at 20.90h [COLLABORATIVE]
+  Task 77: Served by [Tugboat6] at 21.12h
+  Task 78: Served by [Tugboat16] at 21.09h
+  Task 80: Served by [Tugboat8] at 21.33h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 501830.24818669993
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[6], task_id=77, start_time=21.12)	robust_regret_adaptive_scheduling_h8n2
+1	AppendTaskOperator(tugboat_ids=[20], task_id=44, start_time=12.33)	robust_regret_adaptive_scheduling_h8n2
+2	AppendTaskOperator(tugboat_ids=[20], task_id=63, start_time=17.55)	robust_regret_adaptive_scheduling_h8n2
+3	AppendTaskOperator(tugboat_ids=[7, 13], task_id=74, start_time=20.58)	robust_regret_adaptive_scheduling_h8n2
+4	AppendTaskOperator(tugboat_ids=[22], task_id=68, start_time=18.93)	robust_regret_adaptive_scheduling_h8n2
+5	AppendTaskOperator(tugboat_ids=[20], task_id=75, start_time=21.0774)	robust_regret_adaptive_scheduling_h8n2
+6	AppendTaskOperator(tugboat_ids=[15], task_id=9, start_time=2.7)	robust_regret_adaptive_scheduling_h8n2
+7	AppendTaskOperator(tugboat_ids=[15], task_id=24, start_time=6.83)	robust_regret_adaptive_scheduling_h8n2
+8	AppendTaskOperator(tugboat_ids=[15], task_id=38, start_time=10.68)	robust_regret_adaptive_scheduling_h8n2
+9	AppendTaskOperator(tugboat_ids=[15], task_id=58, start_time=16.18)	robust_regret_adaptive_scheduling_h8n2
+10	AppendTaskOperator(tugboat_ids=[9], task_id=67, start_time=18.65)	robust_regret_adaptive_scheduling_h8n2
+11	AppendTaskOperator(tugboat_ids=[5, 8], task_id=50, start_time=13.98)	robust_regret_adaptive_scheduling_h8n2
+12	AppendTaskOperator(tugboat_ids=[16, 21], task_id=14, start_time=4.08)	robust_regret_adaptive_scheduling_h8n2
+13	AppendTaskOperator(tugboat_ids=[24], task_id=53, start_time=14.8)	robust_regret_adaptive_scheduling_h8n2
+14	AppendTaskOperator(tugboat_ids=[24], task_id=71, start_time=19.75)	robust_regret_adaptive_scheduling_h8n2
+15	AppendTaskOperator(tugboat_ids=[15], task_id=72, start_time=20.03)	robust_regret_adaptive_scheduling_h8n2
+16	AppendTaskOperator(tugboat_ids=[8], task_id=66, start_time=18.38)	robust_regret_adaptive_scheduling_h8n2
+17	AppendTaskOperator(tugboat_ids=[16], task_id=78, start_time=21.09)	robust_regret_adaptive_scheduling_h8n2
+18	AppendTaskOperator(tugboat_ids=[21], task_id=25, start_time=7.5637)	robust_regret_adaptive_scheduling_h8n2
+19	AppendTaskOperator(tugboat_ids=[21], task_id=52, start_time=14.53)	robust_regret_adaptive_scheduling_h8n2
+20	AppendTaskOperator(tugboat_ids=[1, 14], task_id=21, start_time=6.0)	robust_regret_adaptive_scheduling_h8n2
+21	AppendTaskOperator(tugboat_ids=[12, 17], task_id=70, start_time=19.48)	robust_regret_adaptive_scheduling_h8n2
+22	AppendTaskOperator(tugboat_ids=[10], task_id=32, start_time=9.03)	robust_regret_adaptive_scheduling_h8n2
+23	AppendTaskOperator(tugboat_ids=[10], task_id=62, start_time=17.28)	robust_regret_adaptive_scheduling_h8n2
+24	AppendTaskOperator(tugboat_ids=[19], task_id=23, start_time=6.55)	robust_regret_adaptive_scheduling_h8n2
+25	AppendTaskOperator(tugboat_ids=[19], task_id=36, start_time=10.12)	robust_regret_adaptive_scheduling_h8n2
+26	AppendTaskOperator(tugboat_ids=[14], task_id=37, start_time=10.4)	robust_regret_adaptive_scheduling_h8n2
+27	AppendTaskOperator(tugboat_ids=[1], task_id=40, start_time=11.23)	robust_regret_adaptive_scheduling_h8n2
+28	AppendTaskOperator(tugboat_ids=[11], task_id=28, start_time=7.93)	robust_regret_adaptive_scheduling_h8n2
+29	AppendTaskOperator(tugboat_ids=[11], task_id=64, start_time=17.83)	robust_regret_adaptive_scheduling_h8n2
+30	AppendTaskOperator(tugboat_ids=[0, 18], task_id=30, start_time=8.48)	robust_regret_adaptive_scheduling_h8n2
+31	AppendTaskOperator(tugboat_ids=[3, 23], task_id=19, start_time=5.45)	robust_regret_adaptive_scheduling_h8n2
+32	AppendTaskOperator(tugboat_ids=[2, 4], task_id=48, start_time=13.43)	robust_regret_adaptive_scheduling_h8n2
+33	AppendTaskOperator(tugboat_ids=[10], task_id=73, start_time=21.109900000000003)	robust_regret_adaptive_scheduling_h8n2
+34	AppendTaskOperator(tugboat_ids=[19], task_id=45, start_time=13.4179)	robust_regret_adaptive_scheduling_h8n2
+35	AppendTaskOperator(tugboat_ids=[8], task_id=80, start_time=21.3262)	robust_regret_adaptive_scheduling_h8n2
+36	AppendTaskOperator(tugboat_ids=[18], task_id=54, start_time=15.08)	robust_regret_adaptive_scheduling_h8n2
+37	AppendTaskOperator(tugboat_ids=[0], task_id=43, start_time=12.05)	robust_regret_adaptive_scheduling_h8n2
+38	AppendTaskOperator(tugboat_ids=[3, 23], task_id=49, start_time=13.7)	robust_regret_adaptive_scheduling_h8n2
+39	AppendTaskOperator(tugboat_ids=[1, 14], task_id=55, start_time=15.35)	robust_regret_adaptive_scheduling_h8n2
+40	AppendTaskOperator(tugboat_ids=[0], task_id=56, start_time=16.372500000000002)	robust_regret_adaptive_scheduling_h8n2
+41	AppendTaskOperator(tugboat_ids=[5, 21], task_id=76, start_time=20.9)	robust_regret_adaptive_scheduling_h8n2
+42	AppendTaskOperator(tugboat_ids=[1, 14], task_id=61, start_time=17.7909)	robust_regret_adaptive_scheduling_h8n2
+43	AppendTaskOperator(tugboat_ids=[23], task_id=59, start_time=16.45)	robust_regret_adaptive_scheduling_h8n2
+44	AppendTaskOperator(tugboat_ids=[11, 18], task_id=69, start_time=20.3599)	robust_regret_adaptive_scheduling_h8n2
+45	AppendTaskOperator(tugboat_ids=[2, 4], task_id=65, start_time=18.1)	robust_regret_adaptive_scheduling_h8n2
+46	None	robust_regret_adaptive_scheduling_h8n2
+47	None	robust_regret_adaptive_scheduling_h8n2
+48	None	robust_regret_adaptive_scheduling_h8n2
+49	None	robust_regret_adaptive_scheduling_h8n2
+50	None	robust_regret_adaptive_scheduling_h8n2
+51	None	robust_regret_adaptive_scheduling_h8n2
+52	None	robust_regret_adaptive_scheduling_h8n2
+53	None	robust_regret_adaptive_scheduling_h8n2
+54	None	robust_regret_adaptive_scheduling_h8n2
+55	None	robust_regret_adaptive_scheduling_h8n2
+56	None	robust_regret_adaptive_scheduling_h8n2
+57	None	robust_regret_adaptive_scheduling_h8n2
+58	None	robust_regret_adaptive_scheduling_h8n2
+59	None	robust_regret_adaptive_scheduling_h8n2
+60	None	robust_regret_adaptive_scheduling_h8n2
+61	None	robust_regret_adaptive_scheduling_h8n2
+62	None	robust_regret_adaptive_scheduling_h8n2
+63	None	robust_regret_adaptive_scheduling_h8n2
+64	None	robust_regret_adaptive_scheduling_h8n2
+65	None	robust_regret_adaptive_scheduling_h8n2
+66	None	robust_regret_adaptive_scheduling_h8n2
+67	None	robust_regret_adaptive_scheduling_h8n2
+68	None	robust_regret_adaptive_scheduling_h8n2
+69	None	robust_regret_adaptive_scheduling_h8n2
+70	None	robust_regret_adaptive_scheduling_h8n2
+71	None	robust_regret_adaptive_scheduling_h8n2
+72	None	robust_regret_adaptive_scheduling_h8n2
+73	None	robust_regret_adaptive_scheduling_h8n2
+74	None	robust_regret_adaptive_scheduling_h8n2
+75	None	robust_regret_adaptive_scheduling_h8n2
+76	None	robust_regret_adaptive_scheduling_h8n2
+77	None	robust_regret_adaptive_scheduling_h8n2
+78	None	robust_regret_adaptive_scheduling_h8n2
+79	None	robust_regret_adaptive_scheduling_h8n2
+80	None	robust_regret_adaptive_scheduling_h8n2

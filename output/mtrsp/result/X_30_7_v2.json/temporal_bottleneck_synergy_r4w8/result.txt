@@ -1,0 +1,59 @@
+-data: output\mtrsp\data\test_data\X_30_7_v2.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task2 -> Task15 -> Task22 -> Task26 -> Depot
+  Tugboat 1: Depot -> Task12 -> Task19 -> Task24 -> Depot
+  Tugboat 2: Depot -> Task12 -> Task19 -> Depot
+  Tugboat 3: Depot -> Task12 -> Task19 -> Task23 -> Depot
+  Tugboat 4: Depot -> Task2 -> Task15 -> Task22 -> Task26 -> Depot
+  Tugboat 5: Depot -> Task2 -> Task15 -> Task22 -> Task26 -> Depot
+  Tugboat 6: Depot -> Task12 -> Task19 -> Depot
+
+Task Assignments:
+  Task 2: Served by [Tugboat0, Tugboat4, Tugboat5] at 1.93h [COLLABORATIVE]
+  Task 12: Served by [Tugboat1, Tugboat2, Tugboat3, Tugboat6] at 8.57h [COLLABORATIVE]
+  Task 15: Served by [Tugboat0, Tugboat4, Tugboat5] at 10.77h [COLLABORATIVE]
+  Task 19: Served by [Tugboat1, Tugboat2, Tugboat3, Tugboat6] at 13.70h [COLLABORATIVE]
+  Task 22: Served by [Tugboat0, Tugboat4, Tugboat5] at 15.90h [COLLABORATIVE]
+  Task 23: Served by [Tugboat3] at 16.63h
+  Task 24: Served by [Tugboat1] at 17.37h
+  Task 26: Served by [Tugboat0, Tugboat4, Tugboat5] at 18.83h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 270188.1375347
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[1, 2, 3, 6], task_id=12, start_time=8.57)	temporal_bottleneck_synergy_r4w8
+1	AppendTaskOperator(tugboat_ids=[0, 4, 5], task_id=2, start_time=1.9349)	temporal_bottleneck_synergy_r4w8
+2	AppendTaskOperator(tugboat_ids=[0, 4, 5], task_id=15, start_time=10.77)	temporal_bottleneck_synergy_r4w8
+3	AppendTaskOperator(tugboat_ids=[1, 2, 3, 6], task_id=19, start_time=13.7)	temporal_bottleneck_synergy_r4w8
+4	AppendTaskOperator(tugboat_ids=[0, 4, 5], task_id=22, start_time=15.9)	temporal_bottleneck_synergy_r4w8
+5	AppendTaskOperator(tugboat_ids=[0, 4, 5], task_id=26, start_time=18.83)	temporal_bottleneck_synergy_r4w8
+6	AppendTaskOperator(tugboat_ids=[1], task_id=24, start_time=17.37)	temporal_bottleneck_synergy_r4w8
+7	AppendTaskOperator(tugboat_ids=[3], task_id=23, start_time=16.63)	temporal_bottleneck_synergy_r4w8
+8	None	temporal_bottleneck_synergy_r4w8
+9	None	temporal_bottleneck_synergy_r4w8
+10	None	temporal_bottleneck_synergy_r4w8
+11	None	temporal_bottleneck_synergy_r4w8
+12	None	temporal_bottleneck_synergy_r4w8
+13	None	temporal_bottleneck_synergy_r4w8
+14	None	temporal_bottleneck_synergy_r4w8
+15	None	temporal_bottleneck_synergy_r4w8
+16	None	temporal_bottleneck_synergy_r4w8
+17	None	temporal_bottleneck_synergy_r4w8
+18	None	temporal_bottleneck_synergy_r4w8
+19	None	temporal_bottleneck_synergy_r4w8
+20	None	temporal_bottleneck_synergy_r4w8
+21	None	temporal_bottleneck_synergy_r4w8
+22	None	temporal_bottleneck_synergy_r4w8
+23	None	temporal_bottleneck_synergy_r4w8
+24	None	temporal_bottleneck_synergy_r4w8
+25	None	temporal_bottleneck_synergy_r4w8
+26	None	temporal_bottleneck_synergy_r4w8
+27	None	temporal_bottleneck_synergy_r4w8
+28	None	temporal_bottleneck_synergy_r4w8
+29	None	temporal_bottleneck_synergy_r4w8
+30	None	temporal_bottleneck_synergy_r4w8

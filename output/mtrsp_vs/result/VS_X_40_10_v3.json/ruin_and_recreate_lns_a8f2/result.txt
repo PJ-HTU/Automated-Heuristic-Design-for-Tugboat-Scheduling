@@ -1,0 +1,25 @@
+-data: src\problems\mtrsp_vs\instances_model2_vs\VS_X_40_10_v3.json
+-current_solution:
+MTRSP-VS Solution:
+================================================================================
+Tugboat Routes (with transit speeds):
+  Tugboat 0: Not used
+  Tugboat 1: Not used
+  Tugboat 2: Depot -[Medium]-> Task18 -[Medium]-> Depot
+  Tugboat 3: Not used
+  Tugboat 4: Not used
+  Tugboat 5: Not used
+  Tugboat 6: Not used
+  Tugboat 7: Not used
+  Tugboat 8: Not used
+  Tugboat 9: Not used
+
+Task Assignments (with service speeds and start times):
+  Task 18: [Tugboat2] at 9.85h, Service Speed: Medium
+================================================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 3901698.604555135
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[2], transit_speeds_to=[1], transit_speeds_from=[1], task_id=18, start_time=9.85, service_speed=1)	ruin_and_recreate_lns_a8f2

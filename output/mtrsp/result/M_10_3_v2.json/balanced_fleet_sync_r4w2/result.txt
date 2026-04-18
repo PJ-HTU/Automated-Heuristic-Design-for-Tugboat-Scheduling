@@ -1,0 +1,34 @@
+-data: output\mtrsp\data\test_data\M_10_3_v2.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task3 -> Task7 -> Task10 -> Depot
+  Tugboat 1: Depot -> Task3 -> Task6 -> Task10 -> Depot
+  Tugboat 2: Depot -> Task2 -> Task3 -> Task5 -> Task8 -> Depot
+
+Task Assignments:
+  Task 2: Served by [Tugboat2] at 2.70h
+  Task 3: Served by [Tugboat0, Tugboat1, Tugboat2] at 5.38h [COLLABORATIVE]
+  Task 5: Served by [Tugboat2] at 9.30h
+  Task 6: Served by [Tugboat1] at 11.50h
+  Task 7: Served by [Tugboat0] at 13.70h
+  Task 8: Served by [Tugboat2] at 15.90h
+  Task 10: Served by [Tugboat0, Tugboat1] at 20.30h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 45291.0839816
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[2], task_id=2, start_time=2.7)	balanced_fleet_sync_r4w2
+1	AppendTaskOperator(tugboat_ids=[0, 1, 2], task_id=3, start_time=5.3762)	balanced_fleet_sync_r4w2
+2	AppendTaskOperator(tugboat_ids=[2], task_id=5, start_time=9.3)	balanced_fleet_sync_r4w2
+3	AppendTaskOperator(tugboat_ids=[1], task_id=6, start_time=11.5)	balanced_fleet_sync_r4w2
+4	AppendTaskOperator(tugboat_ids=[0], task_id=7, start_time=13.7)	balanced_fleet_sync_r4w2
+5	AppendTaskOperator(tugboat_ids=[2], task_id=8, start_time=15.9)	balanced_fleet_sync_r4w2
+6	AppendTaskOperator(tugboat_ids=[0, 1], task_id=10, start_time=20.3)	balanced_fleet_sync_r4w2
+7	None	balanced_fleet_sync_r4w2
+8	None	balanced_fleet_sync_r4w2
+9	None	balanced_fleet_sync_r4w2
+10	None	balanced_fleet_sync_r4w2

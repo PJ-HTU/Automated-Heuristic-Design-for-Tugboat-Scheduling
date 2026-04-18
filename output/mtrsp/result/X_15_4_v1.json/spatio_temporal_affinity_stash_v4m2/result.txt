@@ -1,0 +1,39 @@
+-data: output\mtrsp\data\test_data\X_15_4_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task3 -> Task6 -> Task13 -> Depot
+  Tugboat 1: Depot -> Task1 -> Task12 -> Depot
+  Tugboat 2: Depot -> Task1 -> Task3 -> Task12 -> Task14 -> Depot
+  Tugboat 3: Depot -> Task3 -> Task6 -> Task13 -> Depot
+
+Task Assignments:
+  Task 1: Served by [Tugboat1, Tugboat2] at 1.89h [COLLABORATIVE]
+  Task 3: Served by [Tugboat0, Tugboat2, Tugboat3] at 4.18h [COLLABORATIVE]
+  Task 6: Served by [Tugboat0, Tugboat3] at 8.40h [COLLABORATIVE]
+  Task 12: Served by [Tugboat1, Tugboat2] at 16.63h [COLLABORATIVE]
+  Task 13: Served by [Tugboat0, Tugboat3] at 18.10h [COLLABORATIVE]
+  Task 14: Served by [Tugboat2] at 20.96h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 119207.2323445
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[1, 2], task_id=1, start_time=1.8907)	spatio_temporal_affinity_stash_v4m2
+1	AppendTaskOperator(tugboat_ids=[0, 2, 3], task_id=3, start_time=4.1791)	spatio_temporal_affinity_stash_v4m2
+2	AppendTaskOperator(tugboat_ids=[1, 2], task_id=12, start_time=16.63)	spatio_temporal_affinity_stash_v4m2
+3	AppendTaskOperator(tugboat_ids=[0, 3], task_id=6, start_time=8.4024)	spatio_temporal_affinity_stash_v4m2
+4	AppendTaskOperator(tugboat_ids=[0, 3], task_id=13, start_time=18.1)	spatio_temporal_affinity_stash_v4m2
+5	AppendTaskOperator(tugboat_ids=[2], task_id=14, start_time=20.961799999999997)	spatio_temporal_affinity_stash_v4m2
+6	None	spatio_temporal_affinity_stash_v4m2
+7	None	spatio_temporal_affinity_stash_v4m2
+8	None	spatio_temporal_affinity_stash_v4m2
+9	None	spatio_temporal_affinity_stash_v4m2
+10	None	spatio_temporal_affinity_stash_v4m2
+11	None	spatio_temporal_affinity_stash_v4m2
+12	None	spatio_temporal_affinity_stash_v4m2
+13	None	spatio_temporal_affinity_stash_v4m2
+14	None	spatio_temporal_affinity_stash_v4m2
+15	None	spatio_temporal_affinity_stash_v4m2

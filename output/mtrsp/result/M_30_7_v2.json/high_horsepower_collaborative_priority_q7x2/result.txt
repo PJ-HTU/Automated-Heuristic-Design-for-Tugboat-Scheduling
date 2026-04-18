@@ -1,0 +1,57 @@
+-data: output\mtrsp\data\test_data\M_30_7_v2.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task4 -> Task28 -> Depot
+  Tugboat 1: Depot -> Task4 -> Task28 -> Depot
+  Tugboat 2: Depot -> Task4 -> Task28 -> Depot
+  Tugboat 3: Depot -> Task4 -> Task28 -> Depot
+  Tugboat 4: Depot -> Task24 -> Task29 -> Depot
+  Tugboat 5: Depot -> Task24 -> Task30 -> Depot
+  Tugboat 6: Depot -> Task24 -> Task26 -> Depot
+
+Task Assignments:
+  Task 4: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 2.70h [COLLABORATIVE]
+  Task 24: Served by [Tugboat4, Tugboat5, Tugboat6] at 17.37h [COLLABORATIVE]
+  Task 26: Served by [Tugboat6] at 19.78h
+  Task 28: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 20.30h [COLLABORATIVE]
+  Task 29: Served by [Tugboat4] at 21.03h
+  Task 30: Served by [Tugboat5] at 21.65h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 267004.1050234
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0, 1, 2, 3], task_id=4, start_time=2.7)	high_horsepower_collaborative_priority_q7x2
+1	AppendTaskOperator(tugboat_ids=[0, 1, 2, 3], task_id=28, start_time=20.3)	high_horsepower_collaborative_priority_q7x2
+2	AppendTaskOperator(tugboat_ids=[4, 5, 6], task_id=24, start_time=17.37)	high_horsepower_collaborative_priority_q7x2
+3	AppendTaskOperator(tugboat_ids=[4], task_id=29, start_time=21.03)	high_horsepower_collaborative_priority_q7x2
+4	AppendTaskOperator(tugboat_ids=[5], task_id=30, start_time=21.65)	high_horsepower_collaborative_priority_q7x2
+5	AppendTaskOperator(tugboat_ids=[6], task_id=26, start_time=19.7828)	high_horsepower_collaborative_priority_q7x2
+6	None	high_horsepower_collaborative_priority_q7x2
+7	None	high_horsepower_collaborative_priority_q7x2
+8	None	high_horsepower_collaborative_priority_q7x2
+9	None	high_horsepower_collaborative_priority_q7x2
+10	None	high_horsepower_collaborative_priority_q7x2
+11	None	high_horsepower_collaborative_priority_q7x2
+12	None	high_horsepower_collaborative_priority_q7x2
+13	None	high_horsepower_collaborative_priority_q7x2
+14	None	high_horsepower_collaborative_priority_q7x2
+15	None	high_horsepower_collaborative_priority_q7x2
+16	None	high_horsepower_collaborative_priority_q7x2
+17	None	high_horsepower_collaborative_priority_q7x2
+18	None	high_horsepower_collaborative_priority_q7x2
+19	None	high_horsepower_collaborative_priority_q7x2
+20	None	high_horsepower_collaborative_priority_q7x2
+21	None	high_horsepower_collaborative_priority_q7x2
+22	None	high_horsepower_collaborative_priority_q7x2
+23	None	high_horsepower_collaborative_priority_q7x2
+24	None	high_horsepower_collaborative_priority_q7x2
+25	None	high_horsepower_collaborative_priority_q7x2
+26	None	high_horsepower_collaborative_priority_q7x2
+27	None	high_horsepower_collaborative_priority_q7x2
+28	None	high_horsepower_collaborative_priority_q7x2
+29	None	high_horsepower_collaborative_priority_q7x2
+30	None	high_horsepower_collaborative_priority_q7x2

@@ -1,0 +1,34 @@
+-data: src\problems\mtrsp\instances\X_10_5_v2.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task5 -> Task7 -> Task10 -> Depot
+  Tugboat 1: Depot -> Task5 -> Task7 -> Task10 -> Depot
+  Tugboat 2: Depot -> Task5 -> Task7 -> Task9 -> Depot
+  Tugboat 3: Depot -> Task6 -> Task9 -> Depot
+  Tugboat 4: Depot -> Task6 -> Depot
+
+Task Assignments:
+  Task 5: Served by [Tugboat0, Tugboat1, Tugboat2] at 9.30h [COLLABORATIVE]
+  Task 6: Served by [Tugboat3, Tugboat4] at 11.50h [COLLABORATIVE]
+  Task 7: Served by [Tugboat0, Tugboat1, Tugboat2] at 13.70h [COLLABORATIVE]
+  Task 9: Served by [Tugboat2, Tugboat3] at 18.10h [COLLABORATIVE]
+  Task 10: Served by [Tugboat0, Tugboat1] at 20.30h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 75316.2618448
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0, 1, 2], task_id=5, start_time=9.3)	temporal_bottleneck_synergy_v4k9
+1	AppendTaskOperator(tugboat_ids=[0, 1, 2], task_id=7, start_time=13.7)	temporal_bottleneck_synergy_v4k9
+2	AppendTaskOperator(tugboat_ids=[3, 4], task_id=6, start_time=11.5)	temporal_bottleneck_synergy_v4k9
+3	AppendTaskOperator(tugboat_ids=[0, 1], task_id=10, start_time=20.3)	temporal_bottleneck_synergy_v4k9
+4	AppendTaskOperator(tugboat_ids=[2, 3], task_id=9, start_time=18.1)	temporal_bottleneck_synergy_v4k9
+5	None	temporal_bottleneck_synergy_v4k9
+6	None	temporal_bottleneck_synergy_v4k9
+7	None	temporal_bottleneck_synergy_v4k9
+8	None	temporal_bottleneck_synergy_v4k9
+9	None	temporal_bottleneck_synergy_v4k9
+10	None	temporal_bottleneck_synergy_v4k9

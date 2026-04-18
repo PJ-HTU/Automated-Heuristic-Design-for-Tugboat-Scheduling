@@ -1,0 +1,40 @@
+-data: output\mtrsp\data\test_data\M_15_4_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task6 -> Task15 -> Depot
+  Tugboat 1: Depot -> Task6 -> Task7 -> Task9 -> Task11 -> Task13 -> Depot
+  Tugboat 2: Depot -> Task12 -> Task15 -> Depot
+  Tugboat 3: Depot -> Task6 -> Task15 -> Depot
+
+Task Assignments:
+  Task 6: Served by [Tugboat0, Tugboat1, Tugboat3] at 7.83h [COLLABORATIVE]
+  Task 7: Served by [Tugboat1] at 10.55h
+  Task 9: Served by [Tugboat1] at 13.94h
+  Task 11: Served by [Tugboat1] at 15.36h
+  Task 12: Served by [Tugboat2] at 16.63h
+  Task 13: Served by [Tugboat1] at 19.21h
+  Task 15: Served by [Tugboat0, Tugboat2, Tugboat3] at 21.03h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 101704.8523705
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0, 1, 3], task_id=6, start_time=7.83)	regret_k_insertion_fixed_v2b8
+1	AppendTaskOperator(tugboat_ids=[2], task_id=12, start_time=16.63)	regret_k_insertion_fixed_v2b8
+2	AppendTaskOperator(tugboat_ids=[0, 2, 3], task_id=15, start_time=21.03)	regret_k_insertion_fixed_v2b8
+3	AppendTaskOperator(tugboat_ids=[1], task_id=7, start_time=10.55)	regret_k_insertion_fixed_v2b8
+4	AppendTaskOperator(tugboat_ids=[1], task_id=9, start_time=13.936100000000001)	regret_k_insertion_fixed_v2b8
+5	AppendTaskOperator(tugboat_ids=[1], task_id=11, start_time=15.355900000000002)	regret_k_insertion_fixed_v2b8
+6	AppendTaskOperator(tugboat_ids=[1], task_id=13, start_time=19.2112)	regret_k_insertion_fixed_v2b8
+7	None	regret_k_insertion_fixed_v2b8
+8	None	regret_k_insertion_fixed_v2b8
+9	None	regret_k_insertion_fixed_v2b8
+10	None	regret_k_insertion_fixed_v2b8
+11	None	regret_k_insertion_fixed_v2b8
+12	None	regret_k_insertion_fixed_v2b8
+13	None	regret_k_insertion_fixed_v2b8
+14	None	regret_k_insertion_fixed_v2b8
+15	None	regret_k_insertion_fixed_v2b8

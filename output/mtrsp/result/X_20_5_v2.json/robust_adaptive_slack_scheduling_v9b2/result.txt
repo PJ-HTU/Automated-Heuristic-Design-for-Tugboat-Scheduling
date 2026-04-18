@@ -1,0 +1,48 @@
+-data: output\mtrsp\data\test_data\X_20_5_v2.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task3 -> Task10 -> Task17 -> Depot
+  Tugboat 1: Depot -> Task3 -> Task8 -> Task20 -> Depot
+  Tugboat 2: Depot -> Task1 -> Task10 -> Task20 -> Depot
+  Tugboat 3: Depot -> Task1 -> Task10 -> Task12 -> Task17 -> Depot
+  Tugboat 4: Depot -> Task1 -> Task4 -> Task12 -> Task19 -> Depot
+
+Task Assignments:
+  Task 1: Served by [Tugboat2, Tugboat3, Tugboat4] at 1.99h [COLLABORATIVE]
+  Task 3: Served by [Tugboat0, Tugboat1] at 2.70h [COLLABORATIVE]
+  Task 4: Served by [Tugboat4] at 4.09h
+  Task 8: Served by [Tugboat1] at 8.20h
+  Task 10: Served by [Tugboat0, Tugboat2, Tugboat3] at 10.40h [COLLABORATIVE]
+  Task 12: Served by [Tugboat3, Tugboat4] at 13.36h [COLLABORATIVE]
+  Task 17: Served by [Tugboat0, Tugboat3] at 18.10h [COLLABORATIVE]
+  Task 19: Served by [Tugboat4] at 20.30h
+  Task 20: Served by [Tugboat1, Tugboat2] at 20.64h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 150678.1438057
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[2, 3, 4], task_id=1, start_time=1.9913)	robust_adaptive_slack_scheduling_v9b2
+1	AppendTaskOperator(tugboat_ids=[0, 1], task_id=3, start_time=2.7)	robust_adaptive_slack_scheduling_v9b2
+2	AppendTaskOperator(tugboat_ids=[4], task_id=4, start_time=4.0937)	robust_adaptive_slack_scheduling_v9b2
+3	AppendTaskOperator(tugboat_ids=[0, 2, 3], task_id=10, start_time=10.4)	robust_adaptive_slack_scheduling_v9b2
+4	AppendTaskOperator(tugboat_ids=[1], task_id=8, start_time=8.2)	robust_adaptive_slack_scheduling_v9b2
+5	AppendTaskOperator(tugboat_ids=[3, 4], task_id=12, start_time=13.355500000000001)	robust_adaptive_slack_scheduling_v9b2
+6	AppendTaskOperator(tugboat_ids=[1, 2], task_id=20, start_time=20.64)	robust_adaptive_slack_scheduling_v9b2
+7	AppendTaskOperator(tugboat_ids=[0, 3], task_id=17, start_time=18.1)	robust_adaptive_slack_scheduling_v9b2
+8	AppendTaskOperator(tugboat_ids=[4], task_id=19, start_time=20.3)	robust_adaptive_slack_scheduling_v9b2
+9	None	robust_adaptive_slack_scheduling_v9b2
+10	None	robust_adaptive_slack_scheduling_v9b2
+11	None	robust_adaptive_slack_scheduling_v9b2
+12	None	robust_adaptive_slack_scheduling_v9b2
+13	None	robust_adaptive_slack_scheduling_v9b2
+14	None	robust_adaptive_slack_scheduling_v9b2
+15	None	robust_adaptive_slack_scheduling_v9b2
+16	None	robust_adaptive_slack_scheduling_v9b2
+17	None	robust_adaptive_slack_scheduling_v9b2
+18	None	robust_adaptive_slack_scheduling_v9b2
+19	None	robust_adaptive_slack_scheduling_v9b2
+20	None	robust_adaptive_slack_scheduling_v9b2

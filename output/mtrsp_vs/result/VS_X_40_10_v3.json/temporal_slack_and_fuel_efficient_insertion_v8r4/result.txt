@@ -1,0 +1,66 @@
+-data: src\problems\mtrsp_vs\instances_model2_vs\VS_X_40_10_v3.json
+-current_solution:
+MTRSP-VS Solution:
+================================================================================
+Tugboat Routes (with transit speeds):
+  Tugboat 0: Depot -[Fast]-> Task3 -[Medium]-> Task14 -[Medium]-> Depot
+  Tugboat 1: Not used
+  Tugboat 2: Not used
+  Tugboat 3: Not used
+  Tugboat 4: Not used
+  Tugboat 5: Depot -[Fast]-> Task3 -[Medium]-> Task14 -[Medium]-> Depot
+  Tugboat 6: Depot -[Fast]-> Task3 -[Medium]-> Task14 -[Medium]-> Depot
+  Tugboat 7: Not used
+  Tugboat 8: Not used
+  Tugboat 9: Not used
+
+Task Assignments (with service speeds and start times):
+  Task 3: [Tugboat0, Tugboat5, Tugboat6] at 1.60h, Service Speed: Slow [COLLABORATIVE]
+  Task 14: [Tugboat0, Tugboat5, Tugboat6] at 7.65h, Service Speed: Slow [COLLABORATIVE]
+================================================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 3811298.6477822387
+-trajectory:
+operation_id	operator	heuristic
+0	InsertTaskOperator(tugboat_ids=[6, 0, 5], positions=[0, 0, 0], transit_speeds_to=[0, 0, 0], transit_speeds_from=[1, 1, 1], task_id=14, start_time=7.65, service_speed=0)	temporal_slack_and_fuel_efficient_insertion_v8r4
+1	InsertTaskOperator(tugboat_ids=[6, 0, 5], positions=[0, 0, 0], transit_speeds_to=[2, 2, 2], transit_speeds_from=[1, 1, 1], task_id=3, start_time=1.6, service_speed=0)	temporal_slack_and_fuel_efficient_insertion_v8r4
+2	None	temporal_slack_and_fuel_efficient_insertion_v8r4
+3	None	temporal_slack_and_fuel_efficient_insertion_v8r4
+4	None	temporal_slack_and_fuel_efficient_insertion_v8r4
+5	None	temporal_slack_and_fuel_efficient_insertion_v8r4
+6	None	temporal_slack_and_fuel_efficient_insertion_v8r4
+7	None	temporal_slack_and_fuel_efficient_insertion_v8r4
+8	None	temporal_slack_and_fuel_efficient_insertion_v8r4
+9	None	temporal_slack_and_fuel_efficient_insertion_v8r4
+10	None	temporal_slack_and_fuel_efficient_insertion_v8r4
+11	None	temporal_slack_and_fuel_efficient_insertion_v8r4
+12	None	temporal_slack_and_fuel_efficient_insertion_v8r4
+13	None	temporal_slack_and_fuel_efficient_insertion_v8r4
+14	None	temporal_slack_and_fuel_efficient_insertion_v8r4
+15	None	temporal_slack_and_fuel_efficient_insertion_v8r4
+16	None	temporal_slack_and_fuel_efficient_insertion_v8r4
+17	None	temporal_slack_and_fuel_efficient_insertion_v8r4
+18	None	temporal_slack_and_fuel_efficient_insertion_v8r4
+19	None	temporal_slack_and_fuel_efficient_insertion_v8r4
+20	None	temporal_slack_and_fuel_efficient_insertion_v8r4
+21	None	temporal_slack_and_fuel_efficient_insertion_v8r4
+22	None	temporal_slack_and_fuel_efficient_insertion_v8r4
+23	None	temporal_slack_and_fuel_efficient_insertion_v8r4
+24	None	temporal_slack_and_fuel_efficient_insertion_v8r4
+25	None	temporal_slack_and_fuel_efficient_insertion_v8r4
+26	None	temporal_slack_and_fuel_efficient_insertion_v8r4
+27	None	temporal_slack_and_fuel_efficient_insertion_v8r4
+28	None	temporal_slack_and_fuel_efficient_insertion_v8r4
+29	None	temporal_slack_and_fuel_efficient_insertion_v8r4
+30	None	temporal_slack_and_fuel_efficient_insertion_v8r4
+31	None	temporal_slack_and_fuel_efficient_insertion_v8r4
+32	None	temporal_slack_and_fuel_efficient_insertion_v8r4
+33	None	temporal_slack_and_fuel_efficient_insertion_v8r4
+34	None	temporal_slack_and_fuel_efficient_insertion_v8r4
+35	None	temporal_slack_and_fuel_efficient_insertion_v8r4
+36	None	temporal_slack_and_fuel_efficient_insertion_v8r4
+37	None	temporal_slack_and_fuel_efficient_insertion_v8r4
+38	None	temporal_slack_and_fuel_efficient_insertion_v8r4
+39	None	temporal_slack_and_fuel_efficient_insertion_v8r4
+40	None	temporal_slack_and_fuel_efficient_insertion_v8r4

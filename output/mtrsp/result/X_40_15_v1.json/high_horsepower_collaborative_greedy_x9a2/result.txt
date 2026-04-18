@@ -1,0 +1,92 @@
+-data: src\problems\mtrsp\instances\X_40_15_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task21 -> Task28 -> Task34 -> Depot
+  Tugboat 1: Depot -> Task4 -> Task24 -> Task35 -> Depot
+  Tugboat 2: Depot -> Task19 -> Task30 -> Task40 -> Depot
+  Tugboat 3: Depot -> Task15 -> Task29 -> Depot
+  Tugboat 4: Depot -> Task15 -> Task29 -> Task32 -> Depot
+  Tugboat 5: Depot -> Task26 -> Depot
+  Tugboat 6: Depot -> Task2 -> Task23 -> Task37 -> Depot
+  Tugboat 7: Depot -> Task20 -> Task25 -> Task31 -> Depot
+  Tugboat 8: Depot -> Task21 -> Task28 -> Task33 -> Depot
+  Tugboat 9: Depot -> Task30 -> Task38 -> Depot
+  Tugboat 10: Depot -> Task4 -> Task24 -> Task35 -> Depot
+  Tugboat 11: Depot -> Task20 -> Task36 -> Depot
+  Tugboat 12: Depot -> Task19 -> Task37 -> Depot
+  Tugboat 13: Depot -> Task2 -> Task23 -> Task39 -> Depot
+  Tugboat 14: Depot -> Task2 -> Task23 -> Task39 -> Depot
+
+Task Assignments:
+  Task 2: Served by [Tugboat6, Tugboat13, Tugboat14] at 1.83h [COLLABORATIVE]
+  Task 4: Served by [Tugboat1, Tugboat10] at 2.36h [COLLABORATIVE]
+  Task 15: Served by [Tugboat3, Tugboat4] at 8.20h [COLLABORATIVE]
+  Task 19: Served by [Tugboat2, Tugboat12] at 10.40h [COLLABORATIVE]
+  Task 20: Served by [Tugboat7, Tugboat11] at 10.95h [COLLABORATIVE]
+  Task 21: Served by [Tugboat0, Tugboat8] at 11.50h [COLLABORATIVE]
+  Task 23: Served by [Tugboat6, Tugboat13, Tugboat14] at 12.60h [COLLABORATIVE]
+  Task 24: Served by [Tugboat1, Tugboat10] at 13.15h [COLLABORATIVE]
+  Task 25: Served by [Tugboat7] at 13.70h
+  Task 26: Served by [Tugboat5] at 14.25h
+  Task 28: Served by [Tugboat0, Tugboat8] at 15.35h [COLLABORATIVE]
+  Task 29: Served by [Tugboat3, Tugboat4] at 15.90h [COLLABORATIVE]
+  Task 30: Served by [Tugboat2, Tugboat9] at 16.45h [COLLABORATIVE]
+  Task 31: Served by [Tugboat7] at 17.00h
+  Task 32: Served by [Tugboat4] at 18.57h
+  Task 33: Served by [Tugboat8] at 19.57h
+  Task 34: Served by [Tugboat0] at 18.65h
+  Task 35: Served by [Tugboat1, Tugboat10] at 19.20h [COLLABORATIVE]
+  Task 36: Served by [Tugboat11] at 19.75h
+  Task 37: Served by [Tugboat6, Tugboat12] at 20.30h [COLLABORATIVE]
+  Task 38: Served by [Tugboat9] at 20.85h
+  Task 39: Served by [Tugboat13, Tugboat14] at 21.04h [COLLABORATIVE]
+  Task 40: Served by [Tugboat2] at 20.50h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 274770.0372736
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[6, 13, 14], task_id=2, start_time=1.8258)	high_horsepower_collaborative_greedy_x9a2
+1	AppendTaskOperator(tugboat_ids=[6, 13, 14], task_id=23, start_time=12.6)	high_horsepower_collaborative_greedy_x9a2
+2	AppendTaskOperator(tugboat_ids=[13, 14], task_id=39, start_time=21.04)	high_horsepower_collaborative_greedy_x9a2
+3	AppendTaskOperator(tugboat_ids=[2, 12], task_id=19, start_time=10.4)	high_horsepower_collaborative_greedy_x9a2
+4	AppendTaskOperator(tugboat_ids=[6, 12], task_id=37, start_time=20.3)	high_horsepower_collaborative_greedy_x9a2
+5	AppendTaskOperator(tugboat_ids=[2, 9], task_id=30, start_time=16.45)	high_horsepower_collaborative_greedy_x9a2
+6	AppendTaskOperator(tugboat_ids=[1, 10], task_id=4, start_time=2.3607)	high_horsepower_collaborative_greedy_x9a2
+7	AppendTaskOperator(tugboat_ids=[1, 10], task_id=24, start_time=13.15)	high_horsepower_collaborative_greedy_x9a2
+8	AppendTaskOperator(tugboat_ids=[3, 4], task_id=15, start_time=8.2)	high_horsepower_collaborative_greedy_x9a2
+9	AppendTaskOperator(tugboat_ids=[0, 8], task_id=21, start_time=11.5)	high_horsepower_collaborative_greedy_x9a2
+10	AppendTaskOperator(tugboat_ids=[7, 11], task_id=20, start_time=10.95)	high_horsepower_collaborative_greedy_x9a2
+11	AppendTaskOperator(tugboat_ids=[3, 4], task_id=29, start_time=15.9)	high_horsepower_collaborative_greedy_x9a2
+12	AppendTaskOperator(tugboat_ids=[1, 10], task_id=35, start_time=19.2)	high_horsepower_collaborative_greedy_x9a2
+13	AppendTaskOperator(tugboat_ids=[0, 8], task_id=28, start_time=15.35)	high_horsepower_collaborative_greedy_x9a2
+14	AppendTaskOperator(tugboat_ids=[2], task_id=40, start_time=20.5)	high_horsepower_collaborative_greedy_x9a2
+15	AppendTaskOperator(tugboat_ids=[5], task_id=26, start_time=14.25)	high_horsepower_collaborative_greedy_x9a2
+16	AppendTaskOperator(tugboat_ids=[7], task_id=25, start_time=13.7)	high_horsepower_collaborative_greedy_x9a2
+17	AppendTaskOperator(tugboat_ids=[7], task_id=31, start_time=17.0)	high_horsepower_collaborative_greedy_x9a2
+18	AppendTaskOperator(tugboat_ids=[9], task_id=38, start_time=20.85)	high_horsepower_collaborative_greedy_x9a2
+19	AppendTaskOperator(tugboat_ids=[0], task_id=34, start_time=18.65)	high_horsepower_collaborative_greedy_x9a2
+20	AppendTaskOperator(tugboat_ids=[11], task_id=36, start_time=19.75)	high_horsepower_collaborative_greedy_x9a2
+21	AppendTaskOperator(tugboat_ids=[4], task_id=32, start_time=18.5658)	high_horsepower_collaborative_greedy_x9a2
+22	AppendTaskOperator(tugboat_ids=[8], task_id=33, start_time=19.572000000000003)	high_horsepower_collaborative_greedy_x9a2
+23	None	high_horsepower_collaborative_greedy_x9a2
+24	None	high_horsepower_collaborative_greedy_x9a2
+25	None	high_horsepower_collaborative_greedy_x9a2
+26	None	high_horsepower_collaborative_greedy_x9a2
+27	None	high_horsepower_collaborative_greedy_x9a2
+28	None	high_horsepower_collaborative_greedy_x9a2
+29	None	high_horsepower_collaborative_greedy_x9a2
+30	None	high_horsepower_collaborative_greedy_x9a2
+31	None	high_horsepower_collaborative_greedy_x9a2
+32	None	high_horsepower_collaborative_greedy_x9a2
+33	None	high_horsepower_collaborative_greedy_x9a2
+34	None	high_horsepower_collaborative_greedy_x9a2
+35	None	high_horsepower_collaborative_greedy_x9a2
+36	None	high_horsepower_collaborative_greedy_x9a2
+37	None	high_horsepower_collaborative_greedy_x9a2
+38	None	high_horsepower_collaborative_greedy_x9a2
+39	None	high_horsepower_collaborative_greedy_x9a2
+40	None	high_horsepower_collaborative_greedy_x9a2

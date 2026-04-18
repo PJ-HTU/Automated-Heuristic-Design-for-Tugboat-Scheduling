@@ -1,0 +1,31 @@
+-data: src\problems\mtrsp\instances\X_10_5_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task3 -> Task10 -> Depot
+  Tugboat 1: Not used
+  Tugboat 2: Not used
+  Tugboat 3: Not used
+  Tugboat 4: Not used
+
+Task Assignments:
+  Task 3: Served by [Tugboat0] at 4.90h
+  Task 10: Served by [Tugboat0] at 20.30h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 83222.0336328
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0], task_id=3, start_time=4.9)	fuel_optimized_early_pack_m3r8
+1	AppendTaskOperator(tugboat_ids=[0], task_id=10, start_time=20.3)	fuel_optimized_early_pack_m3r8
+2	None	fuel_optimized_early_pack_m3r8
+3	None	fuel_optimized_early_pack_m3r8
+4	None	fuel_optimized_early_pack_m3r8
+5	None	fuel_optimized_early_pack_m3r8
+6	None	fuel_optimized_early_pack_m3r8
+7	None	fuel_optimized_early_pack_m3r8
+8	None	fuel_optimized_early_pack_m3r8
+9	None	fuel_optimized_early_pack_m3r8
+10	None	fuel_optimized_early_pack_m3r8

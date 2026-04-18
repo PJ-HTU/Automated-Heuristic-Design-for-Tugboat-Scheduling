@@ -1,0 +1,44 @@
+-data: output\mtrsp\data\test_data\M_20_5_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task7 -> Task16 -> Task18 -> Depot
+  Tugboat 1: Depot -> Task20 -> Depot
+  Tugboat 2: Depot -> Task19 -> Depot
+  Tugboat 3: Depot -> Task19 -> Depot
+  Tugboat 4: Depot -> Task7 -> Task16 -> Task18 -> Depot
+
+Task Assignments:
+  Task 7: Served by [Tugboat0, Tugboat4] at 7.10h [COLLABORATIVE]
+  Task 16: Served by [Tugboat0, Tugboat4] at 17.00h [COLLABORATIVE]
+  Task 18: Served by [Tugboat0, Tugboat4] at 20.16h [COLLABORATIVE]
+  Task 19: Served by [Tugboat2, Tugboat3] at 20.30h [COLLABORATIVE]
+  Task 20: Served by [Tugboat1] at 21.40h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 170120.9322699
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[1], task_id=20, start_time=21.4)	tight_window_lookahead_p8q3
+1	AppendTaskOperator(tugboat_ids=[2, 3], task_id=19, start_time=20.3)	tight_window_lookahead_p8q3
+2	AppendTaskOperator(tugboat_ids=[0, 4], task_id=7, start_time=7.1)	tight_window_lookahead_p8q3
+3	AppendTaskOperator(tugboat_ids=[0, 4], task_id=16, start_time=17.0)	tight_window_lookahead_p8q3
+4	AppendTaskOperator(tugboat_ids=[0, 4], task_id=18, start_time=20.1609)	tight_window_lookahead_p8q3
+5	None	tight_window_lookahead_p8q3
+6	None	tight_window_lookahead_p8q3
+7	None	tight_window_lookahead_p8q3
+8	None	tight_window_lookahead_p8q3
+9	None	tight_window_lookahead_p8q3
+10	None	tight_window_lookahead_p8q3
+11	None	tight_window_lookahead_p8q3
+12	None	tight_window_lookahead_p8q3
+13	None	tight_window_lookahead_p8q3
+14	None	tight_window_lookahead_p8q3
+15	None	tight_window_lookahead_p8q3
+16	None	tight_window_lookahead_p8q3
+17	None	tight_window_lookahead_p8q3
+18	None	tight_window_lookahead_p8q3
+19	None	tight_window_lookahead_p8q3
+20	None	tight_window_lookahead_p8q3

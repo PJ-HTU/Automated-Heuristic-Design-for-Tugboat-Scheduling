@@ -1,0 +1,43 @@
+-data: output\mtrsp\data\test_data\M_15_4_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task12 -> Task14 -> Depot
+  Tugboat 1: Depot -> Task2 -> Task3 -> Task5 -> Depot
+  Tugboat 2: Depot -> Task2 -> Task9 -> Depot
+  Tugboat 3: Depot -> Task1 -> Task8 -> Task11 -> Task13 -> Depot
+
+Task Assignments:
+  Task 1: Served by [Tugboat3] at 1.66h
+  Task 2: Served by [Tugboat1, Tugboat2] at 1.97h [COLLABORATIVE]
+  Task 3: Served by [Tugboat1] at 4.92h
+  Task 5: Served by [Tugboat1] at 8.67h
+  Task 8: Served by [Tugboat3] at 10.77h
+  Task 9: Served by [Tugboat2] at 12.23h
+  Task 11: Served by [Tugboat3] at 15.17h
+  Task 12: Served by [Tugboat0] at 16.63h
+  Task 13: Served by [Tugboat3] at 19.03h
+  Task 14: Served by [Tugboat0] at 19.57h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 70930.7685028
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0], task_id=12, start_time=16.63)	spatial_temporal_regret_h4k9
+1	AppendTaskOperator(tugboat_ids=[0], task_id=14, start_time=19.57)	spatial_temporal_regret_h4k9
+2	AppendTaskOperator(tugboat_ids=[3], task_id=1, start_time=1.6605)	spatial_temporal_regret_h4k9
+3	AppendTaskOperator(tugboat_ids=[3], task_id=8, start_time=10.77)	spatial_temporal_regret_h4k9
+4	AppendTaskOperator(tugboat_ids=[1, 2], task_id=2, start_time=1.97)	spatial_temporal_regret_h4k9
+5	AppendTaskOperator(tugboat_ids=[3], task_id=11, start_time=15.17)	spatial_temporal_regret_h4k9
+6	AppendTaskOperator(tugboat_ids=[3], task_id=13, start_time=19.0253)	spatial_temporal_regret_h4k9
+7	AppendTaskOperator(tugboat_ids=[2], task_id=9, start_time=12.23)	spatial_temporal_regret_h4k9
+8	AppendTaskOperator(tugboat_ids=[1], task_id=3, start_time=4.921)	spatial_temporal_regret_h4k9
+9	AppendTaskOperator(tugboat_ids=[1], task_id=5, start_time=8.6653)	spatial_temporal_regret_h4k9
+10	None	spatial_temporal_regret_h4k9
+11	None	spatial_temporal_regret_h4k9
+12	None	spatial_temporal_regret_h4k9
+13	None	spatial_temporal_regret_h4k9
+14	None	spatial_temporal_regret_h4k9
+15	None	spatial_temporal_regret_h4k9

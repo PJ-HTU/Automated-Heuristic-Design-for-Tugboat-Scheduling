@@ -1,0 +1,101 @@
+-data: src\problems\mtrsp_vs\instances_model2_vs\VS_X_40_10_v3.json
+-current_solution:
+MTRSP-VS Solution:
+================================================================================
+Tugboat Routes (with transit speeds):
+  Tugboat 0: Depot -[Fast]-> Task2 -[Medium]-> Task6 -[Medium]-> Task9 -[Medium]-> Task13 -[Medium]-> Task18 -[Medium]-> Task23 -[Medium]-> Task29 -[Medium]-> Task37 -[Medium]-> Depot
+  Tugboat 1: Depot -[Fast]-> Task3 -[Medium]-> Task8 -[Medium]-> Task12 -[Medium]-> Task16 -[Medium]-> Task19 -[Medium]-> Task30 -[Medium]-> Depot
+  Tugboat 2: Depot -[Medium]-> Task35 -[Medium]-> Depot
+  Tugboat 3: Depot -[Medium]-> Task14 -[Medium]-> Task30 -[Medium]-> Depot
+  Tugboat 4: Depot -[Medium]-> Task31 -[Medium]-> Depot
+  Tugboat 5: Depot -[Medium]-> Task4 -[Medium]-> Task7 -[Medium]-> Task22 -[Medium]-> Task27 -[Medium]-> Task33 -[Medium]-> Depot
+  Tugboat 6: Depot -[Fast]-> Task2 -[Medium]-> Task6 -[Medium]-> Task11 -[Medium]-> Task15 -[Medium]-> Task21 -[Medium]-> Task24 -[Medium]-> Task28 -[Medium]-> Task32 -[Medium]-> Task40 -[Medium]-> Depot
+  Tugboat 7: Depot -[Fast]-> Task3 -[Medium]-> Task14 -[Medium]-> Task20 -[Medium]-> Task25 -[Medium]-> Depot
+  Tugboat 8: Depot -[Medium]-> Task5 -[Medium]-> Task14 -[Medium]-> Task22 -[Medium]-> Task27 -[Medium]-> Task34 -[Medium]-> Depot
+  Tugboat 9: Depot -[Fast]-> Task3 -[Medium]-> Task10 -[Medium]-> Task17 -[Medium]-> Task22 -[Medium]-> Task26 -[Slow]-> Task36 -[Medium]-> Depot
+
+Task Assignments (with service speeds and start times):
+  Task 2: [Tugboat0, Tugboat6] at 1.35h, Service Speed: Slow [COLLABORATIVE]
+  Task 3: [Tugboat1, Tugboat7, Tugboat9] at 1.60h, Service Speed: Slow [COLLABORATIVE]
+  Task 4: [Tugboat5] at 2.15h, Service Speed: Slow
+  Task 5: [Tugboat8] at 2.70h, Service Speed: Slow
+  Task 6: [Tugboat0, Tugboat6] at 3.37h, Service Speed: Slow [COLLABORATIVE]
+  Task 7: [Tugboat5] at 3.80h, Service Speed: Slow
+  Task 8: [Tugboat1] at 4.35h, Service Speed: Slow
+  Task 9: [Tugboat0] at 4.96h, Service Speed: Slow
+  Task 10: [Tugboat9] at 5.45h, Service Speed: Slow
+  Task 11: [Tugboat6] at 6.14h, Service Speed: Slow
+  Task 12: [Tugboat1] at 6.55h, Service Speed: Slow
+  Task 13: [Tugboat0] at 7.10h, Service Speed: Slow
+  Task 14: [Tugboat3, Tugboat7, Tugboat8] at 7.65h, Service Speed: Slow [COLLABORATIVE]
+  Task 15: [Tugboat6] at 8.20h, Service Speed: Slow
+  Task 16: [Tugboat1] at 8.75h, Service Speed: Slow
+  Task 17: [Tugboat9] at 9.30h, Service Speed: Slow
+  Task 18: [Tugboat0] at 9.85h, Service Speed: Slow
+  Task 19: [Tugboat1] at 10.40h, Service Speed: Slow
+  Task 20: [Tugboat7] at 10.95h, Service Speed: Slow
+  Task 21: [Tugboat6] at 11.50h, Service Speed: Slow
+  Task 22: [Tugboat5, Tugboat8, Tugboat9] at 12.05h, Service Speed: Slow [COLLABORATIVE]
+  Task 23: [Tugboat0] at 12.62h, Service Speed: Slow
+  Task 24: [Tugboat6] at 13.15h, Service Speed: Slow
+  Task 25: [Tugboat7] at 13.70h, Service Speed: Slow
+  Task 26: [Tugboat9] at 14.25h, Service Speed: Slow
+  Task 27: [Tugboat5, Tugboat8] at 14.80h, Service Speed: Slow [COLLABORATIVE]
+  Task 28: [Tugboat6] at 15.38h, Service Speed: Slow
+  Task 29: [Tugboat0] at 15.90h, Service Speed: Slow
+  Task 30: [Tugboat1, Tugboat3] at 16.45h, Service Speed: Slow [COLLABORATIVE]
+  Task 31: [Tugboat4] at 17.00h, Service Speed: Slow
+  Task 32: [Tugboat6] at 17.55h, Service Speed: Slow
+  Task 33: [Tugboat5] at 18.10h, Service Speed: Slow
+  Task 34: [Tugboat8] at 18.65h, Service Speed: Slow
+  Task 35: [Tugboat2] at 19.20h, Service Speed: Slow
+  Task 36: [Tugboat9] at 20.28h, Service Speed: Slow
+  Task 37: [Tugboat0] at 20.30h, Service Speed: Slow
+  Task 40: [Tugboat6] at 21.95h, Service Speed: Slow
+================================================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 350229.7499763757
+-trajectory:
+operation_id	operator	heuristic
+0	InsertTaskOperator(tugboat_ids=[0, 6], positions=[0, 0], transit_speeds_to=[2, 2], transit_speeds_from=[1, 1], task_id=2, start_time=1.3506783024861226, service_speed=0)	robust_slack_priority_v2_f8a1
+1	InsertTaskOperator(tugboat_ids=[1, 9, 7], positions=[0, 0, 0], transit_speeds_to=[2, 2, 2], transit_speeds_from=[1, 1, 1], task_id=3, start_time=1.6, service_speed=0)	robust_slack_priority_v2_f8a1
+2	InsertTaskOperator(tugboat_ids=[5], positions=[0], transit_speeds_to=[1], transit_speeds_from=[1], task_id=4, start_time=2.15, service_speed=0)	robust_slack_priority_v2_f8a1
+3	InsertTaskOperator(tugboat_ids=[8], positions=[0], transit_speeds_to=[1], transit_speeds_from=[1], task_id=5, start_time=2.7, service_speed=0)	robust_slack_priority_v2_f8a1
+4	InsertTaskOperator(tugboat_ids=[0, 6], positions=[1, 1], transit_speeds_to=[1, 1], transit_speeds_from=[1, 1], task_id=6, start_time=3.369521929088747, service_speed=0)	robust_slack_priority_v2_f8a1
+5	InsertTaskOperator(tugboat_ids=[5], positions=[1], transit_speeds_to=[1], transit_speeds_from=[1], task_id=7, start_time=3.8, service_speed=0)	robust_slack_priority_v2_f8a1
+6	InsertTaskOperator(tugboat_ids=[1], positions=[1], transit_speeds_to=[1], transit_speeds_from=[1], task_id=8, start_time=4.35, service_speed=0)	robust_slack_priority_v2_f8a1
+7	InsertTaskOperator(tugboat_ids=[0], positions=[2], transit_speeds_to=[1], transit_speeds_from=[1], task_id=9, start_time=4.956547191832841, service_speed=0)	robust_slack_priority_v2_f8a1
+8	InsertTaskOperator(tugboat_ids=[9], positions=[1], transit_speeds_to=[1], transit_speeds_from=[1], task_id=10, start_time=5.45, service_speed=0)	robust_slack_priority_v2_f8a1
+9	InsertTaskOperator(tugboat_ids=[6], positions=[2], transit_speeds_to=[1], transit_speeds_from=[1], task_id=11, start_time=6.139318144826768, service_speed=0)	robust_slack_priority_v2_f8a1
+10	InsertTaskOperator(tugboat_ids=[1], positions=[2], transit_speeds_to=[1], transit_speeds_from=[1], task_id=12, start_time=6.55, service_speed=0)	robust_slack_priority_v2_f8a1
+11	InsertTaskOperator(tugboat_ids=[0], positions=[3], transit_speeds_to=[1], transit_speeds_from=[1], task_id=13, start_time=7.1, service_speed=0)	robust_slack_priority_v2_f8a1
+12	InsertTaskOperator(tugboat_ids=[7, 8, 3], positions=[1, 1, 0], transit_speeds_to=[1, 1, 1], transit_speeds_from=[1, 1, 1], task_id=14, start_time=7.65, service_speed=0)	robust_slack_priority_v2_f8a1
+13	InsertTaskOperator(tugboat_ids=[6], positions=[3], transit_speeds_to=[1], transit_speeds_from=[1], task_id=15, start_time=8.2, service_speed=0)	robust_slack_priority_v2_f8a1
+14	InsertTaskOperator(tugboat_ids=[1], positions=[3], transit_speeds_to=[1], transit_speeds_from=[1], task_id=16, start_time=8.75, service_speed=0)	robust_slack_priority_v2_f8a1
+15	InsertTaskOperator(tugboat_ids=[9], positions=[2], transit_speeds_to=[1], transit_speeds_from=[1], task_id=17, start_time=9.3, service_speed=0)	robust_slack_priority_v2_f8a1
+16	InsertTaskOperator(tugboat_ids=[0], positions=[4], transit_speeds_to=[1], transit_speeds_from=[1], task_id=18, start_time=9.85, service_speed=0)	robust_slack_priority_v2_f8a1
+17	InsertTaskOperator(tugboat_ids=[1], positions=[4], transit_speeds_to=[1], transit_speeds_from=[1], task_id=19, start_time=10.4, service_speed=0)	robust_slack_priority_v2_f8a1
+18	InsertTaskOperator(tugboat_ids=[7], positions=[2], transit_speeds_to=[1], transit_speeds_from=[1], task_id=20, start_time=10.95, service_speed=0)	robust_slack_priority_v2_f8a1
+19	InsertTaskOperator(tugboat_ids=[6], positions=[4], transit_speeds_to=[1], transit_speeds_from=[1], task_id=21, start_time=11.5, service_speed=0)	robust_slack_priority_v2_f8a1
+20	InsertTaskOperator(tugboat_ids=[9, 5, 8], positions=[3, 2, 2], transit_speeds_to=[1, 1, 1], transit_speeds_from=[1, 1, 1], task_id=22, start_time=12.05, service_speed=0)	robust_slack_priority_v2_f8a1
+21	InsertTaskOperator(tugboat_ids=[0], positions=[5], transit_speeds_to=[1], transit_speeds_from=[1], task_id=23, start_time=12.615785061235048, service_speed=0)	robust_slack_priority_v2_f8a1
+22	InsertTaskOperator(tugboat_ids=[6], positions=[5], transit_speeds_to=[1], transit_speeds_from=[1], task_id=24, start_time=13.15, service_speed=0)	robust_slack_priority_v2_f8a1
+23	InsertTaskOperator(tugboat_ids=[7], positions=[3], transit_speeds_to=[1], transit_speeds_from=[1], task_id=25, start_time=13.7, service_speed=0)	robust_slack_priority_v2_f8a1
+24	InsertTaskOperator(tugboat_ids=[9], positions=[4], transit_speeds_to=[1], transit_speeds_from=[1], task_id=26, start_time=14.25, service_speed=0)	robust_slack_priority_v2_f8a1
+25	InsertTaskOperator(tugboat_ids=[5, 8], positions=[3, 3], transit_speeds_to=[1, 1], transit_speeds_from=[1, 1], task_id=27, start_time=14.8, service_speed=0)	robust_slack_priority_v2_f8a1
+26	InsertTaskOperator(tugboat_ids=[6], positions=[6], transit_speeds_to=[1], transit_speeds_from=[1], task_id=28, start_time=15.376324530721245, service_speed=0)	robust_slack_priority_v2_f8a1
+27	InsertTaskOperator(tugboat_ids=[0], positions=[6], transit_speeds_to=[1], transit_speeds_from=[1], task_id=29, start_time=15.9, service_speed=0)	robust_slack_priority_v2_f8a1
+28	InsertTaskOperator(tugboat_ids=[1, 3], positions=[5, 1], transit_speeds_to=[1, 1], transit_speeds_from=[1, 1], task_id=30, start_time=16.45, service_speed=0)	robust_slack_priority_v2_f8a1
+29	InsertTaskOperator(tugboat_ids=[4], positions=[0], transit_speeds_to=[1], transit_speeds_from=[1], task_id=31, start_time=17.0, service_speed=0)	robust_slack_priority_v2_f8a1
+30	InsertTaskOperator(tugboat_ids=[6], positions=[7], transit_speeds_to=[1], transit_speeds_from=[1], task_id=32, start_time=17.55, service_speed=0)	robust_slack_priority_v2_f8a1
+31	InsertTaskOperator(tugboat_ids=[5], positions=[4], transit_speeds_to=[1], transit_speeds_from=[1], task_id=33, start_time=18.1, service_speed=0)	robust_slack_priority_v2_f8a1
+32	InsertTaskOperator(tugboat_ids=[9], positions=[5], transit_speeds_to=[0], transit_speeds_from=[1], task_id=36, start_time=20.283507273853072, service_speed=0)	robust_slack_priority_v2_f8a1
+33	InsertTaskOperator(tugboat_ids=[8], positions=[4], transit_speeds_to=[1], transit_speeds_from=[1], task_id=34, start_time=18.65, service_speed=0)	robust_slack_priority_v2_f8a1
+34	InsertTaskOperator(tugboat_ids=[2], positions=[0], transit_speeds_to=[1], transit_speeds_from=[1], task_id=35, start_time=19.2, service_speed=0)	robust_slack_priority_v2_f8a1
+35	InsertTaskOperator(tugboat_ids=[0], positions=[7], transit_speeds_to=[1], transit_speeds_from=[1], task_id=37, start_time=20.3, service_speed=0)	robust_slack_priority_v2_f8a1
+36	InsertTaskOperator(tugboat_ids=[6], positions=[8], transit_speeds_to=[1], transit_speeds_from=[1], task_id=40, start_time=21.95, service_speed=0)	robust_slack_priority_v2_f8a1
+37	None	robust_slack_priority_v2_f8a1
+38	None	robust_slack_priority_v2_f8a1
+39	None	robust_slack_priority_v2_f8a1
+40	None	robust_slack_priority_v2_f8a1

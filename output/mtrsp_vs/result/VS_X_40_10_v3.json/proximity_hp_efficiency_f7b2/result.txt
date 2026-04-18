@@ -1,0 +1,77 @@
+-data: src\problems\mtrsp_vs\instances_model2_vs\VS_X_40_10_v3.json
+-current_solution:
+MTRSP-VS Solution:
+================================================================================
+Tugboat Routes (with transit speeds):
+  Tugboat 0: Depot -[Fast]-> Task6 -[Fast]-> Task8 -[Medium]-> Task14 -[Fast]-> Task22 -[Fast]-> Task30 -[Slow]-> Depot
+  Tugboat 1: Depot -[Fast]-> Task15 -[Fast]-> Task20 -[Medium]-> Task30 -[Slow]-> Depot
+  Tugboat 2: Not used
+  Tugboat 3: Not used
+  Tugboat 4: Depot -[Fast]-> Task21 -[Slow]-> Depot
+  Tugboat 5: Depot -[Fast]-> Task10 -[Medium]-> Task14 -[Fast]-> Task22 -[Slow]-> Depot
+  Tugboat 6: Depot -[Fast]-> Task6 -[Fast]-> Task9 -[Medium]-> Task14 -[Fast]-> Task22 -[Fast]-> Task26 -[Slow]-> Depot
+  Tugboat 7: Not used
+  Tugboat 8: Not used
+  Tugboat 9: Depot -[Fast]-> Task13 -[Slow]-> Task32 -[Slow]-> Depot
+
+Task Assignments (with service speeds and start times):
+  Task 6: [Tugboat0, Tugboat6] at 3.25h, Service Speed: Medium [COLLABORATIVE]
+  Task 8: [Tugboat0] at 4.35h, Service Speed: Medium
+  Task 9: [Tugboat6] at 4.90h, Service Speed: Medium
+  Task 10: [Tugboat5] at 5.45h, Service Speed: Medium
+  Task 13: [Tugboat9] at 7.10h, Service Speed: Medium
+  Task 14: [Tugboat0, Tugboat5, Tugboat6] at 7.65h, Service Speed: Medium [COLLABORATIVE]
+  Task 15: [Tugboat1] at 8.20h, Service Speed: Medium
+  Task 20: [Tugboat1] at 10.95h, Service Speed: Medium
+  Task 21: [Tugboat4] at 11.50h, Service Speed: Medium
+  Task 22: [Tugboat0, Tugboat5, Tugboat6] at 12.05h, Service Speed: Medium [COLLABORATIVE]
+  Task 26: [Tugboat6] at 14.25h, Service Speed: Medium
+  Task 30: [Tugboat0, Tugboat1] at 16.45h, Service Speed: Medium [COLLABORATIVE]
+  Task 32: [Tugboat9] at 17.55h, Service Speed: Medium
+================================================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 2730700.387947532
+-trajectory:
+operation_id	operator	heuristic
+0	InsertTaskOperator(tugboat_ids=[0, 6, 5], positions=[0, 0, 0], transit_speeds_to=[2, 2, 2], transit_speeds_from=[0, 0, 0], task_id=14, start_time=7.65, service_speed=1)	proximity_hp_efficiency_f7b2
+1	InsertTaskOperator(tugboat_ids=[0, 6, 5], positions=[1, 1, 1], transit_speeds_to=[2, 2, 2], transit_speeds_from=[0, 0, 0], task_id=22, start_time=12.05, service_speed=1)	proximity_hp_efficiency_f7b2
+2	InsertTaskOperator(tugboat_ids=[0, 6], positions=[0, 0], transit_speeds_to=[2, 2], transit_speeds_from=[1, 1], task_id=6, start_time=3.25, service_speed=1)	proximity_hp_efficiency_f7b2
+3	InsertTaskOperator(tugboat_ids=[0, 1], positions=[3, 0], transit_speeds_to=[2, 2], transit_speeds_from=[0, 0], task_id=30, start_time=16.45, service_speed=1)	proximity_hp_efficiency_f7b2
+4	InsertTaskOperator(tugboat_ids=[9], positions=[0], transit_speeds_to=[2], transit_speeds_from=[0], task_id=32, start_time=17.55, service_speed=1)	proximity_hp_efficiency_f7b2
+5	InsertTaskOperator(tugboat_ids=[6], positions=[3], transit_speeds_to=[2], transit_speeds_from=[0], task_id=26, start_time=14.25, service_speed=1)	proximity_hp_efficiency_f7b2
+6	InsertTaskOperator(tugboat_ids=[1], positions=[0], transit_speeds_to=[2], transit_speeds_from=[1], task_id=20, start_time=10.95, service_speed=1)	proximity_hp_efficiency_f7b2
+7	InsertTaskOperator(tugboat_ids=[1], positions=[0], transit_speeds_to=[2], transit_speeds_from=[2], task_id=15, start_time=8.2, service_speed=1)	proximity_hp_efficiency_f7b2
+8	InsertTaskOperator(tugboat_ids=[0], positions=[1], transit_speeds_to=[2], transit_speeds_from=[1], task_id=8, start_time=4.35, service_speed=1)	proximity_hp_efficiency_f7b2
+9	InsertTaskOperator(tugboat_ids=[9], positions=[0], transit_speeds_to=[2], transit_speeds_from=[0], task_id=13, start_time=7.1, service_speed=1)	proximity_hp_efficiency_f7b2
+10	InsertTaskOperator(tugboat_ids=[4], positions=[0], transit_speeds_to=[2], transit_speeds_from=[0], task_id=21, start_time=11.5, service_speed=1)	proximity_hp_efficiency_f7b2
+11	InsertTaskOperator(tugboat_ids=[5], positions=[0], transit_speeds_to=[2], transit_speeds_from=[1], task_id=10, start_time=5.45, service_speed=1)	proximity_hp_efficiency_f7b2
+12	InsertTaskOperator(tugboat_ids=[6], positions=[1], transit_speeds_to=[2], transit_speeds_from=[1], task_id=9, start_time=4.9, service_speed=1)	proximity_hp_efficiency_f7b2
+13	None	proximity_hp_efficiency_f7b2
+14	None	proximity_hp_efficiency_f7b2
+15	None	proximity_hp_efficiency_f7b2
+16	None	proximity_hp_efficiency_f7b2
+17	None	proximity_hp_efficiency_f7b2
+18	None	proximity_hp_efficiency_f7b2
+19	None	proximity_hp_efficiency_f7b2
+20	None	proximity_hp_efficiency_f7b2
+21	None	proximity_hp_efficiency_f7b2
+22	None	proximity_hp_efficiency_f7b2
+23	None	proximity_hp_efficiency_f7b2
+24	None	proximity_hp_efficiency_f7b2
+25	None	proximity_hp_efficiency_f7b2
+26	None	proximity_hp_efficiency_f7b2
+27	None	proximity_hp_efficiency_f7b2
+28	None	proximity_hp_efficiency_f7b2
+29	None	proximity_hp_efficiency_f7b2
+30	None	proximity_hp_efficiency_f7b2
+31	None	proximity_hp_efficiency_f7b2
+32	None	proximity_hp_efficiency_f7b2
+33	None	proximity_hp_efficiency_f7b2
+34	None	proximity_hp_efficiency_f7b2
+35	None	proximity_hp_efficiency_f7b2
+36	None	proximity_hp_efficiency_f7b2
+37	None	proximity_hp_efficiency_f7b2
+38	None	proximity_hp_efficiency_f7b2
+39	None	proximity_hp_efficiency_f7b2
+40	None	proximity_hp_efficiency_f7b2

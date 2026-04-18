@@ -1,0 +1,41 @@
+-data: output\mtrsp\data\test_data\M_15_4_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task1 -> Task15 -> Depot
+  Tugboat 1: Depot -> Task3 -> Task4 -> Task5 -> Task8 -> Task12 -> Task13 -> Depot
+  Tugboat 2: Depot -> Task15 -> Depot
+  Tugboat 3: Depot -> Task15 -> Depot
+
+Task Assignments:
+  Task 1: Served by [Tugboat0] at 1.66h
+  Task 3: Served by [Tugboat1] at 3.43h
+  Task 4: Served by [Tugboat1] at 7.10h
+  Task 5: Served by [Tugboat1] at 8.78h
+  Task 8: Served by [Tugboat1] at 12.64h
+  Task 12: Served by [Tugboat1] at 16.63h
+  Task 13: Served by [Tugboat1] at 18.55h
+  Task 15: Served by [Tugboat0, Tugboat2, Tugboat3] at 21.03h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 89937.0228502
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0], task_id=1, start_time=1.6605)	flexi_fleet_regret_v8m2
+1	AppendTaskOperator(tugboat_ids=[0, 2, 3], task_id=15, start_time=21.03)	flexi_fleet_regret_v8m2
+2	AppendTaskOperator(tugboat_ids=[1], task_id=3, start_time=3.43)	flexi_fleet_regret_v8m2
+3	AppendTaskOperator(tugboat_ids=[1], task_id=4, start_time=7.1046)	flexi_fleet_regret_v8m2
+4	AppendTaskOperator(tugboat_ids=[1], task_id=5, start_time=8.7807)	flexi_fleet_regret_v8m2
+5	AppendTaskOperator(tugboat_ids=[1], task_id=8, start_time=12.6371)	flexi_fleet_regret_v8m2
+6	AppendTaskOperator(tugboat_ids=[1], task_id=12, start_time=16.63)	flexi_fleet_regret_v8m2
+7	AppendTaskOperator(tugboat_ids=[1], task_id=13, start_time=18.5453)	flexi_fleet_regret_v8m2
+8	None	flexi_fleet_regret_v8m2
+9	None	flexi_fleet_regret_v8m2
+10	None	flexi_fleet_regret_v8m2
+11	None	flexi_fleet_regret_v8m2
+12	None	flexi_fleet_regret_v8m2
+13	None	flexi_fleet_regret_v8m2
+14	None	flexi_fleet_regret_v8m2
+15	None	flexi_fleet_regret_v8m2

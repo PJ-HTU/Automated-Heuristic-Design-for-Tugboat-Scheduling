@@ -1,0 +1,45 @@
+-data: src\problems\mtrsp\instances\M_15_6_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task13 -> Task15 -> Depot
+  Tugboat 1: Depot -> Task13 -> Depot
+  Tugboat 2: Depot -> Task10 -> Task14 -> Depot
+  Tugboat 3: Depot -> Task10 -> Depot
+  Tugboat 4: Depot -> Task6 -> Task11 -> Depot
+  Tugboat 5: Depot -> Task1 -> Task4 -> Task8 -> Task12 -> Depot
+
+Task Assignments:
+  Task 1: Served by [Tugboat5] at 1.66h
+  Task 4: Served by [Tugboat5] at 4.90h
+  Task 6: Served by [Tugboat4] at 7.83h
+  Task 8: Served by [Tugboat5] at 10.77h
+  Task 10: Served by [Tugboat2, Tugboat3] at 13.70h [COLLABORATIVE]
+  Task 11: Served by [Tugboat4] at 15.17h
+  Task 12: Served by [Tugboat5] at 16.63h
+  Task 13: Served by [Tugboat0, Tugboat1] at 18.10h [COLLABORATIVE]
+  Task 14: Served by [Tugboat2] at 19.57h
+  Task 15: Served by [Tugboat0] at 21.03h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 72147.3503483
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0, 1], task_id=13, start_time=18.1)	greedy_bottleneck_synchronizer_x7p2
+1	AppendTaskOperator(tugboat_ids=[0], task_id=15, start_time=21.03)	greedy_bottleneck_synchronizer_x7p2
+2	AppendTaskOperator(tugboat_ids=[2, 3], task_id=10, start_time=13.7)	greedy_bottleneck_synchronizer_x7p2
+3	AppendTaskOperator(tugboat_ids=[4], task_id=6, start_time=7.83)	greedy_bottleneck_synchronizer_x7p2
+4	AppendTaskOperator(tugboat_ids=[5], task_id=1, start_time=1.6605)	greedy_bottleneck_synchronizer_x7p2
+5	AppendTaskOperator(tugboat_ids=[5], task_id=4, start_time=4.9)	greedy_bottleneck_synchronizer_x7p2
+6	AppendTaskOperator(tugboat_ids=[4], task_id=11, start_time=15.17)	greedy_bottleneck_synchronizer_x7p2
+7	AppendTaskOperator(tugboat_ids=[5], task_id=8, start_time=10.77)	greedy_bottleneck_synchronizer_x7p2
+8	AppendTaskOperator(tugboat_ids=[5], task_id=12, start_time=16.63)	greedy_bottleneck_synchronizer_x7p2
+9	AppendTaskOperator(tugboat_ids=[2], task_id=14, start_time=19.57)	greedy_bottleneck_synchronizer_x7p2
+10	None	greedy_bottleneck_synchronizer_x7p2
+11	None	greedy_bottleneck_synchronizer_x7p2
+12	None	greedy_bottleneck_synchronizer_x7p2
+13	None	greedy_bottleneck_synchronizer_x7p2
+14	None	greedy_bottleneck_synchronizer_x7p2
+15	None	greedy_bottleneck_synchronizer_x7p2

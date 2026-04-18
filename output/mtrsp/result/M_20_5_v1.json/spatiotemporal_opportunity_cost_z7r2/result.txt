@@ -1,0 +1,44 @@
+-data: output\mtrsp\data\test_data\M_20_5_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task19 -> Depot
+  Tugboat 1: Depot -> Task19 -> Depot
+  Tugboat 2: Depot -> Task12 -> Task13 -> Task16 -> Depot
+  Tugboat 3: Depot -> Task12 -> Task13 -> Task15 -> Depot
+  Tugboat 4: Depot -> Task12 -> Task13 -> Task16 -> Depot
+
+Task Assignments:
+  Task 12: Served by [Tugboat2, Tugboat3, Tugboat4] at 12.60h [COLLABORATIVE]
+  Task 13: Served by [Tugboat2, Tugboat3, Tugboat4] at 15.89h [COLLABORATIVE]
+  Task 15: Served by [Tugboat3] at 18.26h
+  Task 16: Served by [Tugboat2, Tugboat4] at 18.92h [COLLABORATIVE]
+  Task 19: Served by [Tugboat0, Tugboat1] at 20.30h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 170637.2377044
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0, 1], task_id=19, start_time=20.3)	spatiotemporal_opportunity_cost_z7r2
+1	AppendTaskOperator(tugboat_ids=[2, 3, 4], task_id=12, start_time=12.6)	spatiotemporal_opportunity_cost_z7r2
+2	AppendTaskOperator(tugboat_ids=[2, 3, 4], task_id=13, start_time=15.8934)	spatiotemporal_opportunity_cost_z7r2
+3	AppendTaskOperator(tugboat_ids=[3], task_id=15, start_time=18.258699999999997)	spatiotemporal_opportunity_cost_z7r2
+4	AppendTaskOperator(tugboat_ids=[2, 4], task_id=16, start_time=18.9178)	spatiotemporal_opportunity_cost_z7r2
+5	None	spatiotemporal_opportunity_cost_z7r2
+6	None	spatiotemporal_opportunity_cost_z7r2
+7	None	spatiotemporal_opportunity_cost_z7r2
+8	None	spatiotemporal_opportunity_cost_z7r2
+9	None	spatiotemporal_opportunity_cost_z7r2
+10	None	spatiotemporal_opportunity_cost_z7r2
+11	None	spatiotemporal_opportunity_cost_z7r2
+12	None	spatiotemporal_opportunity_cost_z7r2
+13	None	spatiotemporal_opportunity_cost_z7r2
+14	None	spatiotemporal_opportunity_cost_z7r2
+15	None	spatiotemporal_opportunity_cost_z7r2
+16	None	spatiotemporal_opportunity_cost_z7r2
+17	None	spatiotemporal_opportunity_cost_z7r2
+18	None	spatiotemporal_opportunity_cost_z7r2
+19	None	spatiotemporal_opportunity_cost_z7r2
+20	None	spatiotemporal_opportunity_cost_z7r2

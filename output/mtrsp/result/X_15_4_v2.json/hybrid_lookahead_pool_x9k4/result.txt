@@ -1,0 +1,38 @@
+-data: output\mtrsp\data\test_data\X_15_4_v2.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task10 -> Task11 -> Depot
+  Tugboat 1: Depot -> Task1 -> Task7 -> Task10 -> Task11 -> Depot
+  Tugboat 2: Depot -> Task15 -> Depot
+  Tugboat 3: Depot -> Task11 -> Depot
+
+Task Assignments:
+  Task 1: Served by [Tugboat1] at 0.92h
+  Task 7: Served by [Tugboat1] at 9.30h
+  Task 10: Served by [Tugboat0, Tugboat1] at 14.71h [COLLABORATIVE]
+  Task 11: Served by [Tugboat0, Tugboat1, Tugboat3] at 16.48h [COLLABORATIVE]
+  Task 15: Served by [Tugboat2] at 21.03h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 118455.8235414
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[2], task_id=15, start_time=21.03)	hybrid_lookahead_pool_x9k4
+1	AppendTaskOperator(tugboat_ids=[1], task_id=1, start_time=0.9216)	hybrid_lookahead_pool_x9k4
+2	AppendTaskOperator(tugboat_ids=[1], task_id=7, start_time=9.3)	hybrid_lookahead_pool_x9k4
+3	AppendTaskOperator(tugboat_ids=[0, 1], task_id=10, start_time=14.708900000000002)	hybrid_lookahead_pool_x9k4
+4	AppendTaskOperator(tugboat_ids=[0, 1, 3], task_id=11, start_time=16.4845)	hybrid_lookahead_pool_x9k4
+5	None	hybrid_lookahead_pool_x9k4
+6	None	hybrid_lookahead_pool_x9k4
+7	None	hybrid_lookahead_pool_x9k4
+8	None	hybrid_lookahead_pool_x9k4
+9	None	hybrid_lookahead_pool_x9k4
+10	None	hybrid_lookahead_pool_x9k4
+11	None	hybrid_lookahead_pool_x9k4
+12	None	hybrid_lookahead_pool_x9k4
+13	None	hybrid_lookahead_pool_x9k4
+14	None	hybrid_lookahead_pool_x9k4
+15	None	hybrid_lookahead_pool_x9k4

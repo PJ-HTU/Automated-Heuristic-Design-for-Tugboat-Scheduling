@@ -1,0 +1,49 @@
+-data: output\mtrsp\data\test_data\X_20_5_v2.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task1 -> Task5 -> Task10 -> Task13 -> Task18 -> Depot
+  Tugboat 1: Depot -> Task1 -> Task5 -> Task10 -> Task13 -> Task18 -> Depot
+  Tugboat 2: Depot -> Task5 -> Task9 -> Task14 -> Task17 -> Depot
+  Tugboat 3: Depot -> Task2 -> Task8 -> Task14 -> Task17 -> Depot
+  Tugboat 4: Depot -> Task1 -> Task5 -> Task10 -> Task13 -> Task18 -> Depot
+
+Task Assignments:
+  Task 1: Served by [Tugboat0, Tugboat1, Tugboat4] at 1.99h [COLLABORATIVE]
+  Task 2: Served by [Tugboat3] at 1.96h
+  Task 5: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat4] at 4.90h [COLLABORATIVE]
+  Task 8: Served by [Tugboat3] at 8.20h
+  Task 9: Served by [Tugboat2] at 10.40h
+  Task 10: Served by [Tugboat0, Tugboat1, Tugboat4] at 10.40h [COLLABORATIVE]
+  Task 13: Served by [Tugboat0, Tugboat1, Tugboat4] at 13.70h [COLLABORATIVE]
+  Task 14: Served by [Tugboat2, Tugboat3] at 14.80h [COLLABORATIVE]
+  Task 17: Served by [Tugboat2, Tugboat3] at 18.10h [COLLABORATIVE]
+  Task 18: Served by [Tugboat0, Tugboat1, Tugboat4] at 19.22h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 153965.3101351
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0, 1, 4], task_id=1, start_time=1.9913)	synchronized_resource_aware_greedy_f2n9
+1	AppendTaskOperator(tugboat_ids=[0, 1, 2, 4], task_id=5, start_time=4.9)	synchronized_resource_aware_greedy_f2n9
+2	AppendTaskOperator(tugboat_ids=[3], task_id=2, start_time=1.964)	synchronized_resource_aware_greedy_f2n9
+3	AppendTaskOperator(tugboat_ids=[0, 1, 4], task_id=10, start_time=10.4)	synchronized_resource_aware_greedy_f2n9
+4	AppendTaskOperator(tugboat_ids=[3], task_id=8, start_time=8.2)	synchronized_resource_aware_greedy_f2n9
+5	AppendTaskOperator(tugboat_ids=[0, 1, 4], task_id=13, start_time=13.7)	synchronized_resource_aware_greedy_f2n9
+6	AppendTaskOperator(tugboat_ids=[2], task_id=9, start_time=10.4001)	synchronized_resource_aware_greedy_f2n9
+7	AppendTaskOperator(tugboat_ids=[2, 3], task_id=14, start_time=14.8)	synchronized_resource_aware_greedy_f2n9
+8	AppendTaskOperator(tugboat_ids=[0, 1, 4], task_id=18, start_time=19.218799999999998)	synchronized_resource_aware_greedy_f2n9
+9	AppendTaskOperator(tugboat_ids=[2, 3], task_id=17, start_time=18.1)	synchronized_resource_aware_greedy_f2n9
+10	None	synchronized_resource_aware_greedy_f2n9
+11	None	synchronized_resource_aware_greedy_f2n9
+12	None	synchronized_resource_aware_greedy_f2n9
+13	None	synchronized_resource_aware_greedy_f2n9
+14	None	synchronized_resource_aware_greedy_f2n9
+15	None	synchronized_resource_aware_greedy_f2n9
+16	None	synchronized_resource_aware_greedy_f2n9
+17	None	synchronized_resource_aware_greedy_f2n9
+18	None	synchronized_resource_aware_greedy_f2n9
+19	None	synchronized_resource_aware_greedy_f2n9
+20	None	synchronized_resource_aware_greedy_f2n9

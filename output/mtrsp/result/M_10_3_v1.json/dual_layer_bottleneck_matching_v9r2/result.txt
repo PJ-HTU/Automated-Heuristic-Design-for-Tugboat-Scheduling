@@ -1,0 +1,32 @@
+-data: output\mtrsp\data\test_data\M_10_3_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task2 -> Task6 -> Task10 -> Depot
+  Tugboat 1: Depot -> Task2 -> Task6 -> Task10 -> Depot
+  Tugboat 2: Depot -> Task1 -> Task3 -> Task10 -> Depot
+
+Task Assignments:
+  Task 1: Served by [Tugboat2] at 1.32h
+  Task 2: Served by [Tugboat0, Tugboat1] at 2.70h [COLLABORATIVE]
+  Task 3: Served by [Tugboat2] at 5.67h
+  Task 6: Served by [Tugboat0, Tugboat1] at 11.50h [COLLABORATIVE]
+  Task 10: Served by [Tugboat0, Tugboat1, Tugboat2] at 20.30h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 64979.5507496
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0, 1], task_id=2, start_time=2.7)	dual_layer_bottleneck_matching_v9r2
+1	AppendTaskOperator(tugboat_ids=[2], task_id=1, start_time=1.3164)	dual_layer_bottleneck_matching_v9r2
+2	AppendTaskOperator(tugboat_ids=[0, 1], task_id=6, start_time=11.5)	dual_layer_bottleneck_matching_v9r2
+3	AppendTaskOperator(tugboat_ids=[2], task_id=3, start_time=5.6654)	dual_layer_bottleneck_matching_v9r2
+4	AppendTaskOperator(tugboat_ids=[0, 1, 2], task_id=10, start_time=20.3)	dual_layer_bottleneck_matching_v9r2
+5	None	dual_layer_bottleneck_matching_v9r2
+6	None	dual_layer_bottleneck_matching_v9r2
+7	None	dual_layer_bottleneck_matching_v9r2
+8	None	dual_layer_bottleneck_matching_v9r2
+9	None	dual_layer_bottleneck_matching_v9r2
+10	None	dual_layer_bottleneck_matching_v9r2

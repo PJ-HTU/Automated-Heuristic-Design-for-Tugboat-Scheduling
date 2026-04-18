@@ -1,0 +1,56 @@
+-data: output\mtrsp\data\test_data\M_30_7_v2.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task16 -> Task19 -> Task28 -> Depot
+  Tugboat 1: Depot -> Task15 -> Task16 -> Task19 -> Depot
+  Tugboat 2: Depot -> Task19 -> Task28 -> Depot
+  Tugboat 3: Depot -> Task15 -> Task16 -> Task19 -> Task24 -> Depot
+  Tugboat 4: Depot -> Task28 -> Depot
+  Tugboat 5: Depot -> Task24 -> Task28 -> Depot
+  Tugboat 6: Depot -> Task16 -> Task24 -> Depot
+
+Task Assignments:
+  Task 15: Served by [Tugboat1, Tugboat3] at 10.77h [COLLABORATIVE]
+  Task 16: Served by [Tugboat0, Tugboat1, Tugboat3, Tugboat6] at 12.21h [COLLABORATIVE]
+  Task 19: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 14.27h [COLLABORATIVE]
+  Task 24: Served by [Tugboat3, Tugboat5, Tugboat6] at 18.70h [COLLABORATIVE]
+  Task 28: Served by [Tugboat0, Tugboat2, Tugboat4, Tugboat5] at 22.38h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 281816.9670318
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[1, 3], task_id=15, start_time=10.77)	robust_adaptive_priority_r8m4
+1	AppendTaskOperator(tugboat_ids=[0, 1, 3, 6], task_id=16, start_time=12.2078)	robust_adaptive_priority_r8m4
+2	AppendTaskOperator(tugboat_ids=[0, 1, 2, 3], task_id=19, start_time=14.273900000000001)	robust_adaptive_priority_r8m4
+3	AppendTaskOperator(tugboat_ids=[3, 5, 6], task_id=24, start_time=18.7037)	robust_adaptive_priority_r8m4
+4	AppendTaskOperator(tugboat_ids=[0, 2, 4, 5], task_id=28, start_time=22.3836)	robust_adaptive_priority_r8m4
+5	None	robust_adaptive_priority_r8m4
+6	None	robust_adaptive_priority_r8m4
+7	None	robust_adaptive_priority_r8m4
+8	None	robust_adaptive_priority_r8m4
+9	None	robust_adaptive_priority_r8m4
+10	None	robust_adaptive_priority_r8m4
+11	None	robust_adaptive_priority_r8m4
+12	None	robust_adaptive_priority_r8m4
+13	None	robust_adaptive_priority_r8m4
+14	None	robust_adaptive_priority_r8m4
+15	None	robust_adaptive_priority_r8m4
+16	None	robust_adaptive_priority_r8m4
+17	None	robust_adaptive_priority_r8m4
+18	None	robust_adaptive_priority_r8m4
+19	None	robust_adaptive_priority_r8m4
+20	None	robust_adaptive_priority_r8m4
+21	None	robust_adaptive_priority_r8m4
+22	None	robust_adaptive_priority_r8m4
+23	None	robust_adaptive_priority_r8m4
+24	None	robust_adaptive_priority_r8m4
+25	None	robust_adaptive_priority_r8m4
+26	None	robust_adaptive_priority_r8m4
+27	None	robust_adaptive_priority_r8m4
+28	None	robust_adaptive_priority_r8m4
+29	None	robust_adaptive_priority_r8m4
+30	None	robust_adaptive_priority_r8m4

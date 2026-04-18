@@ -1,0 +1,43 @@
+-data: output\mtrsp\data\test_data\X_15_4_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task1 -> Task5 -> Task6 -> Task7 -> Task10 -> Task12 -> Depot
+  Tugboat 1: Depot -> Task1 -> Task5 -> Task6 -> Task9 -> Task12 -> Depot
+  Tugboat 2: Depot -> Task11 -> Task13 -> Task15 -> Depot
+  Tugboat 3: Depot -> Task11 -> Task13 -> Depot
+
+Task Assignments:
+  Task 1: Served by [Tugboat0, Tugboat1] at 1.89h [COLLABORATIVE]
+  Task 5: Served by [Tugboat0, Tugboat1] at 6.37h [COLLABORATIVE]
+  Task 6: Served by [Tugboat0, Tugboat1] at 8.66h [COLLABORATIVE]
+  Task 7: Served by [Tugboat0] at 10.46h
+  Task 9: Served by [Tugboat1] at 12.23h
+  Task 10: Served by [Tugboat0] at 14.21h
+  Task 11: Served by [Tugboat2, Tugboat3] at 15.17h [COLLABORATIVE]
+  Task 12: Served by [Tugboat0, Tugboat1] at 17.44h [COLLABORATIVE]
+  Task 13: Served by [Tugboat2, Tugboat3] at 18.42h [COLLABORATIVE]
+  Task 15: Served by [Tugboat2] at 21.24h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 84499.4368454
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0, 1], task_id=1, start_time=1.8907)	spatio_temporal_clustering_w8q2
+1	AppendTaskOperator(tugboat_ids=[0, 1], task_id=5, start_time=6.37)	spatio_temporal_clustering_w8q2
+2	AppendTaskOperator(tugboat_ids=[0, 1], task_id=6, start_time=8.6645)	spatio_temporal_clustering_w8q2
+3	AppendTaskOperator(tugboat_ids=[0], task_id=7, start_time=10.4626)	spatio_temporal_clustering_w8q2
+4	AppendTaskOperator(tugboat_ids=[0], task_id=10, start_time=14.2077)	spatio_temporal_clustering_w8q2
+5	AppendTaskOperator(tugboat_ids=[1], task_id=9, start_time=12.23)	spatio_temporal_clustering_w8q2
+6	AppendTaskOperator(tugboat_ids=[0, 1], task_id=12, start_time=17.4415)	spatio_temporal_clustering_w8q2
+7	AppendTaskOperator(tugboat_ids=[2, 3], task_id=11, start_time=15.17)	spatio_temporal_clustering_w8q2
+8	AppendTaskOperator(tugboat_ids=[2, 3], task_id=13, start_time=18.418200000000002)	spatio_temporal_clustering_w8q2
+9	AppendTaskOperator(tugboat_ids=[2], task_id=15, start_time=21.238400000000002)	spatio_temporal_clustering_w8q2
+10	None	spatio_temporal_clustering_w8q2
+11	None	spatio_temporal_clustering_w8q2
+12	None	spatio_temporal_clustering_w8q2
+13	None	spatio_temporal_clustering_w8q2
+14	None	spatio_temporal_clustering_w8q2
+15	None	spatio_temporal_clustering_w8q2

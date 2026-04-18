@@ -1,0 +1,41 @@
+-data: output\mtrsp\data\test_data\X_15_4_v2.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task4 -> Task8 -> Task11 -> Depot
+  Tugboat 1: Depot -> Task4 -> Task6 -> Task11 -> Task15 -> Depot
+  Tugboat 2: Depot -> Task4 -> Task6 -> Task11 -> Task14 -> Depot
+  Tugboat 3: Depot -> Task4 -> Task8 -> Task9 -> Task12 -> Task14 -> Depot
+
+Task Assignments:
+  Task 4: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 4.90h [COLLABORATIVE]
+  Task 6: Served by [Tugboat1, Tugboat2] at 7.83h [COLLABORATIVE]
+  Task 8: Served by [Tugboat0, Tugboat3] at 10.77h [COLLABORATIVE]
+  Task 9: Served by [Tugboat3] at 13.28h
+  Task 11: Served by [Tugboat0, Tugboat1, Tugboat2] at 15.17h [COLLABORATIVE]
+  Task 12: Served by [Tugboat3] at 16.63h
+  Task 14: Served by [Tugboat2, Tugboat3] at 19.98h [COLLABORATIVE]
+  Task 15: Served by [Tugboat1] at 21.03h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 107693.9674181
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0, 1, 2, 3], task_id=4, start_time=4.9)	robust_balanced_sync_h3k9
+1	AppendTaskOperator(tugboat_ids=[1, 2], task_id=6, start_time=7.83)	robust_balanced_sync_h3k9
+2	AppendTaskOperator(tugboat_ids=[0, 3], task_id=8, start_time=10.77)	robust_balanced_sync_h3k9
+3	AppendTaskOperator(tugboat_ids=[0, 1, 2], task_id=11, start_time=15.17)	robust_balanced_sync_h3k9
+4	AppendTaskOperator(tugboat_ids=[3], task_id=9, start_time=13.281799999999999)	robust_balanced_sync_h3k9
+5	AppendTaskOperator(tugboat_ids=[3], task_id=12, start_time=16.63)	robust_balanced_sync_h3k9
+6	AppendTaskOperator(tugboat_ids=[2, 3], task_id=14, start_time=19.978700000000003)	robust_balanced_sync_h3k9
+7	AppendTaskOperator(tugboat_ids=[1], task_id=15, start_time=21.03)	robust_balanced_sync_h3k9
+8	None	robust_balanced_sync_h3k9
+9	None	robust_balanced_sync_h3k9
+10	None	robust_balanced_sync_h3k9
+11	None	robust_balanced_sync_h3k9
+12	None	robust_balanced_sync_h3k9
+13	None	robust_balanced_sync_h3k9
+14	None	robust_balanced_sync_h3k9
+15	None	robust_balanced_sync_h3k9

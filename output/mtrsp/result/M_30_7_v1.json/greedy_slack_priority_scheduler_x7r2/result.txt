@@ -1,0 +1,74 @@
+-data: output\mtrsp\data\test_data\M_30_7_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task6 -> Task9 -> Task12 -> Task16 -> Task21 -> Task30 -> Depot
+  Tugboat 1: Depot -> Task5 -> Task9 -> Task12 -> Task20 -> Task22 -> Task28 -> Depot
+  Tugboat 2: Depot -> Task5 -> Task7 -> Task13 -> Task19 -> Task23 -> Task28 -> Depot
+  Tugboat 3: Depot -> Task2 -> Task4 -> Task14 -> Task18 -> Task25 -> Depot
+  Tugboat 4: Depot -> Task6 -> Task9 -> Task12 -> Task16 -> Task21 -> Task30 -> Depot
+  Tugboat 5: Depot -> Task6 -> Task9 -> Task12 -> Task16 -> Task21 -> Task30 -> Depot
+  Tugboat 6: Depot -> Task5 -> Task8 -> Task11 -> Task17 -> Task24 -> Task28 -> Depot
+
+Task Assignments:
+  Task 2: Served by [Tugboat3] at 2.00h
+  Task 4: Served by [Tugboat3] at 4.38h
+  Task 5: Served by [Tugboat1, Tugboat2, Tugboat6] at 3.43h [COLLABORATIVE]
+  Task 6: Served by [Tugboat0, Tugboat4, Tugboat5] at 4.17h [COLLABORATIVE]
+  Task 7: Served by [Tugboat2] at 7.22h
+  Task 8: Served by [Tugboat6] at 6.17h
+  Task 9: Served by [Tugboat0, Tugboat1, Tugboat4, Tugboat5] at 8.35h [COLLABORATIVE]
+  Task 11: Served by [Tugboat6] at 9.87h
+  Task 12: Served by [Tugboat0, Tugboat1, Tugboat4, Tugboat5] at 10.52h [COLLABORATIVE]
+  Task 13: Served by [Tugboat2] at 11.78h
+  Task 14: Served by [Tugboat3] at 10.03h
+  Task 16: Served by [Tugboat0, Tugboat4, Tugboat5] at 11.84h [COLLABORATIVE]
+  Task 17: Served by [Tugboat6] at 12.98h
+  Task 18: Served by [Tugboat3] at 13.96h
+  Task 19: Served by [Tugboat2] at 15.88h
+  Task 20: Served by [Tugboat1] at 14.43h
+  Task 21: Served by [Tugboat0, Tugboat4, Tugboat5] at 16.05h [COLLABORATIVE]
+  Task 22: Served by [Tugboat1] at 18.30h
+  Task 23: Served by [Tugboat2] at 18.35h
+  Task 24: Served by [Tugboat6] at 17.77h
+  Task 25: Served by [Tugboat3] at 18.26h
+  Task 28: Served by [Tugboat1, Tugboat2, Tugboat6] at 22.06h [COLLABORATIVE]
+  Task 30: Served by [Tugboat0, Tugboat4, Tugboat5] at 21.43h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 155140.63453730004
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0, 4, 5], task_id=6, start_time=4.17)	greedy_slack_priority_scheduler_x7r2
+1	AppendTaskOperator(tugboat_ids=[1, 2, 6], task_id=5, start_time=3.43)	greedy_slack_priority_scheduler_x7r2
+2	AppendTaskOperator(tugboat_ids=[3], task_id=2, start_time=2.0032)	greedy_slack_priority_scheduler_x7r2
+3	AppendTaskOperator(tugboat_ids=[3], task_id=4, start_time=4.3804)	greedy_slack_priority_scheduler_x7r2
+4	AppendTaskOperator(tugboat_ids=[0, 1, 4, 5], task_id=9, start_time=8.3498)	greedy_slack_priority_scheduler_x7r2
+5	AppendTaskOperator(tugboat_ids=[2], task_id=7, start_time=7.217600000000001)	greedy_slack_priority_scheduler_x7r2
+6	AppendTaskOperator(tugboat_ids=[6], task_id=8, start_time=6.1731)	greedy_slack_priority_scheduler_x7r2
+7	AppendTaskOperator(tugboat_ids=[0, 1, 4, 5], task_id=12, start_time=10.5244)	greedy_slack_priority_scheduler_x7r2
+8	AppendTaskOperator(tugboat_ids=[6], task_id=11, start_time=9.8734)	greedy_slack_priority_scheduler_x7r2
+9	AppendTaskOperator(tugboat_ids=[2], task_id=13, start_time=11.777700000000001)	greedy_slack_priority_scheduler_x7r2
+10	AppendTaskOperator(tugboat_ids=[3], task_id=14, start_time=10.03)	greedy_slack_priority_scheduler_x7r2
+11	AppendTaskOperator(tugboat_ids=[0, 4, 5], task_id=16, start_time=11.836)	greedy_slack_priority_scheduler_x7r2
+12	AppendTaskOperator(tugboat_ids=[0, 4, 5], task_id=21, start_time=16.0467)	greedy_slack_priority_scheduler_x7r2
+13	AppendTaskOperator(tugboat_ids=[6], task_id=17, start_time=12.9786)	greedy_slack_priority_scheduler_x7r2
+14	AppendTaskOperator(tugboat_ids=[3], task_id=18, start_time=13.9647)	greedy_slack_priority_scheduler_x7r2
+15	AppendTaskOperator(tugboat_ids=[1], task_id=20, start_time=14.43)	greedy_slack_priority_scheduler_x7r2
+16	AppendTaskOperator(tugboat_ids=[2], task_id=19, start_time=15.8849)	greedy_slack_priority_scheduler_x7r2
+17	AppendTaskOperator(tugboat_ids=[1], task_id=22, start_time=18.3044)	greedy_slack_priority_scheduler_x7r2
+18	AppendTaskOperator(tugboat_ids=[2], task_id=23, start_time=18.3525)	greedy_slack_priority_scheduler_x7r2
+19	AppendTaskOperator(tugboat_ids=[6], task_id=24, start_time=17.7674)	greedy_slack_priority_scheduler_x7r2
+20	AppendTaskOperator(tugboat_ids=[0, 4, 5], task_id=30, start_time=21.43)	greedy_slack_priority_scheduler_x7r2
+21	AppendTaskOperator(tugboat_ids=[1, 2, 6], task_id=28, start_time=22.0556)	greedy_slack_priority_scheduler_x7r2
+22	AppendTaskOperator(tugboat_ids=[3], task_id=25, start_time=18.2621)	greedy_slack_priority_scheduler_x7r2
+23	None	greedy_slack_priority_scheduler_x7r2
+24	None	greedy_slack_priority_scheduler_x7r2
+25	None	greedy_slack_priority_scheduler_x7r2
+26	None	greedy_slack_priority_scheduler_x7r2
+27	None	greedy_slack_priority_scheduler_x7r2
+28	None	greedy_slack_priority_scheduler_x7r2
+29	None	greedy_slack_priority_scheduler_x7r2
+30	None	greedy_slack_priority_scheduler_x7r2

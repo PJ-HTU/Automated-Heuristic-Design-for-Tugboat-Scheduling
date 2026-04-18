@@ -1,0 +1,43 @@
+-data: output\mtrsp\data\test_data\X_15_4_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task11 -> Task14 -> Depot
+  Tugboat 1: Depot -> Task1 -> Task5 -> Task6 -> Task9 -> Task11 -> Task13 -> Depot
+  Tugboat 2: Depot -> Task1 -> Task5 -> Task6 -> Task7 -> Task10 -> Task13 -> Task15 -> Depot
+  Tugboat 3: Not used
+
+Task Assignments:
+  Task 1: Served by [Tugboat1, Tugboat2] at 1.89h [COLLABORATIVE]
+  Task 5: Served by [Tugboat1, Tugboat2] at 6.37h [COLLABORATIVE]
+  Task 6: Served by [Tugboat1, Tugboat2] at 8.66h [COLLABORATIVE]
+  Task 7: Served by [Tugboat2] at 10.46h
+  Task 9: Served by [Tugboat1] at 12.23h
+  Task 10: Served by [Tugboat2] at 14.21h
+  Task 11: Served by [Tugboat0, Tugboat1] at 15.17h [COLLABORATIVE]
+  Task 13: Served by [Tugboat1, Tugboat2] at 18.42h [COLLABORATIVE]
+  Task 14: Served by [Tugboat0] at 19.57h
+  Task 15: Served by [Tugboat2] at 21.24h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 77860.46554160002
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[1, 2], task_id=1, start_time=1.8907)	robust_adaptive_scheduling_m9v2
+1	AppendTaskOperator(tugboat_ids=[1, 2], task_id=5, start_time=6.37)	robust_adaptive_scheduling_m9v2
+2	AppendTaskOperator(tugboat_ids=[1, 2], task_id=6, start_time=8.6645)	robust_adaptive_scheduling_m9v2
+3	AppendTaskOperator(tugboat_ids=[2], task_id=7, start_time=10.4626)	robust_adaptive_scheduling_m9v2
+4	AppendTaskOperator(tugboat_ids=[1], task_id=9, start_time=12.23)	robust_adaptive_scheduling_m9v2
+5	AppendTaskOperator(tugboat_ids=[2], task_id=10, start_time=14.2077)	robust_adaptive_scheduling_m9v2
+6	AppendTaskOperator(tugboat_ids=[0, 1], task_id=11, start_time=15.17)	robust_adaptive_scheduling_m9v2
+7	AppendTaskOperator(tugboat_ids=[1, 2], task_id=13, start_time=18.418200000000002)	robust_adaptive_scheduling_m9v2
+8	AppendTaskOperator(tugboat_ids=[0], task_id=14, start_time=19.57)	robust_adaptive_scheduling_m9v2
+9	AppendTaskOperator(tugboat_ids=[2], task_id=15, start_time=21.238400000000002)	robust_adaptive_scheduling_m9v2
+10	None	robust_adaptive_scheduling_m9v2
+11	None	robust_adaptive_scheduling_m9v2
+12	None	robust_adaptive_scheduling_m9v2
+13	None	robust_adaptive_scheduling_m9v2
+14	None	robust_adaptive_scheduling_m9v2
+15	None	robust_adaptive_scheduling_m9v2

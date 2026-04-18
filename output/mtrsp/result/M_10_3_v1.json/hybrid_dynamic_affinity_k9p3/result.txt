@@ -1,0 +1,31 @@
+-data: output\mtrsp\data\test_data\M_10_3_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task6 -> Task8 -> Task10 -> Depot
+  Tugboat 1: Depot -> Task9 -> Task10 -> Depot
+  Tugboat 2: Depot -> Task6 -> Task10 -> Depot
+
+Task Assignments:
+  Task 6: Served by [Tugboat0, Tugboat2] at 11.50h [COLLABORATIVE]
+  Task 8: Served by [Tugboat0] at 15.90h
+  Task 9: Served by [Tugboat1] at 18.10h
+  Task 10: Served by [Tugboat0, Tugboat1, Tugboat2] at 20.93h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 70638.171082
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[1], task_id=9, start_time=18.1)	hybrid_dynamic_affinity_k9p3
+1	AppendTaskOperator(tugboat_ids=[0, 2], task_id=6, start_time=11.5)	hybrid_dynamic_affinity_k9p3
+2	AppendTaskOperator(tugboat_ids=[0], task_id=8, start_time=15.9)	hybrid_dynamic_affinity_k9p3
+3	AppendTaskOperator(tugboat_ids=[0, 1, 2], task_id=10, start_time=20.9338)	hybrid_dynamic_affinity_k9p3
+4	None	hybrid_dynamic_affinity_k9p3
+5	None	hybrid_dynamic_affinity_k9p3
+6	None	hybrid_dynamic_affinity_k9p3
+7	None	hybrid_dynamic_affinity_k9p3
+8	None	hybrid_dynamic_affinity_k9p3
+9	None	hybrid_dynamic_affinity_k9p3
+10	None	hybrid_dynamic_affinity_k9p3

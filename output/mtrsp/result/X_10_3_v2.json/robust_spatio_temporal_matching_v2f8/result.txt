@@ -1,0 +1,33 @@
+-data: output\mtrsp\data\test_data\X_10_3_v2.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task1 -> Task3 -> Task5 -> Task7 -> Task8 -> Task9 -> Depot
+  Tugboat 1: Depot -> Task1 -> Task3 -> Task5 -> Task9 -> Depot
+  Tugboat 2: Not used
+
+Task Assignments:
+  Task 1: Served by [Tugboat0, Tugboat1] at 1.39h [COLLABORATIVE]
+  Task 3: Served by [Tugboat0, Tugboat1] at 5.03h [COLLABORATIVE]
+  Task 5: Served by [Tugboat0, Tugboat1] at 9.30h [COLLABORATIVE]
+  Task 7: Served by [Tugboat0] at 13.70h
+  Task 8: Served by [Tugboat0] at 15.90h
+  Task 9: Served by [Tugboat0, Tugboat1] at 19.08h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 59540.9311284
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0, 1], task_id=1, start_time=1.3865)	robust_spatio_temporal_matching_v2f8
+1	AppendTaskOperator(tugboat_ids=[0, 1], task_id=3, start_time=5.032500000000001)	robust_spatio_temporal_matching_v2f8
+2	AppendTaskOperator(tugboat_ids=[0, 1], task_id=5, start_time=9.3)	robust_spatio_temporal_matching_v2f8
+3	AppendTaskOperator(tugboat_ids=[0], task_id=7, start_time=13.7)	robust_spatio_temporal_matching_v2f8
+4	AppendTaskOperator(tugboat_ids=[0], task_id=8, start_time=15.9)	robust_spatio_temporal_matching_v2f8
+5	AppendTaskOperator(tugboat_ids=[0, 1], task_id=9, start_time=19.0814)	robust_spatio_temporal_matching_v2f8
+6	None	robust_spatio_temporal_matching_v2f8
+7	None	robust_spatio_temporal_matching_v2f8
+8	None	robust_spatio_temporal_matching_v2f8
+9	None	robust_spatio_temporal_matching_v2f8
+10	None	robust_spatio_temporal_matching_v2f8

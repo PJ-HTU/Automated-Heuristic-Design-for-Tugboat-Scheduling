@@ -1,0 +1,55 @@
+-data: output\mtrsp\data\test_data\X_30_7_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task16 -> Task28 -> Depot
+  Tugboat 1: Depot -> Task30 -> Depot
+  Tugboat 2: Depot -> Task30 -> Depot
+  Tugboat 3: Depot -> Task16 -> Task29 -> Depot
+  Tugboat 4: Depot -> Task16 -> Task28 -> Depot
+  Tugboat 5: Depot -> Task30 -> Depot
+  Tugboat 6: Depot -> Task16 -> Task28 -> Depot
+
+Task Assignments:
+  Task 16: Served by [Tugboat0, Tugboat3, Tugboat4, Tugboat6] at 11.50h [COLLABORATIVE]
+  Task 28: Served by [Tugboat0, Tugboat4, Tugboat6] at 20.30h [COLLABORATIVE]
+  Task 29: Served by [Tugboat3] at 20.89h
+  Task 30: Served by [Tugboat1, Tugboat2, Tugboat5] at 21.06h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 289109.4201082
+-trajectory:
+operation_id	operator	heuristic
+0	InsertTaskOperator(tugboat_ids=[5, 2, 1], positions=[0, 0, 0], task_id=30, start_time=21.06)	synergistic_greedy_insertion_v8p2
+1	InsertTaskOperator(tugboat_ids=[4, 0, 6, 3], positions=[0, 0, 0, 0], task_id=16, start_time=11.5)	synergistic_greedy_insertion_v8p2
+2	InsertTaskOperator(tugboat_ids=[4, 0, 6], positions=[1, 1, 1], task_id=28, start_time=20.3)	synergistic_greedy_insertion_v8p2
+3	InsertTaskOperator(tugboat_ids=[3], positions=[1], task_id=29, start_time=20.89)	synergistic_greedy_insertion_v8p2
+4	None	synergistic_greedy_insertion_v8p2
+5	None	synergistic_greedy_insertion_v8p2
+6	None	synergistic_greedy_insertion_v8p2
+7	None	synergistic_greedy_insertion_v8p2
+8	None	synergistic_greedy_insertion_v8p2
+9	None	synergistic_greedy_insertion_v8p2
+10	None	synergistic_greedy_insertion_v8p2
+11	None	synergistic_greedy_insertion_v8p2
+12	None	synergistic_greedy_insertion_v8p2
+13	None	synergistic_greedy_insertion_v8p2
+14	None	synergistic_greedy_insertion_v8p2
+15	None	synergistic_greedy_insertion_v8p2
+16	None	synergistic_greedy_insertion_v8p2
+17	None	synergistic_greedy_insertion_v8p2
+18	None	synergistic_greedy_insertion_v8p2
+19	None	synergistic_greedy_insertion_v8p2
+20	None	synergistic_greedy_insertion_v8p2
+21	None	synergistic_greedy_insertion_v8p2
+22	None	synergistic_greedy_insertion_v8p2
+23	None	synergistic_greedy_insertion_v8p2
+24	None	synergistic_greedy_insertion_v8p2
+25	None	synergistic_greedy_insertion_v8p2
+26	None	synergistic_greedy_insertion_v8p2
+27	None	synergistic_greedy_insertion_v8p2
+28	None	synergistic_greedy_insertion_v8p2
+29	None	synergistic_greedy_insertion_v8p2
+30	None	synergistic_greedy_insertion_v8p2

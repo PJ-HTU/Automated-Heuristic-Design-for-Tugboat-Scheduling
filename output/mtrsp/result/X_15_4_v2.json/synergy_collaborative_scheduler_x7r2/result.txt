@@ -1,0 +1,40 @@
+-data: output\mtrsp\data\test_data\X_15_4_v2.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task1 -> Task7 -> Task12 -> Task15 -> Depot
+  Tugboat 1: Depot -> Task2 -> Task9 -> Depot
+  Tugboat 2: Depot -> Task3 -> Depot
+  Tugboat 3: Depot -> Task3 -> Depot
+
+Task Assignments:
+  Task 1: Served by [Tugboat0] at 0.92h
+  Task 2: Served by [Tugboat1] at 1.97h
+  Task 3: Served by [Tugboat2, Tugboat3] at 3.43h [COLLABORATIVE]
+  Task 7: Served by [Tugboat0] at 9.30h
+  Task 9: Served by [Tugboat1] at 12.23h
+  Task 12: Served by [Tugboat0] at 16.63h
+  Task 15: Served by [Tugboat0] at 21.03h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 97417.7074314
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0], task_id=1, start_time=0.9216)	synergy_collaborative_scheduler_x7r2
+1	AppendTaskOperator(tugboat_ids=[1], task_id=2, start_time=1.97)	synergy_collaborative_scheduler_x7r2
+2	AppendTaskOperator(tugboat_ids=[2, 3], task_id=3, start_time=3.43)	synergy_collaborative_scheduler_x7r2
+3	AppendTaskOperator(tugboat_ids=[0], task_id=7, start_time=9.3)	synergy_collaborative_scheduler_x7r2
+4	AppendTaskOperator(tugboat_ids=[1], task_id=9, start_time=12.23)	synergy_collaborative_scheduler_x7r2
+5	AppendTaskOperator(tugboat_ids=[0], task_id=12, start_time=16.63)	synergy_collaborative_scheduler_x7r2
+6	AppendTaskOperator(tugboat_ids=[0], task_id=15, start_time=21.03)	synergy_collaborative_scheduler_x7r2
+7	None	synergy_collaborative_scheduler_x7r2
+8	None	synergy_collaborative_scheduler_x7r2
+9	None	synergy_collaborative_scheduler_x7r2
+10	None	synergy_collaborative_scheduler_x7r2
+11	None	synergy_collaborative_scheduler_x7r2
+12	None	synergy_collaborative_scheduler_x7r2
+13	None	synergy_collaborative_scheduler_x7r2
+14	None	synergy_collaborative_scheduler_x7r2
+15	None	synergy_collaborative_scheduler_x7r2

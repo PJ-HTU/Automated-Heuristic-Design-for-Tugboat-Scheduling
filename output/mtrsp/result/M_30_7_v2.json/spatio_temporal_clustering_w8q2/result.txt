@@ -1,0 +1,76 @@
+-data: output\mtrsp\data\test_data\M_30_7_v2.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task1 -> Task4 -> Task12 -> Task14 -> Task24 -> Task28 -> Depot
+  Tugboat 1: Depot -> Task1 -> Task4 -> Task11 -> Task15 -> Task18 -> Task23 -> Task25 -> Task29 -> Depot
+  Tugboat 2: Depot -> Task3 -> Task8 -> Task13 -> Task17 -> Task21 -> Task22 -> Task30 -> Depot
+  Tugboat 3: Depot -> Task2 -> Task5 -> Task9 -> Task24 -> Task28 -> Depot
+  Tugboat 4: Depot -> Task4 -> Task15 -> Task20 -> Task26 -> Task27 -> Depot
+  Tugboat 5: Depot -> Task4 -> Task28 -> Depot
+  Tugboat 6: Depot -> Task9 -> Task24 -> Task28 -> Depot
+
+Task Assignments:
+  Task 1: Served by [Tugboat0, Tugboat1] at 1.45h [COLLABORATIVE]
+  Task 2: Served by [Tugboat3] at 2.22h
+  Task 3: Served by [Tugboat2] at 1.97h
+  Task 4: Served by [Tugboat0, Tugboat1, Tugboat4, Tugboat5] at 4.81h [COLLABORATIVE]
+  Task 5: Served by [Tugboat3] at 4.37h
+  Task 8: Served by [Tugboat2] at 5.75h
+  Task 9: Served by [Tugboat3, Tugboat6] at 8.37h [COLLABORATIVE]
+  Task 11: Served by [Tugboat1] at 8.77h
+  Task 12: Served by [Tugboat0] at 8.57h
+  Task 13: Served by [Tugboat2] at 9.30h
+  Task 14: Served by [Tugboat0] at 10.69h
+  Task 15: Served by [Tugboat1, Tugboat4] at 12.81h [COLLABORATIVE]
+  Task 17: Served by [Tugboat2] at 12.23h
+  Task 18: Served by [Tugboat1] at 15.38h
+  Task 20: Served by [Tugboat4] at 16.27h
+  Task 21: Served by [Tugboat2] at 15.17h
+  Task 22: Served by [Tugboat2] at 17.82h
+  Task 23: Served by [Tugboat1] at 17.81h
+  Task 24: Served by [Tugboat0, Tugboat3, Tugboat6] at 17.37h [COLLABORATIVE]
+  Task 25: Served by [Tugboat1] at 20.30h
+  Task 26: Served by [Tugboat4] at 18.83h
+  Task 27: Served by [Tugboat4] at 22.06h
+  Task 28: Served by [Tugboat0, Tugboat3, Tugboat5, Tugboat6] at 21.05h [COLLABORATIVE]
+  Task 29: Served by [Tugboat1] at 21.61h
+  Task 30: Served by [Tugboat2] at 21.65h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 112776.05876310001
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0, 1], task_id=1, start_time=1.4456)	spatio_temporal_clustering_w8q2
+1	AppendTaskOperator(tugboat_ids=[2], task_id=3, start_time=1.97)	spatio_temporal_clustering_w8q2
+2	AppendTaskOperator(tugboat_ids=[3], task_id=2, start_time=2.2169)	spatio_temporal_clustering_w8q2
+3	AppendTaskOperator(tugboat_ids=[3], task_id=5, start_time=4.369)	spatio_temporal_clustering_w8q2
+4	AppendTaskOperator(tugboat_ids=[0, 1, 4, 5], task_id=4, start_time=4.8118)	spatio_temporal_clustering_w8q2
+5	AppendTaskOperator(tugboat_ids=[0], task_id=12, start_time=8.57)	spatio_temporal_clustering_w8q2
+6	AppendTaskOperator(tugboat_ids=[0], task_id=14, start_time=10.6851)	spatio_temporal_clustering_w8q2
+7	AppendTaskOperator(tugboat_ids=[2], task_id=8, start_time=5.7476)	spatio_temporal_clustering_w8q2
+8	AppendTaskOperator(tugboat_ids=[2], task_id=13, start_time=9.3)	spatio_temporal_clustering_w8q2
+9	AppendTaskOperator(tugboat_ids=[2], task_id=17, start_time=12.23)	spatio_temporal_clustering_w8q2
+10	AppendTaskOperator(tugboat_ids=[2], task_id=21, start_time=15.17)	spatio_temporal_clustering_w8q2
+11	AppendTaskOperator(tugboat_ids=[2], task_id=22, start_time=17.8238)	spatio_temporal_clustering_w8q2
+12	AppendTaskOperator(tugboat_ids=[2], task_id=30, start_time=21.65)	spatio_temporal_clustering_w8q2
+13	AppendTaskOperator(tugboat_ids=[1], task_id=11, start_time=8.7669)	spatio_temporal_clustering_w8q2
+14	AppendTaskOperator(tugboat_ids=[1, 4], task_id=15, start_time=12.805499999999999)	spatio_temporal_clustering_w8q2
+15	AppendTaskOperator(tugboat_ids=[1], task_id=18, start_time=15.3836)	spatio_temporal_clustering_w8q2
+16	AppendTaskOperator(tugboat_ids=[1], task_id=23, start_time=17.808699999999998)	spatio_temporal_clustering_w8q2
+17	AppendTaskOperator(tugboat_ids=[1], task_id=25, start_time=20.296699999999998)	spatio_temporal_clustering_w8q2
+18	AppendTaskOperator(tugboat_ids=[1], task_id=29, start_time=21.608099999999997)	spatio_temporal_clustering_w8q2
+19	AppendTaskOperator(tugboat_ids=[4], task_id=20, start_time=16.2659)	spatio_temporal_clustering_w8q2
+20	AppendTaskOperator(tugboat_ids=[4], task_id=26, start_time=18.83)	spatio_temporal_clustering_w8q2
+21	AppendTaskOperator(tugboat_ids=[4], task_id=27, start_time=22.061899999999998)	spatio_temporal_clustering_w8q2
+22	AppendTaskOperator(tugboat_ids=[3, 6], task_id=9, start_time=8.366)	spatio_temporal_clustering_w8q2
+23	AppendTaskOperator(tugboat_ids=[0, 3, 6], task_id=24, start_time=17.37)	spatio_temporal_clustering_w8q2
+24	AppendTaskOperator(tugboat_ids=[0, 3, 5, 6], task_id=28, start_time=21.0499)	spatio_temporal_clustering_w8q2
+25	None	spatio_temporal_clustering_w8q2
+26	None	spatio_temporal_clustering_w8q2
+27	None	spatio_temporal_clustering_w8q2
+28	None	spatio_temporal_clustering_w8q2
+29	None	spatio_temporal_clustering_w8q2
+30	None	spatio_temporal_clustering_w8q2

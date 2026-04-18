@@ -1,0 +1,90 @@
+-data: src\problems\mtrsp_vs\instances_model2_vs\VS_X_40_10_v3.json
+-current_solution:
+MTRSP-VS Solution:
+================================================================================
+Tugboat Routes (with transit speeds):
+  Tugboat 0: Depot -[Medium]-> Task14 -[Medium]-> Task22 -[Medium]-> Task30 -[Medium]-> Task40 -[Medium]-> Depot
+  Tugboat 1: Depot -[Medium]-> Task14 -[Medium]-> Task22 -[Medium]-> Task27 -[Medium]-> Task38 -[Medium]-> Depot
+  Tugboat 2: Depot -[Medium]-> Task15 -[Medium]-> Task18 -[Medium]-> Task31 -[Medium]-> Depot
+  Tugboat 3: Depot -[Medium]-> Task20 -[Medium]-> Task23 -[Medium]-> Task29 -[Medium]-> Depot
+  Tugboat 4: Depot -[Medium]-> Task16 -[Medium]-> Task21 -[Medium]-> Task24 -[Medium]-> Task28 -[Medium]-> Task35 -[Medium]-> Depot
+  Tugboat 5: Depot -[Medium]-> Task25 -[Medium]-> Task34 -[Medium]-> Depot
+  Tugboat 6: Depot -[Medium]-> Task14 -[Medium]-> Task22 -[Medium]-> Task30 -[Medium]-> Task39 -[Medium]-> Depot
+  Tugboat 7: Depot -[Medium]-> Task6 -[Medium]-> Task32 -[Medium]-> Task36 -[Medium]-> Depot
+  Tugboat 8: Depot -[Medium]-> Task26 -[Medium]-> Task33 -[Medium]-> Task37 -[Medium]-> Depot
+  Tugboat 9: Depot -[Medium]-> Task6 -[Medium]-> Task27 -[Medium]-> Task38 -[Medium]-> Depot
+
+Task Assignments (with service speeds and start times):
+  Task 6: [Tugboat7, Tugboat9] at 3.25h, Service Speed: Medium [COLLABORATIVE]
+  Task 14: [Tugboat0, Tugboat1, Tugboat6] at 7.65h, Service Speed: Medium [COLLABORATIVE]
+  Task 15: [Tugboat2] at 8.20h, Service Speed: Medium
+  Task 16: [Tugboat4] at 8.75h, Service Speed: Medium
+  Task 18: [Tugboat2] at 10.05h, Service Speed: Medium
+  Task 20: [Tugboat3] at 10.95h, Service Speed: Medium
+  Task 21: [Tugboat4] at 11.50h, Service Speed: Medium
+  Task 22: [Tugboat0, Tugboat1, Tugboat6] at 12.05h, Service Speed: Medium [COLLABORATIVE]
+  Task 23: [Tugboat3] at 12.60h, Service Speed: Medium
+  Task 24: [Tugboat4] at 13.15h, Service Speed: Medium
+  Task 25: [Tugboat5] at 13.70h, Service Speed: Medium
+  Task 26: [Tugboat8] at 14.25h, Service Speed: Medium
+  Task 27: [Tugboat1, Tugboat9] at 14.80h, Service Speed: Medium [COLLABORATIVE]
+  Task 28: [Tugboat4] at 15.35h, Service Speed: Medium
+  Task 29: [Tugboat3] at 15.90h, Service Speed: Medium
+  Task 30: [Tugboat0, Tugboat6] at 16.45h, Service Speed: Medium [COLLABORATIVE]
+  Task 31: [Tugboat2] at 17.00h, Service Speed: Medium
+  Task 32: [Tugboat7] at 17.55h, Service Speed: Medium
+  Task 33: [Tugboat8] at 18.10h, Service Speed: Medium
+  Task 34: [Tugboat5] at 18.85h, Service Speed: Medium
+  Task 35: [Tugboat4] at 19.20h, Service Speed: Medium
+  Task 36: [Tugboat7] at 19.75h, Service Speed: Medium
+  Task 37: [Tugboat8] at 20.30h, Service Speed: Medium
+  Task 38: [Tugboat1, Tugboat9] at 20.85h, Service Speed: Medium [COLLABORATIVE]
+  Task 39: [Tugboat6] at 21.40h, Service Speed: Medium
+  Task 40: [Tugboat0] at 21.95h, Service Speed: Medium
+================================================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 1454246.6157834658
+-trajectory:
+operation_id	operator	heuristic
+0	InsertTaskOperator(tugboat_ids=[0, 6, 1], positions=[0, 0, 0], transit_speeds_to=[1, 1, 1], transit_speeds_from=[1, 1, 1], task_id=14, start_time=7.65, service_speed=1)	bottleneck_aware_hp_matching_v2k8
+1	InsertTaskOperator(tugboat_ids=[9, 7], positions=[0, 0], transit_speeds_to=[1, 1], transit_speeds_from=[1, 1], task_id=6, start_time=3.25, service_speed=1)	bottleneck_aware_hp_matching_v2k8
+2	InsertTaskOperator(tugboat_ids=[0, 6, 1], positions=[1, 1, 1], transit_speeds_to=[1, 1, 1], transit_speeds_from=[1, 1, 1], task_id=22, start_time=12.05, service_speed=1)	bottleneck_aware_hp_matching_v2k8
+3	InsertTaskOperator(tugboat_ids=[0, 6], positions=[2, 2], transit_speeds_to=[1, 1], transit_speeds_from=[1, 1], task_id=30, start_time=16.45, service_speed=1)	bottleneck_aware_hp_matching_v2k8
+4	InsertTaskOperator(tugboat_ids=[1, 9], positions=[2, 1], transit_speeds_to=[1, 1], transit_speeds_from=[1, 1], task_id=27, start_time=14.8, service_speed=1)	bottleneck_aware_hp_matching_v2k8
+5	InsertTaskOperator(tugboat_ids=[1, 9], positions=[3, 2], transit_speeds_to=[1, 1], transit_speeds_from=[1, 1], task_id=38, start_time=20.85, service_speed=1)	bottleneck_aware_hp_matching_v2k8
+6	InsertTaskOperator(tugboat_ids=[7], positions=[1], transit_speeds_to=[1], transit_speeds_from=[1], task_id=32, start_time=17.55, service_speed=1)	bottleneck_aware_hp_matching_v2k8
+7	InsertTaskOperator(tugboat_ids=[5], positions=[0], transit_speeds_to=[1], transit_speeds_from=[1], task_id=25, start_time=13.7, service_speed=1)	bottleneck_aware_hp_matching_v2k8
+8	InsertTaskOperator(tugboat_ids=[8], positions=[0], transit_speeds_to=[1], transit_speeds_from=[1], task_id=26, start_time=14.25, service_speed=1)	bottleneck_aware_hp_matching_v2k8
+9	InsertTaskOperator(tugboat_ids=[3], positions=[0], transit_speeds_to=[1], transit_speeds_from=[1], task_id=20, start_time=10.95, service_speed=1)	bottleneck_aware_hp_matching_v2k8
+10	InsertTaskOperator(tugboat_ids=[4], positions=[0], transit_speeds_to=[1], transit_speeds_from=[1], task_id=16, start_time=8.75, service_speed=1)	bottleneck_aware_hp_matching_v2k8
+11	InsertTaskOperator(tugboat_ids=[2], positions=[0], transit_speeds_to=[1], transit_speeds_from=[1], task_id=15, start_time=8.2, service_speed=1)	bottleneck_aware_hp_matching_v2k8
+12	InsertTaskOperator(tugboat_ids=[4], positions=[1], transit_speeds_to=[1], transit_speeds_from=[1], task_id=21, start_time=11.5, service_speed=1)	bottleneck_aware_hp_matching_v2k8
+13	InsertTaskOperator(tugboat_ids=[2], positions=[1], transit_speeds_to=[1], transit_speeds_from=[1], task_id=18, start_time=10.050257262083822, service_speed=1)	bottleneck_aware_hp_matching_v2k8
+14	InsertTaskOperator(tugboat_ids=[3], positions=[1], transit_speeds_to=[1], transit_speeds_from=[1], task_id=23, start_time=12.6, service_speed=1)	bottleneck_aware_hp_matching_v2k8
+15	InsertTaskOperator(tugboat_ids=[4], positions=[2], transit_speeds_to=[1], transit_speeds_from=[1], task_id=24, start_time=13.15, service_speed=1)	bottleneck_aware_hp_matching_v2k8
+16	InsertTaskOperator(tugboat_ids=[4], positions=[3], transit_speeds_to=[1], transit_speeds_from=[1], task_id=28, start_time=15.35, service_speed=1)	bottleneck_aware_hp_matching_v2k8
+17	InsertTaskOperator(tugboat_ids=[3], positions=[2], transit_speeds_to=[1], transit_speeds_from=[1], task_id=29, start_time=15.9, service_speed=1)	bottleneck_aware_hp_matching_v2k8
+18	InsertTaskOperator(tugboat_ids=[2], positions=[2], transit_speeds_to=[1], transit_speeds_from=[1], task_id=31, start_time=17.0, service_speed=1)	bottleneck_aware_hp_matching_v2k8
+19	InsertTaskOperator(tugboat_ids=[8], positions=[1], transit_speeds_to=[1], transit_speeds_from=[1], task_id=33, start_time=18.1, service_speed=1)	bottleneck_aware_hp_matching_v2k8
+20	InsertTaskOperator(tugboat_ids=[4], positions=[4], transit_speeds_to=[1], transit_speeds_from=[1], task_id=35, start_time=19.2, service_speed=1)	bottleneck_aware_hp_matching_v2k8
+21	InsertTaskOperator(tugboat_ids=[5], positions=[1], transit_speeds_to=[1], transit_speeds_from=[1], task_id=34, start_time=18.85040625473333, service_speed=1)	bottleneck_aware_hp_matching_v2k8
+22	InsertTaskOperator(tugboat_ids=[7], positions=[2], transit_speeds_to=[1], transit_speeds_from=[1], task_id=36, start_time=19.75, service_speed=1)	bottleneck_aware_hp_matching_v2k8
+23	InsertTaskOperator(tugboat_ids=[8], positions=[2], transit_speeds_to=[1], transit_speeds_from=[1], task_id=37, start_time=20.3, service_speed=1)	bottleneck_aware_hp_matching_v2k8
+24	InsertTaskOperator(tugboat_ids=[0], positions=[3], transit_speeds_to=[1], transit_speeds_from=[1], task_id=40, start_time=21.95, service_speed=1)	bottleneck_aware_hp_matching_v2k8
+25	InsertTaskOperator(tugboat_ids=[6], positions=[3], transit_speeds_to=[1], transit_speeds_from=[1], task_id=39, start_time=21.4, service_speed=1)	bottleneck_aware_hp_matching_v2k8
+26	None	bottleneck_aware_hp_matching_v2k8
+27	None	bottleneck_aware_hp_matching_v2k8
+28	None	bottleneck_aware_hp_matching_v2k8
+29	None	bottleneck_aware_hp_matching_v2k8
+30	None	bottleneck_aware_hp_matching_v2k8
+31	None	bottleneck_aware_hp_matching_v2k8
+32	None	bottleneck_aware_hp_matching_v2k8
+33	None	bottleneck_aware_hp_matching_v2k8
+34	None	bottleneck_aware_hp_matching_v2k8
+35	None	bottleneck_aware_hp_matching_v2k8
+36	None	bottleneck_aware_hp_matching_v2k8
+37	None	bottleneck_aware_hp_matching_v2k8
+38	None	bottleneck_aware_hp_matching_v2k8
+39	None	bottleneck_aware_hp_matching_v2k8
+40	None	bottleneck_aware_hp_matching_v2k8

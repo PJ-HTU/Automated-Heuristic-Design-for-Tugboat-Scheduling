@@ -1,0 +1,67 @@
+-data: output\mtrsp\data\test_data\M_30_7_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task17 -> Task23 -> Task24 -> Depot
+  Tugboat 1: Depot -> Task13 -> Task18 -> Depot
+  Tugboat 2: Depot -> Task11 -> Task14 -> Task20 -> Depot
+  Tugboat 3: Depot -> Task3 -> Task7 -> Task8 -> Task22 -> Depot
+  Tugboat 4: Depot -> Task4 -> Task19 -> Depot
+  Tugboat 5: Depot -> Task2 -> Depot
+  Tugboat 6: Depot -> Task1 -> Depot
+
+Task Assignments:
+  Task 1: Served by [Tugboat6] at 0.80h
+  Task 2: Served by [Tugboat5] at 2.00h
+  Task 3: Served by [Tugboat3] at 1.97h
+  Task 4: Served by [Tugboat4] at 2.70h
+  Task 7: Served by [Tugboat3] at 4.90h
+  Task 8: Served by [Tugboat3] at 8.08h
+  Task 11: Served by [Tugboat2] at 7.83h
+  Task 13: Served by [Tugboat1] at 9.30h
+  Task 14: Served by [Tugboat2] at 11.92h
+  Task 17: Served by [Tugboat0] at 12.23h
+  Task 18: Served by [Tugboat1] at 14.20h
+  Task 19: Served by [Tugboat4] at 13.70h
+  Task 20: Served by [Tugboat2] at 15.48h
+  Task 22: Served by [Tugboat3] at 15.90h
+  Task 23: Served by [Tugboat0] at 17.01h
+  Task 24: Served by [Tugboat0] at 19.48h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 173843.7986927
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0], task_id=17, start_time=12.23)	savings_fast_k7p3
+1	AppendTaskOperator(tugboat_ids=[1], task_id=13, start_time=9.3)	savings_fast_k7p3
+2	AppendTaskOperator(tugboat_ids=[2], task_id=11, start_time=7.83)	savings_fast_k7p3
+3	AppendTaskOperator(tugboat_ids=[3], task_id=3, start_time=1.97)	savings_fast_k7p3
+4	AppendTaskOperator(tugboat_ids=[1], task_id=18, start_time=14.1996)	savings_fast_k7p3
+5	AppendTaskOperator(tugboat_ids=[3], task_id=7, start_time=4.9)	savings_fast_k7p3
+6	AppendTaskOperator(tugboat_ids=[4], task_id=4, start_time=2.7)	savings_fast_k7p3
+7	AppendTaskOperator(tugboat_ids=[5], task_id=2, start_time=2.0032)	savings_fast_k7p3
+8	AppendTaskOperator(tugboat_ids=[2], task_id=14, start_time=11.9157)	savings_fast_k7p3
+9	AppendTaskOperator(tugboat_ids=[6], task_id=1, start_time=0.8037)	savings_fast_k7p3
+10	AppendTaskOperator(tugboat_ids=[0], task_id=23, start_time=17.0127)	savings_fast_k7p3
+11	AppendTaskOperator(tugboat_ids=[2], task_id=20, start_time=15.4796)	savings_fast_k7p3
+12	AppendTaskOperator(tugboat_ids=[3], task_id=8, start_time=8.0781)	savings_fast_k7p3
+13	AppendTaskOperator(tugboat_ids=[0], task_id=24, start_time=19.4776)	savings_fast_k7p3
+14	None	savings_fast_k7p3
+15	AppendTaskOperator(tugboat_ids=[3], task_id=22, start_time=15.9)	savings_fast_k7p3
+16	None	savings_fast_k7p3
+17	None	savings_fast_k7p3
+18	AppendTaskOperator(tugboat_ids=[4], task_id=19, start_time=13.7)	savings_fast_k7p3
+19	None	savings_fast_k7p3
+20	None	savings_fast_k7p3
+21	None	savings_fast_k7p3
+22	None	savings_fast_k7p3
+23	None	savings_fast_k7p3
+24	None	savings_fast_k7p3
+25	None	savings_fast_k7p3
+26	None	savings_fast_k7p3
+27	None	savings_fast_k7p3
+28	None	savings_fast_k7p3
+29	None	savings_fast_k7p3
+30	None	savings_fast_k7p3

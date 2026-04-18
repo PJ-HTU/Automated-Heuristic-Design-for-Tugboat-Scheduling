@@ -1,0 +1,32 @@
+-data: output\mtrsp\data\test_data\X_10_3_v2.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task8 -> Depot
+  Tugboat 1: Depot -> Task1 -> Task3 -> Task10 -> Depot
+  Tugboat 2: Depot -> Task1 -> Task3 -> Task7 -> Task10 -> Depot
+
+Task Assignments:
+  Task 1: Served by [Tugboat1, Tugboat2] at 1.39h [COLLABORATIVE]
+  Task 3: Served by [Tugboat1, Tugboat2] at 5.03h [COLLABORATIVE]
+  Task 7: Served by [Tugboat2] at 13.70h
+  Task 8: Served by [Tugboat0] at 15.90h
+  Task 10: Served by [Tugboat1, Tugboat2] at 20.30h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 65171.8600992
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[1, 2], task_id=1, start_time=1.3865)	robust_adaptive_scheduling_v9r2
+1	AppendTaskOperator(tugboat_ids=[0], task_id=8, start_time=15.9)	robust_adaptive_scheduling_v9r2
+2	AppendTaskOperator(tugboat_ids=[1, 2], task_id=3, start_time=5.032500000000001)	robust_adaptive_scheduling_v9r2
+3	AppendTaskOperator(tugboat_ids=[2], task_id=7, start_time=13.7)	robust_adaptive_scheduling_v9r2
+4	AppendTaskOperator(tugboat_ids=[1, 2], task_id=10, start_time=20.3)	robust_adaptive_scheduling_v9r2
+5	None	robust_adaptive_scheduling_v9r2
+6	None	robust_adaptive_scheduling_v9r2
+7	None	robust_adaptive_scheduling_v9r2
+8	None	robust_adaptive_scheduling_v9r2
+9	None	robust_adaptive_scheduling_v9r2
+10	None	robust_adaptive_scheduling_v9r2

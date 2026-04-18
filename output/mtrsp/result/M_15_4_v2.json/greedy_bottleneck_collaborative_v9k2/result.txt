@@ -1,0 +1,38 @@
+-data: output\mtrsp\data\test_data\M_15_4_v2.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task8 -> Task10 -> Task13 -> Depot
+  Tugboat 1: Depot -> Task8 -> Task10 -> Task13 -> Depot
+  Tugboat 2: Depot -> Task8 -> Task10 -> Task13 -> Depot
+  Tugboat 3: Depot -> Task8 -> Task12 -> Task14 -> Depot
+
+Task Assignments:
+  Task 8: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 10.77h [COLLABORATIVE]
+  Task 10: Served by [Tugboat0, Tugboat1, Tugboat2] at 14.34h [COLLABORATIVE]
+  Task 12: Served by [Tugboat3] at 16.63h
+  Task 13: Served by [Tugboat0, Tugboat1, Tugboat2] at 18.10h [COLLABORATIVE]
+  Task 14: Served by [Tugboat3] at 20.30h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 123673.6025225
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0, 1, 2, 3], task_id=8, start_time=10.77)	greedy_bottleneck_collaborative_v9k2
+1	AppendTaskOperator(tugboat_ids=[0, 1, 2], task_id=10, start_time=14.3429)	greedy_bottleneck_collaborative_v9k2
+2	AppendTaskOperator(tugboat_ids=[0, 1, 2], task_id=13, start_time=18.1)	greedy_bottleneck_collaborative_v9k2
+3	AppendTaskOperator(tugboat_ids=[3], task_id=12, start_time=16.63)	greedy_bottleneck_collaborative_v9k2
+4	AppendTaskOperator(tugboat_ids=[3], task_id=14, start_time=20.300800000000002)	greedy_bottleneck_collaborative_v9k2
+5	None	greedy_bottleneck_collaborative_v9k2
+6	None	greedy_bottleneck_collaborative_v9k2
+7	None	greedy_bottleneck_collaborative_v9k2
+8	None	greedy_bottleneck_collaborative_v9k2
+9	None	greedy_bottleneck_collaborative_v9k2
+10	None	greedy_bottleneck_collaborative_v9k2
+11	None	greedy_bottleneck_collaborative_v9k2
+12	None	greedy_bottleneck_collaborative_v9k2
+13	None	greedy_bottleneck_collaborative_v9k2
+14	None	greedy_bottleneck_collaborative_v9k2
+15	None	greedy_bottleneck_collaborative_v9k2

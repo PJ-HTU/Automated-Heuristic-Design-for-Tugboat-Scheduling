@@ -1,0 +1,57 @@
+-data: output\mtrsp\data\test_data\X_30_7_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task16 -> Task29 -> Depot
+  Tugboat 1: Depot -> Task16 -> Task28 -> Depot
+  Tugboat 2: Depot -> Task16 -> Task28 -> Depot
+  Tugboat 3: Depot -> Task17 -> Task25 -> Task28 -> Depot
+  Tugboat 4: Depot -> Task17 -> Task30 -> Depot
+  Tugboat 5: Depot -> Task17 -> Task30 -> Depot
+  Tugboat 6: Depot -> Task17 -> Task30 -> Depot
+
+Task Assignments:
+  Task 16: Served by [Tugboat0, Tugboat1, Tugboat2] at 11.50h [COLLABORATIVE]
+  Task 17: Served by [Tugboat3, Tugboat4, Tugboat5, Tugboat6] at 12.23h [COLLABORATIVE]
+  Task 25: Served by [Tugboat3] at 18.10h
+  Task 28: Served by [Tugboat1, Tugboat2, Tugboat3] at 21.07h [COLLABORATIVE]
+  Task 29: Served by [Tugboat0] at 20.89h
+  Task 30: Served by [Tugboat4, Tugboat5, Tugboat6] at 21.06h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 277943.1009507
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[3, 4, 5, 6], task_id=17, start_time=12.23)	robust_regret_insertion_v9m1
+1	AppendTaskOperator(tugboat_ids=[0, 1, 2], task_id=16, start_time=11.5)	robust_regret_insertion_v9m1
+2	AppendTaskOperator(tugboat_ids=[4, 5, 6], task_id=30, start_time=21.06)	robust_regret_insertion_v9m1
+3	AppendTaskOperator(tugboat_ids=[3], task_id=25, start_time=18.1)	robust_regret_insertion_v9m1
+4	AppendTaskOperator(tugboat_ids=[1, 2, 3], task_id=28, start_time=21.0714)	robust_regret_insertion_v9m1
+5	AppendTaskOperator(tugboat_ids=[0], task_id=29, start_time=20.89)	robust_regret_insertion_v9m1
+6	None	robust_regret_insertion_v9m1
+7	None	robust_regret_insertion_v9m1
+8	None	robust_regret_insertion_v9m1
+9	None	robust_regret_insertion_v9m1
+10	None	robust_regret_insertion_v9m1
+11	None	robust_regret_insertion_v9m1
+12	None	robust_regret_insertion_v9m1
+13	None	robust_regret_insertion_v9m1
+14	None	robust_regret_insertion_v9m1
+15	None	robust_regret_insertion_v9m1
+16	None	robust_regret_insertion_v9m1
+17	None	robust_regret_insertion_v9m1
+18	None	robust_regret_insertion_v9m1
+19	None	robust_regret_insertion_v9m1
+20	None	robust_regret_insertion_v9m1
+21	None	robust_regret_insertion_v9m1
+22	None	robust_regret_insertion_v9m1
+23	None	robust_regret_insertion_v9m1
+24	None	robust_regret_insertion_v9m1
+25	None	robust_regret_insertion_v9m1
+26	None	robust_regret_insertion_v9m1
+27	None	robust_regret_insertion_v9m1
+28	None	robust_regret_insertion_v9m1
+29	None	robust_regret_insertion_v9m1
+30	None	robust_regret_insertion_v9m1

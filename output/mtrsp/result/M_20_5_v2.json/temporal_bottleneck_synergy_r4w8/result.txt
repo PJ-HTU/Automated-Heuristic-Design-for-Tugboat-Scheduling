@@ -1,0 +1,42 @@
+-data: output\mtrsp\data\test_data\M_20_5_v2.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task19 -> Depot
+  Tugboat 1: Depot -> Task16 -> Task18 -> Depot
+  Tugboat 2: Depot -> Task19 -> Depot
+  Tugboat 3: Depot -> Task19 -> Depot
+  Tugboat 4: Depot -> Task19 -> Depot
+
+Task Assignments:
+  Task 16: Served by [Tugboat1] at 17.00h
+  Task 18: Served by [Tugboat1] at 19.39h
+  Task 19: Served by [Tugboat0, Tugboat2, Tugboat3, Tugboat4] at 20.30h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 180496.3723711
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0, 2, 3, 4], task_id=19, start_time=20.3)	temporal_bottleneck_synergy_r4w8
+1	AppendTaskOperator(tugboat_ids=[1], task_id=16, start_time=17.0)	temporal_bottleneck_synergy_r4w8
+2	AppendTaskOperator(tugboat_ids=[1], task_id=18, start_time=19.3925)	temporal_bottleneck_synergy_r4w8
+3	None	temporal_bottleneck_synergy_r4w8
+4	None	temporal_bottleneck_synergy_r4w8
+5	None	temporal_bottleneck_synergy_r4w8
+6	None	temporal_bottleneck_synergy_r4w8
+7	None	temporal_bottleneck_synergy_r4w8
+8	None	temporal_bottleneck_synergy_r4w8
+9	None	temporal_bottleneck_synergy_r4w8
+10	None	temporal_bottleneck_synergy_r4w8
+11	None	temporal_bottleneck_synergy_r4w8
+12	None	temporal_bottleneck_synergy_r4w8
+13	None	temporal_bottleneck_synergy_r4w8
+14	None	temporal_bottleneck_synergy_r4w8
+15	None	temporal_bottleneck_synergy_r4w8
+16	None	temporal_bottleneck_synergy_r4w8
+17	None	temporal_bottleneck_synergy_r4w8
+18	None	temporal_bottleneck_synergy_r4w8
+19	None	temporal_bottleneck_synergy_r4w8
+20	None	temporal_bottleneck_synergy_r4w8

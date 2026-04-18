@@ -1,0 +1,40 @@
+-data: output\mtrsp\data\test_data\X_15_4_v2.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task8 -> Task10 -> Task15 -> Depot
+  Tugboat 1: Depot -> Task3 -> Task5 -> Task14 -> Depot
+  Tugboat 2: Depot -> Task8 -> Task10 -> Task12 -> Depot
+  Tugboat 3: Depot -> Task3 -> Task5 -> Task14 -> Depot
+
+Task Assignments:
+  Task 3: Served by [Tugboat1, Tugboat3] at 3.43h [COLLABORATIVE]
+  Task 5: Served by [Tugboat1, Tugboat3] at 6.91h [COLLABORATIVE]
+  Task 8: Served by [Tugboat0, Tugboat2] at 10.77h [COLLABORATIVE]
+  Task 10: Served by [Tugboat0, Tugboat2] at 14.76h [COLLABORATIVE]
+  Task 12: Served by [Tugboat2] at 16.90h
+  Task 14: Served by [Tugboat1, Tugboat3] at 19.57h [COLLABORATIVE]
+  Task 15: Served by [Tugboat0] at 21.03h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 105082.0623898
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0, 2], task_id=8, start_time=10.77)	regret_insertion_k2_f9a1
+1	AppendTaskOperator(tugboat_ids=[1, 3], task_id=3, start_time=3.43)	regret_insertion_k2_f9a1
+2	AppendTaskOperator(tugboat_ids=[1, 3], task_id=5, start_time=6.9086)	regret_insertion_k2_f9a1
+3	AppendTaskOperator(tugboat_ids=[1, 3], task_id=14, start_time=19.57)	regret_insertion_k2_f9a1
+4	AppendTaskOperator(tugboat_ids=[0, 2], task_id=10, start_time=14.7609)	regret_insertion_k2_f9a1
+5	AppendTaskOperator(tugboat_ids=[0], task_id=15, start_time=21.03)	regret_insertion_k2_f9a1
+6	AppendTaskOperator(tugboat_ids=[2], task_id=12, start_time=16.9011)	regret_insertion_k2_f9a1
+7	None	regret_insertion_k2_f9a1
+8	None	regret_insertion_k2_f9a1
+9	None	regret_insertion_k2_f9a1
+10	None	regret_insertion_k2_f9a1
+11	None	regret_insertion_k2_f9a1
+12	None	regret_insertion_k2_f9a1
+13	None	regret_insertion_k2_f9a1
+14	None	regret_insertion_k2_f9a1
+15	None	regret_insertion_k2_f9a1

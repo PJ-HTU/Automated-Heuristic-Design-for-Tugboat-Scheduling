@@ -1,0 +1,73 @@
+-data: src\problems\mtrsp_vs\instances_model2_vs\VS_X_40_10_v3.json
+-current_solution:
+MTRSP-VS Solution:
+================================================================================
+Tugboat Routes (with transit speeds):
+  Tugboat 0: Depot -[Medium]-> Task4 -[Medium]-> Task5 -[Medium]-> Task8 -[Medium]-> Depot
+  Tugboat 1: Depot -[Medium]-> Task7 -[Medium]-> Depot
+  Tugboat 2: Depot -[Medium]-> Task9 -[Medium]-> Task12 -[Medium]-> Depot
+  Tugboat 3: Depot -[Medium]-> Task10 -[Medium]-> Task13 -[Medium]-> Depot
+  Tugboat 4: Depot -[Medium]-> Task11 -[Medium]-> Depot
+  Tugboat 5: Not used
+  Tugboat 6: Not used
+  Tugboat 7: Not used
+  Tugboat 8: Not used
+  Tugboat 9: Not used
+
+Task Assignments (with service speeds and start times):
+  Task 4: [Tugboat0] at 2.15h, Service Speed: Medium
+  Task 5: [Tugboat0] at 3.23h, Service Speed: Medium
+  Task 7: [Tugboat1] at 3.80h, Service Speed: Medium
+  Task 8: [Tugboat0] at 4.92h, Service Speed: Medium
+  Task 9: [Tugboat2] at 4.90h, Service Speed: Medium
+  Task 10: [Tugboat3] at 5.45h, Service Speed: Medium
+  Task 11: [Tugboat4] at 6.00h, Service Speed: Medium
+  Task 12: [Tugboat2] at 6.88h, Service Speed: Medium
+  Task 13: [Tugboat3] at 7.11h, Service Speed: Medium
+================================================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 3113585.8384809326
+-trajectory:
+operation_id	operator	heuristic
+0	InsertTaskOperator(tugboat_ids=[0], positions=[0], transit_speeds_to=[1], transit_speeds_from=[1], task_id=4, start_time=2.15, service_speed=1)	lns_repair_feasible_v9m2
+1	InsertTaskOperator(tugboat_ids=[0], positions=[1], transit_speeds_to=[1], transit_speeds_from=[1], task_id=5, start_time=3.2347064266212833, service_speed=1)	lns_repair_feasible_v9m2
+2	InsertTaskOperator(tugboat_ids=[1], positions=[0], transit_speeds_to=[1], transit_speeds_from=[1], task_id=7, start_time=3.8, service_speed=1)	lns_repair_feasible_v9m2
+3	InsertTaskOperator(tugboat_ids=[0], positions=[2], transit_speeds_to=[1], transit_speeds_from=[1], task_id=8, start_time=4.915011204591027, service_speed=1)	lns_repair_feasible_v9m2
+4	InsertTaskOperator(tugboat_ids=[2], positions=[0], transit_speeds_to=[1], transit_speeds_from=[1], task_id=9, start_time=4.9, service_speed=1)	lns_repair_feasible_v9m2
+5	InsertTaskOperator(tugboat_ids=[3], positions=[0], transit_speeds_to=[1], transit_speeds_from=[1], task_id=10, start_time=5.45, service_speed=1)	lns_repair_feasible_v9m2
+6	InsertTaskOperator(tugboat_ids=[4], positions=[0], transit_speeds_to=[1], transit_speeds_from=[1], task_id=11, start_time=6.0, service_speed=1)	lns_repair_feasible_v9m2
+7	InsertTaskOperator(tugboat_ids=[2], positions=[1], transit_speeds_to=[1], transit_speeds_from=[1], task_id=12, start_time=6.880645991169481, service_speed=1)	lns_repair_feasible_v9m2
+8	InsertTaskOperator(tugboat_ids=[3], positions=[1], transit_speeds_to=[1], transit_speeds_from=[1], task_id=13, start_time=7.106931845053558, service_speed=1)	lns_repair_feasible_v9m2
+9	None	lns_repair_feasible_v9m2
+10	None	lns_repair_feasible_v9m2
+11	None	lns_repair_feasible_v9m2
+12	None	lns_repair_feasible_v9m2
+13	None	lns_repair_feasible_v9m2
+14	None	lns_repair_feasible_v9m2
+15	None	lns_repair_feasible_v9m2
+16	None	lns_repair_feasible_v9m2
+17	None	lns_repair_feasible_v9m2
+18	None	lns_repair_feasible_v9m2
+19	None	lns_repair_feasible_v9m2
+20	None	lns_repair_feasible_v9m2
+21	None	lns_repair_feasible_v9m2
+22	None	lns_repair_feasible_v9m2
+23	None	lns_repair_feasible_v9m2
+24	None	lns_repair_feasible_v9m2
+25	None	lns_repair_feasible_v9m2
+26	None	lns_repair_feasible_v9m2
+27	None	lns_repair_feasible_v9m2
+28	None	lns_repair_feasible_v9m2
+29	None	lns_repair_feasible_v9m2
+30	None	lns_repair_feasible_v9m2
+31	None	lns_repair_feasible_v9m2
+32	None	lns_repair_feasible_v9m2
+33	None	lns_repair_feasible_v9m2
+34	None	lns_repair_feasible_v9m2
+35	None	lns_repair_feasible_v9m2
+36	None	lns_repair_feasible_v9m2
+37	None	lns_repair_feasible_v9m2
+38	None	lns_repair_feasible_v9m2
+39	None	lns_repair_feasible_v9m2
+40	None	lns_repair_feasible_v9m2

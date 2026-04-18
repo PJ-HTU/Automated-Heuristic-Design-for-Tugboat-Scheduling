@@ -1,0 +1,39 @@
+-data: src\problems\mtrsp\instances\X_10_5_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task1 -> Task2 -> Task4 -> Task6 -> Task7 -> Task9 -> Depot
+  Tugboat 1: Depot -> Task1 -> Task3 -> Task5 -> Task6 -> Task7 -> Task10 -> Depot
+  Tugboat 2: Depot -> Task7 -> Depot
+  Tugboat 3: Depot -> Task8 -> Depot
+  Tugboat 4: Depot -> Task8 -> Depot
+
+Task Assignments:
+  Task 1: Served by [Tugboat0, Tugboat1] at 1.13h [COLLABORATIVE]
+  Task 2: Served by [Tugboat0] at 4.00h
+  Task 3: Served by [Tugboat1] at 4.90h
+  Task 4: Served by [Tugboat0] at 8.11h
+  Task 5: Served by [Tugboat1] at 9.30h
+  Task 6: Served by [Tugboat0, Tugboat1] at 12.35h [COLLABORATIVE]
+  Task 7: Served by [Tugboat0, Tugboat1, Tugboat2] at 14.98h [COLLABORATIVE]
+  Task 8: Served by [Tugboat3, Tugboat4] at 15.90h [COLLABORATIVE]
+  Task 9: Served by [Tugboat0] at 18.10h
+  Task 10: Served by [Tugboat1] at 20.30h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 31452.420079299995
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0, 1], task_id=1, start_time=1.129)	spatial_temporal_opportunity_v8k2
+1	AppendTaskOperator(tugboat_ids=[0], task_id=2, start_time=3.998)	spatial_temporal_opportunity_v8k2
+2	AppendTaskOperator(tugboat_ids=[0], task_id=4, start_time=8.1125)	spatial_temporal_opportunity_v8k2
+3	AppendTaskOperator(tugboat_ids=[1], task_id=3, start_time=4.9)	spatial_temporal_opportunity_v8k2
+4	AppendTaskOperator(tugboat_ids=[1], task_id=5, start_time=9.3)	spatial_temporal_opportunity_v8k2
+5	AppendTaskOperator(tugboat_ids=[0, 1], task_id=6, start_time=12.347800000000001)	spatial_temporal_opportunity_v8k2
+6	AppendTaskOperator(tugboat_ids=[0, 1, 2], task_id=7, start_time=14.9844)	spatial_temporal_opportunity_v8k2
+7	AppendTaskOperator(tugboat_ids=[0], task_id=9, start_time=18.1)	spatial_temporal_opportunity_v8k2
+8	AppendTaskOperator(tugboat_ids=[1], task_id=10, start_time=20.3)	spatial_temporal_opportunity_v8k2
+9	AppendTaskOperator(tugboat_ids=[3, 4], task_id=8, start_time=15.9)	spatial_temporal_opportunity_v8k2
+10	None	spatial_temporal_opportunity_v8k2

@@ -1,0 +1,46 @@
+-data: output\mtrsp\data\test_data\X_20_5_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task2 -> Task4 -> Task13 -> Task19 -> Depot
+  Tugboat 1: Depot -> Task2 -> Task4 -> Task13 -> Task19 -> Depot
+  Tugboat 2: Depot -> Task2 -> Task4 -> Task13 -> Task19 -> Depot
+  Tugboat 3: Depot -> Task2 -> Task4 -> Task8 -> Task16 -> Depot
+  Tugboat 4: Depot -> Task10 -> Task13 -> Task16 -> Depot
+
+Task Assignments:
+  Task 2: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 1.61h [COLLABORATIVE]
+  Task 4: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 3.80h [COLLABORATIVE]
+  Task 8: Served by [Tugboat3] at 8.93h
+  Task 10: Served by [Tugboat4] at 10.40h
+  Task 13: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat4] at 13.70h [COLLABORATIVE]
+  Task 16: Served by [Tugboat3, Tugboat4] at 18.07h [COLLABORATIVE]
+  Task 19: Served by [Tugboat0, Tugboat1, Tugboat2] at 20.30h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 170004.02627080004
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[4], task_id=10, start_time=10.4)	bottleneck_aware_regret_scheduler_x7r2
+1	AppendTaskOperator(tugboat_ids=[0, 1, 2, 3], task_id=2, start_time=1.6099)	bottleneck_aware_regret_scheduler_x7r2
+2	AppendTaskOperator(tugboat_ids=[0, 1, 2, 3], task_id=4, start_time=3.8)	bottleneck_aware_regret_scheduler_x7r2
+3	AppendTaskOperator(tugboat_ids=[0, 1, 2, 4], task_id=13, start_time=13.7)	bottleneck_aware_regret_scheduler_x7r2
+4	AppendTaskOperator(tugboat_ids=[3], task_id=8, start_time=8.9308)	bottleneck_aware_regret_scheduler_x7r2
+5	AppendTaskOperator(tugboat_ids=[3, 4], task_id=16, start_time=18.0664)	bottleneck_aware_regret_scheduler_x7r2
+6	AppendTaskOperator(tugboat_ids=[0, 1, 2], task_id=19, start_time=20.3)	bottleneck_aware_regret_scheduler_x7r2
+7	None	bottleneck_aware_regret_scheduler_x7r2
+8	None	bottleneck_aware_regret_scheduler_x7r2
+9	None	bottleneck_aware_regret_scheduler_x7r2
+10	None	bottleneck_aware_regret_scheduler_x7r2
+11	None	bottleneck_aware_regret_scheduler_x7r2
+12	None	bottleneck_aware_regret_scheduler_x7r2
+13	None	bottleneck_aware_regret_scheduler_x7r2
+14	None	bottleneck_aware_regret_scheduler_x7r2
+15	None	bottleneck_aware_regret_scheduler_x7r2
+16	None	bottleneck_aware_regret_scheduler_x7r2
+17	None	bottleneck_aware_regret_scheduler_x7r2
+18	None	bottleneck_aware_regret_scheduler_x7r2
+19	None	bottleneck_aware_regret_scheduler_x7r2
+20	None	bottleneck_aware_regret_scheduler_x7r2

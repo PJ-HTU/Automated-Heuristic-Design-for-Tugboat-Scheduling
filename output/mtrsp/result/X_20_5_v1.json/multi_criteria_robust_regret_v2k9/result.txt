@@ -1,0 +1,44 @@
+-data: output\mtrsp\data\test_data\X_20_5_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task12 -> Task17 -> Depot
+  Tugboat 1: Depot -> Task1 -> Task12 -> Task18 -> Depot
+  Tugboat 2: Depot -> Task12 -> Task14 -> Task17 -> Depot
+  Tugboat 3: Depot -> Task1 -> Task18 -> Depot
+  Tugboat 4: Depot -> Task12 -> Task14 -> Depot
+
+Task Assignments:
+  Task 1: Served by [Tugboat1, Tugboat3] at 1.62h [COLLABORATIVE]
+  Task 12: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat4] at 12.60h [COLLABORATIVE]
+  Task 14: Served by [Tugboat2, Tugboat4] at 15.31h [COLLABORATIVE]
+  Task 17: Served by [Tugboat0, Tugboat2] at 19.14h [COLLABORATIVE]
+  Task 18: Served by [Tugboat1, Tugboat3] at 19.20h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 178968.7583062
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[1, 3], task_id=1, start_time=1.6192)	multi_criteria_robust_regret_v2k9
+1	AppendTaskOperator(tugboat_ids=[0, 1, 2, 4], task_id=12, start_time=12.6)	multi_criteria_robust_regret_v2k9
+2	AppendTaskOperator(tugboat_ids=[1, 3], task_id=18, start_time=19.2)	multi_criteria_robust_regret_v2k9
+3	AppendTaskOperator(tugboat_ids=[2, 4], task_id=14, start_time=15.3123)	multi_criteria_robust_regret_v2k9
+4	AppendTaskOperator(tugboat_ids=[0, 2], task_id=17, start_time=19.139300000000002)	multi_criteria_robust_regret_v2k9
+5	None	multi_criteria_robust_regret_v2k9
+6	None	multi_criteria_robust_regret_v2k9
+7	None	multi_criteria_robust_regret_v2k9
+8	None	multi_criteria_robust_regret_v2k9
+9	None	multi_criteria_robust_regret_v2k9
+10	None	multi_criteria_robust_regret_v2k9
+11	None	multi_criteria_robust_regret_v2k9
+12	None	multi_criteria_robust_regret_v2k9
+13	None	multi_criteria_robust_regret_v2k9
+14	None	multi_criteria_robust_regret_v2k9
+15	None	multi_criteria_robust_regret_v2k9
+16	None	multi_criteria_robust_regret_v2k9
+17	None	multi_criteria_robust_regret_v2k9
+18	None	multi_criteria_robust_regret_v2k9
+19	None	multi_criteria_robust_regret_v2k9
+20	None	multi_criteria_robust_regret_v2k9

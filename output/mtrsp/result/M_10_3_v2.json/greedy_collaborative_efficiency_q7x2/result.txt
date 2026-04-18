@@ -1,0 +1,29 @@
+-data: output\mtrsp\data\test_data\M_10_3_v2.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task10 -> Depot
+  Tugboat 1: Depot -> Task10 -> Depot
+  Tugboat 2: Depot -> Task8 -> Depot
+
+Task Assignments:
+  Task 8: Served by [Tugboat2] at 15.90h
+  Task 10: Served by [Tugboat0, Tugboat1] at 20.30h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 84767.17920299999
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0, 1], task_id=10, start_time=20.3)	greedy_collaborative_efficiency_q7x2
+1	AppendTaskOperator(tugboat_ids=[2], task_id=8, start_time=15.9)	greedy_collaborative_efficiency_q7x2
+2	None	greedy_collaborative_efficiency_q7x2
+3	None	greedy_collaborative_efficiency_q7x2
+4	None	greedy_collaborative_efficiency_q7x2
+5	None	greedy_collaborative_efficiency_q7x2
+6	None	greedy_collaborative_efficiency_q7x2
+7	None	greedy_collaborative_efficiency_q7x2
+8	None	greedy_collaborative_efficiency_q7x2
+9	None	greedy_collaborative_efficiency_q7x2
+10	None	greedy_collaborative_efficiency_q7x2

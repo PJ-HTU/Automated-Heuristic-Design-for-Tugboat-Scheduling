@@ -1,0 +1,63 @@
+-data: output\mtrsp\data\test_data\X_30_7_v2.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task9 -> Task13 -> Depot
+  Tugboat 1: Depot -> Task14 -> Task23 -> Depot
+  Tugboat 2: Depot -> Task24 -> Task27 -> Depot
+  Tugboat 3: Depot -> Task7 -> Task17 -> Depot
+  Tugboat 4: Depot -> Task4 -> Task9 -> Task17 -> Depot
+  Tugboat 5: Depot -> Task4 -> Task9 -> Task21 -> Depot
+  Tugboat 6: Depot -> Task20 -> Task28 -> Depot
+
+Task Assignments:
+  Task 4: Served by [Tugboat4, Tugboat5] at 2.70h [COLLABORATIVE]
+  Task 7: Served by [Tugboat3] at 4.90h
+  Task 9: Served by [Tugboat0, Tugboat4, Tugboat5] at 6.37h [COLLABORATIVE]
+  Task 13: Served by [Tugboat0] at 9.44h
+  Task 14: Served by [Tugboat1] at 10.03h
+  Task 17: Served by [Tugboat3, Tugboat4] at 12.23h [COLLABORATIVE]
+  Task 20: Served by [Tugboat6] at 14.43h
+  Task 21: Served by [Tugboat5] at 15.17h
+  Task 23: Served by [Tugboat1] at 16.63h
+  Task 24: Served by [Tugboat2] at 17.37h
+  Task 27: Served by [Tugboat2] at 20.13h
+  Task 28: Served by [Tugboat6] at 20.30h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 212370.081275
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[4, 5], task_id=4, start_time=2.7)	stable_adaptive_priority_k9m2
+1	AppendTaskOperator(tugboat_ids=[2], task_id=24, start_time=17.37)	stable_adaptive_priority_k9m2
+2	AppendTaskOperator(tugboat_ids=[6], task_id=20, start_time=14.43)	stable_adaptive_priority_k9m2
+3	AppendTaskOperator(tugboat_ids=[0, 4, 5], task_id=9, start_time=6.37)	stable_adaptive_priority_k9m2
+4	AppendTaskOperator(tugboat_ids=[3], task_id=7, start_time=4.9)	stable_adaptive_priority_k9m2
+5	AppendTaskOperator(tugboat_ids=[2], task_id=27, start_time=20.130300000000002)	stable_adaptive_priority_k9m2
+6	AppendTaskOperator(tugboat_ids=[1], task_id=14, start_time=10.03)	stable_adaptive_priority_k9m2
+7	AppendTaskOperator(tugboat_ids=[6], task_id=28, start_time=20.3)	stable_adaptive_priority_k9m2
+8	AppendTaskOperator(tugboat_ids=[0], task_id=13, start_time=9.4351)	stable_adaptive_priority_k9m2
+9	AppendTaskOperator(tugboat_ids=[3, 4], task_id=17, start_time=12.23)	stable_adaptive_priority_k9m2
+10	AppendTaskOperator(tugboat_ids=[5], task_id=21, start_time=15.17)	stable_adaptive_priority_k9m2
+11	AppendTaskOperator(tugboat_ids=[1], task_id=23, start_time=16.63)	stable_adaptive_priority_k9m2
+12	None	stable_adaptive_priority_k9m2
+13	None	stable_adaptive_priority_k9m2
+14	None	stable_adaptive_priority_k9m2
+15	None	stable_adaptive_priority_k9m2
+16	None	stable_adaptive_priority_k9m2
+17	None	stable_adaptive_priority_k9m2
+18	None	stable_adaptive_priority_k9m2
+19	None	stable_adaptive_priority_k9m2
+20	None	stable_adaptive_priority_k9m2
+21	None	stable_adaptive_priority_k9m2
+22	None	stable_adaptive_priority_k9m2
+23	None	stable_adaptive_priority_k9m2
+24	None	stable_adaptive_priority_k9m2
+25	None	stable_adaptive_priority_k9m2
+26	None	stable_adaptive_priority_k9m2
+27	None	stable_adaptive_priority_k9m2
+28	None	stable_adaptive_priority_k9m2
+29	None	stable_adaptive_priority_k9m2
+30	None	stable_adaptive_priority_k9m2

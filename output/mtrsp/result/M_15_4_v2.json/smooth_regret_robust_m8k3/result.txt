@@ -1,0 +1,38 @@
+-data: output\mtrsp\data\test_data\M_15_4_v2.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task1 -> Task6 -> Task13 -> Depot
+  Tugboat 1: Depot -> Task15 -> Depot
+  Tugboat 2: Depot -> Task15 -> Depot
+  Tugboat 3: Depot -> Task6 -> Task7 -> Task13 -> Depot
+
+Task Assignments:
+  Task 1: Served by [Tugboat0] at 1.72h
+  Task 6: Served by [Tugboat0, Tugboat3] at 7.83h [COLLABORATIVE]
+  Task 7: Served by [Tugboat3] at 11.05h
+  Task 13: Served by [Tugboat0, Tugboat3] at 18.10h [COLLABORATIVE]
+  Task 15: Served by [Tugboat1, Tugboat2] at 21.03h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 116255.0056037
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[1, 2], task_id=15, start_time=21.03)	smooth_regret_robust_m8k3
+1	AppendTaskOperator(tugboat_ids=[0], task_id=1, start_time=1.7153)	smooth_regret_robust_m8k3
+2	AppendTaskOperator(tugboat_ids=[0, 3], task_id=6, start_time=7.83)	smooth_regret_robust_m8k3
+3	AppendTaskOperator(tugboat_ids=[3], task_id=7, start_time=11.048399999999999)	smooth_regret_robust_m8k3
+4	AppendTaskOperator(tugboat_ids=[0, 3], task_id=13, start_time=18.1)	smooth_regret_robust_m8k3
+5	None	smooth_regret_robust_m8k3
+6	None	smooth_regret_robust_m8k3
+7	None	smooth_regret_robust_m8k3
+8	None	smooth_regret_robust_m8k3
+9	None	smooth_regret_robust_m8k3
+10	None	smooth_regret_robust_m8k3
+11	None	smooth_regret_robust_m8k3
+12	None	smooth_regret_robust_m8k3
+13	None	smooth_regret_robust_m8k3
+14	None	smooth_regret_robust_m8k3
+15	None	smooth_regret_robust_m8k3

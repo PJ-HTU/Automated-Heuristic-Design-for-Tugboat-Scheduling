@@ -1,0 +1,47 @@
+-data: output\mtrsp\data\test_data\X_20_5_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task2 -> Task4 -> Task12 -> Task14 -> Task17 -> Depot
+  Tugboat 1: Depot -> Task2 -> Task4 -> Task12 -> Task14 -> Task17 -> Depot
+  Tugboat 2: Depot -> Task2 -> Task4 -> Task12 -> Task16 -> Depot
+  Tugboat 3: Depot -> Task2 -> Task4 -> Task12 -> Task16 -> Depot
+  Tugboat 4: Depot -> Task9 -> Task15 -> Depot
+
+Task Assignments:
+  Task 2: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 1.61h [COLLABORATIVE]
+  Task 4: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 3.80h [COLLABORATIVE]
+  Task 9: Served by [Tugboat4] at 9.30h
+  Task 12: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 12.60h [COLLABORATIVE]
+  Task 14: Served by [Tugboat0, Tugboat1] at 15.31h [COLLABORATIVE]
+  Task 15: Served by [Tugboat4] at 15.90h
+  Task 16: Served by [Tugboat2, Tugboat3] at 17.00h [COLLABORATIVE]
+  Task 17: Served by [Tugboat0, Tugboat1] at 19.14h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 163960.1431712
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0, 1, 2, 3], task_id=2, start_time=1.6099)	spatiotemporal_regret_matching_v7r2
+1	AppendTaskOperator(tugboat_ids=[0, 1, 2, 3], task_id=4, start_time=3.8)	spatiotemporal_regret_matching_v7r2
+2	AppendTaskOperator(tugboat_ids=[0, 1, 2, 3], task_id=12, start_time=12.6)	spatiotemporal_regret_matching_v7r2
+3	AppendTaskOperator(tugboat_ids=[0, 1], task_id=14, start_time=15.3123)	spatiotemporal_regret_matching_v7r2
+4	AppendTaskOperator(tugboat_ids=[2, 3], task_id=16, start_time=17.0)	spatiotemporal_regret_matching_v7r2
+5	AppendTaskOperator(tugboat_ids=[0, 1], task_id=17, start_time=19.139300000000002)	spatiotemporal_regret_matching_v7r2
+6	AppendTaskOperator(tugboat_ids=[4], task_id=9, start_time=9.3)	spatiotemporal_regret_matching_v7r2
+7	AppendTaskOperator(tugboat_ids=[4], task_id=15, start_time=15.9)	spatiotemporal_regret_matching_v7r2
+8	None	spatiotemporal_regret_matching_v7r2
+9	None	spatiotemporal_regret_matching_v7r2
+10	None	spatiotemporal_regret_matching_v7r2
+11	None	spatiotemporal_regret_matching_v7r2
+12	None	spatiotemporal_regret_matching_v7r2
+13	None	spatiotemporal_regret_matching_v7r2
+14	None	spatiotemporal_regret_matching_v7r2
+15	None	spatiotemporal_regret_matching_v7r2
+16	None	spatiotemporal_regret_matching_v7r2
+17	None	spatiotemporal_regret_matching_v7r2
+18	None	spatiotemporal_regret_matching_v7r2
+19	None	spatiotemporal_regret_matching_v7r2
+20	None	spatiotemporal_regret_matching_v7r2

@@ -1,0 +1,100 @@
+-data: src\problems\mtrsp\instances\X_40_15_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task30 -> Task35 -> Depot
+  Tugboat 1: Depot -> Task21 -> Task29 -> Depot
+  Tugboat 2: Depot -> Task24 -> Task32 -> Depot
+  Tugboat 3: Depot -> Task19 -> Task26 -> Task34 -> Depot
+  Tugboat 4: Depot -> Task19 -> Task21 -> Task29 -> Depot
+  Tugboat 5: Depot -> Task2 -> Task7 -> Task16 -> Task23 -> Task37 -> Depot
+  Tugboat 6: Depot -> Task4 -> Task12 -> Task20 -> Task28 -> Depot
+  Tugboat 7: Depot -> Task2 -> Task23 -> Task33 -> Depot
+  Tugboat 8: Depot -> Task1 -> Task30 -> Task35 -> Depot
+  Tugboat 9: Depot -> Task18 -> Task24 -> Task31 -> Depot
+  Tugboat 10: Depot -> Task25 -> Task27 -> Depot
+  Tugboat 11: Depot -> Task2 -> Task23 -> Task37 -> Depot
+  Tugboat 12: Depot -> Task4 -> Task9 -> Task13 -> Depot
+  Tugboat 13: Depot -> Task5 -> Task14 -> Task22 -> Task28 -> Depot
+  Tugboat 14: Depot -> Task8 -> Task11 -> Task20 -> Depot
+
+Task Assignments:
+  Task 1: Served by [Tugboat8] at 1.45h
+  Task 2: Served by [Tugboat5, Tugboat7, Tugboat11] at 1.83h [COLLABORATIVE]
+  Task 4: Served by [Tugboat6, Tugboat12] at 2.36h [COLLABORATIVE]
+  Task 5: Served by [Tugboat13] at 2.92h
+  Task 7: Served by [Tugboat5] at 4.79h
+  Task 8: Served by [Tugboat14] at 4.35h
+  Task 9: Served by [Tugboat12] at 5.69h
+  Task 11: Served by [Tugboat14] at 6.99h
+  Task 12: Served by [Tugboat6] at 7.19h
+  Task 13: Served by [Tugboat12] at 8.38h
+  Task 14: Served by [Tugboat13] at 9.09h
+  Task 16: Served by [Tugboat5] at 9.82h
+  Task 18: Served by [Tugboat9] at 9.85h
+  Task 19: Served by [Tugboat3, Tugboat4] at 10.40h [COLLABORATIVE]
+  Task 20: Served by [Tugboat6, Tugboat14] at 11.35h [COLLABORATIVE]
+  Task 21: Served by [Tugboat1, Tugboat4] at 12.97h [COLLABORATIVE]
+  Task 22: Served by [Tugboat13] at 12.05h
+  Task 23: Served by [Tugboat5, Tugboat7, Tugboat11] at 13.08h [COLLABORATIVE]
+  Task 24: Served by [Tugboat2, Tugboat9] at 14.55h [COLLABORATIVE]
+  Task 25: Served by [Tugboat10] at 13.70h
+  Task 26: Served by [Tugboat3] at 15.03h
+  Task 27: Served by [Tugboat10] at 15.40h
+  Task 28: Served by [Tugboat6, Tugboat13] at 16.21h [COLLABORATIVE]
+  Task 29: Served by [Tugboat1, Tugboat4] at 17.25h [COLLABORATIVE]
+  Task 30: Served by [Tugboat0, Tugboat8] at 16.45h [COLLABORATIVE]
+  Task 31: Served by [Tugboat9] at 18.43h
+  Task 32: Served by [Tugboat2] at 18.33h
+  Task 33: Served by [Tugboat7] at 18.10h
+  Task 34: Served by [Tugboat3] at 18.65h
+  Task 35: Served by [Tugboat0, Tugboat8] at 20.15h [COLLABORATIVE]
+  Task 37: Served by [Tugboat5, Tugboat11] at 20.30h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 200644.14173999993
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[5, 7, 11], task_id=2, start_time=1.8258)	entropy_guided_bottleneck_matching_x7q2
+1	AppendTaskOperator(tugboat_ids=[5], task_id=7, start_time=4.7879000000000005)	entropy_guided_bottleneck_matching_x7q2
+2	AppendTaskOperator(tugboat_ids=[5], task_id=16, start_time=9.8233)	entropy_guided_bottleneck_matching_x7q2
+3	AppendTaskOperator(tugboat_ids=[8], task_id=1, start_time=1.452)	entropy_guided_bottleneck_matching_x7q2
+4	AppendTaskOperator(tugboat_ids=[5, 7, 11], task_id=23, start_time=13.079099999999999)	entropy_guided_bottleneck_matching_x7q2
+5	AppendTaskOperator(tugboat_ids=[5, 11], task_id=37, start_time=20.3)	entropy_guided_bottleneck_matching_x7q2
+6	AppendTaskOperator(tugboat_ids=[0, 8], task_id=30, start_time=16.45)	entropy_guided_bottleneck_matching_x7q2
+7	AppendTaskOperator(tugboat_ids=[3, 4], task_id=19, start_time=10.4)	entropy_guided_bottleneck_matching_x7q2
+8	AppendTaskOperator(tugboat_ids=[3], task_id=26, start_time=15.0268)	entropy_guided_bottleneck_matching_x7q2
+9	AppendTaskOperator(tugboat_ids=[1, 4], task_id=21, start_time=12.9682)	entropy_guided_bottleneck_matching_x7q2
+10	AppendTaskOperator(tugboat_ids=[10], task_id=25, start_time=13.7)	entropy_guided_bottleneck_matching_x7q2
+11	AppendTaskOperator(tugboat_ids=[9], task_id=18, start_time=9.85)	entropy_guided_bottleneck_matching_x7q2
+12	AppendTaskOperator(tugboat_ids=[2, 9], task_id=24, start_time=14.548100000000002)	entropy_guided_bottleneck_matching_x7q2
+13	AppendTaskOperator(tugboat_ids=[6, 12], task_id=4, start_time=2.3607)	entropy_guided_bottleneck_matching_x7q2
+14	AppendTaskOperator(tugboat_ids=[13], task_id=5, start_time=2.9245)	entropy_guided_bottleneck_matching_x7q2
+15	AppendTaskOperator(tugboat_ids=[14], task_id=8, start_time=4.35)	entropy_guided_bottleneck_matching_x7q2
+16	AppendTaskOperator(tugboat_ids=[12], task_id=9, start_time=5.6925)	entropy_guided_bottleneck_matching_x7q2
+17	AppendTaskOperator(tugboat_ids=[13], task_id=14, start_time=9.087900000000001)	entropy_guided_bottleneck_matching_x7q2
+18	AppendTaskOperator(tugboat_ids=[6], task_id=12, start_time=7.1921)	entropy_guided_bottleneck_matching_x7q2
+19	AppendTaskOperator(tugboat_ids=[14], task_id=11, start_time=6.9872)	entropy_guided_bottleneck_matching_x7q2
+20	AppendTaskOperator(tugboat_ids=[12], task_id=13, start_time=8.3805)	entropy_guided_bottleneck_matching_x7q2
+21	AppendTaskOperator(tugboat_ids=[6, 14], task_id=20, start_time=11.3478)	entropy_guided_bottleneck_matching_x7q2
+22	AppendTaskOperator(tugboat_ids=[13], task_id=22, start_time=12.05)	entropy_guided_bottleneck_matching_x7q2
+23	AppendTaskOperator(tugboat_ids=[9], task_id=31, start_time=18.431)	entropy_guided_bottleneck_matching_x7q2
+24	AppendTaskOperator(tugboat_ids=[1, 4], task_id=29, start_time=17.2521)	entropy_guided_bottleneck_matching_x7q2
+25	AppendTaskOperator(tugboat_ids=[10], task_id=27, start_time=15.395199999999999)	entropy_guided_bottleneck_matching_x7q2
+26	AppendTaskOperator(tugboat_ids=[6, 13], task_id=28, start_time=16.2081)	entropy_guided_bottleneck_matching_x7q2
+27	AppendTaskOperator(tugboat_ids=[7], task_id=33, start_time=18.1)	entropy_guided_bottleneck_matching_x7q2
+28	AppendTaskOperator(tugboat_ids=[2], task_id=32, start_time=18.329200000000004)	entropy_guided_bottleneck_matching_x7q2
+29	AppendTaskOperator(tugboat_ids=[3], task_id=34, start_time=18.65)	entropy_guided_bottleneck_matching_x7q2
+30	AppendTaskOperator(tugboat_ids=[0, 8], task_id=35, start_time=20.150199999999998)	entropy_guided_bottleneck_matching_x7q2
+31	None	entropy_guided_bottleneck_matching_x7q2
+32	None	entropy_guided_bottleneck_matching_x7q2
+33	None	entropy_guided_bottleneck_matching_x7q2
+34	None	entropy_guided_bottleneck_matching_x7q2
+35	None	entropy_guided_bottleneck_matching_x7q2
+36	None	entropy_guided_bottleneck_matching_x7q2
+37	None	entropy_guided_bottleneck_matching_x7q2
+38	None	entropy_guided_bottleneck_matching_x7q2
+39	None	entropy_guided_bottleneck_matching_x7q2
+40	None	entropy_guided_bottleneck_matching_x7q2

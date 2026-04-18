@@ -1,0 +1,73 @@
+-data: src\problems\mtrsp_vs\instances_model2_vs\VS_X_40_10_v3.json
+-current_solution:
+MTRSP-VS Solution:
+================================================================================
+Tugboat Routes (with transit speeds):
+  Tugboat 0: Depot -[Medium]-> Task4 -[Medium]-> Task32 -[Medium]-> Task38 -[Medium]-> Depot
+  Tugboat 1: Depot -[Medium]-> Task33 -[Medium]-> Task37 -[Medium]-> Depot
+  Tugboat 2: Depot -[Medium]-> Task38 -[Medium]-> Depot
+  Tugboat 3: Depot -[Medium]-> Task5 -[Medium]-> Task9 -[Medium]-> Depot
+  Tugboat 4: Depot -[Medium]-> Task10 -[Medium]-> Depot
+  Tugboat 5: Depot -[Medium]-> Task11 -[Medium]-> Depot
+  Tugboat 6: Not used
+  Tugboat 7: Not used
+  Tugboat 8: Not used
+  Tugboat 9: Not used
+
+Task Assignments (with service speeds and start times):
+  Task 4: [Tugboat0] at 2.15h, Service Speed: Medium
+  Task 5: [Tugboat3] at 2.70h, Service Speed: Medium
+  Task 9: [Tugboat3] at 4.90h, Service Speed: Medium
+  Task 10: [Tugboat4] at 5.45h, Service Speed: Medium
+  Task 11: [Tugboat5] at 6.00h, Service Speed: Medium
+  Task 32: [Tugboat0] at 17.55h, Service Speed: Medium
+  Task 33: [Tugboat1] at 18.10h, Service Speed: Medium
+  Task 37: [Tugboat1] at 20.30h, Service Speed: Medium
+  Task 38: [Tugboat0, Tugboat2] at 20.85h, Service Speed: Medium [COLLABORATIVE]
+================================================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 3117799.6333396947
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0], transit_speeds_to=[1], transit_speeds_from=[1], task_id=4, start_time=2.15, service_speed=1)	lns_ruin_recreate_v8n2
+1	AppendTaskOperator(tugboat_ids=[0], transit_speeds_to=[1], transit_speeds_from=[1], task_id=32, start_time=17.55, service_speed=1)	lns_ruin_recreate_v8n2
+2	AppendTaskOperator(tugboat_ids=[1], transit_speeds_to=[1], transit_speeds_from=[1], task_id=33, start_time=18.1, service_speed=1)	lns_ruin_recreate_v8n2
+3	AppendTaskOperator(tugboat_ids=[1], transit_speeds_to=[1], transit_speeds_from=[1], task_id=37, start_time=20.3, service_speed=1)	lns_ruin_recreate_v8n2
+4	AppendTaskOperator(tugboat_ids=[0, 2], transit_speeds_to=[1, 1], transit_speeds_from=[1, 1], task_id=38, start_time=20.85, service_speed=1)	lns_ruin_recreate_v8n2
+5	AppendTaskOperator(tugboat_ids=[3], transit_speeds_to=[1], transit_speeds_from=[1], task_id=5, start_time=2.7, service_speed=1)	lns_ruin_recreate_v8n2
+6	AppendTaskOperator(tugboat_ids=[3], transit_speeds_to=[1], transit_speeds_from=[1], task_id=9, start_time=4.9, service_speed=1)	lns_ruin_recreate_v8n2
+7	AppendTaskOperator(tugboat_ids=[4], transit_speeds_to=[1], transit_speeds_from=[1], task_id=10, start_time=5.45, service_speed=1)	lns_ruin_recreate_v8n2
+8	AppendTaskOperator(tugboat_ids=[5], transit_speeds_to=[1], transit_speeds_from=[1], task_id=11, start_time=6.0, service_speed=1)	lns_ruin_recreate_v8n2
+9	None	lns_ruin_recreate_v8n2
+10	None	lns_ruin_recreate_v8n2
+11	None	lns_ruin_recreate_v8n2
+12	None	lns_ruin_recreate_v8n2
+13	None	lns_ruin_recreate_v8n2
+14	None	lns_ruin_recreate_v8n2
+15	None	lns_ruin_recreate_v8n2
+16	None	lns_ruin_recreate_v8n2
+17	None	lns_ruin_recreate_v8n2
+18	None	lns_ruin_recreate_v8n2
+19	None	lns_ruin_recreate_v8n2
+20	None	lns_ruin_recreate_v8n2
+21	None	lns_ruin_recreate_v8n2
+22	None	lns_ruin_recreate_v8n2
+23	None	lns_ruin_recreate_v8n2
+24	None	lns_ruin_recreate_v8n2
+25	None	lns_ruin_recreate_v8n2
+26	None	lns_ruin_recreate_v8n2
+27	None	lns_ruin_recreate_v8n2
+28	None	lns_ruin_recreate_v8n2
+29	None	lns_ruin_recreate_v8n2
+30	None	lns_ruin_recreate_v8n2
+31	None	lns_ruin_recreate_v8n2
+32	None	lns_ruin_recreate_v8n2
+33	None	lns_ruin_recreate_v8n2
+34	None	lns_ruin_recreate_v8n2
+35	None	lns_ruin_recreate_v8n2
+36	None	lns_ruin_recreate_v8n2
+37	None	lns_ruin_recreate_v8n2
+38	None	lns_ruin_recreate_v8n2
+39	None	lns_ruin_recreate_v8n2
+40	None	lns_ruin_recreate_v8n2

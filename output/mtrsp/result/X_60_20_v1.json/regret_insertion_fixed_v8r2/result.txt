@@ -1,0 +1,144 @@
+-data: src\problems\mtrsp\instances\X_60_20_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task5 -> Task12 -> Task21 -> Task32 -> Task40 -> Task51 -> Depot
+  Tugboat 1: Depot -> Task6 -> Task14 -> Task24 -> Task33 -> Task41 -> Task50 -> Depot
+  Tugboat 2: Depot -> Task7 -> Task16 -> Task25 -> Task42 -> Task59 -> Depot
+  Tugboat 3: Depot -> Task8 -> Task21 -> Task32 -> Task43 -> Depot
+  Tugboat 4: Depot -> Task9 -> Task14 -> Task24 -> Task33 -> Task44 -> Depot
+  Tugboat 5: Depot -> Task9 -> Task15 -> Task26 -> Task35 -> Task46 -> Task52 -> Depot
+  Tugboat 6: Depot -> Task12 -> Task22 -> Task36 -> Task52 -> Depot
+  Tugboat 7: Depot -> Task13 -> Task27 -> Task42 -> Depot
+  Tugboat 8: Depot -> Task11 -> Task19 -> Task29 -> Task47 -> Depot
+  Tugboat 9: Depot -> Task10 -> Task28 -> Task42 -> Depot
+  Tugboat 10: Depot -> Task10 -> Task39 -> Task53 -> Depot
+  Tugboat 11: Depot -> Task11 -> Task39 -> Depot
+  Tugboat 12: Depot -> Task15 -> Task30 -> Task48 -> Depot
+  Tugboat 13: Depot -> Task16 -> Task31 -> Task49 -> Depot
+  Tugboat 14: Depot -> Task17 -> Task34 -> Task45 -> Depot
+  Tugboat 15: Depot -> Task18 -> Task34 -> Task49 -> Depot
+  Tugboat 16: Depot -> Task18 -> Task37 -> Depot
+  Tugboat 17: Depot -> Task20 -> Task37 -> Depot
+  Tugboat 18: Depot -> Task20 -> Task38 -> Depot
+  Tugboat 19: Depot -> Task23 -> Task38 -> Depot
+
+Task Assignments:
+  Task 5: Served by [Tugboat0] at 1.97h
+  Task 6: Served by [Tugboat1] at 2.33h
+  Task 7: Served by [Tugboat2] at 2.70h
+  Task 8: Served by [Tugboat3] at 3.56h
+  Task 9: Served by [Tugboat4, Tugboat5] at 3.43h [COLLABORATIVE]
+  Task 10: Served by [Tugboat9, Tugboat10] at 3.80h [COLLABORATIVE]
+  Task 11: Served by [Tugboat8, Tugboat11] at 4.17h [COLLABORATIVE]
+  Task 12: Served by [Tugboat0, Tugboat6] at 4.53h [COLLABORATIVE]
+  Task 13: Served by [Tugboat7] at 4.90h
+  Task 14: Served by [Tugboat1, Tugboat4] at 5.27h [COLLABORATIVE]
+  Task 15: Served by [Tugboat5, Tugboat12] at 5.63h [COLLABORATIVE]
+  Task 16: Served by [Tugboat2, Tugboat13] at 6.00h [COLLABORATIVE]
+  Task 17: Served by [Tugboat14] at 6.37h
+  Task 18: Served by [Tugboat15, Tugboat16] at 6.73h [COLLABORATIVE]
+  Task 19: Served by [Tugboat8] at 7.10h
+  Task 20: Served by [Tugboat17, Tugboat18] at 7.47h [COLLABORATIVE]
+  Task 21: Served by [Tugboat0, Tugboat3] at 7.83h [COLLABORATIVE]
+  Task 22: Served by [Tugboat6] at 8.20h
+  Task 23: Served by [Tugboat19] at 8.57h
+  Task 24: Served by [Tugboat1, Tugboat4] at 8.93h [COLLABORATIVE]
+  Task 25: Served by [Tugboat2] at 9.30h
+  Task 26: Served by [Tugboat5] at 9.67h
+  Task 27: Served by [Tugboat7] at 10.03h
+  Task 28: Served by [Tugboat9] at 10.40h
+  Task 29: Served by [Tugboat8] at 10.77h
+  Task 30: Served by [Tugboat12] at 11.13h
+  Task 31: Served by [Tugboat13] at 11.50h
+  Task 32: Served by [Tugboat0, Tugboat3] at 11.87h [COLLABORATIVE]
+  Task 33: Served by [Tugboat1, Tugboat4] at 12.23h [COLLABORATIVE]
+  Task 34: Served by [Tugboat14, Tugboat15] at 12.60h [COLLABORATIVE]
+  Task 35: Served by [Tugboat5] at 12.97h
+  Task 36: Served by [Tugboat6] at 13.33h
+  Task 37: Served by [Tugboat16, Tugboat17] at 13.70h [COLLABORATIVE]
+  Task 38: Served by [Tugboat18, Tugboat19] at 14.20h [COLLABORATIVE]
+  Task 39: Served by [Tugboat10, Tugboat11] at 14.43h [COLLABORATIVE]
+  Task 40: Served by [Tugboat0] at 14.80h
+  Task 41: Served by [Tugboat1] at 15.17h
+  Task 42: Served by [Tugboat2, Tugboat7, Tugboat9] at 15.53h [COLLABORATIVE]
+  Task 43: Served by [Tugboat3] at 15.90h
+  Task 44: Served by [Tugboat4] at 16.27h
+  Task 45: Served by [Tugboat14] at 16.63h
+  Task 46: Served by [Tugboat5] at 17.00h
+  Task 47: Served by [Tugboat8] at 17.37h
+  Task 48: Served by [Tugboat12] at 17.73h
+  Task 49: Served by [Tugboat13, Tugboat15] at 18.10h [COLLABORATIVE]
+  Task 50: Served by [Tugboat1] at 18.47h
+  Task 51: Served by [Tugboat0] at 18.83h
+  Task 52: Served by [Tugboat5, Tugboat6] at 19.20h [COLLABORATIVE]
+  Task 53: Served by [Tugboat10] at 19.57h
+  Task 59: Served by [Tugboat2] at 20.67h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 254716.12331040006
+-trajectory:
+operation_id	operator	heuristic
+0	InsertTaskOperator(tugboat_ids=[0], positions=[0], task_id=5, start_time=1.97)	regret_insertion_fixed_v8r2
+1	InsertTaskOperator(tugboat_ids=[1], positions=[0], task_id=6, start_time=2.33)	regret_insertion_fixed_v8r2
+2	InsertTaskOperator(tugboat_ids=[2], positions=[0], task_id=7, start_time=2.7)	regret_insertion_fixed_v8r2
+3	InsertTaskOperator(tugboat_ids=[3], positions=[0], task_id=8, start_time=3.5563)	regret_insertion_fixed_v8r2
+4	InsertTaskOperator(tugboat_ids=[4, 5], positions=[0, 0], task_id=9, start_time=3.43)	regret_insertion_fixed_v8r2
+5	InsertTaskOperator(tugboat_ids=[9, 10], positions=[0, 0], task_id=10, start_time=3.8)	regret_insertion_fixed_v8r2
+6	InsertTaskOperator(tugboat_ids=[8, 11], positions=[0, 0], task_id=11, start_time=4.17)	regret_insertion_fixed_v8r2
+7	InsertTaskOperator(tugboat_ids=[0, 6], positions=[1, 0], task_id=12, start_time=4.53)	regret_insertion_fixed_v8r2
+8	InsertTaskOperator(tugboat_ids=[7], positions=[0], task_id=13, start_time=4.9)	regret_insertion_fixed_v8r2
+9	InsertTaskOperator(tugboat_ids=[1, 4], positions=[1, 1], task_id=14, start_time=5.27)	regret_insertion_fixed_v8r2
+10	InsertTaskOperator(tugboat_ids=[5, 12], positions=[1, 0], task_id=15, start_time=5.63)	regret_insertion_fixed_v8r2
+11	InsertTaskOperator(tugboat_ids=[2, 13], positions=[1, 0], task_id=16, start_time=6.0)	regret_insertion_fixed_v8r2
+12	InsertTaskOperator(tugboat_ids=[14], positions=[0], task_id=17, start_time=6.37)	regret_insertion_fixed_v8r2
+13	InsertTaskOperator(tugboat_ids=[15, 16], positions=[0, 0], task_id=18, start_time=6.73)	regret_insertion_fixed_v8r2
+14	InsertTaskOperator(tugboat_ids=[8], positions=[1], task_id=19, start_time=7.1)	regret_insertion_fixed_v8r2
+15	InsertTaskOperator(tugboat_ids=[17, 18], positions=[0, 0], task_id=20, start_time=7.47)	regret_insertion_fixed_v8r2
+16	InsertTaskOperator(tugboat_ids=[19], positions=[0], task_id=23, start_time=8.57)	regret_insertion_fixed_v8r2
+17	InsertTaskOperator(tugboat_ids=[0, 3], positions=[2, 1], task_id=21, start_time=7.83)	regret_insertion_fixed_v8r2
+18	InsertTaskOperator(tugboat_ids=[6], positions=[1], task_id=22, start_time=8.2)	regret_insertion_fixed_v8r2
+19	InsertTaskOperator(tugboat_ids=[1, 4], positions=[2, 2], task_id=24, start_time=8.93)	regret_insertion_fixed_v8r2
+20	InsertTaskOperator(tugboat_ids=[2], positions=[2], task_id=25, start_time=9.3)	regret_insertion_fixed_v8r2
+21	InsertTaskOperator(tugboat_ids=[5], positions=[2], task_id=26, start_time=9.67)	regret_insertion_fixed_v8r2
+22	InsertTaskOperator(tugboat_ids=[7], positions=[1], task_id=27, start_time=10.03)	regret_insertion_fixed_v8r2
+23	InsertTaskOperator(tugboat_ids=[9], positions=[1], task_id=28, start_time=10.4)	regret_insertion_fixed_v8r2
+24	InsertTaskOperator(tugboat_ids=[10, 11], positions=[1, 1], task_id=39, start_time=14.43)	regret_insertion_fixed_v8r2
+25	InsertTaskOperator(tugboat_ids=[8], positions=[2], task_id=29, start_time=10.77)	regret_insertion_fixed_v8r2
+26	InsertTaskOperator(tugboat_ids=[12], positions=[1], task_id=30, start_time=11.13)	regret_insertion_fixed_v8r2
+27	InsertTaskOperator(tugboat_ids=[13], positions=[1], task_id=31, start_time=11.5)	regret_insertion_fixed_v8r2
+28	InsertTaskOperator(tugboat_ids=[0, 3], positions=[3, 2], task_id=32, start_time=11.87)	regret_insertion_fixed_v8r2
+29	InsertTaskOperator(tugboat_ids=[1, 4], positions=[3, 3], task_id=33, start_time=12.23)	regret_insertion_fixed_v8r2
+30	InsertTaskOperator(tugboat_ids=[14, 15], positions=[1, 1], task_id=34, start_time=12.6)	regret_insertion_fixed_v8r2
+31	InsertTaskOperator(tugboat_ids=[5], positions=[3], task_id=35, start_time=12.97)	regret_insertion_fixed_v8r2
+32	InsertTaskOperator(tugboat_ids=[6], positions=[2], task_id=36, start_time=13.33)	regret_insertion_fixed_v8r2
+33	InsertTaskOperator(tugboat_ids=[16, 17], positions=[1, 1], task_id=37, start_time=13.7)	regret_insertion_fixed_v8r2
+34	InsertTaskOperator(tugboat_ids=[18, 19], positions=[1, 1], task_id=38, start_time=14.1962)	regret_insertion_fixed_v8r2
+35	InsertTaskOperator(tugboat_ids=[0], positions=[4], task_id=40, start_time=14.8)	regret_insertion_fixed_v8r2
+36	InsertTaskOperator(tugboat_ids=[1], positions=[4], task_id=41, start_time=15.17)	regret_insertion_fixed_v8r2
+37	InsertTaskOperator(tugboat_ids=[2, 7, 9], positions=[3, 2, 2], task_id=42, start_time=15.53)	regret_insertion_fixed_v8r2
+38	InsertTaskOperator(tugboat_ids=[3], positions=[3], task_id=43, start_time=15.9)	regret_insertion_fixed_v8r2
+39	InsertTaskOperator(tugboat_ids=[4], positions=[4], task_id=44, start_time=16.27)	regret_insertion_fixed_v8r2
+40	InsertTaskOperator(tugboat_ids=[14], positions=[2], task_id=45, start_time=16.63)	regret_insertion_fixed_v8r2
+41	InsertTaskOperator(tugboat_ids=[5], positions=[4], task_id=46, start_time=17.0)	regret_insertion_fixed_v8r2
+42	InsertTaskOperator(tugboat_ids=[8], positions=[3], task_id=47, start_time=17.37)	regret_insertion_fixed_v8r2
+43	InsertTaskOperator(tugboat_ids=[12], positions=[2], task_id=48, start_time=17.73)	regret_insertion_fixed_v8r2
+44	InsertTaskOperator(tugboat_ids=[13, 15], positions=[2, 2], task_id=49, start_time=18.1)	regret_insertion_fixed_v8r2
+45	InsertTaskOperator(tugboat_ids=[1], positions=[5], task_id=50, start_time=18.47)	regret_insertion_fixed_v8r2
+46	InsertTaskOperator(tugboat_ids=[0], positions=[5], task_id=51, start_time=18.83)	regret_insertion_fixed_v8r2
+47	InsertTaskOperator(tugboat_ids=[5, 6], positions=[5, 3], task_id=52, start_time=19.2)	regret_insertion_fixed_v8r2
+48	InsertTaskOperator(tugboat_ids=[10], positions=[2], task_id=53, start_time=19.57)	regret_insertion_fixed_v8r2
+49	InsertTaskOperator(tugboat_ids=[2], positions=[4], task_id=59, start_time=20.67)	regret_insertion_fixed_v8r2
+50	None	regret_insertion_fixed_v8r2
+51	None	regret_insertion_fixed_v8r2
+52	None	regret_insertion_fixed_v8r2
+53	None	regret_insertion_fixed_v8r2
+54	None	regret_insertion_fixed_v8r2
+55	None	regret_insertion_fixed_v8r2
+56	None	regret_insertion_fixed_v8r2
+57	None	regret_insertion_fixed_v8r2
+58	None	regret_insertion_fixed_v8r2
+59	None	regret_insertion_fixed_v8r2
+60	None	regret_insertion_fixed_v8r2

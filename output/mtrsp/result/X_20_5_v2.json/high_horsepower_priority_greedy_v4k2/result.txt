@@ -1,0 +1,43 @@
+-data: output\mtrsp\data\test_data\X_20_5_v2.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task11 -> Task20 -> Depot
+  Tugboat 1: Depot -> Task15 -> Task20 -> Depot
+  Tugboat 2: Depot -> Task11 -> Task15 -> Task18 -> Depot
+  Tugboat 3: Depot -> Task11 -> Task15 -> Task18 -> Depot
+  Tugboat 4: Depot -> Task11 -> Task18 -> Depot
+
+Task Assignments:
+  Task 11: Served by [Tugboat0, Tugboat2, Tugboat3, Tugboat4] at 11.50h [COLLABORATIVE]
+  Task 15: Served by [Tugboat1, Tugboat2, Tugboat3] at 16.85h [COLLABORATIVE]
+  Task 18: Served by [Tugboat2, Tugboat3, Tugboat4] at 19.20h [COLLABORATIVE]
+  Task 20: Served by [Tugboat0, Tugboat1] at 21.29h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 191140.3402567
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0, 2, 3, 4], task_id=11, start_time=11.5)	high_horsepower_priority_greedy_v4k2
+1	AppendTaskOperator(tugboat_ids=[1, 2, 3], task_id=15, start_time=16.8503)	high_horsepower_priority_greedy_v4k2
+2	AppendTaskOperator(tugboat_ids=[2, 3, 4], task_id=18, start_time=19.2)	high_horsepower_priority_greedy_v4k2
+3	AppendTaskOperator(tugboat_ids=[0, 1], task_id=20, start_time=21.2881)	high_horsepower_priority_greedy_v4k2
+4	None	high_horsepower_priority_greedy_v4k2
+5	None	high_horsepower_priority_greedy_v4k2
+6	None	high_horsepower_priority_greedy_v4k2
+7	None	high_horsepower_priority_greedy_v4k2
+8	None	high_horsepower_priority_greedy_v4k2
+9	None	high_horsepower_priority_greedy_v4k2
+10	None	high_horsepower_priority_greedy_v4k2
+11	None	high_horsepower_priority_greedy_v4k2
+12	None	high_horsepower_priority_greedy_v4k2
+13	None	high_horsepower_priority_greedy_v4k2
+14	None	high_horsepower_priority_greedy_v4k2
+15	None	high_horsepower_priority_greedy_v4k2
+16	None	high_horsepower_priority_greedy_v4k2
+17	None	high_horsepower_priority_greedy_v4k2
+18	None	high_horsepower_priority_greedy_v4k2
+19	None	high_horsepower_priority_greedy_v4k2
+20	None	high_horsepower_priority_greedy_v4k2

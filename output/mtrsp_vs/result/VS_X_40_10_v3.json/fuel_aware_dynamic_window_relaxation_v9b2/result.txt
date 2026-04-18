@@ -1,0 +1,96 @@
+-data: src\problems\mtrsp_vs\instances_model2_vs\VS_X_40_10_v3.json
+-current_solution:
+MTRSP-VS Solution:
+================================================================================
+Tugboat Routes (with transit speeds):
+  Tugboat 0: Depot -[Fast]-> Task3 -[Medium]-> Task11 -[Fast]-> Task14 -[Slow]-> Task20 -[Fast]-> Task22 -[Medium]-> Task26 -[Fast]-> Depot
+  Tugboat 1: Depot -[Fast]-> Task2 -[Slow]-> Task8 -[Slow]-> Task16 -[Slow]-> Task19 -[Fast]-> Depot
+  Tugboat 2: Depot -[Medium]-> Task5 -[Slow]-> Task10 -[Slow]-> Task18 -[Slow]-> Task30 -[Fast]-> Depot
+  Tugboat 3: Depot -[Slow]-> Task31 -[Fast]-> Depot
+  Tugboat 4: Depot -[Fast]-> Task3 -[Slow]-> Task13 -[Slow]-> Task23 -[Slow]-> Task35 -[Fast]-> Depot
+  Tugboat 5: Depot -[Slow]-> Task6 -[Slow]-> Task9 -[Fast]-> Task14 -[Slow]-> Task21 -[Fast]-> Task22 -[Medium]-> Task24 -[Slow]-> Task29 -[Fast]-> Depot
+  Tugboat 6: Depot -[Fast]-> Task3 -[Fast]-> Task14 -[Medium]-> Task17 -[Fast]-> Task22 -[Slow]-> Task33 -[Fast]-> Depot
+  Tugboat 7: Depot -[Slow]-> Task7 -[Slow]-> Task28 -[Fast]-> Task32 -[Fast]-> Depot
+  Tugboat 8: Depot -[Medium]-> Task4 -[Slow]-> Task6 -[Slow]-> Task25 -[Fast]-> Depot
+  Tugboat 9: Depot -[Fast]-> Task2 -[Slow]-> Task12 -[Slow]-> Task15 -[Slow]-> Task30 -[Fast]-> Depot
+
+Task Assignments (with service speeds and start times):
+  Task 2: [Tugboat1, Tugboat9] at 1.35h, Service Speed: Slow [COLLABORATIVE]
+  Task 3: [Tugboat0, Tugboat4, Tugboat6] at 1.60h, Service Speed: Slow [COLLABORATIVE]
+  Task 4: [Tugboat8] at 2.15h, Service Speed: Slow
+  Task 5: [Tugboat2] at 2.70h, Service Speed: Slow
+  Task 6: [Tugboat5, Tugboat8] at 3.52h, Service Speed: Slow [COLLABORATIVE]
+  Task 7: [Tugboat7] at 3.80h, Service Speed: Slow
+  Task 8: [Tugboat1] at 4.76h, Service Speed: Slow
+  Task 9: [Tugboat5] at 5.46h, Service Speed: Medium
+  Task 10: [Tugboat2] at 5.74h, Service Speed: Slow
+  Task 11: [Tugboat0] at 6.00h, Service Speed: Medium
+  Task 12: [Tugboat9] at 6.59h, Service Speed: Slow
+  Task 13: [Tugboat4] at 7.25h, Service Speed: Slow
+  Task 14: [Tugboat0, Tugboat5, Tugboat6] at 7.65h, Service Speed: Slow [COLLABORATIVE]
+  Task 15: [Tugboat9] at 8.33h, Service Speed: Slow
+  Task 16: [Tugboat1] at 9.09h, Service Speed: Slow
+  Task 17: [Tugboat6] at 9.70h, Service Speed: Slow
+  Task 18: [Tugboat2] at 9.85h, Service Speed: Slow
+  Task 19: [Tugboat1] at 10.85h, Service Speed: Slow
+  Task 20: [Tugboat0] at 10.95h, Service Speed: Fast
+  Task 21: [Tugboat5] at 11.50h, Service Speed: Fast
+  Task 22: [Tugboat0, Tugboat5, Tugboat6] at 12.05h, Service Speed: Slow [COLLABORATIVE]
+  Task 23: [Tugboat4] at 13.04h, Service Speed: Slow
+  Task 24: [Tugboat5] at 13.69h, Service Speed: Slow
+  Task 25: [Tugboat8] at 13.70h, Service Speed: Slow
+  Task 26: [Tugboat0] at 14.25h, Service Speed: Slow
+  Task 28: [Tugboat7] at 15.35h, Service Speed: Slow
+  Task 29: [Tugboat5] at 16.44h, Service Speed: Slow
+  Task 30: [Tugboat2, Tugboat9] at 16.45h, Service Speed: Slow [COLLABORATIVE]
+  Task 31: [Tugboat3] at 17.00h, Service Speed: Slow
+  Task 32: [Tugboat7] at 17.55h, Service Speed: Slow
+  Task 33: [Tugboat6] at 18.10h, Service Speed: Slow
+  Task 35: [Tugboat4] at 19.55h, Service Speed: Slow
+================================================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 852363.0688060072
+-trajectory:
+operation_id	operator	heuristic
+0	InsertTaskOperator(tugboat_ids=[6, 0, 5], positions=[0, 0, 0], transit_speeds_to=[0, 0, 0], transit_speeds_from=[2, 2, 2], task_id=14, start_time=7.65, service_speed=0)	fuel_aware_dynamic_window_relaxation_v9b2
+1	InsertTaskOperator(tugboat_ids=[6, 0, 4], positions=[0, 0, 0], transit_speeds_to=[2, 2, 2], transit_speeds_from=[2, 2, 2], task_id=3, start_time=1.6, service_speed=0)	fuel_aware_dynamic_window_relaxation_v9b2
+2	InsertTaskOperator(tugboat_ids=[6, 0, 5], positions=[2, 2, 1], transit_speeds_to=[0, 0, 0], transit_speeds_from=[2, 2, 2], task_id=22, start_time=12.05, service_speed=0)	fuel_aware_dynamic_window_relaxation_v9b2
+3	InsertTaskOperator(tugboat_ids=[1, 9], positions=[0, 0], transit_speeds_to=[2, 2], transit_speeds_from=[2, 2], task_id=2, start_time=1.3506783024861226, service_speed=0)	fuel_aware_dynamic_window_relaxation_v9b2
+4	InsertTaskOperator(tugboat_ids=[8], positions=[0], transit_speeds_to=[1], transit_speeds_from=[2], task_id=4, start_time=2.15, service_speed=0)	fuel_aware_dynamic_window_relaxation_v9b2
+5	InsertTaskOperator(tugboat_ids=[2], positions=[0], transit_speeds_to=[1], transit_speeds_from=[2], task_id=5, start_time=2.7, service_speed=0)	fuel_aware_dynamic_window_relaxation_v9b2
+6	InsertTaskOperator(tugboat_ids=[8, 5], positions=[1, 0], transit_speeds_to=[0, 0], transit_speeds_from=[2, 2], task_id=6, start_time=3.520206279475126, service_speed=0)	fuel_aware_dynamic_window_relaxation_v9b2
+7	InsertTaskOperator(tugboat_ids=[7], positions=[0], transit_speeds_to=[0], transit_speeds_from=[2], task_id=7, start_time=3.8, service_speed=0)	fuel_aware_dynamic_window_relaxation_v9b2
+8	InsertTaskOperator(tugboat_ids=[1], positions=[1], transit_speeds_to=[0], transit_speeds_from=[2], task_id=8, start_time=4.756903251690522, service_speed=0)	fuel_aware_dynamic_window_relaxation_v9b2
+9	InsertTaskOperator(tugboat_ids=[5], positions=[1], transit_speeds_to=[0], transit_speeds_from=[2], task_id=9, start_time=5.45858171738195, service_speed=1)	fuel_aware_dynamic_window_relaxation_v9b2
+10	InsertTaskOperator(tugboat_ids=[2], positions=[1], transit_speeds_to=[0], transit_speeds_from=[2], task_id=10, start_time=5.737063815013335, service_speed=0)	fuel_aware_dynamic_window_relaxation_v9b2
+11	InsertTaskOperator(tugboat_ids=[0], positions=[1], transit_speeds_to=[1], transit_speeds_from=[2], task_id=11, start_time=6.0, service_speed=1)	fuel_aware_dynamic_window_relaxation_v9b2
+12	InsertTaskOperator(tugboat_ids=[9], positions=[1], transit_speeds_to=[0], transit_speeds_from=[2], task_id=12, start_time=6.586767014906998, service_speed=0)	fuel_aware_dynamic_window_relaxation_v9b2
+13	InsertTaskOperator(tugboat_ids=[4], positions=[1], transit_speeds_to=[0], transit_speeds_from=[2], task_id=13, start_time=7.248014338974921, service_speed=0)	fuel_aware_dynamic_window_relaxation_v9b2
+14	InsertTaskOperator(tugboat_ids=[9], positions=[2], transit_speeds_to=[0], transit_speeds_from=[2], task_id=15, start_time=8.325716454743683, service_speed=0)	fuel_aware_dynamic_window_relaxation_v9b2
+15	InsertTaskOperator(tugboat_ids=[1], positions=[2], transit_speeds_to=[0], transit_speeds_from=[2], task_id=16, start_time=9.089560927930773, service_speed=0)	fuel_aware_dynamic_window_relaxation_v9b2
+16	InsertTaskOperator(tugboat_ids=[6], positions=[2], transit_speeds_to=[1], transit_speeds_from=[2], task_id=17, start_time=9.704283180099091, service_speed=0)	fuel_aware_dynamic_window_relaxation_v9b2
+17	InsertTaskOperator(tugboat_ids=[2], positions=[2], transit_speeds_to=[0], transit_speeds_from=[2], task_id=18, start_time=9.85, service_speed=0)	fuel_aware_dynamic_window_relaxation_v9b2
+18	InsertTaskOperator(tugboat_ids=[1], positions=[3], transit_speeds_to=[0], transit_speeds_from=[2], task_id=19, start_time=10.848355680421417, service_speed=0)	fuel_aware_dynamic_window_relaxation_v9b2
+19	InsertTaskOperator(tugboat_ids=[0], positions=[3], transit_speeds_to=[0], transit_speeds_from=[2], task_id=20, start_time=10.95, service_speed=2)	fuel_aware_dynamic_window_relaxation_v9b2
+20	InsertTaskOperator(tugboat_ids=[5], positions=[3], transit_speeds_to=[0], transit_speeds_from=[2], task_id=21, start_time=11.5, service_speed=2)	fuel_aware_dynamic_window_relaxation_v9b2
+21	InsertTaskOperator(tugboat_ids=[4], positions=[2], transit_speeds_to=[0], transit_speeds_from=[2], task_id=23, start_time=13.038669304356159, service_speed=0)	fuel_aware_dynamic_window_relaxation_v9b2
+22	InsertTaskOperator(tugboat_ids=[0], positions=[5], transit_speeds_to=[1], transit_speeds_from=[2], task_id=26, start_time=14.25, service_speed=0)	fuel_aware_dynamic_window_relaxation_v9b2
+23	InsertTaskOperator(tugboat_ids=[6], positions=[4], transit_speeds_to=[0], transit_speeds_from=[2], task_id=33, start_time=18.1, service_speed=0)	fuel_aware_dynamic_window_relaxation_v9b2
+24	InsertTaskOperator(tugboat_ids=[5], positions=[5], transit_speeds_to=[1], transit_speeds_from=[2], task_id=24, start_time=13.693913576656755, service_speed=0)	fuel_aware_dynamic_window_relaxation_v9b2
+25	InsertTaskOperator(tugboat_ids=[8], positions=[2], transit_speeds_to=[0], transit_speeds_from=[2], task_id=25, start_time=13.7, service_speed=0)	fuel_aware_dynamic_window_relaxation_v9b2
+26	InsertTaskOperator(tugboat_ids=[5], positions=[6], transit_speeds_to=[0], transit_speeds_from=[2], task_id=29, start_time=16.43563448841284, service_speed=0)	fuel_aware_dynamic_window_relaxation_v9b2
+27	InsertTaskOperator(tugboat_ids=[2, 9], positions=[3, 3], transit_speeds_to=[0, 0], transit_speeds_from=[2, 2], task_id=30, start_time=16.45, service_speed=0)	fuel_aware_dynamic_window_relaxation_v9b2
+28	InsertTaskOperator(tugboat_ids=[3], positions=[0], transit_speeds_to=[0], transit_speeds_from=[2], task_id=31, start_time=17.0, service_speed=0)	fuel_aware_dynamic_window_relaxation_v9b2
+29	InsertTaskOperator(tugboat_ids=[7], positions=[1], transit_speeds_to=[0], transit_speeds_from=[2], task_id=32, start_time=17.55, service_speed=0)	fuel_aware_dynamic_window_relaxation_v9b2
+30	InsertTaskOperator(tugboat_ids=[7], positions=[1], transit_speeds_to=[0], transit_speeds_from=[2], task_id=28, start_time=15.35, service_speed=0)	fuel_aware_dynamic_window_relaxation_v9b2
+31	InsertTaskOperator(tugboat_ids=[4], positions=[3], transit_speeds_to=[0], transit_speeds_from=[2], task_id=35, start_time=19.549724195331475, service_speed=0)	fuel_aware_dynamic_window_relaxation_v9b2
+32	None	fuel_aware_dynamic_window_relaxation_v9b2
+33	None	fuel_aware_dynamic_window_relaxation_v9b2
+34	None	fuel_aware_dynamic_window_relaxation_v9b2
+35	None	fuel_aware_dynamic_window_relaxation_v9b2
+36	None	fuel_aware_dynamic_window_relaxation_v9b2
+37	None	fuel_aware_dynamic_window_relaxation_v9b2
+38	None	fuel_aware_dynamic_window_relaxation_v9b2
+39	None	fuel_aware_dynamic_window_relaxation_v9b2
+40	None	fuel_aware_dynamic_window_relaxation_v9b2

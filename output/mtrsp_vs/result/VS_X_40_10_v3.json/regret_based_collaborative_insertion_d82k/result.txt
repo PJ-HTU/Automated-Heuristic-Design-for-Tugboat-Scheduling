@@ -1,0 +1,84 @@
+-data: src\problems\mtrsp_vs\instances_model2_vs\VS_X_40_10_v3.json
+-current_solution:
+MTRSP-VS Solution:
+================================================================================
+Tugboat Routes (with transit speeds):
+  Tugboat 0: Depot -[Fast]-> Task3 -[Medium]-> Depot
+  Tugboat 1: Depot -[Slow]-> Task14 -[Fast]-> Task17 -[Slow]-> Task21 -[Medium]-> Depot
+  Tugboat 2: Depot -[Fast]-> Task3 -[Medium]-> Depot
+  Tugboat 3: Depot -[Slow]-> Task14 -[Slow]-> Task20 -[Medium]-> Depot
+  Tugboat 4: Depot -[Fast]-> Task2 -[Fast]-> Task6 -[Fast]-> Task8 -[Fast]-> Task11 -[Fast]-> Task15 -[Medium]-> Depot
+  Tugboat 5: Depot -[Fast]-> Task3 -[Fast]-> Task7 -[Medium]-> Depot
+  Tugboat 6: Depot -[Fast]-> Task2 -[Fast]-> Task5 -[Fast]-> Task10 -[Fast]-> Task12 -[Fast]-> Task16 -[Fast]-> Task18 -[Medium]-> Depot
+  Tugboat 7: Not used
+  Tugboat 8: Depot -[Medium]-> Task4 -[Fast]-> Task6 -[Fast]-> Task9 -[Medium]-> Task13 -[Medium]-> Depot
+  Tugboat 9: Depot -[Slow]-> Task14 -[Slow]-> Task19 -[Medium]-> Depot
+
+Task Assignments (with service speeds and start times):
+  Task 2: [Tugboat4, Tugboat6] at 1.35h, Service Speed: Slow [COLLABORATIVE]
+  Task 3: [Tugboat0, Tugboat2, Tugboat5] at 1.60h, Service Speed: Slow [COLLABORATIVE]
+  Task 4: [Tugboat8] at 2.15h, Service Speed: Slow
+  Task 5: [Tugboat6] at 3.21h, Service Speed: Slow
+  Task 6: [Tugboat4, Tugboat8] at 3.33h, Service Speed: Slow [COLLABORATIVE]
+  Task 7: [Tugboat5] at 3.80h, Service Speed: Slow
+  Task 8: [Tugboat4] at 4.66h, Service Speed: Slow
+  Task 9: [Tugboat8] at 4.90h, Service Speed: Slow
+  Task 10: [Tugboat6] at 5.45h, Service Speed: Slow
+  Task 11: [Tugboat4] at 6.44h, Service Speed: Slow
+  Task 12: [Tugboat6] at 7.00h, Service Speed: Slow
+  Task 13: [Tugboat8] at 7.10h, Service Speed: Slow
+  Task 14: [Tugboat1, Tugboat3, Tugboat9] at 7.65h, Service Speed: Slow [COLLABORATIVE]
+  Task 15: [Tugboat4] at 8.35h, Service Speed: Slow
+  Task 16: [Tugboat6] at 8.75h, Service Speed: Slow
+  Task 17: [Tugboat1] at 9.50h, Service Speed: Slow
+  Task 18: [Tugboat6] at 10.11h, Service Speed: Slow
+  Task 19: [Tugboat9] at 10.40h, Service Speed: Slow
+  Task 20: [Tugboat3] at 10.95h, Service Speed: Slow
+  Task 21: [Tugboat1] at 11.50h, Service Speed: Slow
+================================================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 2031290.5552405855
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[4, 6], transit_speeds_to=[2, 2], transit_speeds_from=[1, 1], task_id=2, start_time=1.3506783024861226, service_speed=0)	regret_based_collaborative_insertion_d82k
+1	AppendTaskOperator(tugboat_ids=[0, 2, 5], transit_speeds_to=[2, 2, 2], transit_speeds_from=[1, 1, 1], task_id=3, start_time=1.6, service_speed=0)	regret_based_collaborative_insertion_d82k
+2	AppendTaskOperator(tugboat_ids=[8], transit_speeds_to=[1], transit_speeds_from=[1], task_id=4, start_time=2.15, service_speed=0)	regret_based_collaborative_insertion_d82k
+3	AppendTaskOperator(tugboat_ids=[6], transit_speeds_to=[2], transit_speeds_from=[1], task_id=5, start_time=3.2078026651314255, service_speed=0)	regret_based_collaborative_insertion_d82k
+4	AppendTaskOperator(tugboat_ids=[4, 8], transit_speeds_to=[2, 2], transit_speeds_from=[1, 1], task_id=6, start_time=3.3250825117900504, service_speed=0)	regret_based_collaborative_insertion_d82k
+5	AppendTaskOperator(tugboat_ids=[5], transit_speeds_to=[2], transit_speeds_from=[1], task_id=7, start_time=3.8, service_speed=0)	regret_based_collaborative_insertion_d82k
+6	AppendTaskOperator(tugboat_ids=[4], transit_speeds_to=[2], transit_speeds_from=[1], task_id=8, start_time=4.658954726668618, service_speed=0)	regret_based_collaborative_insertion_d82k
+7	AppendTaskOperator(tugboat_ids=[8], transit_speeds_to=[2], transit_speeds_from=[1], task_id=9, start_time=4.9, service_speed=0)	regret_based_collaborative_insertion_d82k
+8	AppendTaskOperator(tugboat_ids=[6], transit_speeds_to=[2], transit_speeds_from=[1], task_id=10, start_time=5.45, service_speed=0)	regret_based_collaborative_insertion_d82k
+9	AppendTaskOperator(tugboat_ids=[4], transit_speeds_to=[2], transit_speeds_from=[1], task_id=11, start_time=6.444881695713237, service_speed=0)	regret_based_collaborative_insertion_d82k
+10	AppendTaskOperator(tugboat_ids=[6], transit_speeds_to=[2], transit_speeds_from=[1], task_id=12, start_time=7.000534034655195, service_speed=0)	regret_based_collaborative_insertion_d82k
+11	AppendTaskOperator(tugboat_ids=[8], transit_speeds_to=[1], transit_speeds_from=[1], task_id=13, start_time=7.1, service_speed=0)	regret_based_collaborative_insertion_d82k
+12	AppendTaskOperator(tugboat_ids=[1, 3, 9], transit_speeds_to=[0, 0, 0], transit_speeds_from=[1, 1, 1], task_id=14, start_time=7.65, service_speed=0)	regret_based_collaborative_insertion_d82k
+13	AppendTaskOperator(tugboat_ids=[4], transit_speeds_to=[2], transit_speeds_from=[1], task_id=15, start_time=8.347491564611504, service_speed=0)	regret_based_collaborative_insertion_d82k
+14	AppendTaskOperator(tugboat_ids=[6], transit_speeds_to=[2], transit_speeds_from=[1], task_id=16, start_time=8.75, service_speed=0)	regret_based_collaborative_insertion_d82k
+15	AppendTaskOperator(tugboat_ids=[1], transit_speeds_to=[2], transit_speeds_from=[1], task_id=17, start_time=9.502855453399395, service_speed=0)	regret_based_collaborative_insertion_d82k
+16	AppendTaskOperator(tugboat_ids=[6], transit_speeds_to=[2], transit_speeds_from=[1], task_id=18, start_time=10.10941389747886, service_speed=0)	regret_based_collaborative_insertion_d82k
+17	AppendTaskOperator(tugboat_ids=[9], transit_speeds_to=[0], transit_speeds_from=[1], task_id=19, start_time=10.4, service_speed=0)	regret_based_collaborative_insertion_d82k
+18	AppendTaskOperator(tugboat_ids=[3], transit_speeds_to=[0], transit_speeds_from=[1], task_id=20, start_time=10.95, service_speed=0)	regret_based_collaborative_insertion_d82k
+19	AppendTaskOperator(tugboat_ids=[1], transit_speeds_to=[0], transit_speeds_from=[1], task_id=21, start_time=11.5, service_speed=0)	regret_based_collaborative_insertion_d82k
+20	None	regret_based_collaborative_insertion_d82k
+21	None	regret_based_collaborative_insertion_d82k
+22	None	regret_based_collaborative_insertion_d82k
+23	None	regret_based_collaborative_insertion_d82k
+24	None	regret_based_collaborative_insertion_d82k
+25	None	regret_based_collaborative_insertion_d82k
+26	None	regret_based_collaborative_insertion_d82k
+27	None	regret_based_collaborative_insertion_d82k
+28	None	regret_based_collaborative_insertion_d82k
+29	None	regret_based_collaborative_insertion_d82k
+30	None	regret_based_collaborative_insertion_d82k
+31	None	regret_based_collaborative_insertion_d82k
+32	None	regret_based_collaborative_insertion_d82k
+33	None	regret_based_collaborative_insertion_d82k
+34	None	regret_based_collaborative_insertion_d82k
+35	None	regret_based_collaborative_insertion_d82k
+36	None	regret_based_collaborative_insertion_d82k
+37	None	regret_based_collaborative_insertion_d82k
+38	None	regret_based_collaborative_insertion_d82k
+39	None	regret_based_collaborative_insertion_d82k
+40	None	regret_based_collaborative_insertion_d82k

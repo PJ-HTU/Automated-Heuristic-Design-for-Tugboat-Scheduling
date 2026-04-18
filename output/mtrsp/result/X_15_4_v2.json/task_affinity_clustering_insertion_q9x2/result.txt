@@ -1,0 +1,40 @@
+-data: output\mtrsp\data\test_data\X_15_4_v2.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task9 -> Task12 -> Task14 -> Depot
+  Tugboat 1: Depot -> Task2 -> Task7 -> Task14 -> Depot
+  Tugboat 2: Depot -> Task1 -> Depot
+  Tugboat 3: Depot -> Task15 -> Depot
+
+Task Assignments:
+  Task 1: Served by [Tugboat2] at 0.92h
+  Task 2: Served by [Tugboat1] at 1.97h
+  Task 7: Served by [Tugboat1] at 9.30h
+  Task 9: Served by [Tugboat0] at 12.23h
+  Task 12: Served by [Tugboat0] at 16.63h
+  Task 14: Served by [Tugboat0, Tugboat1] at 19.94h [COLLABORATIVE]
+  Task 15: Served by [Tugboat3] at 21.03h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 98452.9903982
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[3], task_id=15, start_time=21.03)	task_affinity_clustering_insertion_q9x2
+1	AppendTaskOperator(tugboat_ids=[0], task_id=9, start_time=12.23)	task_affinity_clustering_insertion_q9x2
+2	AppendTaskOperator(tugboat_ids=[1], task_id=2, start_time=1.97)	task_affinity_clustering_insertion_q9x2
+3	AppendTaskOperator(tugboat_ids=[2], task_id=1, start_time=0.9216)	task_affinity_clustering_insertion_q9x2
+4	AppendTaskOperator(tugboat_ids=[0], task_id=12, start_time=16.63)	task_affinity_clustering_insertion_q9x2
+5	AppendTaskOperator(tugboat_ids=[1], task_id=7, start_time=9.3)	task_affinity_clustering_insertion_q9x2
+6	AppendTaskOperator(tugboat_ids=[0, 1], task_id=14, start_time=19.9418)	task_affinity_clustering_insertion_q9x2
+7	None	task_affinity_clustering_insertion_q9x2
+8	None	task_affinity_clustering_insertion_q9x2
+9	None	task_affinity_clustering_insertion_q9x2
+10	None	task_affinity_clustering_insertion_q9x2
+11	None	task_affinity_clustering_insertion_q9x2
+12	None	task_affinity_clustering_insertion_q9x2
+13	None	task_affinity_clustering_insertion_q9x2
+14	None	task_affinity_clustering_insertion_q9x2
+15	None	task_affinity_clustering_insertion_q9x2

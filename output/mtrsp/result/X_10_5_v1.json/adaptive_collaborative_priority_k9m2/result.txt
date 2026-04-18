@@ -1,0 +1,33 @@
+-data: src\problems\mtrsp\instances\X_10_5_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task3 -> Depot
+  Tugboat 1: Depot -> Task7 -> Task9 -> Depot
+  Tugboat 2: Depot -> Task7 -> Depot
+  Tugboat 3: Depot -> Task7 -> Depot
+  Tugboat 4: Depot -> Task10 -> Depot
+
+Task Assignments:
+  Task 3: Served by [Tugboat0] at 4.90h
+  Task 7: Served by [Tugboat1, Tugboat2, Tugboat3] at 13.70h [COLLABORATIVE]
+  Task 9: Served by [Tugboat1] at 18.10h
+  Task 10: Served by [Tugboat4] at 20.30h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 73103.9951673
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[1, 2, 3], task_id=7, start_time=13.7)	adaptive_collaborative_priority_k9m2
+1	AppendTaskOperator(tugboat_ids=[4], task_id=10, start_time=20.3)	adaptive_collaborative_priority_k9m2
+2	AppendTaskOperator(tugboat_ids=[0], task_id=3, start_time=4.9)	adaptive_collaborative_priority_k9m2
+3	AppendTaskOperator(tugboat_ids=[1], task_id=9, start_time=18.1)	adaptive_collaborative_priority_k9m2
+4	None	adaptive_collaborative_priority_k9m2
+5	None	adaptive_collaborative_priority_k9m2
+6	None	adaptive_collaborative_priority_k9m2
+7	None	adaptive_collaborative_priority_k9m2
+8	None	adaptive_collaborative_priority_k9m2
+9	None	adaptive_collaborative_priority_k9m2
+10	None	adaptive_collaborative_priority_k9m2

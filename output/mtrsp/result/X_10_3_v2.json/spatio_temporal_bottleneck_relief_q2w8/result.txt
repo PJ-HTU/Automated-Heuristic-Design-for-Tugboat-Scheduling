@@ -1,0 +1,30 @@
+-data: output\mtrsp\data\test_data\X_10_3_v2.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task9 -> Task10 -> Depot
+  Tugboat 1: Depot -> Task9 -> Task10 -> Depot
+  Tugboat 2: Depot -> Task8 -> Depot
+
+Task Assignments:
+  Task 8: Served by [Tugboat2] at 15.90h
+  Task 9: Served by [Tugboat0, Tugboat1] at 18.10h [COLLABORATIVE]
+  Task 10: Served by [Tugboat0, Tugboat1] at 21.17h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 78968.643365
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0, 1], task_id=9, start_time=18.1)	spatio_temporal_bottleneck_relief_q2w8
+1	AppendTaskOperator(tugboat_ids=[0, 1], task_id=10, start_time=21.169400000000003)	spatio_temporal_bottleneck_relief_q2w8
+2	AppendTaskOperator(tugboat_ids=[2], task_id=8, start_time=15.9)	spatio_temporal_bottleneck_relief_q2w8
+3	None	spatio_temporal_bottleneck_relief_q2w8
+4	None	spatio_temporal_bottleneck_relief_q2w8
+5	None	spatio_temporal_bottleneck_relief_q2w8
+6	None	spatio_temporal_bottleneck_relief_q2w8
+7	None	spatio_temporal_bottleneck_relief_q2w8
+8	None	spatio_temporal_bottleneck_relief_q2w8
+9	None	spatio_temporal_bottleneck_relief_q2w8
+10	None	spatio_temporal_bottleneck_relief_q2w8

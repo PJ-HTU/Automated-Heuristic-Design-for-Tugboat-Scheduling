@@ -1,0 +1,45 @@
+-data: output\mtrsp\data\test_data\X_20_5_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task20 -> Depot
+  Tugboat 1: Depot -> Task1 -> Task8 -> Depot
+  Tugboat 2: Depot -> Task20 -> Depot
+  Tugboat 3: Depot -> Task10 -> Task15 -> Task17 -> Depot
+  Tugboat 4: Depot -> Task1 -> Task17 -> Depot
+
+Task Assignments:
+  Task 1: Served by [Tugboat1, Tugboat4] at 1.62h [COLLABORATIVE]
+  Task 8: Served by [Tugboat1] at 8.20h
+  Task 10: Served by [Tugboat3] at 10.40h
+  Task 15: Served by [Tugboat3] at 15.90h
+  Task 17: Served by [Tugboat3, Tugboat4] at 19.22h [COLLABORATIVE]
+  Task 20: Served by [Tugboat0, Tugboat2] at 20.64h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 164463.2213162
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[1, 4], task_id=1, start_time=1.6192)	hybrid_lookahead_pool_x9k4
+1	AppendTaskOperator(tugboat_ids=[0, 2], task_id=20, start_time=20.64)	hybrid_lookahead_pool_x9k4
+2	AppendTaskOperator(tugboat_ids=[3], task_id=10, start_time=10.4)	hybrid_lookahead_pool_x9k4
+3	AppendTaskOperator(tugboat_ids=[3], task_id=15, start_time=15.9)	hybrid_lookahead_pool_x9k4
+4	AppendTaskOperator(tugboat_ids=[3, 4], task_id=17, start_time=19.2205)	hybrid_lookahead_pool_x9k4
+5	AppendTaskOperator(tugboat_ids=[1], task_id=8, start_time=8.2)	hybrid_lookahead_pool_x9k4
+6	None	hybrid_lookahead_pool_x9k4
+7	None	hybrid_lookahead_pool_x9k4
+8	None	hybrid_lookahead_pool_x9k4
+9	None	hybrid_lookahead_pool_x9k4
+10	None	hybrid_lookahead_pool_x9k4
+11	None	hybrid_lookahead_pool_x9k4
+12	None	hybrid_lookahead_pool_x9k4
+13	None	hybrid_lookahead_pool_x9k4
+14	None	hybrid_lookahead_pool_x9k4
+15	None	hybrid_lookahead_pool_x9k4
+16	None	hybrid_lookahead_pool_x9k4
+17	None	hybrid_lookahead_pool_x9k4
+18	None	hybrid_lookahead_pool_x9k4
+19	None	hybrid_lookahead_pool_x9k4
+20	None	hybrid_lookahead_pool_x9k4

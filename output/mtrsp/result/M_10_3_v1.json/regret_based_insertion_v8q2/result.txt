@@ -1,0 +1,31 @@
+-data: output\mtrsp\data\test_data\M_10_3_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task3 -> Depot
+  Tugboat 1: Depot -> Task1 -> Task8 -> Depot
+  Tugboat 2: Depot -> Task9 -> Depot
+
+Task Assignments:
+  Task 1: Served by [Tugboat1] at 1.32h
+  Task 3: Served by [Tugboat0] at 4.90h
+  Task 8: Served by [Tugboat1] at 15.90h
+  Task 9: Served by [Tugboat2] at 18.10h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 65908.982123
+-trajectory:
+operation_id	operator	heuristic
+0	InsertTaskOperator(tugboat_ids=[0], positions=[0], task_id=3, start_time=4.9)	regret_based_insertion_v8q2
+1	InsertTaskOperator(tugboat_ids=[1], positions=[0], task_id=8, start_time=15.9)	regret_based_insertion_v8q2
+2	InsertTaskOperator(tugboat_ids=[2], positions=[0], task_id=9, start_time=18.1)	regret_based_insertion_v8q2
+3	InsertTaskOperator(tugboat_ids=[1], positions=[0], task_id=1, start_time=1.3164)	regret_based_insertion_v8q2
+4	None	regret_based_insertion_v8q2
+5	None	regret_based_insertion_v8q2
+6	None	regret_based_insertion_v8q2
+7	None	regret_based_insertion_v8q2
+8	None	regret_based_insertion_v8q2
+9	None	regret_based_insertion_v8q2
+10	None	regret_based_insertion_v8q2

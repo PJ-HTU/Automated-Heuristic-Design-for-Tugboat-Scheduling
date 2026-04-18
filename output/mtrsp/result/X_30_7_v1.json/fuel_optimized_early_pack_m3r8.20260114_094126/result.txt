@@ -1,0 +1,53 @@
+-data: output\mtrsp\data\test_data\X_30_7_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Not used
+  Tugboat 1: Not used
+  Tugboat 2: Not used
+  Tugboat 3: Depot -> Task9 -> Depot
+  Tugboat 4: Not used
+  Tugboat 5: Depot -> Task9 -> Task29 -> Depot
+  Tugboat 6: Not used
+
+Task Assignments:
+  Task 9: Served by [Tugboat3, Tugboat5] at 6.37h [COLLABORATIVE]
+  Task 29: Served by [Tugboat5] at 20.89h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 287662.9603116
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[3, 5], task_id=9, start_time=6.37)	fuel_optimized_early_pack_m3r8
+1	AppendTaskOperator(tugboat_ids=[5], task_id=29, start_time=20.89)	fuel_optimized_early_pack_m3r8
+2	None	fuel_optimized_early_pack_m3r8
+3	None	fuel_optimized_early_pack_m3r8
+4	None	fuel_optimized_early_pack_m3r8
+5	None	fuel_optimized_early_pack_m3r8
+6	None	fuel_optimized_early_pack_m3r8
+7	None	fuel_optimized_early_pack_m3r8
+8	None	fuel_optimized_early_pack_m3r8
+9	None	fuel_optimized_early_pack_m3r8
+10	None	fuel_optimized_early_pack_m3r8
+11	None	fuel_optimized_early_pack_m3r8
+12	None	fuel_optimized_early_pack_m3r8
+13	None	fuel_optimized_early_pack_m3r8
+14	None	fuel_optimized_early_pack_m3r8
+15	None	fuel_optimized_early_pack_m3r8
+16	None	fuel_optimized_early_pack_m3r8
+17	None	fuel_optimized_early_pack_m3r8
+18	None	fuel_optimized_early_pack_m3r8
+19	None	fuel_optimized_early_pack_m3r8
+20	None	fuel_optimized_early_pack_m3r8
+21	None	fuel_optimized_early_pack_m3r8
+22	None	fuel_optimized_early_pack_m3r8
+23	None	fuel_optimized_early_pack_m3r8
+24	None	fuel_optimized_early_pack_m3r8
+25	None	fuel_optimized_early_pack_m3r8
+26	None	fuel_optimized_early_pack_m3r8
+27	None	fuel_optimized_early_pack_m3r8
+28	None	fuel_optimized_early_pack_m3r8
+29	None	fuel_optimized_early_pack_m3r8
+30	None	fuel_optimized_early_pack_m3r8

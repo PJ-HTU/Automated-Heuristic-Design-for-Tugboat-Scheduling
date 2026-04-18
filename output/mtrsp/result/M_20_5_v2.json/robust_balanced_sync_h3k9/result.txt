@@ -1,0 +1,47 @@
+-data: output\mtrsp\data\test_data\M_20_5_v2.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task1 -> Task10 -> Task14 -> Task19 -> Depot
+  Tugboat 1: Depot -> Task10 -> Task11 -> Task17 -> Depot
+  Tugboat 2: Depot -> Task1 -> Task10 -> Task14 -> Task17 -> Task19 -> Depot
+  Tugboat 3: Depot -> Task2 -> Task5 -> Task14 -> Task19 -> Depot
+  Tugboat 4: Depot -> Task1 -> Task10 -> Task14 -> Task17 -> Task19 -> Depot
+
+Task Assignments:
+  Task 1: Served by [Tugboat0, Tugboat2, Tugboat4] at 0.50h [COLLABORATIVE]
+  Task 2: Served by [Tugboat3] at 2.53h
+  Task 5: Served by [Tugboat3] at 7.38h
+  Task 10: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat4] at 10.40h [COLLABORATIVE]
+  Task 11: Served by [Tugboat1] at 13.54h
+  Task 14: Served by [Tugboat0, Tugboat2, Tugboat3, Tugboat4] at 14.80h [COLLABORATIVE]
+  Task 17: Served by [Tugboat1, Tugboat2, Tugboat4] at 19.05h [COLLABORATIVE]
+  Task 19: Served by [Tugboat0, Tugboat2, Tugboat3, Tugboat4] at 22.00h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 161484.8746303
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0, 2, 4], task_id=1, start_time=0.5)	robust_balanced_sync_h3k9
+1	AppendTaskOperator(tugboat_ids=[3], task_id=2, start_time=2.5331)	robust_balanced_sync_h3k9
+2	AppendTaskOperator(tugboat_ids=[0, 1, 2, 4], task_id=10, start_time=10.4)	robust_balanced_sync_h3k9
+3	AppendTaskOperator(tugboat_ids=[3], task_id=5, start_time=7.379200000000001)	robust_balanced_sync_h3k9
+4	AppendTaskOperator(tugboat_ids=[0, 2, 3, 4], task_id=14, start_time=14.8)	robust_balanced_sync_h3k9
+5	AppendTaskOperator(tugboat_ids=[1], task_id=11, start_time=13.5363)	robust_balanced_sync_h3k9
+6	AppendTaskOperator(tugboat_ids=[1, 2, 4], task_id=17, start_time=19.046000000000003)	robust_balanced_sync_h3k9
+7	AppendTaskOperator(tugboat_ids=[0, 2, 3, 4], task_id=19, start_time=22.0024)	robust_balanced_sync_h3k9
+8	None	robust_balanced_sync_h3k9
+9	None	robust_balanced_sync_h3k9
+10	None	robust_balanced_sync_h3k9
+11	None	robust_balanced_sync_h3k9
+12	None	robust_balanced_sync_h3k9
+13	None	robust_balanced_sync_h3k9
+14	None	robust_balanced_sync_h3k9
+15	None	robust_balanced_sync_h3k9
+16	None	robust_balanced_sync_h3k9
+17	None	robust_balanced_sync_h3k9
+18	None	robust_balanced_sync_h3k9
+19	None	robust_balanced_sync_h3k9
+20	None	robust_balanced_sync_h3k9

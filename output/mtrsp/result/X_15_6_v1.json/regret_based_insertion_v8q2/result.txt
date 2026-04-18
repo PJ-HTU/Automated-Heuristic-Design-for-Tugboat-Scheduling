@@ -1,0 +1,42 @@
+-data: src\problems\mtrsp\instances\X_15_6_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task12 -> Depot
+  Tugboat 1: Not used
+  Tugboat 2: Depot -> Task7 -> Task14 -> Depot
+  Tugboat 3: Depot -> Task5 -> Task8 -> Depot
+  Tugboat 4: Depot -> Task13 -> Task15 -> Depot
+  Tugboat 5: Not used
+
+Task Assignments:
+  Task 5: Served by [Tugboat3] at 6.37h
+  Task 7: Served by [Tugboat2] at 9.30h
+  Task 8: Served by [Tugboat3] at 10.77h
+  Task 12: Served by [Tugboat0] at 16.63h
+  Task 13: Served by [Tugboat4] at 18.10h
+  Task 14: Served by [Tugboat2] at 19.57h
+  Task 15: Served by [Tugboat4] at 21.03h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 95756.637282
+-trajectory:
+operation_id	operator	heuristic
+0	InsertTaskOperator(tugboat_ids=[3], positions=[0], task_id=8, start_time=10.77)	regret_based_insertion_v8q2
+1	InsertTaskOperator(tugboat_ids=[3], positions=[0], task_id=5, start_time=6.37)	regret_based_insertion_v8q2
+2	InsertTaskOperator(tugboat_ids=[2], positions=[0], task_id=14, start_time=19.57)	regret_based_insertion_v8q2
+3	InsertTaskOperator(tugboat_ids=[0], positions=[0], task_id=12, start_time=16.63)	regret_based_insertion_v8q2
+4	InsertTaskOperator(tugboat_ids=[4], positions=[0], task_id=13, start_time=18.1)	regret_based_insertion_v8q2
+5	InsertTaskOperator(tugboat_ids=[4], positions=[1], task_id=15, start_time=21.03)	regret_based_insertion_v8q2
+6	InsertTaskOperator(tugboat_ids=[2], positions=[0], task_id=7, start_time=9.3)	regret_based_insertion_v8q2
+7	None	regret_based_insertion_v8q2
+8	None	regret_based_insertion_v8q2
+9	None	regret_based_insertion_v8q2
+10	None	regret_based_insertion_v8q2
+11	None	regret_based_insertion_v8q2
+12	None	regret_based_insertion_v8q2
+13	None	regret_based_insertion_v8q2
+14	None	regret_based_insertion_v8q2
+15	None	regret_based_insertion_v8q2

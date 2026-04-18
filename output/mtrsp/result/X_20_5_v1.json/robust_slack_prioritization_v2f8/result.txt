@@ -1,0 +1,46 @@
+-data: output\mtrsp\data\test_data\X_20_5_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task7 -> Task9 -> Task13 -> Task17 -> Task19 -> Depot
+  Tugboat 1: Depot -> Task1 -> Task18 -> Depot
+  Tugboat 2: Depot -> Task7 -> Task13 -> Task19 -> Depot
+  Tugboat 3: Depot -> Task13 -> Task18 -> Depot
+  Tugboat 4: Depot -> Task1 -> Task13 -> Task17 -> Task19 -> Depot
+
+Task Assignments:
+  Task 1: Served by [Tugboat1, Tugboat4] at 1.62h [COLLABORATIVE]
+  Task 7: Served by [Tugboat0, Tugboat2] at 7.10h [COLLABORATIVE]
+  Task 9: Served by [Tugboat0] at 10.41h
+  Task 13: Served by [Tugboat0, Tugboat2, Tugboat3, Tugboat4] at 14.52h [COLLABORATIVE]
+  Task 17: Served by [Tugboat0, Tugboat4] at 18.10h [COLLABORATIVE]
+  Task 18: Served by [Tugboat1, Tugboat3] at 19.20h [COLLABORATIVE]
+  Task 19: Served by [Tugboat0, Tugboat2, Tugboat4] at 20.96h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 166086.332096
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[1, 4], task_id=1, start_time=1.6192)	robust_slack_prioritization_v2f8
+1	AppendTaskOperator(tugboat_ids=[0, 2], task_id=7, start_time=7.1)	robust_slack_prioritization_v2f8
+2	AppendTaskOperator(tugboat_ids=[0], task_id=9, start_time=10.4147)	robust_slack_prioritization_v2f8
+3	AppendTaskOperator(tugboat_ids=[0, 2, 3, 4], task_id=13, start_time=14.5216)	robust_slack_prioritization_v2f8
+4	AppendTaskOperator(tugboat_ids=[0, 4], task_id=17, start_time=18.1)	robust_slack_prioritization_v2f8
+5	AppendTaskOperator(tugboat_ids=[0, 2, 4], task_id=19, start_time=20.9557)	robust_slack_prioritization_v2f8
+6	AppendTaskOperator(tugboat_ids=[1, 3], task_id=18, start_time=19.2)	robust_slack_prioritization_v2f8
+7	None	robust_slack_prioritization_v2f8
+8	None	robust_slack_prioritization_v2f8
+9	None	robust_slack_prioritization_v2f8
+10	None	robust_slack_prioritization_v2f8
+11	None	robust_slack_prioritization_v2f8
+12	None	robust_slack_prioritization_v2f8
+13	None	robust_slack_prioritization_v2f8
+14	None	robust_slack_prioritization_v2f8
+15	None	robust_slack_prioritization_v2f8
+16	None	robust_slack_prioritization_v2f8
+17	None	robust_slack_prioritization_v2f8
+18	None	robust_slack_prioritization_v2f8
+19	None	robust_slack_prioritization_v2f8
+20	None	robust_slack_prioritization_v2f8

@@ -1,0 +1,49 @@
+-data: output\mtrsp\data\test_data\M_20_5_v2.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task4 -> Task8 -> Task14 -> Task19 -> Depot
+  Tugboat 1: Depot -> Task9 -> Task16 -> Task18 -> Depot
+  Tugboat 2: Depot -> Task14 -> Task19 -> Depot
+  Tugboat 3: Depot -> Task3 -> Task6 -> Task12 -> Task14 -> Task19 -> Depot
+  Tugboat 4: Depot -> Task14 -> Task19 -> Depot
+
+Task Assignments:
+  Task 3: Served by [Tugboat3] at 2.70h
+  Task 4: Served by [Tugboat0] at 3.80h
+  Task 6: Served by [Tugboat3] at 7.27h
+  Task 8: Served by [Tugboat0] at 8.20h
+  Task 9: Served by [Tugboat1] at 9.30h
+  Task 12: Served by [Tugboat3] at 12.60h
+  Task 14: Served by [Tugboat0, Tugboat2, Tugboat3, Tugboat4] at 14.88h [COLLABORATIVE]
+  Task 16: Served by [Tugboat1] at 17.00h
+  Task 18: Served by [Tugboat1] at 19.39h
+  Task 19: Served by [Tugboat0, Tugboat2, Tugboat3, Tugboat4] at 20.30h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 129291.1312129
+-trajectory:
+operation_id	operator	heuristic
+0	InsertTaskOperator(tugboat_ids=[1], positions=[0], task_id=9, start_time=9.3)	greedy_feasible_insertion_v2a8
+1	InsertTaskOperator(tugboat_ids=[3], positions=[0], task_id=3, start_time=2.7)	greedy_feasible_insertion_v2a8
+2	InsertTaskOperator(tugboat_ids=[0], positions=[0], task_id=4, start_time=3.8)	greedy_feasible_insertion_v2a8
+3	InsertTaskOperator(tugboat_ids=[1], positions=[1], task_id=16, start_time=17.0)	greedy_feasible_insertion_v2a8
+4	InsertTaskOperator(tugboat_ids=[3], positions=[1], task_id=6, start_time=7.269399999999999)	greedy_feasible_insertion_v2a8
+5	InsertTaskOperator(tugboat_ids=[3], positions=[2], task_id=12, start_time=12.6)	greedy_feasible_insertion_v2a8
+6	InsertTaskOperator(tugboat_ids=[0], positions=[1], task_id=8, start_time=8.2)	greedy_feasible_insertion_v2a8
+7	InsertTaskOperator(tugboat_ids=[3, 0, 4, 2], positions=[3, 2, 0, 0], task_id=14, start_time=14.8758)	greedy_feasible_insertion_v2a8
+8	InsertTaskOperator(tugboat_ids=[1], positions=[2], task_id=18, start_time=19.3925)	greedy_feasible_insertion_v2a8
+9	InsertTaskOperator(tugboat_ids=[3, 0, 4, 2], positions=[4, 3, 1, 1], task_id=19, start_time=20.3)	greedy_feasible_insertion_v2a8
+10	None	greedy_feasible_insertion_v2a8
+11	None	greedy_feasible_insertion_v2a8
+12	None	greedy_feasible_insertion_v2a8
+13	None	greedy_feasible_insertion_v2a8
+14	None	greedy_feasible_insertion_v2a8
+15	None	greedy_feasible_insertion_v2a8
+16	None	greedy_feasible_insertion_v2a8
+17	None	greedy_feasible_insertion_v2a8
+18	None	greedy_feasible_insertion_v2a8
+19	None	greedy_feasible_insertion_v2a8
+20	None	greedy_feasible_insertion_v2a8

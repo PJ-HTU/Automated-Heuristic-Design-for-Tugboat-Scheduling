@@ -1,0 +1,45 @@
+-data: output\mtrsp\data\test_data\X_20_5_v2.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task20 -> Depot
+  Tugboat 1: Depot -> Task19 -> Depot
+  Tugboat 2: Depot -> Task20 -> Depot
+  Tugboat 3: Depot -> Task3 -> Task6 -> Task12 -> Task17 -> Depot
+  Tugboat 4: Depot -> Task3 -> Task6 -> Task12 -> Task17 -> Depot
+
+Task Assignments:
+  Task 3: Served by [Tugboat3, Tugboat4] at 2.70h [COLLABORATIVE]
+  Task 6: Served by [Tugboat3, Tugboat4] at 6.00h [COLLABORATIVE]
+  Task 12: Served by [Tugboat3, Tugboat4] at 12.60h [COLLABORATIVE]
+  Task 17: Served by [Tugboat3, Tugboat4] at 18.10h [COLLABORATIVE]
+  Task 19: Served by [Tugboat1] at 20.30h
+  Task 20: Served by [Tugboat0, Tugboat2] at 20.64h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 167858.8355638
+-trajectory:
+operation_id	operator	heuristic
+0	InsertTaskOperator(tugboat_ids=[1], positions=[0], task_id=19, start_time=20.3)	regret_based_insertion_k2_f9a2
+1	InsertTaskOperator(tugboat_ids=[0, 2], positions=[0, 0], task_id=20, start_time=20.64)	regret_based_insertion_k2_f9a2
+2	InsertTaskOperator(tugboat_ids=[3, 4], positions=[0, 0], task_id=3, start_time=2.7)	regret_based_insertion_k2_f9a2
+3	InsertTaskOperator(tugboat_ids=[3, 4], positions=[1, 1], task_id=6, start_time=6.0)	regret_based_insertion_k2_f9a2
+4	InsertTaskOperator(tugboat_ids=[3, 4], positions=[2, 2], task_id=12, start_time=12.6)	regret_based_insertion_k2_f9a2
+5	InsertTaskOperator(tugboat_ids=[3, 4], positions=[3, 3], task_id=17, start_time=18.1)	regret_based_insertion_k2_f9a2
+6	None	regret_based_insertion_k2_f9a2
+7	None	regret_based_insertion_k2_f9a2
+8	None	regret_based_insertion_k2_f9a2
+9	None	regret_based_insertion_k2_f9a2
+10	None	regret_based_insertion_k2_f9a2
+11	None	regret_based_insertion_k2_f9a2
+12	None	regret_based_insertion_k2_f9a2
+13	None	regret_based_insertion_k2_f9a2
+14	None	regret_based_insertion_k2_f9a2
+15	None	regret_based_insertion_k2_f9a2
+16	None	regret_based_insertion_k2_f9a2
+17	None	regret_based_insertion_k2_f9a2
+18	None	regret_based_insertion_k2_f9a2
+19	None	regret_based_insertion_k2_f9a2
+20	None	regret_based_insertion_k2_f9a2

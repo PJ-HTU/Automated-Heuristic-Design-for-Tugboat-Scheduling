@@ -1,0 +1,56 @@
+-data: output\mtrsp\data\test_data\M_30_7_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task30 -> Depot
+  Tugboat 1: Depot -> Task30 -> Depot
+  Tugboat 2: Depot -> Task30 -> Depot
+  Tugboat 3: Depot -> Task30 -> Depot
+  Tugboat 4: Depot -> Task5 -> Task6 -> Task21 -> Task28 -> Depot
+  Tugboat 5: Depot -> Task5 -> Task6 -> Task21 -> Task28 -> Depot
+  Tugboat 6: Depot -> Task5 -> Task6 -> Task21 -> Task28 -> Depot
+
+Task Assignments:
+  Task 5: Served by [Tugboat4, Tugboat5, Tugboat6] at 3.43h [COLLABORATIVE]
+  Task 6: Served by [Tugboat4, Tugboat5, Tugboat6] at 5.79h [COLLABORATIVE]
+  Task 21: Served by [Tugboat4, Tugboat5, Tugboat6] at 15.17h [COLLABORATIVE]
+  Task 28: Served by [Tugboat4, Tugboat5, Tugboat6] at 20.30h [COLLABORATIVE]
+  Task 30: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 21.43h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 286860.0953823
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0, 1, 2, 3], task_id=30, start_time=21.43)	temporal_bottleneck_synergy_v4k9
+1	AppendTaskOperator(tugboat_ids=[4, 5, 6], task_id=5, start_time=3.43)	temporal_bottleneck_synergy_v4k9
+2	AppendTaskOperator(tugboat_ids=[4, 5, 6], task_id=6, start_time=5.7877)	temporal_bottleneck_synergy_v4k9
+3	AppendTaskOperator(tugboat_ids=[4, 5, 6], task_id=21, start_time=15.17)	temporal_bottleneck_synergy_v4k9
+4	AppendTaskOperator(tugboat_ids=[4, 5, 6], task_id=28, start_time=20.3)	temporal_bottleneck_synergy_v4k9
+5	None	temporal_bottleneck_synergy_v4k9
+6	None	temporal_bottleneck_synergy_v4k9
+7	None	temporal_bottleneck_synergy_v4k9
+8	None	temporal_bottleneck_synergy_v4k9
+9	None	temporal_bottleneck_synergy_v4k9
+10	None	temporal_bottleneck_synergy_v4k9
+11	None	temporal_bottleneck_synergy_v4k9
+12	None	temporal_bottleneck_synergy_v4k9
+13	None	temporal_bottleneck_synergy_v4k9
+14	None	temporal_bottleneck_synergy_v4k9
+15	None	temporal_bottleneck_synergy_v4k9
+16	None	temporal_bottleneck_synergy_v4k9
+17	None	temporal_bottleneck_synergy_v4k9
+18	None	temporal_bottleneck_synergy_v4k9
+19	None	temporal_bottleneck_synergy_v4k9
+20	None	temporal_bottleneck_synergy_v4k9
+21	None	temporal_bottleneck_synergy_v4k9
+22	None	temporal_bottleneck_synergy_v4k9
+23	None	temporal_bottleneck_synergy_v4k9
+24	None	temporal_bottleneck_synergy_v4k9
+25	None	temporal_bottleneck_synergy_v4k9
+26	None	temporal_bottleneck_synergy_v4k9
+27	None	temporal_bottleneck_synergy_v4k9
+28	None	temporal_bottleneck_synergy_v4k9
+29	None	temporal_bottleneck_synergy_v4k9
+30	None	temporal_bottleneck_synergy_v4k9

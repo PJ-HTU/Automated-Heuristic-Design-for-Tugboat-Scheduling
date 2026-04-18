@@ -1,0 +1,85 @@
+-data: src\problems\mtrsp_vs\instances_model2_vs\VS_X_40_10_v3.json
+-current_solution:
+MTRSP-VS Solution:
+================================================================================
+Tugboat Routes (with transit speeds):
+  Tugboat 0: Depot -[Slow]-> Task15 -[Slow]-> Task40 -[Slow]-> Depot
+  Tugboat 1: Depot -[Slow]-> Task37 -[Slow]-> Depot
+  Tugboat 2: Depot -[Slow]-> Task31 -[Slow]-> Depot
+  Tugboat 3: Depot -[Slow]-> Task29 -[Medium]-> Task38 -[Slow]-> Depot
+  Tugboat 4: Depot -[Slow]-> Task20 -[Slow]-> Task25 -[Slow]-> Depot
+  Tugboat 5: Depot -[Slow]-> Task12 -[Slow]-> Task16 -[Slow]-> Task23 -[Slow]-> Task35 -[Medium]-> Task39 -[Slow]-> Depot
+  Tugboat 6: Depot -[Slow]-> Task26 -[Slow]-> Task36 -[Slow]-> Depot
+  Tugboat 7: Depot -[Slow]-> Task8 -[Slow]-> Task13 -[Slow]-> Task24 -[Slow]-> Task34 -[Slow]-> Depot
+  Tugboat 8: Depot -[Slow]-> Task33 -[Slow]-> Depot
+  Tugboat 9: Depot -[Slow]-> Task32 -[Medium]-> Task38 -[Slow]-> Depot
+
+Task Assignments (with service speeds and start times):
+  Task 8: [Tugboat7] at 4.35h, Service Speed: Slow
+  Task 12: [Tugboat5] at 6.55h, Service Speed: Slow
+  Task 13: [Tugboat7] at 7.41h, Service Speed: Slow
+  Task 15: [Tugboat0] at 8.20h, Service Speed: Slow
+  Task 16: [Tugboat5] at 9.17h, Service Speed: Slow
+  Task 20: [Tugboat4] at 10.95h, Service Speed: Slow
+  Task 23: [Tugboat5] at 12.60h, Service Speed: Slow
+  Task 24: [Tugboat7] at 13.37h, Service Speed: Slow
+  Task 25: [Tugboat4] at 14.16h, Service Speed: Slow
+  Task 26: [Tugboat6] at 14.25h, Service Speed: Slow
+  Task 29: [Tugboat3] at 15.90h, Service Speed: Slow
+  Task 31: [Tugboat2] at 17.00h, Service Speed: Slow
+  Task 32: [Tugboat9] at 17.55h, Service Speed: Slow
+  Task 33: [Tugboat8] at 18.10h, Service Speed: Slow
+  Task 34: [Tugboat7] at 18.65h, Service Speed: Slow
+  Task 35: [Tugboat5] at 19.20h, Service Speed: Slow
+  Task 36: [Tugboat6] at 20.28h, Service Speed: Slow
+  Task 37: [Tugboat1] at 20.30h, Service Speed: Slow
+  Task 38: [Tugboat3, Tugboat9] at 21.21h, Service Speed: Slow [COLLABORATIVE]
+  Task 39: [Tugboat5] at 21.61h, Service Speed: Slow
+  Task 40: [Tugboat0] at 21.95h, Service Speed: Slow
+================================================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 1915785.5482913156
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[6], transit_speeds_to=[0], transit_speeds_from=[0], task_id=26, start_time=14.25, service_speed=0)	collaborative_efficiency_max_z8k2
+1	AppendTaskOperator(tugboat_ids=[0], transit_speeds_to=[0], transit_speeds_from=[0], task_id=15, start_time=8.2, service_speed=0)	collaborative_efficiency_max_z8k2
+2	AppendTaskOperator(tugboat_ids=[5], transit_speeds_to=[0], transit_speeds_from=[0], task_id=12, start_time=6.55, service_speed=0)	collaborative_efficiency_max_z8k2
+3	AppendTaskOperator(tugboat_ids=[5], transit_speeds_to=[0], transit_speeds_from=[0], task_id=16, start_time=9.166626708558672, service_speed=0)	collaborative_efficiency_max_z8k2
+4	AppendTaskOperator(tugboat_ids=[5], transit_speeds_to=[0], transit_speeds_from=[0], task_id=23, start_time=12.6, service_speed=0)	collaborative_efficiency_max_z8k2
+5	AppendTaskOperator(tugboat_ids=[4], transit_speeds_to=[0], transit_speeds_from=[0], task_id=20, start_time=10.95, service_speed=0)	collaborative_efficiency_max_z8k2
+6	AppendTaskOperator(tugboat_ids=[1], transit_speeds_to=[0], transit_speeds_from=[0], task_id=37, start_time=20.3, service_speed=0)	collaborative_efficiency_max_z8k2
+7	AppendTaskOperator(tugboat_ids=[9], transit_speeds_to=[0], transit_speeds_from=[0], task_id=32, start_time=17.55, service_speed=0)	collaborative_efficiency_max_z8k2
+8	AppendTaskOperator(tugboat_ids=[4], transit_speeds_to=[0], transit_speeds_from=[0], task_id=25, start_time=14.155420838282483, service_speed=0)	collaborative_efficiency_max_z8k2
+9	AppendTaskOperator(tugboat_ids=[8], transit_speeds_to=[0], transit_speeds_from=[0], task_id=33, start_time=18.1, service_speed=0)	collaborative_efficiency_max_z8k2
+10	AppendTaskOperator(tugboat_ids=[2], transit_speeds_to=[0], transit_speeds_from=[0], task_id=31, start_time=17.0, service_speed=0)	collaborative_efficiency_max_z8k2
+11	AppendTaskOperator(tugboat_ids=[0], transit_speeds_to=[0], transit_speeds_from=[0], task_id=40, start_time=21.95, service_speed=0)	collaborative_efficiency_max_z8k2
+12	AppendTaskOperator(tugboat_ids=[6], transit_speeds_to=[0], transit_speeds_from=[0], task_id=36, start_time=20.283507273853072, service_speed=0)	collaborative_efficiency_max_z8k2
+13	AppendTaskOperator(tugboat_ids=[7], transit_speeds_to=[0], transit_speeds_from=[0], task_id=8, start_time=4.35, service_speed=0)	collaborative_efficiency_max_z8k2
+14	AppendTaskOperator(tugboat_ids=[7], transit_speeds_to=[0], transit_speeds_from=[0], task_id=13, start_time=7.405607511958511, service_speed=0)	collaborative_efficiency_max_z8k2
+15	AppendTaskOperator(tugboat_ids=[3], transit_speeds_to=[0], transit_speeds_from=[0], task_id=29, start_time=15.9, service_speed=0)	collaborative_efficiency_max_z8k2
+16	AppendTaskOperator(tugboat_ids=[5], transit_speeds_to=[0], transit_speeds_from=[0], task_id=35, start_time=19.2, service_speed=0)	collaborative_efficiency_max_z8k2
+17	AppendTaskOperator(tugboat_ids=[7], transit_speeds_to=[0], transit_speeds_from=[0], task_id=24, start_time=13.367714270315759, service_speed=0)	collaborative_efficiency_max_z8k2
+18	AppendTaskOperator(tugboat_ids=[7], transit_speeds_to=[0], transit_speeds_from=[0], task_id=34, start_time=18.65, service_speed=0)	collaborative_efficiency_max_z8k2
+19	AppendTaskOperator(tugboat_ids=[5], transit_speeds_to=[1], transit_speeds_from=[0], task_id=39, start_time=21.610294990536495, service_speed=0)	collaborative_efficiency_max_z8k2
+20	AppendTaskOperator(tugboat_ids=[3, 9], transit_speeds_to=[1, 1], transit_speeds_from=[0, 0], task_id=38, start_time=21.207013705406744, service_speed=0)	collaborative_efficiency_max_z8k2
+21	None	collaborative_efficiency_max_z8k2
+22	None	collaborative_efficiency_max_z8k2
+23	None	collaborative_efficiency_max_z8k2
+24	None	collaborative_efficiency_max_z8k2
+25	None	collaborative_efficiency_max_z8k2
+26	None	collaborative_efficiency_max_z8k2
+27	None	collaborative_efficiency_max_z8k2
+28	None	collaborative_efficiency_max_z8k2
+29	None	collaborative_efficiency_max_z8k2
+30	None	collaborative_efficiency_max_z8k2
+31	None	collaborative_efficiency_max_z8k2
+32	None	collaborative_efficiency_max_z8k2
+33	None	collaborative_efficiency_max_z8k2
+34	None	collaborative_efficiency_max_z8k2
+35	None	collaborative_efficiency_max_z8k2
+36	None	collaborative_efficiency_max_z8k2
+37	None	collaborative_efficiency_max_z8k2
+38	None	collaborative_efficiency_max_z8k2
+39	None	collaborative_efficiency_max_z8k2
+40	None	collaborative_efficiency_max_z8k2

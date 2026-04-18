@@ -1,0 +1,56 @@
+-data: output\mtrsp\data\test_data\M_20_5_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task2 -> Task3 -> Task4 -> Task9 -> Task10 -> Task19 -> Depot
+  Tugboat 1: Depot -> Task2 -> Task5 -> Task7 -> Task11 -> Task14 -> Task17 -> Task19 -> Depot
+  Tugboat 2: Depot -> Task2 -> Task5 -> Task7 -> Task12 -> Task16 -> Task18 -> Depot
+  Tugboat 3: Depot -> Task2 -> Task5 -> Task6 -> Task12 -> Task16 -> Task18 -> Depot
+  Tugboat 4: Depot -> Task5 -> Task8 -> Task12 -> Task15 -> Depot
+
+Task Assignments:
+  Task 2: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 1.60h [COLLABORATIVE]
+  Task 3: Served by [Tugboat0] at 4.18h
+  Task 4: Served by [Tugboat0] at 5.70h
+  Task 5: Served by [Tugboat1, Tugboat2, Tugboat3, Tugboat4] at 4.90h [COLLABORATIVE]
+  Task 6: Served by [Tugboat3] at 8.29h
+  Task 7: Served by [Tugboat1, Tugboat2] at 7.13h [COLLABORATIVE]
+  Task 8: Served by [Tugboat4] at 8.50h
+  Task 9: Served by [Tugboat0] at 9.30h
+  Task 10: Served by [Tugboat0] at 11.65h
+  Task 11: Served by [Tugboat1] at 11.50h
+  Task 12: Served by [Tugboat2, Tugboat3, Tugboat4] at 12.60h [COLLABORATIVE]
+  Task 14: Served by [Tugboat1] at 14.80h
+  Task 15: Served by [Tugboat4] at 15.95h
+  Task 16: Served by [Tugboat2, Tugboat3] at 17.00h [COLLABORATIVE]
+  Task 17: Served by [Tugboat1] at 18.16h
+  Task 18: Served by [Tugboat2, Tugboat3] at 20.16h [COLLABORATIVE]
+  Task 19: Served by [Tugboat0, Tugboat1] at 20.30h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 79306.3706814
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0, 1, 2, 3], task_id=2, start_time=1.6)	adaptive_spatio_temporal_balancing_v9k2
+1	AppendTaskOperator(tugboat_ids=[0], task_id=3, start_time=4.1845)	adaptive_spatio_temporal_balancing_v9k2
+2	AppendTaskOperator(tugboat_ids=[0], task_id=4, start_time=5.7019)	adaptive_spatio_temporal_balancing_v9k2
+3	AppendTaskOperator(tugboat_ids=[1, 2, 3, 4], task_id=5, start_time=4.9)	adaptive_spatio_temporal_balancing_v9k2
+4	AppendTaskOperator(tugboat_ids=[1, 2], task_id=7, start_time=7.134)	adaptive_spatio_temporal_balancing_v9k2
+5	AppendTaskOperator(tugboat_ids=[0], task_id=9, start_time=9.3)	adaptive_spatio_temporal_balancing_v9k2
+6	AppendTaskOperator(tugboat_ids=[0], task_id=10, start_time=11.6455)	adaptive_spatio_temporal_balancing_v9k2
+7	AppendTaskOperator(tugboat_ids=[3], task_id=6, start_time=8.294)	adaptive_spatio_temporal_balancing_v9k2
+8	AppendTaskOperator(tugboat_ids=[1], task_id=11, start_time=11.5)	adaptive_spatio_temporal_balancing_v9k2
+9	AppendTaskOperator(tugboat_ids=[1], task_id=14, start_time=14.8)	adaptive_spatio_temporal_balancing_v9k2
+10	AppendTaskOperator(tugboat_ids=[1], task_id=17, start_time=18.1612)	adaptive_spatio_temporal_balancing_v9k2
+11	AppendTaskOperator(tugboat_ids=[0, 1], task_id=19, start_time=20.3)	adaptive_spatio_temporal_balancing_v9k2
+12	AppendTaskOperator(tugboat_ids=[4], task_id=8, start_time=8.4975)	adaptive_spatio_temporal_balancing_v9k2
+13	AppendTaskOperator(tugboat_ids=[2, 3, 4], task_id=12, start_time=12.6)	adaptive_spatio_temporal_balancing_v9k2
+14	AppendTaskOperator(tugboat_ids=[2, 3], task_id=16, start_time=17.0)	adaptive_spatio_temporal_balancing_v9k2
+15	AppendTaskOperator(tugboat_ids=[2, 3], task_id=18, start_time=20.1609)	adaptive_spatio_temporal_balancing_v9k2
+16	AppendTaskOperator(tugboat_ids=[4], task_id=15, start_time=15.9461)	adaptive_spatio_temporal_balancing_v9k2
+17	None	adaptive_spatio_temporal_balancing_v9k2
+18	None	adaptive_spatio_temporal_balancing_v9k2
+19	None	adaptive_spatio_temporal_balancing_v9k2
+20	None	adaptive_spatio_temporal_balancing_v9k2

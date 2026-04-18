@@ -1,0 +1,60 @@
+-data: output\mtrsp\data\test_data\M_30_7_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task30 -> Depot
+  Tugboat 1: Depot -> Task28 -> Depot
+  Tugboat 2: Depot -> Task21 -> Task28 -> Depot
+  Tugboat 3: Depot -> Task2 -> Task4 -> Task7 -> Task14 -> Task19 -> Task21 -> Task27 -> Depot
+  Tugboat 4: Depot -> Task30 -> Depot
+  Tugboat 5: Depot -> Task30 -> Depot
+  Tugboat 6: Depot -> Task21 -> Task28 -> Depot
+
+Task Assignments:
+  Task 2: Served by [Tugboat3] at 2.00h
+  Task 4: Served by [Tugboat3] at 4.38h
+  Task 7: Served by [Tugboat3] at 7.05h
+  Task 14: Served by [Tugboat3] at 12.41h
+  Task 19: Served by [Tugboat3] at 15.52h
+  Task 21: Served by [Tugboat2, Tugboat3, Tugboat6] at 17.55h [COLLABORATIVE]
+  Task 27: Served by [Tugboat3] at 21.71h
+  Task 28: Served by [Tugboat1, Tugboat2, Tugboat6] at 22.05h [COLLABORATIVE]
+  Task 30: Served by [Tugboat0, Tugboat4, Tugboat5] at 21.43h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 245305.01840489998
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[3], task_id=2, start_time=2.0032)	robust_dynamic_priority_v8n2
+1	AppendTaskOperator(tugboat_ids=[3], task_id=4, start_time=4.3804)	robust_dynamic_priority_v8n2
+2	AppendTaskOperator(tugboat_ids=[3], task_id=7, start_time=7.045299999999999)	robust_dynamic_priority_v8n2
+3	AppendTaskOperator(tugboat_ids=[3], task_id=14, start_time=12.4103)	robust_dynamic_priority_v8n2
+4	AppendTaskOperator(tugboat_ids=[3], task_id=19, start_time=15.5232)	robust_dynamic_priority_v8n2
+5	AppendTaskOperator(tugboat_ids=[2, 3, 6], task_id=21, start_time=17.545099999999998)	robust_dynamic_priority_v8n2
+6	AppendTaskOperator(tugboat_ids=[3], task_id=27, start_time=21.714999999999996)	robust_dynamic_priority_v8n2
+7	AppendTaskOperator(tugboat_ids=[1, 2, 6], task_id=28, start_time=22.048199999999998)	robust_dynamic_priority_v8n2
+8	AppendTaskOperator(tugboat_ids=[0, 4, 5], task_id=30, start_time=21.43)	robust_dynamic_priority_v8n2
+9	None	robust_dynamic_priority_v8n2
+10	None	robust_dynamic_priority_v8n2
+11	None	robust_dynamic_priority_v8n2
+12	None	robust_dynamic_priority_v8n2
+13	None	robust_dynamic_priority_v8n2
+14	None	robust_dynamic_priority_v8n2
+15	None	robust_dynamic_priority_v8n2
+16	None	robust_dynamic_priority_v8n2
+17	None	robust_dynamic_priority_v8n2
+18	None	robust_dynamic_priority_v8n2
+19	None	robust_dynamic_priority_v8n2
+20	None	robust_dynamic_priority_v8n2
+21	None	robust_dynamic_priority_v8n2
+22	None	robust_dynamic_priority_v8n2
+23	None	robust_dynamic_priority_v8n2
+24	None	robust_dynamic_priority_v8n2
+25	None	robust_dynamic_priority_v8n2
+26	None	robust_dynamic_priority_v8n2
+27	None	robust_dynamic_priority_v8n2
+28	None	robust_dynamic_priority_v8n2
+29	None	robust_dynamic_priority_v8n2
+30	None	robust_dynamic_priority_v8n2

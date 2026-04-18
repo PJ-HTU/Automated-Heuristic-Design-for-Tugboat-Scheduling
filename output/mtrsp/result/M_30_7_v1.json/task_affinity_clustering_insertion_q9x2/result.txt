@@ -1,0 +1,72 @@
+-data: output\mtrsp\data\test_data\M_30_7_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task3 -> Task7 -> Task20 -> Task26 -> Task29 -> Depot
+  Tugboat 1: Depot -> Task4 -> Task14 -> Task22 -> Task29 -> Depot
+  Tugboat 2: Depot -> Task11 -> Task17 -> Task24 -> Task28 -> Depot
+  Tugboat 3: Depot -> Task2 -> Task13 -> Depot
+  Tugboat 4: Depot -> Task19 -> Task25 -> Task28 -> Depot
+  Tugboat 5: Depot -> Task8 -> Task23 -> Task27 -> Task28 -> Depot
+  Tugboat 6: Depot -> Task1 -> Task18 -> Depot
+
+Task Assignments:
+  Task 1: Served by [Tugboat6] at 0.80h
+  Task 2: Served by [Tugboat3] at 2.00h
+  Task 3: Served by [Tugboat0] at 1.97h
+  Task 4: Served by [Tugboat1] at 2.70h
+  Task 7: Served by [Tugboat0] at 4.90h
+  Task 8: Served by [Tugboat5] at 5.63h
+  Task 11: Served by [Tugboat2] at 7.83h
+  Task 13: Served by [Tugboat3] at 9.30h
+  Task 14: Served by [Tugboat1] at 10.03h
+  Task 17: Served by [Tugboat2] at 12.23h
+  Task 18: Served by [Tugboat6] at 12.97h
+  Task 19: Served by [Tugboat4] at 13.70h
+  Task 20: Served by [Tugboat0] at 14.43h
+  Task 22: Served by [Tugboat1] at 15.90h
+  Task 23: Served by [Tugboat5] at 16.63h
+  Task 24: Served by [Tugboat2] at 17.37h
+  Task 25: Served by [Tugboat4] at 18.10h
+  Task 26: Served by [Tugboat0] at 18.83h
+  Task 27: Served by [Tugboat5] at 19.57h
+  Task 28: Served by [Tugboat2, Tugboat4, Tugboat5] at 22.11h [COLLABORATIVE]
+  Task 29: Served by [Tugboat0, Tugboat1] at 21.05h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 138652.75525719998
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[4], task_id=19, start_time=13.7)	task_affinity_clustering_insertion_q9x2
+1	AppendTaskOperator(tugboat_ids=[5], task_id=8, start_time=5.63)	task_affinity_clustering_insertion_q9x2
+2	AppendTaskOperator(tugboat_ids=[0], task_id=3, start_time=1.97)	task_affinity_clustering_insertion_q9x2
+3	AppendTaskOperator(tugboat_ids=[0], task_id=7, start_time=4.9)	task_affinity_clustering_insertion_q9x2
+4	AppendTaskOperator(tugboat_ids=[1], task_id=4, start_time=2.7)	task_affinity_clustering_insertion_q9x2
+5	AppendTaskOperator(tugboat_ids=[4], task_id=25, start_time=18.1)	task_affinity_clustering_insertion_q9x2
+6	AppendTaskOperator(tugboat_ids=[5], task_id=23, start_time=16.63)	task_affinity_clustering_insertion_q9x2
+7	AppendTaskOperator(tugboat_ids=[5], task_id=27, start_time=19.57)	task_affinity_clustering_insertion_q9x2
+8	AppendTaskOperator(tugboat_ids=[0], task_id=20, start_time=14.43)	task_affinity_clustering_insertion_q9x2
+9	AppendTaskOperator(tugboat_ids=[1], task_id=14, start_time=10.03)	task_affinity_clustering_insertion_q9x2
+10	AppendTaskOperator(tugboat_ids=[2], task_id=11, start_time=7.83)	task_affinity_clustering_insertion_q9x2
+11	AppendTaskOperator(tugboat_ids=[2], task_id=17, start_time=12.23)	task_affinity_clustering_insertion_q9x2
+12	AppendTaskOperator(tugboat_ids=[6], task_id=1, start_time=0.8037)	task_affinity_clustering_insertion_q9x2
+13	AppendTaskOperator(tugboat_ids=[3], task_id=2, start_time=2.0032)	task_affinity_clustering_insertion_q9x2
+14	AppendTaskOperator(tugboat_ids=[0], task_id=26, start_time=18.83)	task_affinity_clustering_insertion_q9x2
+15	AppendTaskOperator(tugboat_ids=[1], task_id=22, start_time=15.9)	task_affinity_clustering_insertion_q9x2
+16	AppendTaskOperator(tugboat_ids=[6], task_id=18, start_time=12.97)	task_affinity_clustering_insertion_q9x2
+17	AppendTaskOperator(tugboat_ids=[3], task_id=13, start_time=9.3)	task_affinity_clustering_insertion_q9x2
+18	AppendTaskOperator(tugboat_ids=[0, 1], task_id=29, start_time=21.045499999999997)	task_affinity_clustering_insertion_q9x2
+19	AppendTaskOperator(tugboat_ids=[2], task_id=24, start_time=17.37)	task_affinity_clustering_insertion_q9x2
+20	AppendTaskOperator(tugboat_ids=[2, 4, 5], task_id=28, start_time=22.1116)	task_affinity_clustering_insertion_q9x2
+21	None	task_affinity_clustering_insertion_q9x2
+22	None	task_affinity_clustering_insertion_q9x2
+23	None	task_affinity_clustering_insertion_q9x2
+24	None	task_affinity_clustering_insertion_q9x2
+25	None	task_affinity_clustering_insertion_q9x2
+26	None	task_affinity_clustering_insertion_q9x2
+27	None	task_affinity_clustering_insertion_q9x2
+28	None	task_affinity_clustering_insertion_q9x2
+29	None	task_affinity_clustering_insertion_q9x2
+30	None	task_affinity_clustering_insertion_q9x2

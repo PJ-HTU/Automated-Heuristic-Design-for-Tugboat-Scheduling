@@ -1,0 +1,36 @@
+-data: src\problems\mtrsp\instances\X_10_5_v2.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task1 -> Task8 -> Task10 -> Depot
+  Tugboat 1: Depot -> Task1 -> Task8 -> Task10 -> Depot
+  Tugboat 2: Depot -> Task5 -> Task9 -> Depot
+  Tugboat 3: Depot -> Task4 -> Task6 -> Task9 -> Depot
+  Tugboat 4: Depot -> Task5 -> Task6 -> Depot
+
+Task Assignments:
+  Task 1: Served by [Tugboat0, Tugboat1] at 1.39h [COLLABORATIVE]
+  Task 4: Served by [Tugboat3] at 7.10h
+  Task 5: Served by [Tugboat2, Tugboat4] at 9.30h [COLLABORATIVE]
+  Task 6: Served by [Tugboat3, Tugboat4] at 12.65h [COLLABORATIVE]
+  Task 8: Served by [Tugboat0, Tugboat1] at 15.90h [COLLABORATIVE]
+  Task 9: Served by [Tugboat2, Tugboat3] at 18.10h [COLLABORATIVE]
+  Task 10: Served by [Tugboat0, Tugboat1] at 20.30h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 56922.225300800004
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0, 1], task_id=1, start_time=1.3865)	stable_regret_adaptive_m9k4
+1	AppendTaskOperator(tugboat_ids=[3], task_id=4, start_time=7.1)	stable_regret_adaptive_m9k4
+2	AppendTaskOperator(tugboat_ids=[2, 4], task_id=5, start_time=9.3)	stable_regret_adaptive_m9k4
+3	AppendTaskOperator(tugboat_ids=[0, 1], task_id=8, start_time=15.9)	stable_regret_adaptive_m9k4
+4	AppendTaskOperator(tugboat_ids=[3, 4], task_id=6, start_time=12.652800000000001)	stable_regret_adaptive_m9k4
+5	AppendTaskOperator(tugboat_ids=[2, 3], task_id=9, start_time=18.1)	stable_regret_adaptive_m9k4
+6	AppendTaskOperator(tugboat_ids=[0, 1], task_id=10, start_time=20.3)	stable_regret_adaptive_m9k4
+7	None	stable_regret_adaptive_m9k4
+8	None	stable_regret_adaptive_m9k4
+9	None	stable_regret_adaptive_m9k4
+10	None	stable_regret_adaptive_m9k4

@@ -1,0 +1,38 @@
+-data: src\problems\mtrsp\instances\X_10_5_v2.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task2 -> Task8 -> Task10 -> Depot
+  Tugboat 1: Depot -> Task3 -> Task4 -> Task10 -> Depot
+  Tugboat 2: Depot -> Task5 -> Task6 -> Task7 -> Task9 -> Depot
+  Tugboat 3: Depot -> Task2 -> Task8 -> Depot
+  Tugboat 4: Depot -> Task5 -> Task6 -> Task7 -> Task9 -> Depot
+
+Task Assignments:
+  Task 2: Served by [Tugboat0, Tugboat3] at 2.70h [COLLABORATIVE]
+  Task 3: Served by [Tugboat1] at 4.90h
+  Task 4: Served by [Tugboat1] at 8.60h
+  Task 5: Served by [Tugboat2, Tugboat4] at 9.30h [COLLABORATIVE]
+  Task 6: Served by [Tugboat2, Tugboat4] at 12.65h [COLLABORATIVE]
+  Task 7: Served by [Tugboat2, Tugboat4] at 14.49h [COLLABORATIVE]
+  Task 8: Served by [Tugboat0, Tugboat3] at 15.90h [COLLABORATIVE]
+  Task 9: Served by [Tugboat2, Tugboat4] at 18.10h [COLLABORATIVE]
+  Task 10: Served by [Tugboat0, Tugboat1] at 20.30h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 43136.616935599995
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0, 3], task_id=2, start_time=2.7)	regret_insertion_k2_f9a1
+1	AppendTaskOperator(tugboat_ids=[0, 3], task_id=8, start_time=15.9)	regret_insertion_k2_f9a1
+2	AppendTaskOperator(tugboat_ids=[2, 4], task_id=5, start_time=9.3)	regret_insertion_k2_f9a1
+3	AppendTaskOperator(tugboat_ids=[1], task_id=3, start_time=4.9)	regret_insertion_k2_f9a1
+4	AppendTaskOperator(tugboat_ids=[1], task_id=4, start_time=8.595)	regret_insertion_k2_f9a1
+5	AppendTaskOperator(tugboat_ids=[2, 4], task_id=6, start_time=12.652800000000001)	regret_insertion_k2_f9a1
+6	AppendTaskOperator(tugboat_ids=[2, 4], task_id=7, start_time=14.4898)	regret_insertion_k2_f9a1
+7	AppendTaskOperator(tugboat_ids=[2, 4], task_id=9, start_time=18.1)	regret_insertion_k2_f9a1
+8	AppendTaskOperator(tugboat_ids=[0, 1], task_id=10, start_time=20.3)	regret_insertion_k2_f9a1
+9	None	regret_insertion_k2_f9a1
+10	None	regret_insertion_k2_f9a1

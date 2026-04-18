@@ -1,0 +1,46 @@
+-data: output\mtrsp\data\test_data\M_20_5_v2.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task9 -> Task11 -> Depot
+  Tugboat 1: Depot -> Task12 -> Depot
+  Tugboat 2: Depot -> Task20 -> Depot
+  Tugboat 3: Depot -> Task18 -> Depot
+  Tugboat 4: Depot -> Task15 -> Task16 -> Depot
+
+Task Assignments:
+  Task 9: Served by [Tugboat0] at 9.30h
+  Task 11: Served by [Tugboat0] at 12.90h
+  Task 12: Served by [Tugboat1] at 12.60h
+  Task 15: Served by [Tugboat4] at 15.90h
+  Task 16: Served by [Tugboat4] at 17.36h
+  Task 18: Served by [Tugboat3] at 19.20h
+  Task 20: Served by [Tugboat2] at 21.39h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 143518.0953289
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[2], task_id=20, start_time=21.39)	adaptive_cluster_risk_m9x4
+1	AppendTaskOperator(tugboat_ids=[4], task_id=15, start_time=15.9)	adaptive_cluster_risk_m9x4
+2	AppendTaskOperator(tugboat_ids=[4], task_id=16, start_time=17.3555)	adaptive_cluster_risk_m9x4
+3	AppendTaskOperator(tugboat_ids=[0], task_id=9, start_time=9.3)	adaptive_cluster_risk_m9x4
+4	AppendTaskOperator(tugboat_ids=[3], task_id=18, start_time=19.2)	adaptive_cluster_risk_m9x4
+5	AppendTaskOperator(tugboat_ids=[1], task_id=12, start_time=12.6)	adaptive_cluster_risk_m9x4
+6	AppendTaskOperator(tugboat_ids=[0], task_id=11, start_time=12.901900000000001)	adaptive_cluster_risk_m9x4
+7	None	adaptive_cluster_risk_m9x4
+8	None	adaptive_cluster_risk_m9x4
+9	None	adaptive_cluster_risk_m9x4
+10	None	adaptive_cluster_risk_m9x4
+11	None	adaptive_cluster_risk_m9x4
+12	None	adaptive_cluster_risk_m9x4
+13	None	adaptive_cluster_risk_m9x4
+14	None	adaptive_cluster_risk_m9x4
+15	None	adaptive_cluster_risk_m9x4
+16	None	adaptive_cluster_risk_m9x4
+17	None	adaptive_cluster_risk_m9x4
+18	None	adaptive_cluster_risk_m9x4
+19	None	adaptive_cluster_risk_m9x4
+20	None	adaptive_cluster_risk_m9x4

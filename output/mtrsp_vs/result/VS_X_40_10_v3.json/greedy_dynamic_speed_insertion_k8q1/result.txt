@@ -1,0 +1,65 @@
+-data: src\problems\mtrsp_vs\instances_model2_vs\VS_X_40_10_v3.json
+-current_solution:
+MTRSP-VS Solution:
+================================================================================
+Tugboat Routes (with transit speeds):
+  Tugboat 0: Not used
+  Tugboat 1: Not used
+  Tugboat 2: Not used
+  Tugboat 3: Not used
+  Tugboat 4: Not used
+  Tugboat 5: Not used
+  Tugboat 6: Not used
+  Tugboat 7: Not used
+  Tugboat 8: Not used
+  Tugboat 9: Not used
+
+Task Assignments (with service speeds and start times):
+  No tasks executed
+================================================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 4000000.0
+-trajectory:
+operation_id	operator	heuristic
+0	<src.util.util.AppendTaskOperator object at 0x000002AA1EA8D190>	greedy_dynamic_speed_insertion_k8q1
+1	<src.util.util.AppendTaskOperator object at 0x000002AA1EA8C750>	greedy_dynamic_speed_insertion_k8q1
+2	<src.util.util.AppendTaskOperator object at 0x000002AA1AD19E10>	greedy_dynamic_speed_insertion_k8q1
+3	<src.util.util.AppendTaskOperator object at 0x000002AA1C79EDD0>	greedy_dynamic_speed_insertion_k8q1
+4	<src.util.util.AppendTaskOperator object at 0x000002AA1AE51C50>	greedy_dynamic_speed_insertion_k8q1
+5	<src.util.util.AppendTaskOperator object at 0x000002AA1AE51010>	greedy_dynamic_speed_insertion_k8q1
+6	<src.util.util.AppendTaskOperator object at 0x000002AA1AE52C90>	greedy_dynamic_speed_insertion_k8q1
+7	<src.util.util.AppendTaskOperator object at 0x000002AA1AE50F10>	greedy_dynamic_speed_insertion_k8q1
+8	<src.util.util.AppendTaskOperator object at 0x000002AA1AE52DD0>	greedy_dynamic_speed_insertion_k8q1
+9	<src.util.util.AppendTaskOperator object at 0x000002AA1AE52B10>	greedy_dynamic_speed_insertion_k8q1
+10	<src.util.util.AppendTaskOperator object at 0x000002AA1AE50D50>	greedy_dynamic_speed_insertion_k8q1
+11	<src.util.util.AppendTaskOperator object at 0x000002AA1AE50A90>	greedy_dynamic_speed_insertion_k8q1
+12	<src.util.util.AppendTaskOperator object at 0x000002AA1AE51850>	greedy_dynamic_speed_insertion_k8q1
+13	<src.util.util.AppendTaskOperator object at 0x000002AA1AE51750>	greedy_dynamic_speed_insertion_k8q1
+14	<src.util.util.AppendTaskOperator object at 0x000002AA1AE516D0>	greedy_dynamic_speed_insertion_k8q1
+15	<src.util.util.AppendTaskOperator object at 0x000002AA1AE52310>	greedy_dynamic_speed_insertion_k8q1
+16	<src.util.util.AppendTaskOperator object at 0x000002AA1AE53950>	greedy_dynamic_speed_insertion_k8q1
+17	<src.util.util.AppendTaskOperator object at 0x000002AA1AE50B50>	greedy_dynamic_speed_insertion_k8q1
+18	<src.util.util.AppendTaskOperator object at 0x000002AA1AE51F10>	greedy_dynamic_speed_insertion_k8q1
+19	<src.util.util.AppendTaskOperator object at 0x000002AA1AE53A50>	greedy_dynamic_speed_insertion_k8q1
+20	<src.util.util.AppendTaskOperator object at 0x000002AA1AE52210>	greedy_dynamic_speed_insertion_k8q1
+21	<src.util.util.AppendTaskOperator object at 0x000002AA1AE50350>	greedy_dynamic_speed_insertion_k8q1
+22	<src.util.util.AppendTaskOperator object at 0x000002AA1AE52410>	greedy_dynamic_speed_insertion_k8q1
+23	<src.util.util.AppendTaskOperator object at 0x000002AA1AE53E50>	greedy_dynamic_speed_insertion_k8q1
+24	<src.util.util.AppendTaskOperator object at 0x000002AA1AE52E50>	greedy_dynamic_speed_insertion_k8q1
+25	<src.util.util.AppendTaskOperator object at 0x000002AA1AE51D50>	greedy_dynamic_speed_insertion_k8q1
+26	<src.util.util.AppendTaskOperator object at 0x000002AA1AE52350>	greedy_dynamic_speed_insertion_k8q1
+27	<src.util.util.AppendTaskOperator object at 0x000002AA1AE536D0>	greedy_dynamic_speed_insertion_k8q1
+28	<src.util.util.AppendTaskOperator object at 0x000002AA1AE515D0>	greedy_dynamic_speed_insertion_k8q1
+29	<src.util.util.AppendTaskOperator object at 0x000002AA1AE51CD0>	greedy_dynamic_speed_insertion_k8q1
+30	<src.util.util.AppendTaskOperator object at 0x000002AA1C655D10>	greedy_dynamic_speed_insertion_k8q1
+31	<src.util.util.AppendTaskOperator object at 0x000002AA1C44D610>	greedy_dynamic_speed_insertion_k8q1
+32	<src.util.util.AppendTaskOperator object at 0x000002AA1C44EE10>	greedy_dynamic_speed_insertion_k8q1
+33	<src.util.util.AppendTaskOperator object at 0x000002AA1C44D150>	greedy_dynamic_speed_insertion_k8q1
+34	<src.util.util.AppendTaskOperator object at 0x000002AA1C44EAD0>	greedy_dynamic_speed_insertion_k8q1
+35	<src.util.util.AppendTaskOperator object at 0x000002AA1C44EC90>	greedy_dynamic_speed_insertion_k8q1
+36	<src.util.util.AppendTaskOperator object at 0x000002AA1C44ED50>	greedy_dynamic_speed_insertion_k8q1
+37	<src.util.util.AppendTaskOperator object at 0x000002AA1C44E350>	greedy_dynamic_speed_insertion_k8q1
+38	<src.util.util.AppendTaskOperator object at 0x000002AA1C44F790>	greedy_dynamic_speed_insertion_k8q1
+39	<src.util.util.AppendTaskOperator object at 0x000002AA1C44DB90>	greedy_dynamic_speed_insertion_k8q1
+40	<src.util.util.AppendTaskOperator object at 0x000002AA1C44F390>	greedy_dynamic_speed_insertion_k8q1

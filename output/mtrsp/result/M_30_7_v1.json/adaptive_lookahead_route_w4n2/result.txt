@@ -1,0 +1,70 @@
+-data: output\mtrsp\data\test_data\M_30_7_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task7 -> Task8 -> Task18 -> Depot
+  Tugboat 1: Depot -> Task27 -> Depot
+  Tugboat 2: Depot -> Task2 -> Task11 -> Task17 -> Task23 -> Task24 -> Depot
+  Tugboat 3: Depot -> Task25 -> Depot
+  Tugboat 4: Depot -> Task1 -> Task19 -> Depot
+  Tugboat 5: Depot -> Task3 -> Task13 -> Task14 -> Task20 -> Task29 -> Depot
+  Tugboat 6: Depot -> Task22 -> Task26 -> Task29 -> Depot
+
+Task Assignments:
+  Task 1: Served by [Tugboat4] at 0.80h
+  Task 2: Served by [Tugboat2] at 2.00h
+  Task 3: Served by [Tugboat5] at 1.97h
+  Task 7: Served by [Tugboat0] at 4.90h
+  Task 8: Served by [Tugboat0] at 8.08h
+  Task 11: Served by [Tugboat2] at 7.83h
+  Task 13: Served by [Tugboat5] at 9.30h
+  Task 14: Served by [Tugboat5] at 11.39h
+  Task 17: Served by [Tugboat2] at 12.23h
+  Task 18: Served by [Tugboat0] at 12.97h
+  Task 19: Served by [Tugboat4] at 13.70h
+  Task 20: Served by [Tugboat5] at 14.95h
+  Task 22: Served by [Tugboat6] at 15.90h
+  Task 23: Served by [Tugboat2] at 17.01h
+  Task 24: Served by [Tugboat2] at 19.48h
+  Task 25: Served by [Tugboat3] at 18.10h
+  Task 26: Served by [Tugboat6] at 19.97h
+  Task 27: Served by [Tugboat1] at 19.57h
+  Task 29: Served by [Tugboat5, Tugboat6] at 22.19h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 153559.731585
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[3], task_id=25, start_time=18.1)	adaptive_lookahead_route_w4n2
+1	AppendTaskOperator(tugboat_ids=[6], task_id=22, start_time=15.9)	adaptive_lookahead_route_w4n2
+2	AppendTaskOperator(tugboat_ids=[6], task_id=26, start_time=19.970599999999997)	adaptive_lookahead_route_w4n2
+3	AppendTaskOperator(tugboat_ids=[2], task_id=2, start_time=2.0032)	adaptive_lookahead_route_w4n2
+4	AppendTaskOperator(tugboat_ids=[2], task_id=11, start_time=7.83)	adaptive_lookahead_route_w4n2
+5	AppendTaskOperator(tugboat_ids=[1], task_id=27, start_time=19.57)	adaptive_lookahead_route_w4n2
+6	AppendTaskOperator(tugboat_ids=[0], task_id=7, start_time=4.9)	adaptive_lookahead_route_w4n2
+7	AppendTaskOperator(tugboat_ids=[2], task_id=17, start_time=12.23)	adaptive_lookahead_route_w4n2
+8	AppendTaskOperator(tugboat_ids=[5], task_id=3, start_time=1.97)	adaptive_lookahead_route_w4n2
+9	AppendTaskOperator(tugboat_ids=[0], task_id=8, start_time=8.0781)	adaptive_lookahead_route_w4n2
+10	AppendTaskOperator(tugboat_ids=[0], task_id=18, start_time=12.97)	adaptive_lookahead_route_w4n2
+11	AppendTaskOperator(tugboat_ids=[2], task_id=23, start_time=17.0127)	adaptive_lookahead_route_w4n2
+12	AppendTaskOperator(tugboat_ids=[5], task_id=13, start_time=9.3)	adaptive_lookahead_route_w4n2
+13	AppendTaskOperator(tugboat_ids=[4], task_id=1, start_time=0.8037)	adaptive_lookahead_route_w4n2
+14	AppendTaskOperator(tugboat_ids=[5], task_id=14, start_time=11.3873)	adaptive_lookahead_route_w4n2
+15	AppendTaskOperator(tugboat_ids=[5], task_id=20, start_time=14.9512)	adaptive_lookahead_route_w4n2
+16	AppendTaskOperator(tugboat_ids=[4], task_id=19, start_time=13.7)	adaptive_lookahead_route_w4n2
+17	AppendTaskOperator(tugboat_ids=[2], task_id=24, start_time=19.4776)	adaptive_lookahead_route_w4n2
+18	AppendTaskOperator(tugboat_ids=[5, 6], task_id=29, start_time=22.186099999999996)	adaptive_lookahead_route_w4n2
+19	None	adaptive_lookahead_route_w4n2
+20	None	adaptive_lookahead_route_w4n2
+21	None	adaptive_lookahead_route_w4n2
+22	None	adaptive_lookahead_route_w4n2
+23	None	adaptive_lookahead_route_w4n2
+24	None	adaptive_lookahead_route_w4n2
+25	None	adaptive_lookahead_route_w4n2
+26	None	adaptive_lookahead_route_w4n2
+27	None	adaptive_lookahead_route_w4n2
+28	None	adaptive_lookahead_route_w4n2
+29	None	adaptive_lookahead_route_w4n2
+30	None	adaptive_lookahead_route_w4n2

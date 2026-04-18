@@ -1,0 +1,77 @@
+-data: src\problems\mtrsp_vs\instances_model2_vs\VS_X_40_10_v3.json
+-current_solution:
+MTRSP-VS Solution:
+================================================================================
+Tugboat Routes (with transit speeds):
+  Tugboat 0: Depot -[Slow]-> Task22 -[Slow]-> Task30 -[Slow]-> Depot
+  Tugboat 1: Depot -[Slow]-> Task14 -[Slow]-> Task35 -[Medium]-> Task39 -[Slow]-> Depot
+  Tugboat 2: Depot -[Slow]-> Task38 -[Slow]-> Depot
+  Tugboat 3: Depot -[Slow]-> Task33 -[Slow]-> Depot
+  Tugboat 4: Depot -[Slow]-> Task14 -[Slow]-> Task36 -[Slow]-> Depot
+  Tugboat 5: Depot -[Slow]-> Task22 -[Medium]-> Task27 -[Slow]-> Task37 -[Slow]-> Depot
+  Tugboat 6: Depot -[Slow]-> Task22 -[Slow]-> Task30 -[Slow]-> Depot
+  Tugboat 7: Depot -[Medium]-> Task27 -[Slow]-> Task32 -[Slow]-> Depot
+  Tugboat 8: Depot -[Slow]-> Task38 -[Slow]-> Task40 -[Slow]-> Depot
+  Tugboat 9: Depot -[Slow]-> Task14 -[Slow]-> Task31 -[Slow]-> Depot
+
+Task Assignments (with service speeds and start times):
+  Task 14: [Tugboat1, Tugboat4, Tugboat9] at 7.65h, Service Speed: Slow [COLLABORATIVE]
+  Task 22: [Tugboat0, Tugboat5, Tugboat6] at 12.05h, Service Speed: Slow [COLLABORATIVE]
+  Task 27: [Tugboat5, Tugboat7] at 14.80h, Service Speed: Slow [COLLABORATIVE]
+  Task 30: [Tugboat0, Tugboat6] at 16.82h, Service Speed: Slow [COLLABORATIVE]
+  Task 31: [Tugboat9] at 17.00h, Service Speed: Slow
+  Task 32: [Tugboat7] at 17.94h, Service Speed: Slow
+  Task 33: [Tugboat3] at 18.10h, Service Speed: Slow
+  Task 35: [Tugboat1] at 19.20h, Service Speed: Slow
+  Task 36: [Tugboat4] at 19.75h, Service Speed: Slow
+  Task 37: [Tugboat5] at 20.30h, Service Speed: Slow
+  Task 38: [Tugboat2, Tugboat8] at 20.85h, Service Speed: Slow [COLLABORATIVE]
+  Task 39: [Tugboat1] at 21.61h, Service Speed: Slow
+  Task 40: [Tugboat8] at 22.39h, Service Speed: Slow
+================================================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 2713801.1531931665
+-trajectory:
+operation_id	operator	heuristic
+0	InsertTaskOperator(tugboat_ids=[6, 0, 5], positions=[0, 0, 0], transit_speeds_to=[0, 0, 0], transit_speeds_from=[0, 0, 0], task_id=22, start_time=12.05, service_speed=0)	cost_effective_collaborative_insertion_b7a2
+1	InsertTaskOperator(tugboat_ids=[4, 1, 9], positions=[0, 0, 0], transit_speeds_to=[0, 0, 0], transit_speeds_from=[0, 0, 0], task_id=14, start_time=7.65, service_speed=0)	cost_effective_collaborative_insertion_b7a2
+2	InsertTaskOperator(tugboat_ids=[8, 2], positions=[0, 0], transit_speeds_to=[0, 0], transit_speeds_from=[0, 0], task_id=38, start_time=20.85, service_speed=0)	cost_effective_collaborative_insertion_b7a2
+3	InsertTaskOperator(tugboat_ids=[6, 0], positions=[1, 1], transit_speeds_to=[0, 0], transit_speeds_from=[0, 0], task_id=30, start_time=16.817763237417413, service_speed=0)	cost_effective_collaborative_insertion_b7a2
+4	InsertTaskOperator(tugboat_ids=[5, 7], positions=[1, 0], transit_speeds_to=[1, 1], transit_speeds_from=[0, 0], task_id=27, start_time=14.8, service_speed=0)	cost_effective_collaborative_insertion_b7a2
+5	InsertTaskOperator(tugboat_ids=[8], positions=[1], transit_speeds_to=[0], transit_speeds_from=[0], task_id=40, start_time=22.394600463549274, service_speed=0)	cost_effective_collaborative_insertion_b7a2
+6	InsertTaskOperator(tugboat_ids=[5], positions=[2], transit_speeds_to=[0], transit_speeds_from=[0], task_id=37, start_time=20.3, service_speed=0)	cost_effective_collaborative_insertion_b7a2
+7	InsertTaskOperator(tugboat_ids=[7], positions=[1], transit_speeds_to=[0], transit_speeds_from=[0], task_id=32, start_time=17.944584736851986, service_speed=0)	cost_effective_collaborative_insertion_b7a2
+8	InsertTaskOperator(tugboat_ids=[3], positions=[0], transit_speeds_to=[0], transit_speeds_from=[0], task_id=33, start_time=18.1, service_speed=0)	cost_effective_collaborative_insertion_b7a2
+9	InsertTaskOperator(tugboat_ids=[4], positions=[1], transit_speeds_to=[0], transit_speeds_from=[0], task_id=36, start_time=19.75, service_speed=0)	cost_effective_collaborative_insertion_b7a2
+10	InsertTaskOperator(tugboat_ids=[1], positions=[1], transit_speeds_to=[0], transit_speeds_from=[0], task_id=35, start_time=19.2, service_speed=0)	cost_effective_collaborative_insertion_b7a2
+11	InsertTaskOperator(tugboat_ids=[9], positions=[1], transit_speeds_to=[0], transit_speeds_from=[0], task_id=31, start_time=17.0, service_speed=0)	cost_effective_collaborative_insertion_b7a2
+12	InsertTaskOperator(tugboat_ids=[1], positions=[2], transit_speeds_to=[1], transit_speeds_from=[0], task_id=39, start_time=21.610294990536495, service_speed=0)	cost_effective_collaborative_insertion_b7a2
+13	None	cost_effective_collaborative_insertion_b7a2
+14	None	cost_effective_collaborative_insertion_b7a2
+15	None	cost_effective_collaborative_insertion_b7a2
+16	None	cost_effective_collaborative_insertion_b7a2
+17	None	cost_effective_collaborative_insertion_b7a2
+18	None	cost_effective_collaborative_insertion_b7a2
+19	None	cost_effective_collaborative_insertion_b7a2
+20	None	cost_effective_collaborative_insertion_b7a2
+21	None	cost_effective_collaborative_insertion_b7a2
+22	None	cost_effective_collaborative_insertion_b7a2
+23	None	cost_effective_collaborative_insertion_b7a2
+24	None	cost_effective_collaborative_insertion_b7a2
+25	None	cost_effective_collaborative_insertion_b7a2
+26	None	cost_effective_collaborative_insertion_b7a2
+27	None	cost_effective_collaborative_insertion_b7a2
+28	None	cost_effective_collaborative_insertion_b7a2
+29	None	cost_effective_collaborative_insertion_b7a2
+30	None	cost_effective_collaborative_insertion_b7a2
+31	None	cost_effective_collaborative_insertion_b7a2
+32	None	cost_effective_collaborative_insertion_b7a2
+33	None	cost_effective_collaborative_insertion_b7a2
+34	None	cost_effective_collaborative_insertion_b7a2
+35	None	cost_effective_collaborative_insertion_b7a2
+36	None	cost_effective_collaborative_insertion_b7a2
+37	None	cost_effective_collaborative_insertion_b7a2
+38	None	cost_effective_collaborative_insertion_b7a2
+39	None	cost_effective_collaborative_insertion_b7a2
+40	None	cost_effective_collaborative_insertion_b7a2

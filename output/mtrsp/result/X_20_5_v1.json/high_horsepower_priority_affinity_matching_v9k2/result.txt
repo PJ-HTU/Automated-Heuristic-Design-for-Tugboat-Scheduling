@@ -1,0 +1,43 @@
+-data: output\mtrsp\data\test_data\X_20_5_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task6 -> Task11 -> Task19 -> Depot
+  Tugboat 1: Depot -> Task6 -> Task20 -> Depot
+  Tugboat 2: Depot -> Task6 -> Task11 -> Task19 -> Depot
+  Tugboat 3: Depot -> Task6 -> Task11 -> Task19 -> Depot
+  Tugboat 4: Depot -> Task20 -> Depot
+
+Task Assignments:
+  Task 6: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 6.00h [COLLABORATIVE]
+  Task 11: Served by [Tugboat0, Tugboat2, Tugboat3] at 11.50h [COLLABORATIVE]
+  Task 19: Served by [Tugboat0, Tugboat2, Tugboat3] at 20.30h [COLLABORATIVE]
+  Task 20: Served by [Tugboat1, Tugboat4] at 20.64h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 187049.9192944
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0, 1, 2, 3], task_id=6, start_time=6.0)	high_horsepower_priority_affinity_matching_v9k2
+1	AppendTaskOperator(tugboat_ids=[0, 2, 3], task_id=11, start_time=11.5)	high_horsepower_priority_affinity_matching_v9k2
+2	AppendTaskOperator(tugboat_ids=[0, 2, 3], task_id=19, start_time=20.3)	high_horsepower_priority_affinity_matching_v9k2
+3	AppendTaskOperator(tugboat_ids=[1, 4], task_id=20, start_time=20.64)	high_horsepower_priority_affinity_matching_v9k2
+4	None	high_horsepower_priority_affinity_matching_v9k2
+5	None	high_horsepower_priority_affinity_matching_v9k2
+6	None	high_horsepower_priority_affinity_matching_v9k2
+7	None	high_horsepower_priority_affinity_matching_v9k2
+8	None	high_horsepower_priority_affinity_matching_v9k2
+9	None	high_horsepower_priority_affinity_matching_v9k2
+10	None	high_horsepower_priority_affinity_matching_v9k2
+11	None	high_horsepower_priority_affinity_matching_v9k2
+12	None	high_horsepower_priority_affinity_matching_v9k2
+13	None	high_horsepower_priority_affinity_matching_v9k2
+14	None	high_horsepower_priority_affinity_matching_v9k2
+15	None	high_horsepower_priority_affinity_matching_v9k2
+16	None	high_horsepower_priority_affinity_matching_v9k2
+17	None	high_horsepower_priority_affinity_matching_v9k2
+18	None	high_horsepower_priority_affinity_matching_v9k2
+19	None	high_horsepower_priority_affinity_matching_v9k2
+20	None	high_horsepower_priority_affinity_matching_v9k2

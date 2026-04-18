@@ -1,0 +1,44 @@
+-data: output\mtrsp\data\test_data\X_20_5_v2.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task20 -> Depot
+  Tugboat 1: Depot -> Task20 -> Depot
+  Tugboat 2: Depot -> Task6 -> Task10 -> Task13 -> Task18 -> Depot
+  Tugboat 3: Depot -> Task10 -> Task13 -> Task18 -> Depot
+  Tugboat 4: Depot -> Task6 -> Task10 -> Task13 -> Task18 -> Depot
+
+Task Assignments:
+  Task 6: Served by [Tugboat2, Tugboat4] at 6.00h [COLLABORATIVE]
+  Task 10: Served by [Tugboat2, Tugboat3, Tugboat4] at 10.40h [COLLABORATIVE]
+  Task 13: Served by [Tugboat2, Tugboat3, Tugboat4] at 13.70h [COLLABORATIVE]
+  Task 18: Served by [Tugboat2, Tugboat3, Tugboat4] at 19.22h [COLLABORATIVE]
+  Task 20: Served by [Tugboat0, Tugboat1] at 20.64h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 182853.7255988
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0, 1], task_id=20, start_time=20.64)	stabilized_regret_adaptive_m9k4
+1	AppendTaskOperator(tugboat_ids=[2, 4], task_id=6, start_time=6.0)	stabilized_regret_adaptive_m9k4
+2	AppendTaskOperator(tugboat_ids=[2, 3, 4], task_id=10, start_time=10.4)	stabilized_regret_adaptive_m9k4
+3	AppendTaskOperator(tugboat_ids=[2, 3, 4], task_id=13, start_time=13.7)	stabilized_regret_adaptive_m9k4
+4	AppendTaskOperator(tugboat_ids=[2, 3, 4], task_id=18, start_time=19.218799999999998)	stabilized_regret_adaptive_m9k4
+5	None	stabilized_regret_adaptive_m9k4
+6	None	stabilized_regret_adaptive_m9k4
+7	None	stabilized_regret_adaptive_m9k4
+8	None	stabilized_regret_adaptive_m9k4
+9	None	stabilized_regret_adaptive_m9k4
+10	None	stabilized_regret_adaptive_m9k4
+11	None	stabilized_regret_adaptive_m9k4
+12	None	stabilized_regret_adaptive_m9k4
+13	None	stabilized_regret_adaptive_m9k4
+14	None	stabilized_regret_adaptive_m9k4
+15	None	stabilized_regret_adaptive_m9k4
+16	None	stabilized_regret_adaptive_m9k4
+17	None	stabilized_regret_adaptive_m9k4
+18	None	stabilized_regret_adaptive_m9k4
+19	None	stabilized_regret_adaptive_m9k4
+20	None	stabilized_regret_adaptive_m9k4

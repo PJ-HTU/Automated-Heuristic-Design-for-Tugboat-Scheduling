@@ -1,0 +1,45 @@
+-data: output\mtrsp\data\test_data\X_20_5_v2.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task5 -> Task13 -> Task18 -> Depot
+  Tugboat 1: Depot -> Task5 -> Task13 -> Task18 -> Depot
+  Tugboat 2: Depot -> Task1 -> Task5 -> Task12 -> Task17 -> Depot
+  Tugboat 3: Depot -> Task1 -> Task5 -> Task12 -> Task17 -> Depot
+  Tugboat 4: Depot -> Task1 -> Task13 -> Task18 -> Depot
+
+Task Assignments:
+  Task 1: Served by [Tugboat2, Tugboat3, Tugboat4] at 1.99h [COLLABORATIVE]
+  Task 5: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 4.90h [COLLABORATIVE]
+  Task 12: Served by [Tugboat2, Tugboat3] at 12.60h [COLLABORATIVE]
+  Task 13: Served by [Tugboat0, Tugboat1, Tugboat4] at 13.70h [COLLABORATIVE]
+  Task 17: Served by [Tugboat2, Tugboat3] at 18.10h [COLLABORATIVE]
+  Task 18: Served by [Tugboat0, Tugboat1, Tugboat4] at 19.22h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 180880.0800329
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[2, 3, 4], task_id=1, start_time=1.9913)	stable_adaptive_priority_r9m3
+1	AppendTaskOperator(tugboat_ids=[0, 1, 2, 3], task_id=5, start_time=4.9)	stable_adaptive_priority_r9m3
+2	AppendTaskOperator(tugboat_ids=[0, 1, 4], task_id=13, start_time=13.7)	stable_adaptive_priority_r9m3
+3	AppendTaskOperator(tugboat_ids=[2, 3], task_id=12, start_time=12.6)	stable_adaptive_priority_r9m3
+4	AppendTaskOperator(tugboat_ids=[0, 1, 4], task_id=18, start_time=19.218799999999998)	stable_adaptive_priority_r9m3
+5	AppendTaskOperator(tugboat_ids=[2, 3], task_id=17, start_time=18.1)	stable_adaptive_priority_r9m3
+6	None	stable_adaptive_priority_r9m3
+7	None	stable_adaptive_priority_r9m3
+8	None	stable_adaptive_priority_r9m3
+9	None	stable_adaptive_priority_r9m3
+10	None	stable_adaptive_priority_r9m3
+11	None	stable_adaptive_priority_r9m3
+12	None	stable_adaptive_priority_r9m3
+13	None	stable_adaptive_priority_r9m3
+14	None	stable_adaptive_priority_r9m3
+15	None	stable_adaptive_priority_r9m3
+16	None	stable_adaptive_priority_r9m3
+17	None	stable_adaptive_priority_r9m3
+18	None	stable_adaptive_priority_r9m3
+19	None	stable_adaptive_priority_r9m3
+20	None	stable_adaptive_priority_r9m3

@@ -1,0 +1,35 @@
+-data: src\problems\mtrsp\instances\M_10_5_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task8 -> Depot
+  Tugboat 1: Not used
+  Tugboat 2: Depot -> Task2 -> Task4 -> Task6 -> Task8 -> Task9 -> Task10 -> Depot
+  Tugboat 3: Depot -> Task2 -> Task4 -> Task6 -> Task8 -> Task9 -> Depot
+  Tugboat 4: Not used
+
+Task Assignments:
+  Task 2: Served by [Tugboat2, Tugboat3] at 2.70h [COLLABORATIVE]
+  Task 4: Served by [Tugboat2, Tugboat3] at 7.10h [COLLABORATIVE]
+  Task 6: Served by [Tugboat2, Tugboat3] at 11.50h [COLLABORATIVE]
+  Task 8: Served by [Tugboat0, Tugboat2, Tugboat3] at 15.90h [COLLABORATIVE]
+  Task 9: Served by [Tugboat2, Tugboat3] at 19.34h [COLLABORATIVE]
+  Task 10: Served by [Tugboat2] at 21.90h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 58588.2224749
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[2, 3], task_id=2, start_time=2.7)	greedy_fuel_efficiency_dd9c
+1	AppendTaskOperator(tugboat_ids=[2, 3], task_id=4, start_time=7.1)	greedy_fuel_efficiency_dd9c
+2	AppendTaskOperator(tugboat_ids=[2, 3], task_id=6, start_time=11.5)	greedy_fuel_efficiency_dd9c
+3	AppendTaskOperator(tugboat_ids=[0, 2, 3], task_id=8, start_time=15.9)	greedy_fuel_efficiency_dd9c
+4	AppendTaskOperator(tugboat_ids=[2, 3], task_id=9, start_time=19.337799999999998)	greedy_fuel_efficiency_dd9c
+5	AppendTaskOperator(tugboat_ids=[2], task_id=10, start_time=21.900499999999997)	greedy_fuel_efficiency_dd9c
+6	None	greedy_fuel_efficiency_dd9c
+7	None	greedy_fuel_efficiency_dd9c
+8	None	greedy_fuel_efficiency_dd9c
+9	None	greedy_fuel_efficiency_dd9c
+10	None	greedy_fuel_efficiency_dd9c

@@ -1,0 +1,61 @@
+-data: output\mtrsp\data\test_data\X_30_7_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task17 -> Task19 -> Depot
+  Tugboat 1: Depot -> Task10 -> Task28 -> Depot
+  Tugboat 2: Depot -> Task10 -> Task17 -> Task19 -> Task25 -> Depot
+  Tugboat 3: Depot -> Task9 -> Task28 -> Depot
+  Tugboat 4: Depot -> Task17 -> Task19 -> Task26 -> Depot
+  Tugboat 5: Depot -> Task10 -> Task28 -> Depot
+  Tugboat 6: Depot -> Task9 -> Task12 -> Task18 -> Task29 -> Depot
+
+Task Assignments:
+  Task 9: Served by [Tugboat3, Tugboat6] at 6.37h [COLLABORATIVE]
+  Task 10: Served by [Tugboat1, Tugboat2, Tugboat5] at 7.10h [COLLABORATIVE]
+  Task 12: Served by [Tugboat6] at 9.88h
+  Task 17: Served by [Tugboat0, Tugboat2, Tugboat4] at 12.23h [COLLABORATIVE]
+  Task 18: Served by [Tugboat6] at 13.85h
+  Task 19: Served by [Tugboat0, Tugboat2, Tugboat4] at 14.96h [COLLABORATIVE]
+  Task 25: Served by [Tugboat2] at 19.35h
+  Task 26: Served by [Tugboat4] at 20.17h
+  Task 28: Served by [Tugboat1, Tugboat3, Tugboat5] at 20.30h [COLLABORATIVE]
+  Task 29: Served by [Tugboat6] at 20.89h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 247954.37860619999
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[1, 2, 5], task_id=10, start_time=7.1)	robust_slack_prioritization_v9b2
+1	AppendTaskOperator(tugboat_ids=[3, 6], task_id=9, start_time=6.37)	robust_slack_prioritization_v9b2
+2	AppendTaskOperator(tugboat_ids=[0, 2, 4], task_id=17, start_time=12.23)	robust_slack_prioritization_v9b2
+3	AppendTaskOperator(tugboat_ids=[6], task_id=12, start_time=9.8808)	robust_slack_prioritization_v9b2
+4	AppendTaskOperator(tugboat_ids=[1, 3, 5], task_id=28, start_time=20.3)	robust_slack_prioritization_v9b2
+5	AppendTaskOperator(tugboat_ids=[0, 2, 4], task_id=19, start_time=14.9578)	robust_slack_prioritization_v9b2
+6	AppendTaskOperator(tugboat_ids=[6], task_id=18, start_time=13.8539)	robust_slack_prioritization_v9b2
+7	AppendTaskOperator(tugboat_ids=[6], task_id=29, start_time=20.89)	robust_slack_prioritization_v9b2
+8	AppendTaskOperator(tugboat_ids=[2], task_id=25, start_time=19.3522)	robust_slack_prioritization_v9b2
+9	AppendTaskOperator(tugboat_ids=[4], task_id=26, start_time=20.1733)	robust_slack_prioritization_v9b2
+10	None	robust_slack_prioritization_v9b2
+11	None	robust_slack_prioritization_v9b2
+12	None	robust_slack_prioritization_v9b2
+13	None	robust_slack_prioritization_v9b2
+14	None	robust_slack_prioritization_v9b2
+15	None	robust_slack_prioritization_v9b2
+16	None	robust_slack_prioritization_v9b2
+17	None	robust_slack_prioritization_v9b2
+18	None	robust_slack_prioritization_v9b2
+19	None	robust_slack_prioritization_v9b2
+20	None	robust_slack_prioritization_v9b2
+21	None	robust_slack_prioritization_v9b2
+22	None	robust_slack_prioritization_v9b2
+23	None	robust_slack_prioritization_v9b2
+24	None	robust_slack_prioritization_v9b2
+25	None	robust_slack_prioritization_v9b2
+26	None	robust_slack_prioritization_v9b2
+27	None	robust_slack_prioritization_v9b2
+28	None	robust_slack_prioritization_v9b2
+29	None	robust_slack_prioritization_v9b2
+30	None	robust_slack_prioritization_v9b2

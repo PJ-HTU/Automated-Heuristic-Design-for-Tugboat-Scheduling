@@ -1,0 +1,48 @@
+-data: output\mtrsp\data\test_data\M_20_5_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task6 -> Task14 -> Depot
+  Tugboat 1: Depot -> Task3 -> Task9 -> Task20 -> Depot
+  Tugboat 2: Depot -> Task8 -> Task15 -> Depot
+  Tugboat 3: Depot -> Task17 -> Depot
+  Tugboat 4: Depot -> Task10 -> Depot
+
+Task Assignments:
+  Task 3: Served by [Tugboat1] at 2.70h
+  Task 6: Served by [Tugboat0] at 6.00h
+  Task 8: Served by [Tugboat2] at 8.20h
+  Task 9: Served by [Tugboat1] at 9.30h
+  Task 10: Served by [Tugboat4] at 10.40h
+  Task 14: Served by [Tugboat0] at 14.80h
+  Task 15: Served by [Tugboat2] at 15.90h
+  Task 17: Served by [Tugboat3] at 18.10h
+  Task 20: Served by [Tugboat1] at 21.40h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 129078.5687695
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[1], task_id=3, start_time=2.7)	robust_adaptive_prioritization_v2b8
+1	AppendTaskOperator(tugboat_ids=[1], task_id=9, start_time=9.3)	robust_adaptive_prioritization_v2b8
+2	AppendTaskOperator(tugboat_ids=[1], task_id=20, start_time=21.4)	robust_adaptive_prioritization_v2b8
+3	AppendTaskOperator(tugboat_ids=[3], task_id=17, start_time=18.1)	robust_adaptive_prioritization_v2b8
+4	AppendTaskOperator(tugboat_ids=[2], task_id=8, start_time=8.2)	robust_adaptive_prioritization_v2b8
+5	AppendTaskOperator(tugboat_ids=[2], task_id=15, start_time=15.9)	robust_adaptive_prioritization_v2b8
+6	AppendTaskOperator(tugboat_ids=[4], task_id=10, start_time=10.4)	robust_adaptive_prioritization_v2b8
+7	AppendTaskOperator(tugboat_ids=[0], task_id=6, start_time=6.0)	robust_adaptive_prioritization_v2b8
+8	AppendTaskOperator(tugboat_ids=[0], task_id=14, start_time=14.8)	robust_adaptive_prioritization_v2b8
+9	None	robust_adaptive_prioritization_v2b8
+10	None	robust_adaptive_prioritization_v2b8
+11	None	robust_adaptive_prioritization_v2b8
+12	None	robust_adaptive_prioritization_v2b8
+13	None	robust_adaptive_prioritization_v2b8
+14	None	robust_adaptive_prioritization_v2b8
+15	None	robust_adaptive_prioritization_v2b8
+16	None	robust_adaptive_prioritization_v2b8
+17	None	robust_adaptive_prioritization_v2b8
+18	None	robust_adaptive_prioritization_v2b8
+19	None	robust_adaptive_prioritization_v2b8
+20	None	robust_adaptive_prioritization_v2b8

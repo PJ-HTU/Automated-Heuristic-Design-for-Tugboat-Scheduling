@@ -1,0 +1,48 @@
+-data: output\mtrsp\data\test_data\X_20_5_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task1 -> Task6 -> Task11 -> Task12 -> Task20 -> Depot
+  Tugboat 1: Depot -> Task1 -> Task8 -> Task12 -> Task15 -> Depot
+  Tugboat 2: Depot -> Task6 -> Task11 -> Task12 -> Task16 -> Depot
+  Tugboat 3: Depot -> Task6 -> Task11 -> Task20 -> Depot
+  Tugboat 4: Depot -> Task6 -> Task10 -> Task12 -> Task16 -> Depot
+
+Task Assignments:
+  Task 1: Served by [Tugboat0, Tugboat1] at 1.62h [COLLABORATIVE]
+  Task 6: Served by [Tugboat0, Tugboat2, Tugboat3, Tugboat4] at 6.00h [COLLABORATIVE]
+  Task 8: Served by [Tugboat1] at 8.20h
+  Task 10: Served by [Tugboat4] at 10.40h
+  Task 11: Served by [Tugboat0, Tugboat2, Tugboat3] at 11.50h [COLLABORATIVE]
+  Task 12: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat4] at 13.84h [COLLABORATIVE]
+  Task 15: Served by [Tugboat1] at 16.06h
+  Task 16: Served by [Tugboat2, Tugboat4] at 17.72h [COLLABORATIVE]
+  Task 20: Served by [Tugboat0, Tugboat3] at 20.64h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 155214.58506440002
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0, 1], task_id=1, start_time=1.6192)	collaborative_tight_window_first_y9k2
+1	AppendTaskOperator(tugboat_ids=[0, 2, 3, 4], task_id=6, start_time=6.0)	collaborative_tight_window_first_y9k2
+2	AppendTaskOperator(tugboat_ids=[1], task_id=8, start_time=8.2)	collaborative_tight_window_first_y9k2
+3	AppendTaskOperator(tugboat_ids=[0, 2, 3], task_id=11, start_time=11.5)	collaborative_tight_window_first_y9k2
+4	AppendTaskOperator(tugboat_ids=[4], task_id=10, start_time=10.4)	collaborative_tight_window_first_y9k2
+5	AppendTaskOperator(tugboat_ids=[0, 1, 2, 4], task_id=12, start_time=13.839599999999999)	collaborative_tight_window_first_y9k2
+6	AppendTaskOperator(tugboat_ids=[0, 3], task_id=20, start_time=20.64)	collaborative_tight_window_first_y9k2
+7	AppendTaskOperator(tugboat_ids=[1], task_id=15, start_time=16.0555)	collaborative_tight_window_first_y9k2
+8	AppendTaskOperator(tugboat_ids=[2, 4], task_id=16, start_time=17.7193)	collaborative_tight_window_first_y9k2
+9	None	collaborative_tight_window_first_y9k2
+10	None	collaborative_tight_window_first_y9k2
+11	None	collaborative_tight_window_first_y9k2
+12	None	collaborative_tight_window_first_y9k2
+13	None	collaborative_tight_window_first_y9k2
+14	None	collaborative_tight_window_first_y9k2
+15	None	collaborative_tight_window_first_y9k2
+16	None	collaborative_tight_window_first_y9k2
+17	None	collaborative_tight_window_first_y9k2
+18	None	collaborative_tight_window_first_y9k2
+19	None	collaborative_tight_window_first_y9k2
+20	None	collaborative_tight_window_first_y9k2

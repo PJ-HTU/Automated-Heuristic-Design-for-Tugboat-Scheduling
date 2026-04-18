@@ -1,0 +1,161 @@
+# MTRSP-VS: Multi-Tugboat Routing Problem with Variable Speed
+
+## Problem Overview
+Optimize tugboat scheduling to maximize completed tasks while minimizing fuel consumption. Tugboats can choose different speeds (slow/medium/fast) for service and transit, creating a fuel-time tradeoff.
+
+---
+
+## Sets & Indices
+- **S**: Tasks (s = 1,...,n)
+- **K**: Tugboats (k = 1,...,m)  
+- **L**: Speed levels {slow, medium, fast} = {0, 1, 2}
+- **0**: Depot (start), **n+1**: Depot (end)
+
+---
+
+## Key Parameters
+
+### Tasks
+- Γₛ: Max tugboats needed
+- H^min_s: Min total horsepower (kW)
+- [aₛ, bₛ]: Time window (hours)
+- dₛ: Service distance (nautical miles)
+
+### Tugboats
+- HPₖ: Horsepower (kW)
+- F^max_k: Fuel capacity (kg)
+- αₖ: Service fuel coefficient (kg/kW/h)
+- βₖ: Transit fuel coefficient (kg/kW/h)
+
+### Speeds
+| Level | Speed vₗ | Power ρₗ |
+|-------|----------|----------|
+| 0 (slow) | 6 kn | 0.216 |
+| 1 (medium) | 10 kn | 1.000 |
+| 2 (fast) | 15 kn | 3.375 |
+
+ρₗ = (vₗ/10)³
+
+### Constants
+- M = 1000 (Big-M)
+- T^max = 24 hours
+- W = 100000 (penalty weight)
+
+---
+
+## Decision Variables
+- **xᵢⱼₖ**: Binary, tugboat k travels i→j
+- **yₛₖ**: Binary, tugboat k serves task s
+- **zₛ**: Binary, task s executed
+- **uₛₗ**: Binary, task s uses service speed l
+- **vᵢⱼₖₗ**: Binary, arc (i,j,k) uses transit speed l
+- **τₛ**: Continuous, task s start time
+
+---
+
+## Objective Function
+
+```
+min Z = Service_Fuel + Transit_Fuel + W × Unexecuted_Tasks
+```
+
+**Service Fuel:**
+```
+Σₛ Σₖ Σₗ wₛₖₗ × ψₛₖₗ
+```
+where ψₛₖₗ = αₖ × HPₖ × dₛ × (vₗ²/10³)
+
+**Transit Fuel:**
+```
+Σᵢ Σⱼ Σₖ Σₗ vᵢⱼₖₗ × φᵢⱼₖₗ
+```
+where φᵢⱼₖₗ = βₖ × HPₖ × dᵢⱼ × (vₗ²/10³)
+
+**Penalty:**
+```
+Σₛ (1 - zₛ)
+```
+
+---
+
+## Core Constraints
+
+### Task Requirements
+**(C1)** Tugboat count: `Σₖ yₛₖ ≤ Γₛ × zₛ`
+**(C2)** Horsepower: `Σₖ yₛₖ × HPₖ ≥ H^min_s × zₛ`
+
+### Routing
+**(C3)** Depart depot once: `Σⱼ x₀ⱼₖ ≤ 1`
+**(C4)** Return depot once: `Σᵢ xᵢ,ₙ₊₁,ₖ ≤ 1`
+**(C5)** Flow conservation: `Σᵢ xᵢⱼₖ = Σᵢ xⱼᵢₖ`
+**(C6)** Service-route link: `yₛₖ = Σᵢ xᵢₛₖ`
+
+### Speed Selection
+**(C7)** Transit speed: `Σₗ vᵢⱼₖₗ = xᵢⱼₖ` (exactly one speed per arc)
+**(C8)** Service speed: `Σₗ uₛₗ = zₛ` (exactly one speed per task)
+
+### Time Windows
+**(C9)** Time window: `aₛ × zₛ ≤ τₛ ≤ bₛ + M(1-zₛ)`
+**(C10)** Horizon: `τₛ + Σₗ uₛₗ × Tₛₗ ≤ T^max + M(1-zₛ)`
+
+where Tₛₗ = dₛ/vₗ (service time at speed l)
+
+### Time Propagation
+**(C11)** From depot: `τⱼ ≥ Σₗ v₀ⱼₖₗ × t₀ⱼₗ - M(1-x₀ⱼₖ)`
+**(C12)** Between tasks: `τⱼ ≥ τᵢ + Σₗ uᵢₗ×Tᵢₗ + Σₗ vᵢⱼₖₗ×tᵢⱼₗ - M(1-xᵢⱼₖ)`
+
+where tᵢⱼₗ = dᵢⱼ/vₗ (transit time at speed l)
+
+### Fuel Capacity
+**(C13)** `Σₛ Σₗ wₛₖₗ×ψₛₖₗ + Σᵢⱼ Σₗ vᵢⱼₖₗ×φᵢⱼₖₗ ≤ F^max_k`
+
+---
+
+## Linearization
+
+**Bilinear term:** yₛₖ × uₛₗ requires auxiliary variable wₛₖₗ
+
+**Constraints:**
+```
+wₛₖₗ ≤ yₛₖ
+wₛₖₗ ≤ uₛₗ  
+wₛₖₗ ≥ yₛₖ + uₛₗ - 1
+```
+
+---
+
+## Input Data Format
+
+### Lists (0-indexed)
+```python
+task_max_tugs[s-1] = Γₛ           # s=1..n
+task_min_horsepower[s-1] = H^min_s
+task_time_window_lower[s-1] = aₛ
+task_time_window_upper[s-1] = bₛ
+task_service_distance[s-1] = dₛ
+
+tugboat_horsepower[k-1] = HPₖ     # k=1..m
+tugboat_fuel_capacity[k-1] = F^max_k
+tugboat_alpha[k-1] = αₖ
+tugboat_beta[k-1] = βₖ
+
+speed_values = [6.0, 10.0, 15.0]  # vₗ for l=0,1,2
+```
+
+### Distance Matrix (dict)
+```python
+distance_matrix = {
+    '0_j': d₀ⱼ,         # depot → task j
+    'i_j': dᵢⱼ,         # task i → task j (i≠j)
+    'i_{n+1}': dᵢ,ₙ₊₁   # task i → depot
+}
+```
+
+---
+
+## Key Tradeoffs
+
+| Decision | Fast Speed | Slow Speed |
+|----------|-----------|-----------|
+| **Service** | Short time, high fuel | Long time, low fuel |
+| **Transit** | Early arrival, more tasks | Late arrival, fewer tasks |

@@ -1,0 +1,42 @@
+-data: output\mtrsp\data\test_data\X_20_5_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task13 -> Task19 -> Depot
+  Tugboat 1: Depot -> Task13 -> Task19 -> Depot
+  Tugboat 2: Depot -> Task13 -> Task19 -> Depot
+  Tugboat 3: Depot -> Task16 -> Depot
+  Tugboat 4: Depot -> Task13 -> Task16 -> Depot
+
+Task Assignments:
+  Task 13: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat4] at 13.70h [COLLABORATIVE]
+  Task 16: Served by [Tugboat3, Tugboat4] at 18.07h [COLLABORATIVE]
+  Task 19: Served by [Tugboat0, Tugboat1, Tugboat2] at 20.30h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 189761.9282226
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0, 1, 2, 4], task_id=13, start_time=13.7)	stabilized_regret_adaptive_m9k4
+1	AppendTaskOperator(tugboat_ids=[3, 4], task_id=16, start_time=18.0664)	stabilized_regret_adaptive_m9k4
+2	AppendTaskOperator(tugboat_ids=[0, 1, 2], task_id=19, start_time=20.3)	stabilized_regret_adaptive_m9k4
+3	None	stabilized_regret_adaptive_m9k4
+4	None	stabilized_regret_adaptive_m9k4
+5	None	stabilized_regret_adaptive_m9k4
+6	None	stabilized_regret_adaptive_m9k4
+7	None	stabilized_regret_adaptive_m9k4
+8	None	stabilized_regret_adaptive_m9k4
+9	None	stabilized_regret_adaptive_m9k4
+10	None	stabilized_regret_adaptive_m9k4
+11	None	stabilized_regret_adaptive_m9k4
+12	None	stabilized_regret_adaptive_m9k4
+13	None	stabilized_regret_adaptive_m9k4
+14	None	stabilized_regret_adaptive_m9k4
+15	None	stabilized_regret_adaptive_m9k4
+16	None	stabilized_regret_adaptive_m9k4
+17	None	stabilized_regret_adaptive_m9k4
+18	None	stabilized_regret_adaptive_m9k4
+19	None	stabilized_regret_adaptive_m9k4
+20	None	stabilized_regret_adaptive_m9k4

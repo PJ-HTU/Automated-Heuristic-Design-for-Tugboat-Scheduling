@@ -1,0 +1,33 @@
+-data: src\problems\mtrsp\instances\M_10_5_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Not used
+  Tugboat 1: Depot -> Task1 -> Depot
+  Tugboat 2: Depot -> Task7 -> Depot
+  Tugboat 3: Depot -> Task10 -> Depot
+  Tugboat 4: Depot -> Task3 -> Depot
+
+Task Assignments:
+  Task 1: Served by [Tugboat1] at 1.32h
+  Task 3: Served by [Tugboat4] at 4.90h
+  Task 7: Served by [Tugboat2] at 13.70h
+  Task 10: Served by [Tugboat3] at 20.30h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 67755.1712954
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[3], task_id=10, start_time=20.3)	regret_two_insertion_a9f2
+1	AppendTaskOperator(tugboat_ids=[4], task_id=3, start_time=4.9)	regret_two_insertion_a9f2
+2	AppendTaskOperator(tugboat_ids=[1], task_id=1, start_time=1.3164)	regret_two_insertion_a9f2
+3	AppendTaskOperator(tugboat_ids=[2], task_id=7, start_time=13.7)	regret_two_insertion_a9f2
+4	None	regret_two_insertion_a9f2
+5	None	regret_two_insertion_a9f2
+6	None	regret_two_insertion_a9f2
+7	None	regret_two_insertion_a9f2
+8	None	regret_two_insertion_a9f2
+9	None	regret_two_insertion_a9f2
+10	None	regret_two_insertion_a9f2

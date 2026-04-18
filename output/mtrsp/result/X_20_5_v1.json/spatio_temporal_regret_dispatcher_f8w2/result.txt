@@ -1,0 +1,47 @@
+-data: output\mtrsp\data\test_data\X_20_5_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task11 -> Task16 -> Depot
+  Tugboat 1: Depot -> Task1 -> Task6 -> Task9 -> Task14 -> Task19 -> Depot
+  Tugboat 2: Depot -> Task6 -> Task11 -> Task16 -> Depot
+  Tugboat 3: Depot -> Task6 -> Task11 -> Task19 -> Depot
+  Tugboat 4: Depot -> Task1 -> Task6 -> Task8 -> Task14 -> Task19 -> Depot
+
+Task Assignments:
+  Task 1: Served by [Tugboat1, Tugboat4] at 1.62h [COLLABORATIVE]
+  Task 6: Served by [Tugboat1, Tugboat2, Tugboat3, Tugboat4] at 6.00h [COLLABORATIVE]
+  Task 8: Served by [Tugboat4] at 8.37h
+  Task 9: Served by [Tugboat1] at 9.30h
+  Task 11: Served by [Tugboat0, Tugboat2, Tugboat3] at 11.50h [COLLABORATIVE]
+  Task 14: Served by [Tugboat1, Tugboat4] at 14.80h [COLLABORATIVE]
+  Task 16: Served by [Tugboat0, Tugboat2] at 17.00h [COLLABORATIVE]
+  Task 19: Served by [Tugboat1, Tugboat3, Tugboat4] at 20.30h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 159257.38895480003
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[1, 4], task_id=1, start_time=1.6192)	spatio_temporal_regret_dispatcher_f8w2
+1	AppendTaskOperator(tugboat_ids=[1, 2, 3, 4], task_id=6, start_time=6.0)	spatio_temporal_regret_dispatcher_f8w2
+2	AppendTaskOperator(tugboat_ids=[4], task_id=8, start_time=8.3659)	spatio_temporal_regret_dispatcher_f8w2
+3	AppendTaskOperator(tugboat_ids=[1], task_id=9, start_time=9.3)	spatio_temporal_regret_dispatcher_f8w2
+4	AppendTaskOperator(tugboat_ids=[0, 2, 3], task_id=11, start_time=11.5)	spatio_temporal_regret_dispatcher_f8w2
+5	AppendTaskOperator(tugboat_ids=[1, 4], task_id=14, start_time=14.8)	spatio_temporal_regret_dispatcher_f8w2
+6	AppendTaskOperator(tugboat_ids=[1, 3, 4], task_id=19, start_time=20.3)	spatio_temporal_regret_dispatcher_f8w2
+7	AppendTaskOperator(tugboat_ids=[0, 2], task_id=16, start_time=17.0)	spatio_temporal_regret_dispatcher_f8w2
+8	None	spatio_temporal_regret_dispatcher_f8w2
+9	None	spatio_temporal_regret_dispatcher_f8w2
+10	None	spatio_temporal_regret_dispatcher_f8w2
+11	None	spatio_temporal_regret_dispatcher_f8w2
+12	None	spatio_temporal_regret_dispatcher_f8w2
+13	None	spatio_temporal_regret_dispatcher_f8w2
+14	None	spatio_temporal_regret_dispatcher_f8w2
+15	None	spatio_temporal_regret_dispatcher_f8w2
+16	None	spatio_temporal_regret_dispatcher_f8w2
+17	None	spatio_temporal_regret_dispatcher_f8w2
+18	None	spatio_temporal_regret_dispatcher_f8w2
+19	None	spatio_temporal_regret_dispatcher_f8w2
+20	None	spatio_temporal_regret_dispatcher_f8w2

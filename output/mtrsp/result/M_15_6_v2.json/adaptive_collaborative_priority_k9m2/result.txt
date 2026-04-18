@@ -1,0 +1,44 @@
+-data: src\problems\mtrsp\instances\M_15_6_v2.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task11 -> Task13 -> Depot
+  Tugboat 1: Depot -> Task4 -> Depot
+  Tugboat 2: Depot -> Task7 -> Task10 -> Depot
+  Tugboat 3: Depot -> Task6 -> Task14 -> Depot
+  Tugboat 4: Depot -> Task12 -> Depot
+  Tugboat 5: Depot -> Task11 -> Task15 -> Depot
+
+Task Assignments:
+  Task 4: Served by [Tugboat1] at 4.90h
+  Task 6: Served by [Tugboat3] at 7.83h
+  Task 7: Served by [Tugboat2] at 9.30h
+  Task 10: Served by [Tugboat2] at 13.70h
+  Task 11: Served by [Tugboat0, Tugboat5] at 15.17h [COLLABORATIVE]
+  Task 12: Served by [Tugboat4] at 16.63h
+  Task 13: Served by [Tugboat0] at 18.78h
+  Task 14: Served by [Tugboat3] at 19.57h
+  Task 15: Served by [Tugboat5] at 21.03h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 79193.287212
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0, 5], task_id=11, start_time=15.17)	adaptive_collaborative_priority_k9m2
+1	AppendTaskOperator(tugboat_ids=[2], task_id=7, start_time=9.3)	adaptive_collaborative_priority_k9m2
+2	AppendTaskOperator(tugboat_ids=[3], task_id=6, start_time=7.83)	adaptive_collaborative_priority_k9m2
+3	AppendTaskOperator(tugboat_ids=[4], task_id=12, start_time=16.63)	adaptive_collaborative_priority_k9m2
+4	AppendTaskOperator(tugboat_ids=[1], task_id=4, start_time=4.9)	adaptive_collaborative_priority_k9m2
+5	AppendTaskOperator(tugboat_ids=[5], task_id=15, start_time=21.03)	adaptive_collaborative_priority_k9m2
+6	AppendTaskOperator(tugboat_ids=[0], task_id=13, start_time=18.7834)	adaptive_collaborative_priority_k9m2
+7	AppendTaskOperator(tugboat_ids=[2], task_id=10, start_time=13.7)	adaptive_collaborative_priority_k9m2
+8	AppendTaskOperator(tugboat_ids=[3], task_id=14, start_time=19.57)	adaptive_collaborative_priority_k9m2
+9	None	adaptive_collaborative_priority_k9m2
+10	None	adaptive_collaborative_priority_k9m2
+11	None	adaptive_collaborative_priority_k9m2
+12	None	adaptive_collaborative_priority_k9m2
+13	None	adaptive_collaborative_priority_k9m2
+14	None	adaptive_collaborative_priority_k9m2
+15	None	adaptive_collaborative_priority_k9m2

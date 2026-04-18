@@ -1,0 +1,44 @@
+-data: output\mtrsp\data\test_data\M_20_5_v2.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task10 -> Task13 -> Task17 -> Task19 -> Depot
+  Tugboat 1: Depot -> Task10 -> Task17 -> Task19 -> Depot
+  Tugboat 2: Depot -> Task10 -> Task13 -> Task17 -> Task19 -> Depot
+  Tugboat 3: Depot -> Task10 -> Task13 -> Task17 -> Task19 -> Depot
+  Tugboat 4: Depot -> Task20 -> Depot
+
+Task Assignments:
+  Task 10: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 10.40h [COLLABORATIVE]
+  Task 13: Served by [Tugboat0, Tugboat2, Tugboat3] at 13.70h [COLLABORATIVE]
+  Task 17: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 18.10h [COLLABORATIVE]
+  Task 19: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 21.06h [COLLABORATIVE]
+  Task 20: Served by [Tugboat4] at 21.39h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 178260.1439211
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[4], task_id=20, start_time=21.39)	tight_window_lookahead_p8q3
+1	AppendTaskOperator(tugboat_ids=[0, 1, 2, 3], task_id=10, start_time=10.4)	tight_window_lookahead_p8q3
+2	AppendTaskOperator(tugboat_ids=[0, 2, 3], task_id=13, start_time=13.7)	tight_window_lookahead_p8q3
+3	AppendTaskOperator(tugboat_ids=[0, 1, 2, 3], task_id=17, start_time=18.1)	tight_window_lookahead_p8q3
+4	AppendTaskOperator(tugboat_ids=[0, 1, 2, 3], task_id=19, start_time=21.0564)	tight_window_lookahead_p8q3
+5	None	tight_window_lookahead_p8q3
+6	None	tight_window_lookahead_p8q3
+7	None	tight_window_lookahead_p8q3
+8	None	tight_window_lookahead_p8q3
+9	None	tight_window_lookahead_p8q3
+10	None	tight_window_lookahead_p8q3
+11	None	tight_window_lookahead_p8q3
+12	None	tight_window_lookahead_p8q3
+13	None	tight_window_lookahead_p8q3
+14	None	tight_window_lookahead_p8q3
+15	None	tight_window_lookahead_p8q3
+16	None	tight_window_lookahead_p8q3
+17	None	tight_window_lookahead_p8q3
+18	None	tight_window_lookahead_p8q3
+19	None	tight_window_lookahead_p8q3
+20	None	tight_window_lookahead_p8q3

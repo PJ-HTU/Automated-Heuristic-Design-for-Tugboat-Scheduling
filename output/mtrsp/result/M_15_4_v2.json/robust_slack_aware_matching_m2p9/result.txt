@@ -1,0 +1,43 @@
+-data: output\mtrsp\data\test_data\M_15_4_v2.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task4 -> Task6 -> Task11 -> Task13 -> Depot
+  Tugboat 1: Depot -> Task1 -> Task5 -> Task7 -> Task12 -> Task14 -> Depot
+  Tugboat 2: Depot -> Task2 -> Task4 -> Task6 -> Task11 -> Task13 -> Depot
+  Tugboat 3: Depot -> Task13 -> Depot
+
+Task Assignments:
+  Task 1: Served by [Tugboat1] at 1.72h
+  Task 2: Served by [Tugboat2] at 1.97h
+  Task 4: Served by [Tugboat0, Tugboat2] at 5.00h [COLLABORATIVE]
+  Task 5: Served by [Tugboat1] at 6.37h
+  Task 6: Served by [Tugboat0, Tugboat2] at 8.71h [COLLABORATIVE]
+  Task 7: Served by [Tugboat1] at 9.30h
+  Task 11: Served by [Tugboat0, Tugboat2] at 15.17h [COLLABORATIVE]
+  Task 12: Served by [Tugboat1] at 16.63h
+  Task 13: Served by [Tugboat0, Tugboat2, Tugboat3] at 18.35h [COLLABORATIVE]
+  Task 14: Served by [Tugboat1] at 20.30h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 78906.56059370001
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[2], task_id=2, start_time=1.97)	robust_slack_aware_matching_m2p9
+1	AppendTaskOperator(tugboat_ids=[1], task_id=1, start_time=1.7153)	robust_slack_aware_matching_m2p9
+2	AppendTaskOperator(tugboat_ids=[1], task_id=5, start_time=6.37)	robust_slack_aware_matching_m2p9
+3	AppendTaskOperator(tugboat_ids=[1], task_id=7, start_time=9.3)	robust_slack_aware_matching_m2p9
+4	AppendTaskOperator(tugboat_ids=[1], task_id=12, start_time=16.63)	robust_slack_aware_matching_m2p9
+5	AppendTaskOperator(tugboat_ids=[1], task_id=14, start_time=20.300800000000002)	robust_slack_aware_matching_m2p9
+6	AppendTaskOperator(tugboat_ids=[0, 2], task_id=4, start_time=5.0024999999999995)	robust_slack_aware_matching_m2p9
+7	AppendTaskOperator(tugboat_ids=[0, 2], task_id=6, start_time=8.709)	robust_slack_aware_matching_m2p9
+8	AppendTaskOperator(tugboat_ids=[0, 2], task_id=11, start_time=15.17)	robust_slack_aware_matching_m2p9
+9	AppendTaskOperator(tugboat_ids=[0, 2, 3], task_id=13, start_time=18.3538)	robust_slack_aware_matching_m2p9
+10	None	robust_slack_aware_matching_m2p9
+11	None	robust_slack_aware_matching_m2p9
+12	None	robust_slack_aware_matching_m2p9
+13	None	robust_slack_aware_matching_m2p9
+14	None	robust_slack_aware_matching_m2p9
+15	None	robust_slack_aware_matching_m2p9

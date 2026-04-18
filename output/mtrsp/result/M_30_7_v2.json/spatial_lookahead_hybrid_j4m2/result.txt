@@ -1,0 +1,66 @@
+-data: output\mtrsp\data\test_data\M_30_7_v2.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task12 -> Task22 -> Task25 -> Depot
+  Tugboat 1: Depot -> Task13 -> Task18 -> Depot
+  Tugboat 2: Depot -> Task17 -> Task20 -> Task23 -> Depot
+  Tugboat 3: Depot -> Task11 -> Task14 -> Depot
+  Tugboat 4: Depot -> Task29 -> Depot
+  Tugboat 5: Depot -> Task21 -> Task26 -> Task30 -> Depot
+  Tugboat 6: Depot -> Task27 -> Depot
+
+Task Assignments:
+  Task 11: Served by [Tugboat3] at 7.83h
+  Task 12: Served by [Tugboat0] at 8.57h
+  Task 13: Served by [Tugboat1] at 9.30h
+  Task 14: Served by [Tugboat3] at 10.03h
+  Task 17: Served by [Tugboat2] at 12.23h
+  Task 18: Served by [Tugboat1] at 14.67h
+  Task 20: Served by [Tugboat2] at 14.90h
+  Task 21: Served by [Tugboat5] at 15.17h
+  Task 22: Served by [Tugboat0] at 15.90h
+  Task 23: Served by [Tugboat2] at 18.73h
+  Task 25: Served by [Tugboat0] at 20.37h
+  Task 26: Served by [Tugboat5] at 18.83h
+  Task 27: Served by [Tugboat6] at 19.57h
+  Task 29: Served by [Tugboat4] at 21.03h
+  Task 30: Served by [Tugboat5] at 22.21h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 181869.6979918
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[4], task_id=29, start_time=21.03)	spatial_lookahead_hybrid_j4m2
+1	AppendTaskOperator(tugboat_ids=[5], task_id=21, start_time=15.17)	spatial_lookahead_hybrid_j4m2
+2	AppendTaskOperator(tugboat_ids=[5], task_id=26, start_time=18.83)	spatial_lookahead_hybrid_j4m2
+3	AppendTaskOperator(tugboat_ids=[2], task_id=17, start_time=12.23)	spatial_lookahead_hybrid_j4m2
+4	AppendTaskOperator(tugboat_ids=[6], task_id=27, start_time=19.57)	spatial_lookahead_hybrid_j4m2
+5	AppendTaskOperator(tugboat_ids=[2], task_id=20, start_time=14.9037)	spatial_lookahead_hybrid_j4m2
+6	AppendTaskOperator(tugboat_ids=[5], task_id=30, start_time=22.2092)	spatial_lookahead_hybrid_j4m2
+7	AppendTaskOperator(tugboat_ids=[0], task_id=12, start_time=8.57)	spatial_lookahead_hybrid_j4m2
+8	AppendTaskOperator(tugboat_ids=[2], task_id=23, start_time=18.7298)	spatial_lookahead_hybrid_j4m2
+9	AppendTaskOperator(tugboat_ids=[1], task_id=13, start_time=9.3)	spatial_lookahead_hybrid_j4m2
+10	AppendTaskOperator(tugboat_ids=[3], task_id=11, start_time=7.83)	spatial_lookahead_hybrid_j4m2
+11	AppendTaskOperator(tugboat_ids=[0], task_id=22, start_time=15.9)	spatial_lookahead_hybrid_j4m2
+12	AppendTaskOperator(tugboat_ids=[0], task_id=25, start_time=20.374200000000002)	spatial_lookahead_hybrid_j4m2
+13	AppendTaskOperator(tugboat_ids=[3], task_id=14, start_time=10.03)	spatial_lookahead_hybrid_j4m2
+14	AppendTaskOperator(tugboat_ids=[1], task_id=18, start_time=14.674800000000001)	spatial_lookahead_hybrid_j4m2
+15	None	spatial_lookahead_hybrid_j4m2
+16	None	spatial_lookahead_hybrid_j4m2
+17	None	spatial_lookahead_hybrid_j4m2
+18	None	spatial_lookahead_hybrid_j4m2
+19	None	spatial_lookahead_hybrid_j4m2
+20	None	spatial_lookahead_hybrid_j4m2
+21	None	spatial_lookahead_hybrid_j4m2
+22	None	spatial_lookahead_hybrid_j4m2
+23	None	spatial_lookahead_hybrid_j4m2
+24	None	spatial_lookahead_hybrid_j4m2
+25	None	spatial_lookahead_hybrid_j4m2
+26	None	spatial_lookahead_hybrid_j4m2
+27	None	spatial_lookahead_hybrid_j4m2
+28	None	spatial_lookahead_hybrid_j4m2
+29	None	spatial_lookahead_hybrid_j4m2
+30	None	spatial_lookahead_hybrid_j4m2

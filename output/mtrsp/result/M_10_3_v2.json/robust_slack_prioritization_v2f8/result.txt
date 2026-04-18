@@ -1,0 +1,30 @@
+-data: output\mtrsp\data\test_data\M_10_3_v2.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task2 -> Task8 -> Depot
+  Tugboat 1: Depot -> Task10 -> Depot
+  Tugboat 2: Depot -> Task10 -> Depot
+
+Task Assignments:
+  Task 2: Served by [Tugboat0] at 2.70h
+  Task 8: Served by [Tugboat0] at 15.90h
+  Task 10: Served by [Tugboat1, Tugboat2] at 20.30h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 77063.692779
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[1, 2], task_id=10, start_time=20.3)	robust_slack_prioritization_v2f8
+1	AppendTaskOperator(tugboat_ids=[0], task_id=2, start_time=2.7)	robust_slack_prioritization_v2f8
+2	AppendTaskOperator(tugboat_ids=[0], task_id=8, start_time=15.9)	robust_slack_prioritization_v2f8
+3	None	robust_slack_prioritization_v2f8
+4	None	robust_slack_prioritization_v2f8
+5	None	robust_slack_prioritization_v2f8
+6	None	robust_slack_prioritization_v2f8
+7	None	robust_slack_prioritization_v2f8
+8	None	robust_slack_prioritization_v2f8
+9	None	robust_slack_prioritization_v2f8
+10	None	robust_slack_prioritization_v2f8

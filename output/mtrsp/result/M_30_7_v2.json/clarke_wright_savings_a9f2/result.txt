@@ -1,0 +1,59 @@
+-data: output\mtrsp\data\test_data\M_30_7_v2.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task6 -> Task19 -> Depot
+  Tugboat 1: Depot -> Task2 -> Task6 -> Task19 -> Depot
+  Tugboat 2: Depot -> Task20 -> Depot
+  Tugboat 3: Depot -> Task8 -> Task10 -> Task19 -> Depot
+  Tugboat 4: Depot -> Task17 -> Depot
+  Tugboat 5: Depot -> Task18 -> Depot
+  Tugboat 6: Depot -> Task10 -> Task19 -> Depot
+
+Task Assignments:
+  Task 2: Served by [Tugboat1] at 2.22h
+  Task 6: Served by [Tugboat0, Tugboat1] at 6.01h [COLLABORATIVE]
+  Task 8: Served by [Tugboat3] at 5.63h
+  Task 10: Served by [Tugboat3, Tugboat6] at 9.04h [COLLABORATIVE]
+  Task 17: Served by [Tugboat4] at 12.23h
+  Task 18: Served by [Tugboat5] at 12.97h
+  Task 19: Served by [Tugboat0, Tugboat1, Tugboat3, Tugboat6] at 13.95h [COLLABORATIVE]
+  Task 20: Served by [Tugboat2] at 14.43h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 254609.1990642
+-trajectory:
+operation_id	operator	heuristic
+0	InsertTaskOperator(tugboat_ids=[3], positions=[0], task_id=8, start_time=5.63)	clarke_wright_savings_a9f2
+1	InsertTaskOperator(tugboat_ids=[1], positions=[0], task_id=2, start_time=2.2169)	clarke_wright_savings_a9f2
+2	InsertTaskOperator(tugboat_ids=[1, 0], positions=[1, 0], task_id=6, start_time=6.005599999999999)	clarke_wright_savings_a9f2
+3	InsertTaskOperator(tugboat_ids=[3, 6], positions=[1, 0], task_id=10, start_time=9.0414)	clarke_wright_savings_a9f2
+4	InsertTaskOperator(tugboat_ids=[3, 1, 0, 6], positions=[2, 2, 1, 1], task_id=19, start_time=13.953899999999999)	clarke_wright_savings_a9f2
+5	InsertTaskOperator(tugboat_ids=[2], positions=[0], task_id=20, start_time=14.43)	clarke_wright_savings_a9f2
+6	InsertTaskOperator(tugboat_ids=[5], positions=[0], task_id=18, start_time=12.97)	clarke_wright_savings_a9f2
+7	InsertTaskOperator(tugboat_ids=[4], positions=[0], task_id=17, start_time=12.23)	clarke_wright_savings_a9f2
+8	None	clarke_wright_savings_a9f2
+9	None	clarke_wright_savings_a9f2
+10	None	clarke_wright_savings_a9f2
+11	None	clarke_wright_savings_a9f2
+12	None	clarke_wright_savings_a9f2
+13	None	clarke_wright_savings_a9f2
+14	None	clarke_wright_savings_a9f2
+15	None	clarke_wright_savings_a9f2
+16	None	clarke_wright_savings_a9f2
+17	None	clarke_wright_savings_a9f2
+18	None	clarke_wright_savings_a9f2
+19	None	clarke_wright_savings_a9f2
+20	None	clarke_wright_savings_a9f2
+21	None	clarke_wright_savings_a9f2
+22	None	clarke_wright_savings_a9f2
+23	None	clarke_wright_savings_a9f2
+24	None	clarke_wright_savings_a9f2
+25	None	clarke_wright_savings_a9f2
+26	None	clarke_wright_savings_a9f2
+27	None	clarke_wright_savings_a9f2
+28	None	clarke_wright_savings_a9f2
+29	None	clarke_wright_savings_a9f2
+30	None	clarke_wright_savings_a9f2

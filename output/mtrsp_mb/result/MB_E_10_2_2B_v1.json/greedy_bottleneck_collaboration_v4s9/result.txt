@@ -1,0 +1,32 @@
+-data: src\problems\mtrsp_mb\instances_model3_mb\MB_E_10_2_2B_v1.json
+-current_solution:
+MTRSP-MB Solution (Multi-Base):
+============================================================
+Base Assignments:
+  Base -2: [Tugboat1]
+  Base -1: [Tugboat0]
+
+Tugboat Routes:
+  Tugboat 0 (Base -1): -1 -> Task1 -> Task2 -> 11
+  Tugboat 1 (Base -2): -2 -> Task1 -> 12
+
+Task Assignments:
+  Task 1: Served by [Tugboat0, Tugboat1] from Base-2, Base-1 at 3.30h [COLLABORATIVE]
+  Task 2: Served by [Tugboat0] from Base-1 at 4.88h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 87244.936568
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0, 1], task_id=1, start_time=3.3006)	greedy_bottleneck_collaboration_v4s9
+1	AppendTaskOperator(tugboat_ids=[0], task_id=2, start_time=4.878800000000001)	greedy_bottleneck_collaboration_v4s9
+2	None	greedy_bottleneck_collaboration_v4s9
+3	None	greedy_bottleneck_collaboration_v4s9
+4	None	greedy_bottleneck_collaboration_v4s9
+5	None	greedy_bottleneck_collaboration_v4s9
+6	None	greedy_bottleneck_collaboration_v4s9
+7	None	greedy_bottleneck_collaboration_v4s9
+8	None	greedy_bottleneck_collaboration_v4s9
+9	None	greedy_bottleneck_collaboration_v4s9
+10	None	greedy_bottleneck_collaboration_v4s9

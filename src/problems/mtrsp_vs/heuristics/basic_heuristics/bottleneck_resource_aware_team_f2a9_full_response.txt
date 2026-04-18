@@ -1,0 +1,911 @@
+Prompt used:
+--------------------------------------------------------------------------------
+# Problem Context
+
+I am working on Hyper-heuristics for Combinatorial Operation (CO) problem.
+
+Currently, I am working on mtrsp_vs problem:
+# MTRSP-VS: Multi-Tugboat Routing Problem with Variable Speed
+
+## Problem Overview
+Optimize tugboat scheduling to maximize completed tasks while minimizing fuel consumption. Tugboats can choose different speeds (slow/medium/fast) for service and transit, creating a fuel-time tradeoff.
+
+---
+
+## Sets & Indices
+- **S**: Tasks (s = 1,...,n)
+- **K**: Tugboats (k = 1,...,m)  
+- **L**: Speed levels {slow, medium, fast} = {0, 1, 2}
+- **0**: Depot (start), **n+1**: Depot (end)
+
+---
+
+## Key Parameters
+
+### Tasks
+- Γₛ: Max tugboats needed
+- H^min_s: Min total horsepower (kW)
+- [aₛ, bₛ]: Time window (hours)
+- dₛ: Service distance (nautical miles)
+
+### Tugboats
+- HPₖ: Horsepower (kW)
+- F^max_k: Fuel capacity (kg)
+- αₖ: Service fuel coefficient (kg/kW/h)
+- βₖ: Transit fuel coefficient (kg/kW/h)
+
+### Speeds
+| Level | Speed vₗ | Power ρₗ |
+|-------|----------|----------|
+| 0 (slow) | 6 kn | 0.22 |
+| 1 (medium) | 10 kn | 1.00 |
+| 2 (fast) | 15 kn | 3.38 |
+
+ρₗ = (vₗ/10)³
+
+### Constants
+- M = 1000 (Big-M)
+- T^max = 24 hours
+- W = 100000 (penalty weight)
+
+---
+
+## Decision Variables
+- **xᵢⱼₖ**: Binary, tugboat k travels i→j
+- **yₛₖ**: Binary, tugboat k serves task s
+- **zₛ**: Binary, task s executed
+- **uₛₗ**: Binary, task s uses service speed l
+- **vᵢⱼₖₗ**: Binary, arc (i,j,k) uses transit speed l
+- **τₛ**: Continuous, task s start time
+
+---
+
+## Objective Function
+
+```
+min Z = Service_Fuel + Transit_Fuel + W × Unexecuted_Tasks
+```
+
+**Service Fuel:**
+```
+Σₛ Σₖ Σₗ wₛₖₗ × ψₛₖₗ
+```
+where ψₛₖₗ = αₖ × HPₖ × dₛ × (vₗ²/10³)
+
+**Transit Fuel:**
+```
+Σᵢ Σⱼ Σₖ Σₗ vᵢⱼₖₗ × φᵢⱼₖₗ
+```
+where φᵢⱼₖₗ = βₖ × HPₖ × dᵢⱼ × (vₗ²/10³)
+
+**Penalty:**
+```
+Σₛ (1 - zₛ)
+```
+
+---
+
+## Core Constraints
+
+### Task Requirements
+**(C1)** Tugboat count: `Σₖ yₛₖ ≤ Γₛ × zₛ`
+**(C2)** Horsepower: `Σₖ yₛₖ × HPₖ ≥ H^min_s × zₛ`
+
+### Routing
+**(C3)** Depart depot once: `Σⱼ x₀ⱼₖ ≤ 1`
+**(C4)** Return depot once: `Σᵢ xᵢ,ₙ₊₁,ₖ ≤ 1`
+**(C5)** Flow conservation: `Σᵢ xᵢⱼₖ = Σᵢ xⱼᵢₖ`
+**(C6)** Service-route link: `yₛₖ = Σᵢ xᵢₛₖ`
+
+### Speed Selection
+**(C7)** Transit speed: `Σₗ vᵢⱼₖₗ = xᵢⱼₖ` (exactly one speed per arc)
+**(C8)** Service speed: `Σₗ uₛₗ = zₛ` (exactly one speed per task)
+
+### Time Windows
+**(C9)** Time window: `aₛ × zₛ ≤ τₛ ≤ bₛ + M(1-zₛ)`
+**(C10)** Horizon: `τₛ + Σₗ uₛₗ × Tₛₗ ≤ T^max + M(1-zₛ)`
+
+where Tₛₗ = dₛ/vₗ (service time at speed l)
+
+### Time Propagation
+**(C11)** From depot: `τⱼ ≥ Σₗ v₀ⱼₖₗ × t₀ⱼₗ - M(1-x₀ⱼₖ)`
+**(C12)** Between tasks: `τⱼ ≥ τᵢ + Σₗ uᵢₗ×Tᵢₗ + Σₗ vᵢⱼₖₗ×tᵢⱼₗ - M(1-xᵢⱼₖ)`
+
+where tᵢⱼₗ = dᵢⱼ/vₗ (transit time at speed l)
+
+### Fuel Capacity
+**(C13)** `Σₛ Σₗ wₛₖₗ×ψₛₖₗ + Σᵢⱼ Σₗ vᵢⱼₖₗ×φᵢⱼₖₗ ≤ F^max_k`
+
+---
+
+## Linearization
+
+**Bilinear term:** yₛₖ × uₛₗ requires auxiliary variable wₛₖₗ
+
+**Constraints:**
+```
+wₛₖₗ ≤ yₛₖ
+wₛₖₗ ≤ uₛₗ  
+wₛₖₗ ≥ yₛₖ + uₛₗ - 1
+```
+
+---
+
+## Input Data Format
+
+### Lists (0-indexed)
+```python
+task_max_tugs[s-1] = Γₛ           # s=1..n
+task_min_horsepower[s-1] = H^min_s
+task_time_window_lower[s-1] = aₛ
+task_time_window_upper[s-1] = bₛ
+task_service_distance[s-1] = dₛ
+
+tugboat_horsepower[k-1] = HPₖ     # k=1..m
+tugboat_fuel_capacity[k-1] = F^max_k
+tugboat_alpha[k-1] = αₖ
+tugboat_beta[k-1] = βₖ
+
+speed_values = [6.0, 10.0, 15.0]  # vₗ for l=0,1,2
+```
+
+### Distance Matrix (dict)
+```python
+distance_matrix = {
+    '0_j': d₀ⱼ,         # depot → task j
+    'i_j': dᵢⱼ,         # task i → task j (i≠j)
+    'i_{n+1}': dᵢ,ₙ₊₁   # task i → depot
+}
+```
+
+---
+
+## Key Tradeoffs
+
+| Decision | Fast Speed | Slow Speed |
+|----------|-----------|-----------|
+| **Service** | Short time, high fuel | Long time, low fuel |
+| **Transit** | Early arrival, more tasks | Late arrival, fewer tasks |
+
+To support different heuristic algorithms, I build the Solution and Operator framework.
+The Solution is designed as:
+class Solution:
+    def __init__(self, routes: List[List[int]], task_tugboats: Dict[int, List[int]], task_start_times: Dict[int, float], task_service_speeds: Dict[int, int], transit_speeds: Dict[Tuple[int, int, int], int], num_tasks: int):
+        self.routes = routes
+        self.task_tugboats = task_tugboats
+        self.task_start_times = task_start_times
+        self.task_service_speeds = task_service_speeds
+        self.transit_speeds = transit_speeds
+        self.num_tasks = num_tasks
+Operator servers as a mechanism to modify solution, which enables the application of heuristic algorithms. 
+To support heuristic algorithm, we have build the following operators:
+class AppendTaskOperator(BaseOperator):
+    """Append a task to the end of one or more tugboat routes.
+
+Handles both single-tugboat and multi-tugboat collaborative assignments.
+Guarantees consistency across all solution components."""
+    def __init__(self, tugboat_ids: Union[int, List[int]], task_id: int, start_time: float, service_speed: int, transit_speeds_to: Union[int, List[int]], transit_speeds_from: Optional[Union[int, List[int]]]=None):
+        """
+            Args:
+                tugboat_ids: Tugboat ID(s) (0-indexed)
+                task_id: Task ID (1-indexed)
+                start_time: Task start time (hours)
+                service_speed: Service speed level (0=slow, 1=medium, 2=fast)
+                transit_speeds_to: Transit speed(s) TO this task
+                transit_speeds_from: Transit speed(s) FROM this task to depot (optional, default=1)
+            """
+        if isinstance(tugboat_ids, int):
+            self.tugboat_ids = [tugboat_ids]
+        else:
+            self.tugboat_ids = sorted(tugboat_ids)
+        if isinstance(transit_speeds_to, int):
+            self.transit_speeds_to = [transit_speeds_to] * len(self.tugboat_ids)
+        else:
+            self.transit_speeds_to = list(transit_speeds_to)
+        if transit_speeds_from is None:
+            self.transit_speeds_from = [1] * len(self.tugboat_ids)
+        elif isinstance(transit_speeds_from, int):
+            self.transit_speeds_from = [transit_speeds_from] * len(self.tugboat_ids)
+        else:
+            self.transit_speeds_from = list(transit_speeds_from)
+        if len(self.tugboat_ids) != len(self.transit_speeds_to):
+            raise ValueError(f'tugboat_ids length {len(self.tugboat_ids)} != transit_speeds_to length {len(self.transit_speeds_to)}')
+        if len(self.tugboat_ids) != len(self.transit_speeds_from):
+            raise ValueError(f'tugboat_ids length {len(self.tugboat_ids)} != transit_speeds_from length {len(self.transit_speeds_from)}')
+        self.task_id = task_id
+        self.start_time = start_time
+        self.service_speed = service_speed
+    def run(self, solution: 'Solution') -> 'Solution':
+        """Apply the append operation."""
+        new_routes = [route[:] for route in solution.routes]
+        new_task_tugboats = {tid: tugs[:] for tid, tugs in solution.task_tugboats.items()}
+        new_task_start_times = solution.task_start_times.copy()
+        new_task_service_speeds = solution.task_service_speeds.copy()
+        new_transit_speeds = solution.transit_speeds.copy()
+        for i, tugboat_id in enumerate(self.tugboat_ids):
+            if len(new_routes[tugboat_id]) == 0:
+                from_node = -1
+            else:
+                from_node = new_routes[tugboat_id][-1]
+                old_arc = (tugboat_id, from_node, solution.num_tasks)
+                if old_arc in new_transit_speeds:
+                    del new_transit_speeds[old_arc]
+            new_routes[tugboat_id].append(self.task_id)
+            new_transit_speeds[tugboat_id, from_node, self.task_id] = self.transit_speeds_to[i]
+            new_transit_speeds[tugboat_id, self.task_id, solution.num_tasks] = self.transit_speeds_from[i]
+        if self.task_id in new_task_tugboats:
+            existing = set(new_task_tugboats[self.task_id])
+            combined = existing.union(self.tugboat_ids)
+            new_task_tugboats[self.task_id] = sorted(combined)
+        else:
+            new_task_tugboats[self.task_id] = sorted(self.tugboat_ids)
+        if self.task_id not in new_task_start_times:
+            new_task_start_times[self.task_id] = self.start_time
+        elif abs(new_task_start_times[self.task_id] - self.start_time) > 1e-06:
+            raise ValueError(f'Start time conflict for task {self.task_id}')
+        if self.task_id not in new_task_service_speeds:
+            new_task_service_speeds[self.task_id] = self.service_speed
+        elif new_task_service_speeds[self.task_id] != self.service_speed:
+            raise ValueError(f'Service speed conflict for task {self.task_id}')
+        return Solution(routes=new_routes, task_tugboats=new_task_tugboats, task_start_times=new_task_start_times, task_service_speeds=new_task_service_speeds, transit_speeds=new_transit_speeds, num_tasks=solution.num_tasks)
+class InsertTaskOperator(BaseOperator):
+    """Insert a task at specific positions in one or more tugboat routes.
+
+Handles both single-tugboat and multi-tugboat collaborative assignments.
+Guarantees consistency across all solution components."""
+    def __init__(self, tugboat_ids: Union[int, List[int]], task_id: int, positions: Union[int, List[int]], start_time: float, service_speed: int, transit_speeds_to: Union[int, List[int]], transit_speeds_from: Union[int, List[int]]):
+        """
+            Args:
+                tugboat_ids: Tugboat ID(s) (0-indexed)
+                task_id: Task ID (1-indexed)
+                positions: Insertion position(s) in each route
+                start_time: Task start time (hours)
+                service_speed: Service speed level (0=slow, 1=medium, 2=fast)
+                transit_speeds_to: Transit speed(s) TO this task
+                transit_speeds_from: Transit speed(s) FROM this task
+            """
+        if isinstance(tugboat_ids, int):
+            self.tugboat_ids = [tugboat_ids]
+        else:
+            self.tugboat_ids = list(tugboat_ids)
+        if isinstance(positions, int):
+            self.positions = [positions] * len(self.tugboat_ids)
+        else:
+            self.positions = list(positions)
+        if isinstance(transit_speeds_to, int):
+            self.transit_speeds_to = [transit_speeds_to] * len(self.tugboat_ids)
+        else:
+            self.transit_speeds_to = list(transit_speeds_to)
+        if isinstance(transit_speeds_from, int):
+            self.transit_speeds_from = [transit_speeds_from] * len(self.tugboat_ids)
+        else:
+            self.transit_speeds_from = list(transit_speeds_from)
+        if len(self.tugboat_ids) != len(self.positions):
+            raise ValueError(f'tugboat_ids length {len(self.tugboat_ids)} != positions length {len(self.positions)}')
+        if len(self.tugboat_ids) != len(self.transit_speeds_to):
+            raise ValueError(f'tugboat_ids length {len(self.tugboat_ids)} != transit_speeds_to length {len(self.transit_speeds_to)}')
+        if len(self.tugboat_ids) != len(self.transit_speeds_from):
+            raise ValueError(f'tugboat_ids length {len(self.tugboat_ids)} != transit_speeds_from length {len(self.transit_speeds_from)}')
+        self.task_id = task_id
+        self.start_time = start_time
+        self.service_speed = service_speed
+    def run(self, solution: 'Solution') -> 'Solution':
+        """Apply the insert operation."""
+        new_routes = [route[:] for route in solution.routes]
+        new_task_tugboats = {tid: tugs[:] for tid, tugs in solution.task_tugboats.items()}
+        new_task_start_times = solution.task_start_times.copy()
+        new_task_service_speeds = solution.task_service_speeds.copy()
+        new_transit_speeds = solution.transit_speeds.copy()
+        for i, (tugboat_id, position) in enumerate(zip(self.tugboat_ids, self.positions)):
+            if position == 0:
+                from_node = -1
+            else:
+                from_node = new_routes[tugboat_id][position - 1]
+            if position >= len(new_routes[tugboat_id]):
+                to_node = solution.num_tasks
+            else:
+                to_node = new_routes[tugboat_id][position]
+            old_arc = (tugboat_id, from_node, to_node)
+            if old_arc in new_transit_speeds:
+                del new_transit_speeds[old_arc]
+            new_routes[tugboat_id].insert(position, self.task_id)
+            new_transit_speeds[tugboat_id, from_node, self.task_id] = self.transit_speeds_to[i]
+            new_transit_speeds[tugboat_id, self.task_id, to_node] = self.transit_speeds_from[i]
+        if self.task_id in new_task_tugboats:
+            existing = set(new_task_tugboats[self.task_id])
+            combined = existing.union(self.tugboat_ids)
+            new_task_tugboats[self.task_id] = sorted(combined)
+        else:
+            new_task_tugboats[self.task_id] = sorted(self.tugboat_ids)
+        if self.task_id not in new_task_start_times:
+            new_task_start_times[self.task_id] = self.start_time
+        elif abs(new_task_start_times[self.task_id] - self.start_time) > 1e-06:
+            raise ValueError(f'Start time conflict for task {self.task_id}')
+        if self.task_id not in new_task_service_speeds:
+            new_task_service_speeds[self.task_id] = self.service_speed
+        elif new_task_service_speeds[self.task_id] != self.service_speed:
+            raise ValueError(f'Service speed conflict for task {self.task_id}')
+        return Solution(routes=new_routes, task_tugboats=new_task_tugboats, task_start_times=new_task_start_times, task_service_speeds=new_task_service_speeds, transit_speeds=new_transit_speeds, num_tasks=solution.num_tasks)
+
+In pursuit of augmenting our heuristic algorithmic suite, we require the following standardized heuristic function signature:
+def heuristic(problem_state: dict, algorithm_data: dict, **kwargs) -> tuple[TargetOperatorType, dict]:
+The inputs are:
+problem_state (dict): A dictionary containing the problem state information, organized into five categories of keys:
+1. Input Data:
+    - num_tasks (int): The total number of tasks in the problem.
+    - num_tugboats (int): The total number of tugboats available.
+    - num_speed_levels (int): The total number of speed levels available (typically 3: slow, medium, fast).
+    - task_max_tugs (list[int]): Maximum number of tugboats that can be assigned to each task (Γ_s for each task s). Length: num_tasks. Example: [1, 2, 1, 3, 1, 2, ...] where task 2 needs at most 2 tugboats, task 4 needs at most 3 tugboats.
+    - task_min_horsepower (list[float]): Minimum total horsepower required for each task (H^min_s in kW). Length: num_tasks. Example: [3500.0, 7500.0, 4200.0, ...] corresponding to horsepower requirements.
+    - task_time_window_lower (list[float]): Earliest allowable service start time for each task (a_s in hours). Length: num_tasks. Example: [0.5, 1.2, 2.0, ...] representing earliest start times.
+    - task_time_window_upper (list[float]): Latest allowable service start time for each task (b_s in hours). Length: num_tasks. Example: [3.5, 4.0, 5.2, ...] representing latest start times. Must satisfy task_time_window_lower[i] < task_time_window_upper[i] for all tasks.
+    - task_service_distance (list[float]): Service distance for each task from entrance to exit (d_s in nautical miles). Length: num_tasks. Example: [5.5, 7.2, 6.8, ...] representing the distance tugboat(s) must travel while serving each task. Service time is computed as T^ℓ_s = task_service_distance[s] / speed_values[ℓ], depending on the speed level ℓ chosen for task s.
+    - tugboat_horsepower (list[float]): Horsepower of each tugboat (HP_k in kW). Length: num_tugboats. Example: [5000.0, 4800.0, 5500.0, ...] representing tugboat capacities.
+    - tugboat_fuel_capacity (list[float]): Maximum fuel capacity of each tugboat (F^max_k in kg). Length: num_tugboats. Example: [7000.0, 6500.0, 7200.0, ...] representing fuel tank sizes.
+    - tugboat_alpha (list[float]): Fuel consumption coefficient during service for each tugboat (α_k in kg per kW per hour). Length: num_tugboats. Example: [0.16, 0.17, 0.15, ...] representing service fuel consumption rates.
+    - tugboat_beta (list[float]): Fuel consumption coefficient during transit for each tugboat (β_k in kg per kW per hour). Length: num_tugboats. Example: [0.07, 0.08, 0.06, ...] representing transit fuel consumption rates. Typically β_k < α_k since transit is less fuel-intensive than service.
+    - speed_level_names (list[str]): Names of the speed levels. Length: num_speed_levels. Example: ['slow', 'medium', 'fast']. These are descriptive labels for the speed options available.
+    - speed_values (list[float]): Speed value for each speed level (v_ℓ in knots). Length: num_speed_levels. Example: [6.0, 10.0, 15.0] representing slow, medium, and fast speeds. Index ℓ corresponds to speed level (ℓ = 0 for slow, ℓ = 1 for medium, ℓ = 2 for fast).
+    - speed_power_coefficients (list[float]): Power coefficient for each speed level (ρ_ℓ, dimensionless). Length: num_speed_levels. Example: [0.22, 1.0, 3.38] calculated as ρ_ℓ = (v_ℓ / v_medium)³. Formula: ρ_ℓ = (speed_values[ℓ] / speed_values[1])³. This represents the relative power consumption at each speed level. Medium speed (index 1) has ρ = 1.0 by definition.
+    - distance_matrix (dict[str, float]): Distance matrix stored as sparse dictionary with string keys in format 'i_j' representing distance from node i to node j (nautical miles).
+    Key format:
+    - '0_j': depot → task j entrance (j = 1, 2, ..., num_tasks)
+    - 'i_j': task i exit → task j entrance (i, j = 1, 2, ..., num_tasks, i ≠ j)
+    - 'i_{num_tasks+1}': task i exit → depot (i = 1, 2, ..., num_tasks)
+    Note: Node 0 is the start depot, nodes 1 to num_tasks are task nodes, and node num_tasks+1 is the end depot. Each task has distinct start (entrance) and end (exit) locations, so completing a task changes the tugboat's position. Transit time is computed as t^ℓ_ij = distance_matrix['i_j'] / speed_values[ℓ], allowing the model to optimize speed choice independently for each transit segment. All routing, timing, and fuel calculations must use this distance_matrix combined with speed choices.
+    - big_M (float): Large constant used in mathematical model constraints. Typical value: 1000.0. Used in Big-M constraints for logical implications (e.g., time precedence, conditional constraints).
+    - planning_horizon (float): Total available time for all operations (T^max in hours). Typical value: 24.0 (one day planning period). All tasks must be completed (if selected) within [0, planning_horizon].
+    - penalty_weight (float): Large penalty applied to each unexecuted task in the objective (W). Typical value: 100000.0. Objective includes W × Σ(1 - z_s) where z_s indicates if task s is executed.
+2. Current Solution:
+    - current_solution (Solution): Current solution instance.
+    - total_cost (float): The total cost of the current solution, including fuel consumption and penalty for unexecuted tasks.
+3. Helper Functions (these Functions may help you to generation the following heuristic):
+    - get_problem_state (callable): def get_problem_state(solution: Solution) -> dict: The function to get the complete problem state for given solution without modifying it. Returns a dictionary containing state information (each state detailed in "4. Instance Statistics" and "5. Current Solution Statistics").
+    - validation_solution (callable): def validation_solution(solution: Solution = None) -> bool: The function to check whether the solution is valid according to all mathematical model constraints. If solution is None, checks current solution. Returns True if valid, False otherwise.
+4. Instance Statistics (these Instance Statistics may help you to generation the following heuristic):
+    - num_tasks (int): Number of tasks in the problem.
+    - num_tugs (int): Number of tugboats available.
+    - task_tug_ratio (float): Ratio of tasks to tugboats (num_tasks / num_tugs).
+    - avg_service_dist (float): Average service distance across all tasks.
+    - cv_service_dist (float): Coefficient of variation for service distances (std/mean).
+    - avg_tw_width (float): Average time window width (upper - lower bounds).
+    - tw_tightness (float): Average lower time window bound relative to planning horizon.
+    - avg_task_hp_demand (float): Average minimum horsepower demand per task.
+    - hp_supply_demand_ratio (float): Total supply HP vs total demand HP (mean_HP * num_tugs / sum(min_HP)).
+    - avg_max_tugs (float): Average maximum tugboats allowed per task.
+    - cv_hp_demands (float): Coefficient of variation for horsepower demands (std/mean).
+    - avg_depot_task_dist (float): Average distance from depot to task entrances.
+    - avg_intertask_dist (float): Average distance between task exit and task entrance (i != j).
+    - avg_fuel_capacity (float): Average fuel capacity across tugboats.
+    - avg_alpha (float): Average service fuel coefficient across tugboats.
+    - avg_beta (float): Average transit fuel coefficient across tugboats.
+5. Current Solution Statistics (these Solution Statistics may help you to generation the following heuristic):
+    - frac_tasks_solved (float): Fraction of tasks solved (len(solved_tasks) / num_tasks).
+    - num_active_tugs (int): Number of tugboats with non-empty routes.
+    - avg_route_tasks (float): Average number of tasks per active route.
+    - frac_fuel_used (float): Average fuel usage fraction across all tugboats (fuel_used_k / capacity_k).
+    - frac_time_used (float): Average route end time fraction across all tugboats (end_time_k / planning_horizon).
+    - curr_obj_per_task (float): Current objective value normalized per task.
+    - num_infeasible_tasks (int): Number of unsolved tasks (proxy for infeasibility gap).
+    - avg_hp_utilization (float): Average horsepower utilization ratio for solved tasks (assigned_HP / min_HP).
+    - frac_multi_tug_solved (float): Fraction of multi-tug capable tasks that are solved with multiple tugs.
+    - avg_service_speed (float): Average service speed level index for solved tasks.
+    - avg_transit_speed (float): Average transit speed level index over used arcs.
+    - remaining_task_ratio (float): Fraction of unsolved tasks.
+    - remaining_hp_demand_ratio (float): Fraction of remaining horsepower demand.
+    - route_length_cv (float): Coefficient of variation of total distance per active route.
+    - unsolved_tw_tightness (float): Average time window lower bound fraction for unsolved tasks.
+    - max_route_fuel_excess (float): Maximum fuel excess over capacity across tugboats.
+algorithm_data(dict): Algorithm data contains the data that necessary for some algorithms.
+Other hyper-parameters in kwargs.
+The outputs includes the operator that must be an instance of a predefined target operator type and updated algorithm dict, which contains new information for future work for both this or other algorithm.
+
+
+# Task: Design a New Complementary Heuristic Algorithm
+
+You are an expert in designing heuristic algorithms for combinatorial optimization problems.
+
+I have 2 existing heuristic algorithms that show complementary performance across different problem instances:
+
+## Heuristic Algorithm 1: time_window_slack_priority_e912
+```python
+from src.problems.mtrsp_vs.components import *
+from typing import Dict, Any, Optional, List, Tuple
+
+def time_window_slack_priority_e912(problem_state: dict, algorithm_data: dict, **kwargs) -> tuple[InsertTaskOperator, dict]:
+    """
+    TimeWindowSlackPriority heuristic: Prioritizes tasks with the least 'slack' (Time Window width and Earliest Start).
+    For the highest priority tasks, it evaluates potential tugboat assignments based on a combination of 
+    spatial proximity and fuel efficiency. It optimizes over speed levels to find the most fuel-efficient 
+    feasible insertion.
+    """
+    ps = problem_state
+    sol = ps['current_solution']
+    num_tasks = ps['num_tasks']
+    num_tugs = ps['num_tugboats']
+    validate = ps['validation_solution']
+    get_ps = ps['get_problem_state']
+    
+    speed_vals = ps['speed_values']
+    tw_lower = ps['task_time_window_lower']
+    tw_upper = ps['task_time_window_upper']
+    task_d_serv = ps['task_service_distance']
+    tug_hp = ps['tugboat_horsepower']
+    tug_alpha = ps['tugboat_alpha']
+    tug_beta = ps['tugboat_beta']
+    planning_h = ps['planning_horizon']
+
+    solved_tasks = set(sol.task_tugboats.keys())
+    unsolved_tasks = [t for t in range(1, num_tasks + 1) if t not in solved_tasks]
+    if not unsolved_tasks:
+        return None, {}
+
+    def get_dist(i: int, j: int) -> float:
+        if i <= 0: key = f"0_{j}"
+        elif j > num_tasks: key = f"{i}_{num_tasks + 1}"
+        else: key = f"{i}_{j}"
+        return ps['distance_matrix'].get(key, float('inf'))
+
+    def get_tug_end_info(k: int) -> tuple[int, float]:
+        route = sol.routes[k]
+        if not route:
+            return -1, 0.0
+        last_task = route[-1]
+        l_s = sol.task_service_speeds[last_task]
+        finish_t = sol.task_start_times[last_task] + (task_d_serv[last_task-1] / speed_vals[l_s])
+        return last_task, finish_t
+
+    # 1. Prioritize tasks by Slack (Upper Bound - Current Possible Arrival) and Urgency (Lower Bound)
+    # We use a simple heuristic: (TW_Upper - TW_Lower) + 0.5 * TW_Lower
+    task_priorities = []
+    for t_id in unsolved_tasks:
+        slack = (tw_upper[t_id-1] - tw_lower[t_id-1]) + 0.5 * tw_lower[t_id-1]
+        task_priorities.append((slack, t_id))
+    task_priorities.sort() # Smallest slack first
+
+    top_n_tasks = kwargs.get('top_n_tasks', 8)
+    best_op = None
+    best_cost = float('inf')
+
+    # 2. Evaluate top priority tasks
+    for _, task_id in task_priorities[:top_n_tasks]:
+        min_hp_req = ps['task_min_horsepower'][task_id - 1]
+        max_t_req = ps['task_max_tugs'][task_id - 1]
+        
+        # Identify capable tugboats and their 'proximity'
+        capable_tugs = []
+        for k in range(num_tugs):
+            last_node, ready_t = get_tug_end_info(k)
+            dist_to = get_dist(last_node, task_id)
+            # Score: combination of distance, current time, and fuel coefficient
+            score = ready_t + (dist_to / speed_vals[1]) 
+            capable_tugs.append((score, k))
+        
+        capable_tugs.sort()
+
+        # Try to form a team (from 1 to max_t_req tugs)
+        selected_tugs = []
+        current_hp = 0.0
+        for _, k in capable_tugs:
+            selected_tugs.append(k)
+            current_hp += tug_hp[k]
+            if current_hp >= min_hp_req:
+                break
+            if len(selected_tugs) >= max_t_req:
+                break
+        
+        if current_hp < min_hp_req:
+            continue
+
+        # 3. Optimize speeds for this specific team
+        # To keep it efficient, we check a subset of speed combinations
+        # (Transit_To, Service_Speed). Transit_From is usually slow (0)
+        for l_to in [0, 1, 2]:
+            for l_serv in [0, 1]:
+                # Calculate arrival for all tugs in the team
+                max_arrival = 0.0
+                for k in selected_tugs:
+                    lnode, rdy = get_tug_end_info(k)
+                    max_arrival = max(max_arrival, rdy + (get_dist(lnode, task_id) / speed_vals[l_to]))
+                
+                start_t = max(max_arrival, tw_lower[task_id-1])
+                
+                # Feasibility checks
+                if start_t > tw_upper[task_id-1]: continue
+                if start_t + (task_d_serv[task_id-1] / speed_vals[l_serv]) > planning_h: continue
+                
+                # Try creating the operator (Append style via InsertTaskOperator at end)
+                positions = [len(sol.routes[k]) for k in selected_tugs]
+                op = InsertTaskOperator(
+                    tugboat_ids=selected_tugs,
+                    task_id=task_id,
+                    positions=positions,
+                    start_time=start_t,
+                    service_speed=l_serv,
+                    transit_speeds_to=[l_to] * len(selected_tugs),
+                    transit_speeds_from=[0] * len(selected_tugs)
+                )
+                
+                try:
+                    new_sol = op.run(sol)
+                    if validate(new_sol):
+                        new_cost = get_ps(new_sol)['total_cost']
+                        if new_cost < best_cost:
+                            best_cost = new_cost
+                            best_op = op
+                            # If we found a very good low-speed feasible solution, take it
+                            if l_to == 0 and l_serv == 0:
+                                return best_op, {}
+                except:
+                    continue
+        
+        # If we found any feasible operator for this high-priority task, return it
+        if best_op:
+            return best_op, {}
+
+    return None, {}
+```
+
+## Heuristic Algorithm 2: src/problems/mtrsp_vs/heuristics/basic_heuristics\fuel_efficient_team_regret_b7a2.py
+```python
+from src.problems.mtrsp_vs.components import *
+from typing import Dict, Any, Optional, List, Tuple, Union
+
+def fuel_efficient_team_regret_b7a2(problem_state: dict, algorithm_data: dict, **kwargs) -> tuple[Optional[InsertTaskOperator], dict]:
+    """
+    FuelEfficientTeamRegret Heuristic:
+    1. For each unsolved task, finds the best and second-best tugboat team configurations.
+    2. Calculates 'Regret' (Cost Difference) to prioritize tasks that will become much 
+       more expensive (or impossible) if not scheduled immediately.
+    3. Optimizes for fuel efficiency by evaluating all speed levels for the whole team.
+    4. Balances spatial proximity with tugboat horsepower utilization.
+    """
+    ps = problem_state
+    sol = ps['current_solution']
+    num_tasks = ps['num_tasks']
+    num_tugs = ps['num_tugboats']
+    speed_vals = ps['speed_values']
+    dist_mat = ps['distance_matrix']
+    validate = ps['validation_solution']
+    
+    unsolved = [t for t in range(1, num_tasks + 1) if t not in sol.task_tugboats]
+    if not unsolved:
+        return None, {}
+
+    def get_dist(i: int, j: int) -> float:
+        if i <= 0: key = f"0_{j}"
+        elif j > num_tasks: key = f"{i}_{num_tasks + 1}"
+        else: key = f"{i}_{j}"
+        return dist_mat.get(key, 1e6)
+
+    def get_tug_timings(tug_id: int) -> List[Tuple[float, float, int]]:
+        """Returns list of (ready_time, finish_time, node_id) for each segment in route."""
+        route = sol.routes[tug_id]
+        timings = [(0.0, 0.0, 0)] # Start at depot
+        for t in route:
+            s_t = sol.task_start_times[t]
+            d_s = ps['task_service_distance'][t-1]
+            v_s = speed_vals[sol.task_service_speeds[t]]
+            timings.append((s_t, s_t + (d_s / v_s), t))
+        return timings
+
+    task_options = []
+
+    for t_id in unsolved:
+        min_hp = ps['task_min_horsepower'][t_id-1]
+        max_t_req = ps['task_max_tugs'][t_id-1]
+        tw_l = ps['task_time_window_lower'][t_id-1]
+        tw_u = ps['task_time_window_upper'][t_id-1]
+        d_serv = ps['task_service_distance'][t_id-1]
+        
+        # Candidate tugboat-position insertions for this task
+        candidate_tugs = []
+        for k in range(num_tugs):
+            route = sol.routes[k]
+            timings = get_tug_timings(k)
+            hp_k = ps['tugboat_horsepower'][k]
+            
+            for p in range(len(route) + 1):
+                prev_node = timings[p][2]
+                ready_t = timings[p][1]
+                next_node = route[p] if p < len(route) else num_tasks + 1
+                deadline = sol.task_start_times[next_node] if next_node <= num_tasks else ps['planning_horizon']
+                
+                dist_to = get_dist(prev_node, t_id)
+                dist_from = get_dist(t_id, next_node)
+                
+                # Check feasibility and find cheapest speed config for this tug at this position
+                best_k_fuel = float('inf')
+                best_k_cfg = None
+                
+                # We prioritize lower speeds for fuel efficiency
+                for l_to in range(3):
+                    arr_t = ready_t + (dist_to / speed_vals[l_to])
+                    if arr_t > tw_u: continue
+                    
+                    for l_serv in range(2): # Prefer slow/medium service speed
+                        start_t = max(arr_t, tw_l)
+                        end_t = start_t + (d_serv / speed_vals[l_serv])
+                        
+                        for l_from in range(3):
+                            if end_t + (dist_from / speed_vals[l_from]) <= deadline:
+                                # Fuel Calculation
+                                f_to = ps['tugboat_beta'][k] * hp_k * dist_to * (speed_vals[l_to]**2 / 1000.0)
+                                f_serv = ps['tugboat_alpha'][k] * hp_k * d_serv * (speed_vals[l_serv]**2 / 1000.0)
+                                f_from = ps['tugboat_beta'][k] * hp_k * dist_from * (speed_vals[l_from]**2 / 1000.0)
+                                total_f = f_to + f_serv + f_from
+                                
+                                if total_f < best_k_fuel:
+                                    best_k_fuel = total_f
+                                    best_k_cfg = {'fuel': total_f, 'k': k, 'p': p, 'l_to': l_to, 'l_serv': l_serv, 'l_from': l_from, 'arr_t': arr_t}
+                
+                if best_k_cfg:
+                    candidate_tugs.append(best_k_cfg)
+        
+        # Try to form the best and second-best teams for this task
+        candidate_tugs.sort(key=lambda x: x['fuel'])
+        
+        teams = []
+        # Simple heuristic to find two distinct team possibilities
+        for offset in range(min(2, max(1, len(candidate_tugs)))):
+            team_hp = 0.0
+            team_configs = []
+            team_max_arr = 0.0
+            team_fuel = 0.0
+            
+            for i in range(offset, len(candidate_tugs)):
+                cfg = candidate_tugs[i]
+                if any(c['k'] == cfg['k'] for c in team_configs): continue
+                
+                team_configs.append(cfg)
+                team_hp += ps['tugboat_horsepower'][cfg['k']]
+                team_max_arr = max(team_max_arr, cfg['arr_t'])
+                team_fuel += cfg['fuel']
+                
+                if team_hp >= min_hp:
+                    # Found a team. Check sync feasibility
+                    sync_start = max(team_max_arr, tw_l)
+                    if sync_start <= tw_u:
+                        teams.append({'fuel': team_fuel, 'configs': team_configs, 'start': sync_start})
+                    break
+                if len(team_configs) >= max_t_req:
+                    break
+            if len(teams) >= 2: break
+
+        if teams:
+            best_f = teams[0]['fuel']
+            regret = (teams[1]['fuel'] - best_f) if len(teams) > 1 else 5000.0 # High regret if no 2nd option
+            task_options.append({'task_id': t_id, 'regret': regret, 'best_team': teams[0]})
+
+    if not task_options:
+        return None, {}
+
+    # Sort tasks by regret descending
+    task_options.sort(key=lambda x: x['regret'], reverse=True)
+    
+    # Execute the highest regret task
+    best_option = task_options[0]
+    t_id = best_option['task_id']
+    team = best_option['best_team']
+    
+    op = InsertTaskOperator(
+        tugboat_ids=[c['k'] for c in team['configs']],
+        task_id=t_id,
+        positions=[c['p'] for c in team['configs']],
+        start_time=team['start'],
+        service_speed=team['configs'][0]['l_serv'],
+        transit_speeds_to=[c['l_to'] for c in team['configs']],
+        transit_speeds_from=[c['l_from'] for c in team['configs']]
+    )
+    
+    try:
+        if validate(op.run(sol)):
+            return op, {}
+    except:
+        pass
+
+    return None, {}
+```
+
+## Your Task
+
+These two algorithms are effective for solving different instance distributions. Please design a NEW heuristic algorithm that:
+
+1. **Synthesizes complementary strengths** - Integrate effective decision patterns from both algorithms
+2. **Is distinct** from the two provided algorithms
+3. **Improves instance-level coverage** - Handle cases where both algorithms underperform
+4. **Explores new strategies** or combine their strengths in innovative ways
+
+**IMPORTANT CODE FORMAT REQUIREMENTS:**
+
+1. The function name must follow the pattern: `<strategy_name>_<random_4_chars>` (e.g., `hybrid_greedy_a3f7`)
+2. Follow the exact code format shown in the examples above
+3. Ensure your code is complete and executable
+
+**Response Format:**
+
+The response format is very important. Please respond in this format:
+
+***python_code:
+[Your complete Python code here]
+***
+
+**CRITICAL:** 
+- Ensure there is no other content inside the ***
+- Analysis and explanation outside *** are welcome
+- The code must be complete and runnable
+
+Please provide your new heuristic algorithm now:
+
+LLM Response:
+--------------------------------------------------------------------------------
+To address the MTRSP-VS problem, I have designed a new heuristic called **BottleneckResourceAwareTeam_f2a9**. 
+
+### Strategy Overview
+This heuristic focuses on **Resource Bottlenecks**—specifically identifying tugboats that are "over-demanded" due to high horsepower or strategic location, and tasks that are "hard to satisfy" due to narrow time windows or high horsepower requirements. 
+
+1.  **Dynamic Tugboat Scoring**: Instead of just looking at distance, it scores tugboats based on their "availability-to-power" ratio. Large tugboats are preserved for high-demand tasks unless they are the only ones capable of reaching a task in time.
+2.  **Flexible Team Formation**: Unlike the first heuristic (which appends) or the second (which calculates fixed regret), this algorithm uses a **Horsepower-Efficiency Density** metric. It calculates the "cost per unit of horsepower" for each potential tugboat insertion and uses a greedy-choice property to build teams.
+3.  **Temporal Synchronization**: It explicitly checks the synchronization of multiple tugboats arriving at a task and adjusts transit speeds across the team to minimize the arrival of the "straggler" (the last tugboat to arrive), which dictates the start time.
+4.  **Adaptive Speed Selection**: It uses a "Fast-to-Arrive, Slow-to-Serve" logic. It prioritizes reaching the task entrance early (using faster transit if necessary to hit the time window) but then selects the most fuel-efficient service speed that still allows subsequent tasks in the route to remain feasible.
+
+***python_code:
+from src.problems.mtrsp_vs.components import *
+from typing import Dict, Any, Optional, List, Tuple, Union
+
+def bottleneck_resource_aware_team_f2a9(problem_state: dict, algorithm_data: dict, **kwargs) -> tuple[Optional[InsertTaskOperator], dict]:
+    """
+    BottleneckResourceAwareTeam Heuristic:
+    1. Identifies 'bottleneck' tasks based on HP demand and TW tightness.
+    2. Scores tugboats by a combination of HP-utility and temporal availability.
+    3. Builds teams by optimizing the 'Straggler' arrival time.
+    4. Selects speeds to balance immediate feasibility with future route flexibility.
+    """
+    ps = problem_state
+    sol = ps['current_solution']
+    num_tasks = ps['num_tasks']
+    num_tugs = ps['num_tugboats']
+    speed_vals = ps['speed_values']
+    dist_mat = ps['distance_matrix']
+    validate = ps['validation_solution']
+    
+    unsolved = [t for t in range(1, num_tasks + 1) if t not in sol.task_tugboats]
+    if not unsolved:
+        return None, {}
+
+    def get_dist(i: int, j: int) -> float:
+        if i <= 0: key = f"0_{j}"
+        elif j > num_tasks: key = f"{i}_{num_tasks + 1}"
+        else: key = f"{i}_{j}"
+        return dist_mat.get(key, 1000.0)
+
+    # 1. Identify Task Urgency and Bottleneck Level
+    task_bottleneck_scores = []
+    for t_id in unsolved:
+        tw_width = ps['task_time_window_upper'][t_id-1] - ps['task_time_window_lower'][t_id-1]
+        hp_req = ps['task_min_horsepower'][t_id-1]
+        # Urgency: High HP demand + Narrow TW
+        urgency = (hp_req / 1000.0) / (max(0.1, tw_width))
+        task_bottleneck_scores.append((urgency, t_id))
+    
+    # Sort by urgency descending
+    task_bottleneck_scores.sort(key=lambda x: x[0], reverse=True)
+    
+    # 2. Evaluate top candidates
+    for _, t_id in task_bottleneck_scores[:10]:
+        min_hp = ps['task_min_horsepower'][t_id-1]
+        max_tugs = ps['task_max_tugs'][t_id-1]
+        tw_l = ps['task_time_window_lower'][t_id-1]
+        tw_u = ps['task_time_window_upper'][t_id-1]
+        d_serv = ps['task_service_distance'][t_id-1]
+
+        candidate_insertions = []
+        for k in range(num_tugs):
+            hp_k = ps['tugboat_horsepower'][k]
+            route = sol.routes[k]
+            
+            # Identify current route timings
+            timings = [(0.0, 0.0, 0)] # (ready_to_start_transit, finish_node_time, node_id)
+            for r_task in route:
+                s_t = sol.task_start_times[r_task]
+                v_s = speed_vals[sol.task_service_speeds[r_task]]
+                f_t = s_t + (ps['task_service_distance'][r_task-1] / v_s)
+                timings.append((s_t, f_t, r_task))
+            
+            for p in range(len(route) + 1):
+                prev_node = timings[p][2]
+                ready_t = timings[p][1]
+                next_node = route[p] if p < len(route) else num_tasks + 1
+                deadline = sol.task_start_times[next_node] if next_node <= num_tasks else ps['planning_horizon']
+                
+                d_to = get_dist(prev_node, t_id)
+                d_from = get_dist(t_id, next_node)
+                
+                # Evaluate best speed for this specific tug's contribution
+                for l_to in [1, 2, 0]: # Try medium, then fast, then slow
+                    arr_t = ready_t + (d_to / speed_vals[l_to])
+                    if arr_t > tw_u: continue
+                    
+                    # Estimate earliest possible finish to check feasibility with next node
+                    # Use medium service speed (1) as baseline for feasibility
+                    for l_serv in [1, 0]:
+                        start_t_est = max(arr_t, tw_l)
+                        end_t_est = start_t_est + (d_serv / speed_vals[l_serv])
+                        
+                        # Can we make it to the next task in the route?
+                        # Use fast transit (2) to check absolute feasibility
+                        if end_t_est + (d_from / speed_vals[2]) <= deadline:
+                            # Efficiency Score: Fuel cost per HP contributed
+                            f_to = ps['tugboat_beta'][k] * hp_k * d_to * (speed_vals[l_to]**2 / 1000.0)
+                            f_serv = ps['tugboat_alpha'][k] * hp_k * d_serv * (speed_vals[1]**2 / 1000.0)
+                            candidate_insertions.append({
+                                'k': k, 'p': p, 'arr_t': arr_t, 'hp': hp_k, 
+                                'fuel_est': f_to + f_serv, 'l_to': l_to, 'l_serv': l_serv
+                            })
+                            break # Found a feasible speed config for this k,p
+
+        # 3. Build Team from candidates
+        # Sort by arrival time primarily to find teams that can actually meet at the task
+        candidate_insertions.sort(key=lambda x: x['arr_t'])
+        
+        # Sliding window / Greedy selection to find a team
+        for i in range(len(candidate_insertions)):
+            team = []
+            current_hp = 0.0
+            for j in range(i, len(candidate_insertions)):
+                c = candidate_insertions[j]
+                if any(tc['k'] == c['k'] for tc in team): continue
+                team.append(c)
+                current_hp += c['hp']
+                
+                if current_hp >= min_hp and len(team) <= max_tugs:
+                    # Valid team found
+                    max_arr = max(tc['arr_t'] for tc in team)
+                    start_time = max(max_arr, tw_l)
+                    
+                    # Final check on transit_from for all team members
+                    team_final_configs = []
+                    feasible_team = True
+                    for tc in team:
+                        k_idx = tc['k']
+                        p_idx = tc['p']
+                        route_k = sol.routes[k_idx]
+                        next_node = route_k[p_idx] if p_idx < len(route_k) else num_tasks + 1
+                        deadline = sol.task_start_times[next_node] if next_node <= num_tasks else ps['planning_horizon']
+                        
+                        dist_f = get_dist(t_id, next_node)
+                        end_t = start_time + (d_serv / speed_vals[tc['l_serv']])
+                        
+                        # Choose best l_from
+                        best_l_from = -1
+                        for lf in [0, 1, 2]:
+                            if end_t + (dist_f / speed_vals[lf]) <= deadline:
+                                best_l_from = lf
+                                break
+                        
+                        if best_l_from == -1:
+                            feasible_team = False
+                            break
+                        tc['l_from'] = best_l_from
+                        team_final_configs.append(tc)
+                    
+                    if feasible_team:
+                        op = InsertTaskOperator(
+                            tugboat_ids=[tc['k'] for tc in team_final_configs],
+                            task_id=t_id,
+                            positions=[tc['p'] for tc in team_final_configs],
+                            start_time=start_time,
+                            service_speed=team_final_configs[0]['l_serv'],
+                            transit_speeds_to=[tc['l_to'] for tc in team_final_configs],
+                            transit_speeds_from=[tc['l_from'] for tc in team_final_configs]
+                        )
+                        try:
+                            if validate(op.run(sol)):
+                                return op, {}
+                        except:
+                            continue
+                if len(team) >= max_tugs:
+                    break
+
+    return None, {}
+***

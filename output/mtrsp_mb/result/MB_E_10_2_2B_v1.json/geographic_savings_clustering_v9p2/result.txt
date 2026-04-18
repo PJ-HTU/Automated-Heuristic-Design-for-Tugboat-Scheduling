@@ -1,0 +1,32 @@
+-data: src\problems\mtrsp_mb\instances_model3_mb\MB_E_10_2_2B_v1.json
+-current_solution:
+MTRSP-MB Solution (Multi-Base):
+============================================================
+Base Assignments:
+  Base -2: [Tugboat1]
+  Base -1: [Tugboat0]
+
+Tugboat Routes:
+  Tugboat 0 (Base -1): -1 -> Task2 -> 11
+  Tugboat 1 (Base -2): -2 -> Task7 -> 12
+
+Task Assignments:
+  Task 2: Served by [Tugboat0] from Base-1 at 2.70h
+  Task 7: Served by [Tugboat1] from Base-2 at 13.70h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 85533.2151029
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0], task_id=2, start_time=2.7)	geographic_savings_clustering_v9p2
+1	AppendTaskOperator(tugboat_ids=[1], task_id=7, start_time=13.7)	geographic_savings_clustering_v9p2
+2	None	geographic_savings_clustering_v9p2
+3	None	geographic_savings_clustering_v9p2
+4	None	geographic_savings_clustering_v9p2
+5	None	geographic_savings_clustering_v9p2
+6	None	geographic_savings_clustering_v9p2
+7	None	geographic_savings_clustering_v9p2
+8	None	geographic_savings_clustering_v9p2
+9	None	geographic_savings_clustering_v9p2
+10	None	geographic_savings_clustering_v9p2

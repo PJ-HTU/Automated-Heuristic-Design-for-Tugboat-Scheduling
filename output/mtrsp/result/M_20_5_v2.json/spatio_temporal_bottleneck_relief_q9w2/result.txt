@@ -1,0 +1,45 @@
+-data: output\mtrsp\data\test_data\M_20_5_v2.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task5 -> Depot
+  Tugboat 1: Depot -> Task13 -> Task17 -> Depot
+  Tugboat 2: Depot -> Task7 -> Task13 -> Task17 -> Depot
+  Tugboat 3: Depot -> Task13 -> Task17 -> Depot
+  Tugboat 4: Depot -> Task3 -> Task11 -> Depot
+
+Task Assignments:
+  Task 3: Served by [Tugboat4] at 2.70h
+  Task 5: Served by [Tugboat0] at 4.90h
+  Task 7: Served by [Tugboat2] at 7.10h
+  Task 11: Served by [Tugboat4] at 11.50h
+  Task 13: Served by [Tugboat1, Tugboat2, Tugboat3] at 13.70h [COLLABORATIVE]
+  Task 17: Served by [Tugboat1, Tugboat2, Tugboat3] at 18.10h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 161200.5034569
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[2], task_id=7, start_time=7.1)	spatio_temporal_bottleneck_relief_q9w2
+1	AppendTaskOperator(tugboat_ids=[1, 2, 3], task_id=13, start_time=13.7)	spatio_temporal_bottleneck_relief_q9w2
+2	AppendTaskOperator(tugboat_ids=[4], task_id=3, start_time=2.7)	spatio_temporal_bottleneck_relief_q9w2
+3	AppendTaskOperator(tugboat_ids=[4], task_id=11, start_time=11.5)	spatio_temporal_bottleneck_relief_q9w2
+4	AppendTaskOperator(tugboat_ids=[1, 2, 3], task_id=17, start_time=18.1)	spatio_temporal_bottleneck_relief_q9w2
+5	AppendTaskOperator(tugboat_ids=[0], task_id=5, start_time=4.9)	spatio_temporal_bottleneck_relief_q9w2
+6	None	spatio_temporal_bottleneck_relief_q9w2
+7	None	spatio_temporal_bottleneck_relief_q9w2
+8	None	spatio_temporal_bottleneck_relief_q9w2
+9	None	spatio_temporal_bottleneck_relief_q9w2
+10	None	spatio_temporal_bottleneck_relief_q9w2
+11	None	spatio_temporal_bottleneck_relief_q9w2
+12	None	spatio_temporal_bottleneck_relief_q9w2
+13	None	spatio_temporal_bottleneck_relief_q9w2
+14	None	spatio_temporal_bottleneck_relief_q9w2
+15	None	spatio_temporal_bottleneck_relief_q9w2
+16	None	spatio_temporal_bottleneck_relief_q9w2
+17	None	spatio_temporal_bottleneck_relief_q9w2
+18	None	spatio_temporal_bottleneck_relief_q9w2
+19	None	spatio_temporal_bottleneck_relief_q9w2
+20	None	spatio_temporal_bottleneck_relief_q9w2

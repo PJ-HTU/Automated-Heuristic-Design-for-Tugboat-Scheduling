@@ -1,0 +1,127 @@
+-data: src\problems\mtrsp\instances\X_60_20_v4.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task44 -> Task53 -> Depot
+  Tugboat 1: Depot -> Task31 -> Task46 -> Task59 -> Depot
+  Tugboat 2: Depot -> Task29 -> Task39 -> Depot
+  Tugboat 3: Depot -> Task44 -> Task58 -> Depot
+  Tugboat 4: Depot -> Task30 -> Task47 -> Depot
+  Tugboat 5: Depot -> Task4 -> Task40 -> Task49 -> Depot
+  Tugboat 6: Depot -> Task44 -> Task58 -> Depot
+  Tugboat 7: Depot -> Task30 -> Task47 -> Task52 -> Depot
+  Tugboat 8: Depot -> Task9 -> Task24 -> Task26 -> Task43 -> Depot
+  Tugboat 9: Depot -> Task25 -> Task45 -> Task55 -> Depot
+  Tugboat 10: Depot -> Task19 -> Task42 -> Depot
+  Tugboat 11: Depot -> Task18 -> Task28 -> Task48 -> Depot
+  Tugboat 12: Depot -> Task18 -> Task42 -> Depot
+  Tugboat 13: Depot -> Task25 -> Task45 -> Task60 -> Depot
+  Tugboat 14: Depot -> Task4 -> Task40 -> Task56 -> Depot
+  Tugboat 15: Depot -> Task31 -> Task46 -> Depot
+  Tugboat 16: Depot -> Task9 -> Task24 -> Task26 -> Task43 -> Depot
+  Tugboat 17: Depot -> Task4 -> Task40 -> Task49 -> Depot
+  Tugboat 18: Depot -> Task37 -> Task54 -> Depot
+  Tugboat 19: Depot -> Task5 -> Task34 -> Task50 -> Depot
+
+Task Assignments:
+  Task 4: Served by [Tugboat5, Tugboat14, Tugboat17] at 1.89h [COLLABORATIVE]
+  Task 5: Served by [Tugboat19] at 3.06h
+  Task 9: Served by [Tugboat8, Tugboat16] at 3.43h [COLLABORATIVE]
+  Task 18: Served by [Tugboat11, Tugboat12] at 6.73h [COLLABORATIVE]
+  Task 19: Served by [Tugboat10] at 7.10h
+  Task 24: Served by [Tugboat8, Tugboat16] at 8.93h [COLLABORATIVE]
+  Task 25: Served by [Tugboat9, Tugboat13] at 9.30h [COLLABORATIVE]
+  Task 26: Served by [Tugboat8, Tugboat16] at 10.98h [COLLABORATIVE]
+  Task 28: Served by [Tugboat11] at 10.40h
+  Task 29: Served by [Tugboat2] at 10.77h
+  Task 30: Served by [Tugboat4, Tugboat7] at 11.13h [COLLABORATIVE]
+  Task 31: Served by [Tugboat1, Tugboat15] at 11.50h [COLLABORATIVE]
+  Task 34: Served by [Tugboat19] at 12.60h
+  Task 37: Served by [Tugboat18] at 13.70h
+  Task 39: Served by [Tugboat2] at 14.43h
+  Task 40: Served by [Tugboat5, Tugboat14, Tugboat17] at 14.80h [COLLABORATIVE]
+  Task 42: Served by [Tugboat10, Tugboat12] at 15.53h [COLLABORATIVE]
+  Task 43: Served by [Tugboat8, Tugboat16] at 16.13h [COLLABORATIVE]
+  Task 44: Served by [Tugboat0, Tugboat3, Tugboat6] at 16.27h [COLLABORATIVE]
+  Task 45: Served by [Tugboat9, Tugboat13] at 16.63h [COLLABORATIVE]
+  Task 46: Served by [Tugboat1, Tugboat15] at 17.00h [COLLABORATIVE]
+  Task 47: Served by [Tugboat4, Tugboat7] at 17.37h [COLLABORATIVE]
+  Task 48: Served by [Tugboat11] at 17.73h
+  Task 49: Served by [Tugboat5, Tugboat17] at 18.10h [COLLABORATIVE]
+  Task 50: Served by [Tugboat19] at 18.47h
+  Task 52: Served by [Tugboat7] at 19.20h
+  Task 53: Served by [Tugboat0] at 19.57h
+  Task 54: Served by [Tugboat18] at 19.93h
+  Task 55: Served by [Tugboat9] at 20.30h
+  Task 56: Served by [Tugboat14] at 20.67h
+  Task 58: Served by [Tugboat3, Tugboat6] at 20.84h [COLLABORATIVE]
+  Task 59: Served by [Tugboat1] at 21.07h
+  Task 60: Served by [Tugboat13] at 20.92h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 398725.98485589994
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0, 3, 6], task_id=44, start_time=16.27)	bottleneck_aware_regret_scheduler_x7r2
+1	AppendTaskOperator(tugboat_ids=[18], task_id=37, start_time=13.7)	bottleneck_aware_regret_scheduler_x7r2
+2	AppendTaskOperator(tugboat_ids=[18], task_id=54, start_time=19.93)	bottleneck_aware_regret_scheduler_x7r2
+3	AppendTaskOperator(tugboat_ids=[3, 6], task_id=58, start_time=20.84)	bottleneck_aware_regret_scheduler_x7r2
+4	AppendTaskOperator(tugboat_ids=[0], task_id=53, start_time=19.57)	bottleneck_aware_regret_scheduler_x7r2
+5	AppendTaskOperator(tugboat_ids=[5, 14, 17], task_id=4, start_time=1.8895)	bottleneck_aware_regret_scheduler_x7r2
+6	AppendTaskOperator(tugboat_ids=[19], task_id=5, start_time=3.0553)	bottleneck_aware_regret_scheduler_x7r2
+7	AppendTaskOperator(tugboat_ids=[5, 14, 17], task_id=40, start_time=14.8)	bottleneck_aware_regret_scheduler_x7r2
+8	AppendTaskOperator(tugboat_ids=[19], task_id=34, start_time=12.6)	bottleneck_aware_regret_scheduler_x7r2
+9	AppendTaskOperator(tugboat_ids=[19], task_id=50, start_time=18.47)	bottleneck_aware_regret_scheduler_x7r2
+10	AppendTaskOperator(tugboat_ids=[9, 13], task_id=25, start_time=9.3)	bottleneck_aware_regret_scheduler_x7r2
+11	AppendTaskOperator(tugboat_ids=[1, 15], task_id=31, start_time=11.5)	bottleneck_aware_regret_scheduler_x7r2
+12	AppendTaskOperator(tugboat_ids=[9, 13], task_id=45, start_time=16.63)	bottleneck_aware_regret_scheduler_x7r2
+13	AppendTaskOperator(tugboat_ids=[1, 15], task_id=46, start_time=17.0)	bottleneck_aware_regret_scheduler_x7r2
+14	AppendTaskOperator(tugboat_ids=[4, 7], task_id=30, start_time=11.13)	bottleneck_aware_regret_scheduler_x7r2
+15	AppendTaskOperator(tugboat_ids=[2], task_id=29, start_time=10.77)	bottleneck_aware_regret_scheduler_x7r2
+16	AppendTaskOperator(tugboat_ids=[2], task_id=39, start_time=14.43)	bottleneck_aware_regret_scheduler_x7r2
+17	AppendTaskOperator(tugboat_ids=[4, 7], task_id=47, start_time=17.37)	bottleneck_aware_regret_scheduler_x7r2
+18	AppendTaskOperator(tugboat_ids=[14], task_id=56, start_time=20.67)	bottleneck_aware_regret_scheduler_x7r2
+19	AppendTaskOperator(tugboat_ids=[5, 17], task_id=49, start_time=18.1)	bottleneck_aware_regret_scheduler_x7r2
+20	AppendTaskOperator(tugboat_ids=[13], task_id=60, start_time=20.92)	bottleneck_aware_regret_scheduler_x7r2
+21	AppendTaskOperator(tugboat_ids=[9], task_id=55, start_time=20.3)	bottleneck_aware_regret_scheduler_x7r2
+22	AppendTaskOperator(tugboat_ids=[1], task_id=59, start_time=21.07)	bottleneck_aware_regret_scheduler_x7r2
+23	AppendTaskOperator(tugboat_ids=[10], task_id=19, start_time=7.1)	bottleneck_aware_regret_scheduler_x7r2
+24	AppendTaskOperator(tugboat_ids=[11, 12], task_id=18, start_time=6.73)	bottleneck_aware_regret_scheduler_x7r2
+25	AppendTaskOperator(tugboat_ids=[8, 16], task_id=9, start_time=3.43)	bottleneck_aware_regret_scheduler_x7r2
+26	AppendTaskOperator(tugboat_ids=[8, 16], task_id=24, start_time=8.93)	bottleneck_aware_regret_scheduler_x7r2
+27	AppendTaskOperator(tugboat_ids=[8, 16], task_id=26, start_time=10.981499999999999)	bottleneck_aware_regret_scheduler_x7r2
+28	AppendTaskOperator(tugboat_ids=[10, 12], task_id=42, start_time=15.53)	bottleneck_aware_regret_scheduler_x7r2
+29	AppendTaskOperator(tugboat_ids=[11], task_id=28, start_time=10.4)	bottleneck_aware_regret_scheduler_x7r2
+30	AppendTaskOperator(tugboat_ids=[11], task_id=48, start_time=17.73)	bottleneck_aware_regret_scheduler_x7r2
+31	AppendTaskOperator(tugboat_ids=[8, 16], task_id=43, start_time=16.1282)	bottleneck_aware_regret_scheduler_x7r2
+32	AppendTaskOperator(tugboat_ids=[7], task_id=52, start_time=19.2)	bottleneck_aware_regret_scheduler_x7r2
+33	None	bottleneck_aware_regret_scheduler_x7r2
+34	None	bottleneck_aware_regret_scheduler_x7r2
+35	None	bottleneck_aware_regret_scheduler_x7r2
+36	None	bottleneck_aware_regret_scheduler_x7r2
+37	None	bottleneck_aware_regret_scheduler_x7r2
+38	None	bottleneck_aware_regret_scheduler_x7r2
+39	None	bottleneck_aware_regret_scheduler_x7r2
+40	None	bottleneck_aware_regret_scheduler_x7r2
+41	None	bottleneck_aware_regret_scheduler_x7r2
+42	None	bottleneck_aware_regret_scheduler_x7r2
+43	None	bottleneck_aware_regret_scheduler_x7r2
+44	None	bottleneck_aware_regret_scheduler_x7r2
+45	None	bottleneck_aware_regret_scheduler_x7r2
+46	None	bottleneck_aware_regret_scheduler_x7r2
+47	None	bottleneck_aware_regret_scheduler_x7r2
+48	None	bottleneck_aware_regret_scheduler_x7r2
+49	None	bottleneck_aware_regret_scheduler_x7r2
+50	None	bottleneck_aware_regret_scheduler_x7r2
+51	None	bottleneck_aware_regret_scheduler_x7r2
+52	None	bottleneck_aware_regret_scheduler_x7r2
+53	None	bottleneck_aware_regret_scheduler_x7r2
+54	None	bottleneck_aware_regret_scheduler_x7r2
+55	None	bottleneck_aware_regret_scheduler_x7r2
+56	None	bottleneck_aware_regret_scheduler_x7r2
+57	None	bottleneck_aware_regret_scheduler_x7r2
+58	None	bottleneck_aware_regret_scheduler_x7r2
+59	None	bottleneck_aware_regret_scheduler_x7r2
+60	None	bottleneck_aware_regret_scheduler_x7r2

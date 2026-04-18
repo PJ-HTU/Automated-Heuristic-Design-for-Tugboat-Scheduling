@@ -1,0 +1,101 @@
+-data: src\problems\mtrsp_vs\instances_model2_vs\VS_X_40_10_v3.json
+-current_solution:
+MTRSP-VS Solution:
+================================================================================
+Tugboat Routes (with transit speeds):
+  Tugboat 0: Depot -[Fast]-> Task2 -[Medium]-> Task6 -[Slow]-> Task9 -[Slow]-> Task18 -[Slow]-> Task27 -[Slow]-> Task35 -[Fast]-> Task38 -[Slow]-> Task40 -[Slow]-> Depot
+  Tugboat 1: Depot -[Medium]-> Task5 -[Slow]-> Task12 -[Medium]-> Task16 -[Slow]-> Task21 -[Medium]-> Task23 -[Slow]-> Task31 -[Slow]-> Depot
+  Tugboat 2: Depot -[Fast]-> Task3 -[Slow]-> Task29 -[Medium]-> Task37 -[Slow]-> Depot
+  Tugboat 3: Depot -[Slow]-> Task19 -[Slow]-> Task33 -[Slow]-> Depot
+  Tugboat 4: Depot -[Fast]-> Task3 -[Slow]-> Task25 -[Slow]-> Depot
+  Tugboat 5: Depot -[Medium]-> Task4 -[Slow]-> Task8 -[Slow]-> Task13 -[Slow]-> Task26 -[Slow]-> Task36 -[Slow]-> Depot
+  Tugboat 6: Depot -[Fast]-> Task2 -[Medium]-> Task6 -[Medium]-> Task11 -[Slow]-> Task17 -[Slow]-> Task27 -[Slow]-> Task38 -[Fast]-> Task39 -[Slow]-> Depot
+  Tugboat 7: Depot -[Slow]-> Task10 -[Slow]-> Task20 -[Medium]-> Task28 -[Slow]-> Task32 -[Fast]-> Task34 -[Slow]-> Depot
+  Tugboat 8: Depot -[Slow]-> Task15 -[Slow]-> Task24 -[Slow]-> Task30 -[Slow]-> Depot
+  Tugboat 9: Depot -[Slow]-> Task7 -[Slow]-> Task30 -[Slow]-> Depot
+
+Task Assignments (with service speeds and start times):
+  Task 2: [Tugboat0, Tugboat6] at 1.35h, Service Speed: Slow [COLLABORATIVE]
+  Task 3: [Tugboat2, Tugboat4] at 1.60h, Service Speed: Slow [COLLABORATIVE]
+  Task 4: [Tugboat5] at 2.15h, Service Speed: Slow
+  Task 5: [Tugboat1] at 2.70h, Service Speed: Slow
+  Task 6: [Tugboat0, Tugboat6] at 3.37h, Service Speed: Slow [COLLABORATIVE]
+  Task 7: [Tugboat9] at 3.80h, Service Speed: Slow
+  Task 8: [Tugboat5] at 4.35h, Service Speed: Slow
+  Task 9: [Tugboat0] at 5.31h, Service Speed: Slow
+  Task 10: [Tugboat7] at 5.45h, Service Speed: Slow
+  Task 11: [Tugboat6] at 6.14h, Service Speed: Slow
+  Task 12: [Tugboat1] at 6.55h, Service Speed: Slow
+  Task 13: [Tugboat5] at 7.41h, Service Speed: Slow
+  Task 15: [Tugboat8] at 8.20h, Service Speed: Slow
+  Task 16: [Tugboat1] at 8.75h, Service Speed: Slow
+  Task 17: [Tugboat6] at 9.30h, Service Speed: Slow
+  Task 18: [Tugboat0] at 9.89h, Service Speed: Slow
+  Task 19: [Tugboat3] at 10.40h, Service Speed: Slow
+  Task 20: [Tugboat7] at 10.95h, Service Speed: Slow
+  Task 21: [Tugboat1] at 11.50h, Service Speed: Medium
+  Task 23: [Tugboat1] at 12.60h, Service Speed: Slow
+  Task 24: [Tugboat8] at 13.15h, Service Speed: Medium
+  Task 25: [Tugboat4] at 13.70h, Service Speed: Slow
+  Task 26: [Tugboat5] at 14.25h, Service Speed: Slow
+  Task 27: [Tugboat0, Tugboat6] at 14.80h, Service Speed: Slow [COLLABORATIVE]
+  Task 28: [Tugboat7] at 15.35h, Service Speed: Slow
+  Task 29: [Tugboat2] at 15.90h, Service Speed: Slow
+  Task 30: [Tugboat8, Tugboat9] at 16.45h, Service Speed: Slow [COLLABORATIVE]
+  Task 31: [Tugboat1] at 17.53h, Service Speed: Slow
+  Task 32: [Tugboat7] at 17.55h, Service Speed: Slow
+  Task 33: [Tugboat3] at 18.32h, Service Speed: Slow
+  Task 34: [Tugboat7] at 19.10h, Service Speed: Slow
+  Task 35: [Tugboat0] at 19.20h, Service Speed: Medium
+  Task 36: [Tugboat5] at 20.28h, Service Speed: Slow
+  Task 37: [Tugboat2] at 20.30h, Service Speed: Slow
+  Task 38: [Tugboat0, Tugboat6] at 20.85h, Service Speed: Slow [COLLABORATIVE]
+  Task 39: [Tugboat6] at 21.96h, Service Speed: Slow
+  Task 40: [Tugboat0] at 22.39h, Service Speed: Slow
+================================================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 334453.3505806638
+-trajectory:
+operation_id	operator	heuristic
+0	InsertTaskOperator(tugboat_ids=[2, 4], positions=[0, 0], transit_speeds_to=[2, 2], transit_speeds_from=[0, 0], task_id=3, start_time=1.6, service_speed=0)	adaptive_normalized_regret_h8f2
+1	InsertTaskOperator(tugboat_ids=[0, 6], positions=[0, 0], transit_speeds_to=[2, 2], transit_speeds_from=[0, 0], task_id=2, start_time=1.3506783024861226, service_speed=0)	adaptive_normalized_regret_h8f2
+2	InsertTaskOperator(tugboat_ids=[0, 6], positions=[1, 1], transit_speeds_to=[0, 0], transit_speeds_from=[0, 0], task_id=38, start_time=20.85, service_speed=0)	adaptive_normalized_regret_h8f2
+3	InsertTaskOperator(tugboat_ids=[5], positions=[0], transit_speeds_to=[1], transit_speeds_from=[0], task_id=4, start_time=2.15, service_speed=0)	adaptive_normalized_regret_h8f2
+4	InsertTaskOperator(tugboat_ids=[5], positions=[1], transit_speeds_to=[0], transit_speeds_from=[0], task_id=8, start_time=4.35, service_speed=0)	adaptive_normalized_regret_h8f2
+5	InsertTaskOperator(tugboat_ids=[5], positions=[2], transit_speeds_to=[0], transit_speeds_from=[0], task_id=13, start_time=7.405607511958511, service_speed=0)	adaptive_normalized_regret_h8f2
+6	InsertTaskOperator(tugboat_ids=[1], positions=[0], transit_speeds_to=[0], transit_speeds_from=[0], task_id=23, start_time=12.6, service_speed=0)	adaptive_normalized_regret_h8f2
+7	InsertTaskOperator(tugboat_ids=[1], positions=[0], transit_speeds_to=[0], transit_speeds_from=[0], task_id=16, start_time=8.75, service_speed=0)	adaptive_normalized_regret_h8f2
+8	InsertTaskOperator(tugboat_ids=[1], positions=[0], transit_speeds_to=[0], transit_speeds_from=[1], task_id=12, start_time=6.55, service_speed=0)	adaptive_normalized_regret_h8f2
+9	InsertTaskOperator(tugboat_ids=[1], positions=[0], transit_speeds_to=[1], transit_speeds_from=[0], task_id=5, start_time=2.7, service_speed=0)	adaptive_normalized_regret_h8f2
+10	InsertTaskOperator(tugboat_ids=[1], positions=[3], transit_speeds_to=[0], transit_speeds_from=[1], task_id=21, start_time=11.5, service_speed=1)	adaptive_normalized_regret_h8f2
+11	InsertTaskOperator(tugboat_ids=[0, 6], positions=[1, 1], transit_speeds_to=[0, 0], transit_speeds_from=[0, 0], task_id=27, start_time=14.8, service_speed=0)	adaptive_normalized_regret_h8f2
+12	InsertTaskOperator(tugboat_ids=[0, 6], positions=[1, 1], transit_speeds_to=[1, 1], transit_speeds_from=[0, 0], task_id=6, start_time=3.369521929088747, service_speed=0)	adaptive_normalized_regret_h8f2
+13	InsertTaskOperator(tugboat_ids=[0], positions=[2], transit_speeds_to=[0], transit_speeds_from=[0], task_id=9, start_time=5.3078973669955705, service_speed=0)	adaptive_normalized_regret_h8f2
+14	InsertTaskOperator(tugboat_ids=[6], positions=[2], transit_speeds_to=[0], transit_speeds_from=[0], task_id=17, start_time=9.3, service_speed=0)	adaptive_normalized_regret_h8f2
+15	InsertTaskOperator(tugboat_ids=[0], positions=[3], transit_speeds_to=[0], transit_speeds_from=[0], task_id=18, start_time=9.89113523817715, service_speed=0)	adaptive_normalized_regret_h8f2
+16	InsertTaskOperator(tugboat_ids=[6], positions=[2], transit_speeds_to=[1], transit_speeds_from=[0], task_id=11, start_time=6.139318144826768, service_speed=0)	adaptive_normalized_regret_h8f2
+17	InsertTaskOperator(tugboat_ids=[0], positions=[6], transit_speeds_to=[0], transit_speeds_from=[0], task_id=40, start_time=22.394600463549274, service_speed=0)	adaptive_normalized_regret_h8f2
+18	InsertTaskOperator(tugboat_ids=[6], positions=[6], transit_speeds_to=[2], transit_speeds_from=[0], task_id=39, start_time=21.961206302028987, service_speed=0)	adaptive_normalized_regret_h8f2
+19	InsertTaskOperator(tugboat_ids=[8, 9], positions=[0, 0], transit_speeds_to=[0, 0], transit_speeds_from=[0, 0], task_id=30, start_time=16.45, service_speed=0)	adaptive_normalized_regret_h8f2
+20	InsertTaskOperator(tugboat_ids=[7], positions=[0], transit_speeds_to=[0], transit_speeds_from=[0], task_id=32, start_time=17.55, service_speed=0)	adaptive_normalized_regret_h8f2
+21	InsertTaskOperator(tugboat_ids=[7], positions=[0], transit_speeds_to=[0], transit_speeds_from=[0], task_id=28, start_time=15.35, service_speed=0)	adaptive_normalized_regret_h8f2
+22	InsertTaskOperator(tugboat_ids=[3], positions=[0], transit_speeds_to=[0], transit_speeds_from=[0], task_id=19, start_time=10.4, service_speed=0)	adaptive_normalized_regret_h8f2
+23	InsertTaskOperator(tugboat_ids=[7], positions=[0], transit_speeds_to=[0], transit_speeds_from=[1], task_id=20, start_time=10.95, service_speed=0)	adaptive_normalized_regret_h8f2
+24	InsertTaskOperator(tugboat_ids=[7], positions=[0], transit_speeds_to=[0], transit_speeds_from=[0], task_id=10, start_time=5.45, service_speed=0)	adaptive_normalized_regret_h8f2
+25	InsertTaskOperator(tugboat_ids=[5], positions=[3], transit_speeds_to=[0], transit_speeds_from=[0], task_id=26, start_time=14.25, service_speed=0)	adaptive_normalized_regret_h8f2
+26	InsertTaskOperator(tugboat_ids=[1], positions=[5], transit_speeds_to=[0], transit_speeds_from=[0], task_id=31, start_time=17.52731507175479, service_speed=0)	adaptive_normalized_regret_h8f2
+27	InsertTaskOperator(tugboat_ids=[4], positions=[1], transit_speeds_to=[0], transit_speeds_from=[0], task_id=25, start_time=13.7, service_speed=0)	adaptive_normalized_regret_h8f2
+28	InsertTaskOperator(tugboat_ids=[2], positions=[1], transit_speeds_to=[0], transit_speeds_from=[0], task_id=29, start_time=15.9, service_speed=0)	adaptive_normalized_regret_h8f2
+29	InsertTaskOperator(tugboat_ids=[5], positions=[4], transit_speeds_to=[0], transit_speeds_from=[0], task_id=36, start_time=20.283507273853072, service_speed=0)	adaptive_normalized_regret_h8f2
+30	InsertTaskOperator(tugboat_ids=[3], positions=[1], transit_speeds_to=[0], transit_speeds_from=[0], task_id=33, start_time=18.319628565902107, service_speed=0)	adaptive_normalized_regret_h8f2
+31	InsertTaskOperator(tugboat_ids=[7], positions=[4], transit_speeds_to=[2], transit_speeds_from=[0], task_id=34, start_time=19.102462164612668, service_speed=0)	adaptive_normalized_regret_h8f2
+32	InsertTaskOperator(tugboat_ids=[0], positions=[5], transit_speeds_to=[0], transit_speeds_from=[2], task_id=35, start_time=19.2, service_speed=1)	adaptive_normalized_regret_h8f2
+33	InsertTaskOperator(tugboat_ids=[2], positions=[2], transit_speeds_to=[1], transit_speeds_from=[0], task_id=37, start_time=20.3, service_speed=0)	adaptive_normalized_regret_h8f2
+34	InsertTaskOperator(tugboat_ids=[8], positions=[0], transit_speeds_to=[0], transit_speeds_from=[0], task_id=24, start_time=13.15, service_speed=1)	adaptive_normalized_regret_h8f2
+35	InsertTaskOperator(tugboat_ids=[9], positions=[0], transit_speeds_to=[0], transit_speeds_from=[0], task_id=7, start_time=3.8, service_speed=0)	adaptive_normalized_regret_h8f2
+36	InsertTaskOperator(tugboat_ids=[8], positions=[0], transit_speeds_to=[0], transit_speeds_from=[0], task_id=15, start_time=8.2, service_speed=0)	adaptive_normalized_regret_h8f2
+37	None	adaptive_normalized_regret_h8f2
+38	None	adaptive_normalized_regret_h8f2
+39	None	adaptive_normalized_regret_h8f2
+40	None	adaptive_normalized_regret_h8f2

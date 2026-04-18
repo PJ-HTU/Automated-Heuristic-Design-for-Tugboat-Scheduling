@@ -1,0 +1,293 @@
+# Multi-Tugboat Routing and Scheduling Problem (MTRSP)
+
+## Problem Description
+
+The Multi-Tugboat Routing and Scheduling Problem (MTRSP) is a vehicle routing problem with time windows where multiple tugboats must be optimally scheduled to serve a set of tasks (berthing and unberthing operations) in a port. Each task may require multiple tugboats working together and has specific time windows, horsepower requirements, and service durations. The goal is to maximize the number of completed tasks while minimizing total fuel consumption, subject to tugboat fuel capacity and operational constraints.
+
+---
+
+## Mathematical Model
+
+### Sets and Indices
+
+| Notation | Description |
+|----------|-------------|
+| $S$ | Set of tasks to be served, $s \in S$ |
+| $K$ | Set of available tugboats, $k \in K$ |
+| $0$ | Virtual start node (tugboat depot, departure point) |
+| $n+1$ | Virtual end node (tugboat depot, return point) |
+
+---
+
+### Parameters
+
+#### Task Parameters
+
+| Parameter | Description | Unit |
+|-----------|-------------|------|
+| $\Gamma_s$ | Number of tugboats at most required for task $s$ | vessels |
+| $H_s^{\min}$ | Minimum total horsepower required for task $s$ | kW |
+| $a_s$ | Earliest service start time for task $s$ | hours |
+| $b_s$ | Latest service start time for task $s$ | hours |
+| $T_s$ | Service duration of task $s$ | hours |
+| $\text{loc}_s^{\text{start}}$ | Entrance location of task $s$ | $(x_s^{\text{start}}, y_s^{\text{start}})$ |
+| $\text{loc}_s^{\text{end}}$ | Exit location of task $s$ | $(x_s^{\text{end}}, y_s^{\text{end}})$ |
+
+#### Tugboat Parameters
+
+| Parameter | Description | Unit |
+|-----------|-------------|------|
+| $HP_k$ | Horsepower of tugboat $k$ | kW |
+| $F_k^{\max}$ | Fuel capacity of tugboat $k$ | kg |
+| $\text{loc}^{\text{base}}$ | Tugboat depot location | $(x^{\text{base}}, y^{\text{base}})$ |
+| $\alpha_k$ | Fuel consumption rate during service for tugboat $k$ | kg/(kW·h) |
+| $\beta_k$ | Fuel consumption rate during travel for tugboat $k$ | kg/(kW·h) |
+
+#### Distance and Time Parameters
+
+**Distance** (representing the edge structure of tasks):
+
+$$
+\begin{align}
+d_{0,s} &= |\text{loc}^{\text{base}} - \text{loc}_s^{\text{start}}| \\
+d_{i,j} &= |\text{loc}_i^{\text{end}} - \text{loc}_j^{\text{start}}|, \quad \forall i,j \in S \\
+d_{s,n+1} &= |\text{loc}_s^{\text{end}} - \text{loc}^{\text{base}}|
+\end{align}
+$$
+
+**Travel time**:
+
+$$
+t_{ij} = \frac{d_{ij}}{v}, \quad v = 10 \text{ knots (economic speed)}
+$$
+
+#### Other Parameters
+
+| Parameter | Description | Typical Value |
+|-----------|-------------|---------------|
+| $M$ | Sufficiently large constant | 1000 |
+| $T^{\max}$ | Planning horizon end time | 24 hours |
+| $W$ | Penalty weight for uncompleted tasks | 10000 |
+
+---
+
+### Decision Variables
+
+| Variable | Type | Description |
+|----------|------|-------------|
+| $x_{ijk}$ | Binary | = 1 if tugboat $k$ travels directly from node $i$ to node $j$; 0 otherwise |
+| $\tau_s$ | Continuous | Service start time of task $s$ (hours) |
+| $y_{sk}$ | Binary | = 1 if tugboat $k$ serves task $s$; 0 otherwise |
+| $z_s$ | Binary | = 1 if task $s$ is selected for execution; 0 otherwise |
+
+---
+
+## Objective Function
+
+$$
+\min Z = Z_{\text{fuel}} + W \times Z_{\text{penalty}}
+$$
+
+### Fuel Consumption Component
+
+$$
+Z_{\text{fuel}} = Z_{\text{service}} + Z_{\text{transit}}
+$$
+
+**Service fuel consumption**:
+
+$$
+Z_{\text{service}} = \sum_{s \in S} \sum_{k \in K} y_{sk} \cdot \alpha_k \cdot HP_k \cdot T_s
+$$
+
+**Transit fuel consumption**:
+
+$$
+Z_{\text{transit}} = \sum_{i \in \{0\} \cup S} \sum_{j \in S \cup \{n+1\}} \sum_{k \in K} x_{ijk} \cdot \beta_k \cdot HP_k \cdot t_{ij}
+$$
+
+### Uncompleted Task Penalty
+
+$$
+Z_{\text{penalty}} = \sum_{s \in S} (1 - z_s)
+$$
+
+**Penalty weight interpretation**:
+- $W = 10000$: Indicates that completing one additional task is worth consuming 10000 kg more fuel
+- This ensures priority: number of completed tasks >> fuel consumption
+
+---
+
+## Constraints
+
+### Task Service Constraints
+
+**(C1) Tugboat quantity constraint**
+
+$$
+\sum_{k \in K} y_{sk} \leq \Gamma_s \cdot z_s, \quad \forall s \in S
+$$
+
+**Interpretation**:
+- If task $s$ is selected ($z_s = 1$), at most $\Gamma_s$ tugboats can be assigned
+- If task $s$ is not selected ($z_s = 0$), no tugboats are assigned
+
+**(C2) Horsepower requirement constraint**
+
+$$
+\sum_{k \in K} y_{sk} \cdot HP_k \geq H_s^{\min} \cdot z_s, \quad \forall s \in S
+$$
+
+**Interpretation**:
+- If task $s$ is selected ($z_s = 1$), the horsepower requirement must be satisfied
+- If task $s$ is not selected ($z_s = 0$), the constraint is automatically satisfied
+
+### Tugboat Routing Constraints
+
+**(C3) Each tugboat departs from depot at most once**
+
+$$
+\sum_{j \in S} x_{0jk} \leq 1, \quad \forall k \in K
+$$
+
+**(C4) Each tugboat returns to depot at most once**
+
+$$
+\sum_{i \in S} x_{i,n+1,k} \leq 1, \quad \forall k \in K
+$$
+
+**(C5) Flow conservation constraint**
+
+$$
+\sum_{i \in \{0\} \cup S} x_{ijk} = \sum_{i \in S \cup \{n+1\}} x_{jik}, \quad \forall j \in S, \forall k \in K
+$$
+
+**(C6) Linkage between service indicator and arc variables**
+
+$$
+y_{sk} = \sum_{i \in \{0\} \cup S} x_{isk}, \quad \forall s \in S, \forall k \in K
+$$
+
+### Time Window Constraints (Only for Selected Tasks)
+
+**(C7) Service time must be within time window**
+
+$$
+a_s \cdot z_s \leq \tau_s \leq b_s + M(1 - z_s), \quad \forall s \in S
+$$
+
+**Interpretation**:
+- If $z_s = 1$: $a_s \leq \tau_s \leq b_s$ (must be within time window)
+- If $z_s = 0$: $0 \leq \tau_s \leq b_s + M$ (time window constraint is relaxed)
+
+**(C8) Service must be completed within planning horizon**
+
+$$
+\tau_s + T_s \leq T^{\max} + M(1 - z_s), \quad \forall s \in S
+$$
+
+**Interpretation**: Only selected tasks need to be completed within the planning horizon
+
+### Time Propagation Constraints
+
+**(C9) Time constraint for departure from depot**
+
+$$
+\tau_j \geq t_{0j} - M(1 - x_{0jk}), \quad \forall j \in S, \forall k \in K
+$$
+
+**(C10) Time propagation constraint between tasks**
+
+$$
+\tau_j \geq \tau_i + T_i + t_{ij} - M(1 - x_{ijk}), \quad \forall i,j \in S, \forall k \in K
+$$
+
+### Fuel Capacity Constraint
+
+**(C11) Total fuel consumption of each tugboat must not exceed fuel capacity**
+
+$$
+\sum_{s \in S} y_{sk} \cdot \alpha_k \cdot HP_k \cdot T_s + \sum_{i \in \{0\} \cup S} \sum_{j \in S \cup \{n+1\}} x_{ijk} \cdot \beta_k \cdot HP_k \cdot t_{ij} \leq F_k^{\max}, \quad \forall k \in K
+$$
+
+### Variable Domains
+
+$$
+\begin{align}
+x_{ijk} &\in \{0,1\}, \quad \forall i,j \in \{0\} \cup S \cup \{n+1\}, k \in K \\
+y_{sk} &\in \{0,1\}, \quad \forall s \in S, k \in K \\
+z_s &\in \{0,1\}, \quad \forall s \in S \\
+\tau_s &\geq 0, \quad \forall s \in S
+\end{align}
+$$
+
+---
+
+## Input Data Structure
+
+The model requires the following input data:
+
+### Instance Data
+
+| Input Data Field | Model Parameter | Description | Type | Unit |
+|------------------|-----------------|-------------|------|------|
+| `num_tasks` | $\|S\|$ | The total number of tasks in the problem | int | - |
+| `num_tugboats` | $\|K\|$ | The total number of tugboats available | int | - |
+| `task_max_tugs` | $\Gamma_s$ | Maximum number of tugboats that can be assigned to each task (list of length `num_tasks`) | list[int] | vessels |
+| `task_min_horsepower` | $H_s^{\min}$ | Minimum total horsepower required for each task (list of length `num_tasks`) | list[float] | kW |
+| `task_time_window_lower` | $a_s$ | Earliest allowable service start time for each task (list of length `num_tasks`) | list[float] | hours |
+| `task_time_window_upper` | $b_s$ | Latest allowable service start time for each task (list of length `num_tasks`) | list[float] | hours |
+| `task_service_time` | $T_s$ | Fixed service duration of each task (list of length `num_tasks`) | list[float] | hours |
+| `tugboat_horsepower` | $HP_k$ | Horsepower of each tugboat (list of length `num_tugboats`) | list[float] | kW |
+| `tugboat_fuel_capacity` | $F_k^{\max}$ | Maximum fuel capacity of each tugboat (list of length `num_tugboats`) | list[float] | kg |
+| `tugboat_alpha` | $\alpha_k$ | Fuel consumption rate during service for each tugboat (list of length `num_tugboats`) | list[float] | kg/(kW·h) |
+| `tugboat_beta` | $\beta_k$ | Fuel consumption rate during travel for each tugboat (list of length `num_tugboats`) | list[float] | kg/(kW·h) |
+| `time_matrix` | $t_{ij}$ | Travel time matrix stored as sparse dictionary (see detailed format below) | dict[str, float] | hours |
+| `big_M` | $M$ | Large constant used in mathematical model constraints | float | - |
+| `planning_horizon` | $T^{\max}$ | Total available time for all operations | float | hours |
+| `penalty_weight` | $W$ | Large penalty applied to each unexecuted task in the objective | float | - |
+
+### Time Matrix Format
+
+The `time_matrix` is stored as a sparse dictionary with string keys in format `'i_j'` representing travel time $t_{ij}$ from node $i$ to node $j$ (in hours).
+
+**Key format specifications**:
+- `'0_j'`: Travel time from depot to task $j$ entrance (where $j \in \{1, 2, \ldots, n\}$)
+  - Corresponds to $t_{0,j}$ in the mathematical model
+- `'i_j'`: Travel time from task $i$ exit to task $j$ entrance (where $i, j \in \{1, 2, \ldots, n\}$ and $i \neq j$)
+  - Corresponds to $t_{i,j}$ in the mathematical model
+- `'i_{n+1}'`: Travel time from task $i$ exit to depot (where $i \in \{1, 2, \ldots, n\}$)
+  - Corresponds to $t_{i,n+1}$ in the mathematical model
+  - Note: `n+1` should be replaced with the actual value of `num_tasks + 1`
+
+**Important notes**:
+- Node 0 represents the start depot (tugboat base)
+- Nodes 1 to `num_tasks` represent task nodes
+- Node `num_tasks + 1` represents the end depot (tugboat base)
+- Each task has distinct start (entrance) and end (exit) locations
+- Completing a task changes the tugboat's position from the task's entrance to its exit
+- All routing, timing, and fuel calculations must strictly use this time matrix
+
+**Example**:
+```python
+# For an instance with 10 tasks (num_tasks = 10):
+time_matrix = {
+    '0_1': 1.3013,    # Depot → Task 1 entrance
+    '0_2': 1.4056,    # Depot → Task 2 entrance
+    '1_2': 0.5857,    # Task 1 exit → Task 2 entrance
+    '1_11': 2.3456,   # Task 1 exit → Depot (node 11 = 10+1)
+    '2_11': 1.8765,   # Task 2 exit → Depot
+    # ... more entries
+}
+```
+
+### Data Indexing Convention
+
+- **Tasks**: Indexed from 1 to `num_tasks` in the mathematical model, but stored as 0-indexed lists in the input data
+  - `task_max_tugs[0]` corresponds to $\Gamma_1$ (task 1)
+  - `task_max_tugs[s-1]` corresponds to $\Gamma_s$ (task $s$)
+- **Tugboats**: Indexed from 1 to `num_tugboats` in the mathematical model, but stored as 0-indexed lists in the input data
+  - `tugboat_horsepower[0]` corresponds to $HP_1$ (tugboat 1)
+  - `tugboat_horsepower[k-1]` corresponds to $HP_k$ (tugboat $k$)
+
+---

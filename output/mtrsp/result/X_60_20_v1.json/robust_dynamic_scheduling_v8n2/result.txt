@@ -1,0 +1,55 @@
+-data: src\problems\mtrsp\instances\X_60_20_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task16 -> Depot
+  Tugboat 1: Depot -> Task19 -> Depot
+  Tugboat 2: Depot -> Task11 -> Depot
+  Tugboat 3: Depot -> Task21 -> Depot
+  Tugboat 4: Depot -> Task10 -> Depot
+  Tugboat 5: Depot -> Task20 -> Depot
+  Tugboat 6: Depot -> Task23 -> Depot
+  Tugboat 7: Depot -> Task15 -> Depot
+  Tugboat 8: Depot -> Task18 -> Depot
+  Tugboat 9: Depot -> Task39 -> Depot
+  Tugboat 10: Not used
+  Tugboat 11: Depot -> Task10 -> Depot
+  Tugboat 12: Depot -> Task22 -> Depot
+  Tugboat 13: Depot -> Task11 -> Depot
+  Tugboat 14: Depot -> Task20 -> Depot
+  Tugboat 15: Depot -> Task39 -> Depot
+  Tugboat 16: Depot -> Task21 -> Depot
+  Tugboat 17: Depot -> Task16 -> Depot
+  Tugboat 18: Depot -> Task18 -> Depot
+  Tugboat 19: Depot -> Task15 -> Depot
+
+Task Assignments:
+  Task 10: Served by [Tugboat4, Tugboat11] at 3.80h [COLLABORATIVE]
+  Task 11: Served by [Tugboat2, Tugboat13] at 4.17h [COLLABORATIVE]
+  Task 15: Served by [Tugboat7, Tugboat19] at 5.63h [COLLABORATIVE]
+  Task 16: Served by [Tugboat0, Tugboat17] at 6.00h [COLLABORATIVE]
+  Task 18: Served by [Tugboat8, Tugboat18] at 6.73h [COLLABORATIVE]
+  Task 19: Served by [Tugboat1] at 7.10h
+  Task 20: Served by [Tugboat5, Tugboat14] at 7.47h [COLLABORATIVE]
+  Task 21: Served by [Tugboat3, Tugboat16] at 7.83h [COLLABORATIVE]
+  Task 22: Served by [Tugboat12] at 8.20h
+  Task 23: Served by [Tugboat6] at 8.57h
+  Task 39: Served by [Tugboat9, Tugboat15] at 14.43h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 542222.3826771
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[8, 18], task_id=18, start_time=6.73)	robust_dynamic_scheduling_v8n2
+1	AppendTaskOperator(tugboat_ids=[7, 19], task_id=15, start_time=5.63)	robust_dynamic_scheduling_v8n2
+2	AppendTaskOperator(tugboat_ids=[0, 17], task_id=16, start_time=6.0)	robust_dynamic_scheduling_v8n2
+3	AppendTaskOperator(tugboat_ids=[5, 14], task_id=20, start_time=7.47)	robust_dynamic_scheduling_v8n2
+4	AppendTaskOperator(tugboat_ids=[1], task_id=19, start_time=7.1)	robust_dynamic_scheduling_v8n2
+5	AppendTaskOperator(tugboat_ids=[12], task_id=22, start_time=8.2)	robust_dynamic_scheduling_v8n2
+6	AppendTaskOperator(tugboat_ids=[3, 16], task_id=21, start_time=7.83)	robust_dynamic_scheduling_v8n2
+7	AppendTaskOperator(tugboat_ids=[6], task_id=23, start_time=8.57)	robust_dynamic_scheduling_v8n2
+8	AppendTaskOperator(tugboat_ids=[4, 11], task_id=10, start_time=3.8)	robust_dynamic_scheduling_v8n2
+9	AppendTaskOperator(tugboat_ids=[2, 13], task_id=11, start_time=4.17)	robust_dynamic_scheduling_v8n2
+10	AppendTaskOperator(tugboat_ids=[9, 15], task_id=39, start_time=14.43)	robust_dynamic_scheduling_v8n2

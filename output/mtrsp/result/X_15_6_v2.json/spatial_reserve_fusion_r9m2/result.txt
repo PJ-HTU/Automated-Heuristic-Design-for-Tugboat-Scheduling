@@ -1,0 +1,38 @@
+-data: src\problems\mtrsp\instances\X_15_6_v2.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task9 -> Depot
+  Tugboat 1: Depot -> Task9 -> Depot
+  Tugboat 2: Depot -> Task15 -> Depot
+  Tugboat 3: Depot -> Task11 -> Depot
+  Tugboat 4: Depot -> Task15 -> Depot
+  Tugboat 5: Depot -> Task9 -> Depot
+
+Task Assignments:
+  Task 9: Served by [Tugboat0, Tugboat1, Tugboat5] at 12.23h [COLLABORATIVE]
+  Task 11: Served by [Tugboat3] at 15.17h
+  Task 15: Served by [Tugboat2, Tugboat4] at 20.64h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 133298.0396127
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0, 1, 5], task_id=9, start_time=12.23)	spatial_reserve_fusion_r9m2
+1	AppendTaskOperator(tugboat_ids=[2, 4], task_id=15, start_time=20.64)	spatial_reserve_fusion_r9m2
+2	None	spatial_reserve_fusion_r9m2
+3	AppendTaskOperator(tugboat_ids=[3], task_id=11, start_time=15.17)	spatial_reserve_fusion_r9m2
+4	None	spatial_reserve_fusion_r9m2
+5	None	spatial_reserve_fusion_r9m2
+6	None	spatial_reserve_fusion_r9m2
+7	None	spatial_reserve_fusion_r9m2
+8	None	spatial_reserve_fusion_r9m2
+9	None	spatial_reserve_fusion_r9m2
+10	None	spatial_reserve_fusion_r9m2
+11	None	spatial_reserve_fusion_r9m2
+12	None	spatial_reserve_fusion_r9m2
+13	None	spatial_reserve_fusion_r9m2
+14	None	spatial_reserve_fusion_r9m2
+15	None	spatial_reserve_fusion_r9m2

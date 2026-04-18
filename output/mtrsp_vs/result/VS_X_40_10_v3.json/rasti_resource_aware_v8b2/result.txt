@@ -1,0 +1,71 @@
+-data: src\problems\mtrsp_vs\instances_model2_vs\VS_X_40_10_v3.json
+-current_solution:
+MTRSP-VS Solution:
+================================================================================
+Tugboat Routes (with transit speeds):
+  Tugboat 0: Depot -[Fast]-> Task3 -[Medium]-> Task6 -[Slow]-> Depot
+  Tugboat 1: Depot -[Slow]-> Task22 -[Slow]-> Task26 -[Slow]-> Depot
+  Tugboat 2: Depot -[Slow]-> Task14 -[Slow]-> Depot
+  Tugboat 3: Depot -[Slow]-> Task14 -[Slow]-> Depot
+  Tugboat 4: Depot -[Fast]-> Task3 -[Slow]-> Depot
+  Tugboat 5: Depot -[Fast]-> Task3 -[Slow]-> Task33 -[Slow]-> Depot
+  Tugboat 6: Depot -[Slow]-> Task6 -[Slow]-> Depot
+  Tugboat 7: Depot -[Slow]-> Task14 -[Slow]-> Depot
+  Tugboat 8: Depot -[Slow]-> Task22 -[Slow]-> Depot
+  Tugboat 9: Depot -[Slow]-> Task22 -[Medium]-> Task23 -[Slow]-> Depot
+
+Task Assignments (with service speeds and start times):
+  Task 3: [Tugboat0, Tugboat4, Tugboat5] at 1.60h, Service Speed: Medium [COLLABORATIVE]
+  Task 6: [Tugboat0, Tugboat6] at 3.43h, Service Speed: Medium [COLLABORATIVE]
+  Task 14: [Tugboat2, Tugboat3, Tugboat7] at 7.65h, Service Speed: Medium [COLLABORATIVE]
+  Task 22: [Tugboat1, Tugboat8, Tugboat9] at 12.05h, Service Speed: Medium [COLLABORATIVE]
+  Task 23: [Tugboat9] at 13.07h, Service Speed: Medium
+  Task 26: [Tugboat1] at 14.67h, Service Speed: Medium
+  Task 33: [Tugboat5] at 18.10h, Service Speed: Medium
+================================================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 3318904.7317686845
+-trajectory:
+operation_id	operator	heuristic
+0	InsertTaskOperator(tugboat_ids=[3, 7, 2], positions=[0, 0, 0], transit_speeds_to=[0, 0, 0], transit_speeds_from=[0, 0, 0], task_id=14, start_time=7.65, service_speed=1)	rasti_resource_aware_v8b2
+1	InsertTaskOperator(tugboat_ids=[8, 9, 1], positions=[0, 0, 0], transit_speeds_to=[0, 0, 0], transit_speeds_from=[0, 0, 0], task_id=22, start_time=12.05, service_speed=1)	rasti_resource_aware_v8b2
+2	InsertTaskOperator(tugboat_ids=[4, 5, 0], positions=[0, 0, 0], transit_speeds_to=[2, 2, 2], transit_speeds_from=[0, 0, 0], task_id=3, start_time=1.6, service_speed=1)	rasti_resource_aware_v8b2
+3	InsertTaskOperator(tugboat_ids=[6, 0], positions=[0, 1], transit_speeds_to=[0, 1], transit_speeds_from=[0, 0], task_id=6, start_time=3.4255272741962406, service_speed=1)	rasti_resource_aware_v8b2
+4	InsertTaskOperator(tugboat_ids=[1], positions=[1], transit_speeds_to=[0], transit_speeds_from=[0], task_id=26, start_time=14.669710609596665, service_speed=1)	rasti_resource_aware_v8b2
+5	InsertTaskOperator(tugboat_ids=[9], positions=[1], transit_speeds_to=[1], transit_speeds_from=[0], task_id=23, start_time=13.073177251373213, service_speed=1)	rasti_resource_aware_v8b2
+6	InsertTaskOperator(tugboat_ids=[5], positions=[1], transit_speeds_to=[0], transit_speeds_from=[0], task_id=33, start_time=18.1, service_speed=1)	rasti_resource_aware_v8b2
+7	None	rasti_resource_aware_v8b2
+8	None	rasti_resource_aware_v8b2
+9	None	rasti_resource_aware_v8b2
+10	None	rasti_resource_aware_v8b2
+11	None	rasti_resource_aware_v8b2
+12	None	rasti_resource_aware_v8b2
+13	None	rasti_resource_aware_v8b2
+14	None	rasti_resource_aware_v8b2
+15	None	rasti_resource_aware_v8b2
+16	None	rasti_resource_aware_v8b2
+17	None	rasti_resource_aware_v8b2
+18	None	rasti_resource_aware_v8b2
+19	None	rasti_resource_aware_v8b2
+20	None	rasti_resource_aware_v8b2
+21	None	rasti_resource_aware_v8b2
+22	None	rasti_resource_aware_v8b2
+23	None	rasti_resource_aware_v8b2
+24	None	rasti_resource_aware_v8b2
+25	None	rasti_resource_aware_v8b2
+26	None	rasti_resource_aware_v8b2
+27	None	rasti_resource_aware_v8b2
+28	None	rasti_resource_aware_v8b2
+29	None	rasti_resource_aware_v8b2
+30	None	rasti_resource_aware_v8b2
+31	None	rasti_resource_aware_v8b2
+32	None	rasti_resource_aware_v8b2
+33	None	rasti_resource_aware_v8b2
+34	None	rasti_resource_aware_v8b2
+35	None	rasti_resource_aware_v8b2
+36	None	rasti_resource_aware_v8b2
+37	None	rasti_resource_aware_v8b2
+38	None	rasti_resource_aware_v8b2
+39	None	rasti_resource_aware_v8b2
+40	None	rasti_resource_aware_v8b2

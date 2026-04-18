@@ -1,0 +1,70 @@
+-data: src\problems\mtrsp_vs\instances_model2_vs\VS_X_40_10_v3.json
+-current_solution:
+MTRSP-VS Solution:
+================================================================================
+Tugboat Routes (with transit speeds):
+  Tugboat 0: Depot -[Slow]-> Task38 -[Slow]-> Depot
+  Tugboat 1: Depot -[Slow]-> Task38 -[Slow]-> Depot
+  Tugboat 2: Depot -[Slow]-> Task32 -[Slow]-> Depot
+  Tugboat 3: Depot -[Slow]-> Task37 -[Slow]-> Depot
+  Tugboat 4: Depot -[Slow]-> Task33 -[Slow]-> Depot
+  Tugboat 5: Depot -[Slow]-> Task14 -[Slow]-> Task22 -[Slow]-> Depot
+  Tugboat 6: Depot -[Slow]-> Task14 -[Slow]-> Depot
+  Tugboat 7: Depot -[Slow]-> Task14 -[Slow]-> Depot
+  Tugboat 8: Depot -[Slow]-> Task22 -[Slow]-> Depot
+  Tugboat 9: Depot -[Slow]-> Task22 -[Slow]-> Depot
+
+Task Assignments (with service speeds and start times):
+  Task 14: [Tugboat5, Tugboat6, Tugboat7] at 7.65h, Service Speed: Slow [COLLABORATIVE]
+  Task 22: [Tugboat5, Tugboat8, Tugboat9] at 12.05h, Service Speed: Slow [COLLABORATIVE]
+  Task 32: [Tugboat2] at 17.55h, Service Speed: Slow
+  Task 33: [Tugboat4] at 18.10h, Service Speed: Slow
+  Task 37: [Tugboat3] at 20.30h, Service Speed: Slow
+  Task 38: [Tugboat0, Tugboat1] at 20.85h, Service Speed: Slow [COLLABORATIVE]
+================================================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 3407561.3820919218
+-trajectory:
+operation_id	operator	heuristic
+0	InsertTaskOperator(tugboat_ids=[0, 1], positions=[0, 0], transit_speeds_to=[0, 0], transit_speeds_from=[0, 0], task_id=38, start_time=20.85, service_speed=0)	robust_slack_priority_v2_k8s1
+1	InsertTaskOperator(tugboat_ids=[2], positions=[0], transit_speeds_to=[0], transit_speeds_from=[0], task_id=32, start_time=17.55, service_speed=0)	robust_slack_priority_v2_k8s1
+2	InsertTaskOperator(tugboat_ids=[3], positions=[0], transit_speeds_to=[0], transit_speeds_from=[0], task_id=37, start_time=20.3, service_speed=0)	robust_slack_priority_v2_k8s1
+3	InsertTaskOperator(tugboat_ids=[4], positions=[0], transit_speeds_to=[0], transit_speeds_from=[0], task_id=33, start_time=18.1, service_speed=0)	robust_slack_priority_v2_k8s1
+4	InsertTaskOperator(tugboat_ids=[5, 6, 7], positions=[0, 0, 0], transit_speeds_to=[0, 0, 0], transit_speeds_from=[0, 0, 0], task_id=14, start_time=7.65, service_speed=0)	robust_slack_priority_v2_k8s1
+5	InsertTaskOperator(tugboat_ids=[8, 9, 5], positions=[0, 0, 1], transit_speeds_to=[0, 0, 0], transit_speeds_from=[0, 0, 0], task_id=22, start_time=12.05, service_speed=0)	robust_slack_priority_v2_k8s1
+6	None	robust_slack_priority_v2_k8s1
+7	None	robust_slack_priority_v2_k8s1
+8	None	robust_slack_priority_v2_k8s1
+9	None	robust_slack_priority_v2_k8s1
+10	None	robust_slack_priority_v2_k8s1
+11	None	robust_slack_priority_v2_k8s1
+12	None	robust_slack_priority_v2_k8s1
+13	None	robust_slack_priority_v2_k8s1
+14	None	robust_slack_priority_v2_k8s1
+15	None	robust_slack_priority_v2_k8s1
+16	None	robust_slack_priority_v2_k8s1
+17	None	robust_slack_priority_v2_k8s1
+18	None	robust_slack_priority_v2_k8s1
+19	None	robust_slack_priority_v2_k8s1
+20	None	robust_slack_priority_v2_k8s1
+21	None	robust_slack_priority_v2_k8s1
+22	None	robust_slack_priority_v2_k8s1
+23	None	robust_slack_priority_v2_k8s1
+24	None	robust_slack_priority_v2_k8s1
+25	None	robust_slack_priority_v2_k8s1
+26	None	robust_slack_priority_v2_k8s1
+27	None	robust_slack_priority_v2_k8s1
+28	None	robust_slack_priority_v2_k8s1
+29	None	robust_slack_priority_v2_k8s1
+30	None	robust_slack_priority_v2_k8s1
+31	None	robust_slack_priority_v2_k8s1
+32	None	robust_slack_priority_v2_k8s1
+33	None	robust_slack_priority_v2_k8s1
+34	None	robust_slack_priority_v2_k8s1
+35	None	robust_slack_priority_v2_k8s1
+36	None	robust_slack_priority_v2_k8s1
+37	None	robust_slack_priority_v2_k8s1
+38	None	robust_slack_priority_v2_k8s1
+39	None	robust_slack_priority_v2_k8s1
+40	None	robust_slack_priority_v2_k8s1

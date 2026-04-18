@@ -1,0 +1,37 @@
+-data: src\problems\mtrsp\instances\X_15_6_v2.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Not used
+  Tugboat 1: Not used
+  Tugboat 2: Depot -> Task1 -> Depot
+  Tugboat 3: Not used
+  Tugboat 4: Depot -> Task14 -> Depot
+  Tugboat 5: Not used
+
+Task Assignments:
+  Task 1: Served by [Tugboat2] at 0.92h
+  Task 14: Served by [Tugboat4] at 19.57h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 134910.5086826
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[4], task_id=14, start_time=19.57)	stable_adaptive_priority_k9m2
+1	AppendTaskOperator(tugboat_ids=[2], task_id=1, start_time=0.9216)	stable_adaptive_priority_k9m2
+2	None	stable_adaptive_priority_k9m2
+3	None	stable_adaptive_priority_k9m2
+4	None	stable_adaptive_priority_k9m2
+5	None	stable_adaptive_priority_k9m2
+6	None	stable_adaptive_priority_k9m2
+7	None	stable_adaptive_priority_k9m2
+8	None	stable_adaptive_priority_k9m2
+9	None	stable_adaptive_priority_k9m2
+10	None	stable_adaptive_priority_k9m2
+11	None	stable_adaptive_priority_k9m2
+12	None	stable_adaptive_priority_k9m2
+13	None	stable_adaptive_priority_k9m2
+14	None	stable_adaptive_priority_k9m2
+15	None	stable_adaptive_priority_k9m2

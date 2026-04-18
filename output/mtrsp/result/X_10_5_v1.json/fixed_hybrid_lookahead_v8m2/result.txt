@@ -1,0 +1,36 @@
+-data: src\problems\mtrsp\instances\X_10_5_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task6 -> Task7 -> Task9 -> Depot
+  Tugboat 1: Depot -> Task10 -> Depot
+  Tugboat 2: Depot -> Task1 -> Task7 -> Depot
+  Tugboat 3: Depot -> Task1 -> Task2 -> Task4 -> Task7 -> Depot
+  Tugboat 4: Depot -> Task6 -> Depot
+
+Task Assignments:
+  Task 1: Served by [Tugboat2, Tugboat3] at 1.13h [COLLABORATIVE]
+  Task 2: Served by [Tugboat3] at 4.00h
+  Task 4: Served by [Tugboat3] at 8.11h
+  Task 6: Served by [Tugboat0, Tugboat4] at 11.50h [COLLABORATIVE]
+  Task 7: Served by [Tugboat0, Tugboat2, Tugboat3] at 14.14h [COLLABORATIVE]
+  Task 9: Served by [Tugboat0] at 18.10h
+  Task 10: Served by [Tugboat1] at 20.30h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 50810.5881899
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0, 4], task_id=6, start_time=11.5)	fixed_hybrid_lookahead_v8m2
+1	AppendTaskOperator(tugboat_ids=[2, 3], task_id=1, start_time=1.129)	fixed_hybrid_lookahead_v8m2
+2	AppendTaskOperator(tugboat_ids=[3], task_id=2, start_time=3.998)	fixed_hybrid_lookahead_v8m2
+3	AppendTaskOperator(tugboat_ids=[3], task_id=4, start_time=8.1125)	fixed_hybrid_lookahead_v8m2
+4	AppendTaskOperator(tugboat_ids=[1], task_id=10, start_time=20.3)	fixed_hybrid_lookahead_v8m2
+5	AppendTaskOperator(tugboat_ids=[0, 2, 3], task_id=7, start_time=14.1366)	fixed_hybrid_lookahead_v8m2
+6	AppendTaskOperator(tugboat_ids=[0], task_id=9, start_time=18.1)	fixed_hybrid_lookahead_v8m2
+7	None	fixed_hybrid_lookahead_v8m2
+8	None	fixed_hybrid_lookahead_v8m2
+9	None	fixed_hybrid_lookahead_v8m2
+10	None	fixed_hybrid_lookahead_v8m2

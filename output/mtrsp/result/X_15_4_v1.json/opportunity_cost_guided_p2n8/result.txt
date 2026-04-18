@@ -1,0 +1,43 @@
+-data: output\mtrsp\data\test_data\X_15_4_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task6 -> Task11 -> Task13 -> Depot
+  Tugboat 1: Depot -> Task1 -> Task5 -> Task7 -> Task10 -> Task15 -> Depot
+  Tugboat 2: Depot -> Task1 -> Task5 -> Task9 -> Task14 -> Depot
+  Tugboat 3: Depot -> Task6 -> Task11 -> Task13 -> Depot
+
+Task Assignments:
+  Task 1: Served by [Tugboat1, Tugboat2] at 1.89h [COLLABORATIVE]
+  Task 5: Served by [Tugboat1, Tugboat2] at 6.37h [COLLABORATIVE]
+  Task 6: Served by [Tugboat0, Tugboat3] at 7.83h [COLLABORATIVE]
+  Task 7: Served by [Tugboat1] at 9.30h
+  Task 9: Served by [Tugboat2] at 12.23h
+  Task 10: Served by [Tugboat1] at 13.70h
+  Task 11: Served by [Tugboat0, Tugboat3] at 15.17h [COLLABORATIVE]
+  Task 13: Served by [Tugboat0, Tugboat3] at 18.42h [COLLABORATIVE]
+  Task 14: Served by [Tugboat2] at 19.57h
+  Task 15: Served by [Tugboat1] at 21.03h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 80523.20370140001
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[1, 2], task_id=1, start_time=1.8907)	opportunity_cost_guided_p2n8
+1	AppendTaskOperator(tugboat_ids=[1, 2], task_id=5, start_time=6.37)	opportunity_cost_guided_p2n8
+2	AppendTaskOperator(tugboat_ids=[2], task_id=9, start_time=12.23)	opportunity_cost_guided_p2n8
+3	AppendTaskOperator(tugboat_ids=[0, 3], task_id=6, start_time=7.83)	opportunity_cost_guided_p2n8
+4	AppendTaskOperator(tugboat_ids=[1], task_id=7, start_time=9.3)	opportunity_cost_guided_p2n8
+5	AppendTaskOperator(tugboat_ids=[1], task_id=10, start_time=13.7)	opportunity_cost_guided_p2n8
+6	AppendTaskOperator(tugboat_ids=[2], task_id=14, start_time=19.57)	opportunity_cost_guided_p2n8
+7	AppendTaskOperator(tugboat_ids=[1], task_id=15, start_time=21.03)	opportunity_cost_guided_p2n8
+8	AppendTaskOperator(tugboat_ids=[0, 3], task_id=11, start_time=15.17)	opportunity_cost_guided_p2n8
+9	AppendTaskOperator(tugboat_ids=[0, 3], task_id=13, start_time=18.418200000000002)	opportunity_cost_guided_p2n8
+10	None	opportunity_cost_guided_p2n8
+11	None	opportunity_cost_guided_p2n8
+12	None	opportunity_cost_guided_p2n8
+13	None	opportunity_cost_guided_p2n8
+14	None	opportunity_cost_guided_p2n8
+15	None	opportunity_cost_guided_p2n8

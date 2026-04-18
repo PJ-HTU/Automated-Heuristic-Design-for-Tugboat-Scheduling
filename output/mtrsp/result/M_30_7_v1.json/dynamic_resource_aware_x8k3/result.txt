@@ -1,0 +1,61 @@
+-data: output\mtrsp\data\test_data\M_30_7_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task15 -> Task21 -> Task28 -> Depot
+  Tugboat 1: Depot -> Task1 -> Task15 -> Task21 -> Task28 -> Depot
+  Tugboat 2: Depot -> Task21 -> Task28 -> Depot
+  Tugboat 3: Depot -> Task20 -> Task26 -> Depot
+  Tugboat 4: Depot -> Task19 -> Task29 -> Depot
+  Tugboat 5: Depot -> Task29 -> Depot
+  Tugboat 6: Depot -> Task4 -> Task27 -> Depot
+
+Task Assignments:
+  Task 1: Served by [Tugboat1] at 0.80h
+  Task 4: Served by [Tugboat6] at 2.70h
+  Task 15: Served by [Tugboat0, Tugboat1] at 10.77h [COLLABORATIVE]
+  Task 19: Served by [Tugboat4] at 13.70h
+  Task 20: Served by [Tugboat3] at 14.43h
+  Task 21: Served by [Tugboat0, Tugboat1, Tugboat2] at 15.17h [COLLABORATIVE]
+  Task 26: Served by [Tugboat3] at 18.83h
+  Task 27: Served by [Tugboat6] at 19.57h
+  Task 28: Served by [Tugboat0, Tugboat1, Tugboat2] at 20.30h [COLLABORATIVE]
+  Task 29: Served by [Tugboat4, Tugboat5] at 21.03h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 236793.9842626
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[4], task_id=19, start_time=13.7)	dynamic_resource_aware_x8k3
+1	AppendTaskOperator(tugboat_ids=[4, 5], task_id=29, start_time=21.03)	dynamic_resource_aware_x8k3
+2	AppendTaskOperator(tugboat_ids=[1], task_id=1, start_time=0.8037)	dynamic_resource_aware_x8k3
+3	AppendTaskOperator(tugboat_ids=[0, 1], task_id=15, start_time=10.77)	dynamic_resource_aware_x8k3
+4	AppendTaskOperator(tugboat_ids=[0, 1, 2], task_id=21, start_time=15.17)	dynamic_resource_aware_x8k3
+5	AppendTaskOperator(tugboat_ids=[0, 1, 2], task_id=28, start_time=20.3)	dynamic_resource_aware_x8k3
+6	AppendTaskOperator(tugboat_ids=[6], task_id=4, start_time=2.7)	dynamic_resource_aware_x8k3
+7	AppendTaskOperator(tugboat_ids=[6], task_id=27, start_time=19.57)	dynamic_resource_aware_x8k3
+8	AppendTaskOperator(tugboat_ids=[3], task_id=20, start_time=14.43)	dynamic_resource_aware_x8k3
+9	AppendTaskOperator(tugboat_ids=[3], task_id=26, start_time=18.83)	dynamic_resource_aware_x8k3
+10	None	dynamic_resource_aware_x8k3
+11	None	dynamic_resource_aware_x8k3
+12	None	dynamic_resource_aware_x8k3
+13	None	dynamic_resource_aware_x8k3
+14	None	dynamic_resource_aware_x8k3
+15	None	dynamic_resource_aware_x8k3
+16	None	dynamic_resource_aware_x8k3
+17	None	dynamic_resource_aware_x8k3
+18	None	dynamic_resource_aware_x8k3
+19	None	dynamic_resource_aware_x8k3
+20	None	dynamic_resource_aware_x8k3
+21	None	dynamic_resource_aware_x8k3
+22	None	dynamic_resource_aware_x8k3
+23	None	dynamic_resource_aware_x8k3
+24	None	dynamic_resource_aware_x8k3
+25	None	dynamic_resource_aware_x8k3
+26	None	dynamic_resource_aware_x8k3
+27	None	dynamic_resource_aware_x8k3
+28	None	dynamic_resource_aware_x8k3
+29	None	dynamic_resource_aware_x8k3
+30	None	dynamic_resource_aware_x8k3

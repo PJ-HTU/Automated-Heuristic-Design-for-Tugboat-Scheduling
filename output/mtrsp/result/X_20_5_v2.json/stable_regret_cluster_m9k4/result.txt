@@ -1,0 +1,46 @@
+-data: output\mtrsp\data\test_data\X_20_5_v2.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task20 -> Depot
+  Tugboat 1: Depot -> Task20 -> Depot
+  Tugboat 2: Depot -> Task3 -> Task17 -> Depot
+  Tugboat 3: Depot -> Task6 -> Task8 -> Task19 -> Depot
+  Tugboat 4: Depot -> Task3 -> Task6 -> Task9 -> Task17 -> Depot
+
+Task Assignments:
+  Task 3: Served by [Tugboat2, Tugboat4] at 2.70h [COLLABORATIVE]
+  Task 6: Served by [Tugboat3, Tugboat4] at 6.00h [COLLABORATIVE]
+  Task 8: Served by [Tugboat3] at 9.15h
+  Task 9: Served by [Tugboat4] at 9.41h
+  Task 17: Served by [Tugboat2, Tugboat4] at 18.10h [COLLABORATIVE]
+  Task 19: Served by [Tugboat3] at 20.30h
+  Task 20: Served by [Tugboat0, Tugboat1] at 20.64h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 157834.7817076
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0, 1], task_id=20, start_time=20.64)	stable_regret_cluster_m9k4
+1	AppendTaskOperator(tugboat_ids=[2, 4], task_id=3, start_time=2.7)	stable_regret_cluster_m9k4
+2	AppendTaskOperator(tugboat_ids=[3, 4], task_id=6, start_time=6.0)	stable_regret_cluster_m9k4
+3	AppendTaskOperator(tugboat_ids=[4], task_id=9, start_time=9.4116)	stable_regret_cluster_m9k4
+4	AppendTaskOperator(tugboat_ids=[2, 4], task_id=17, start_time=18.1)	stable_regret_cluster_m9k4
+5	AppendTaskOperator(tugboat_ids=[3], task_id=8, start_time=9.1537)	stable_regret_cluster_m9k4
+6	AppendTaskOperator(tugboat_ids=[3], task_id=19, start_time=20.3)	stable_regret_cluster_m9k4
+7	None	stable_regret_cluster_m9k4
+8	None	stable_regret_cluster_m9k4
+9	None	stable_regret_cluster_m9k4
+10	None	stable_regret_cluster_m9k4
+11	None	stable_regret_cluster_m9k4
+12	None	stable_regret_cluster_m9k4
+13	None	stable_regret_cluster_m9k4
+14	None	stable_regret_cluster_m9k4
+15	None	stable_regret_cluster_m9k4
+16	None	stable_regret_cluster_m9k4
+17	None	stable_regret_cluster_m9k4
+18	None	stable_regret_cluster_m9k4
+19	None	stable_regret_cluster_m9k4
+20	None	stable_regret_cluster_m9k4

@@ -1,0 +1,43 @@
+-data: output\mtrsp\data\test_data\X_20_5_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task4 -> Task12 -> Task19 -> Depot
+  Tugboat 1: Depot -> Task4 -> Task12 -> Task19 -> Depot
+  Tugboat 2: Depot -> Task4 -> Task12 -> Task19 -> Depot
+  Tugboat 3: Depot -> Task4 -> Task12 -> Task20 -> Depot
+  Tugboat 4: Depot -> Task20 -> Depot
+
+Task Assignments:
+  Task 4: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 3.80h [COLLABORATIVE]
+  Task 12: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 12.60h [COLLABORATIVE]
+  Task 19: Served by [Tugboat0, Tugboat1, Tugboat2] at 20.30h [COLLABORATIVE]
+  Task 20: Served by [Tugboat3, Tugboat4] at 20.64h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 189295.4881538
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0, 1, 2, 3], task_id=4, start_time=3.8)	greedy_collaborative_synergy_h2n8
+1	AppendTaskOperator(tugboat_ids=[0, 1, 2, 3], task_id=12, start_time=12.6)	greedy_collaborative_synergy_h2n8
+2	AppendTaskOperator(tugboat_ids=[0, 1, 2], task_id=19, start_time=20.3)	greedy_collaborative_synergy_h2n8
+3	AppendTaskOperator(tugboat_ids=[3, 4], task_id=20, start_time=20.64)	greedy_collaborative_synergy_h2n8
+4	None	greedy_collaborative_synergy_h2n8
+5	None	greedy_collaborative_synergy_h2n8
+6	None	greedy_collaborative_synergy_h2n8
+7	None	greedy_collaborative_synergy_h2n8
+8	None	greedy_collaborative_synergy_h2n8
+9	None	greedy_collaborative_synergy_h2n8
+10	None	greedy_collaborative_synergy_h2n8
+11	None	greedy_collaborative_synergy_h2n8
+12	None	greedy_collaborative_synergy_h2n8
+13	None	greedy_collaborative_synergy_h2n8
+14	None	greedy_collaborative_synergy_h2n8
+15	None	greedy_collaborative_synergy_h2n8
+16	None	greedy_collaborative_synergy_h2n8
+17	None	greedy_collaborative_synergy_h2n8
+18	None	greedy_collaborative_synergy_h2n8
+19	None	greedy_collaborative_synergy_h2n8
+20	None	greedy_collaborative_synergy_h2n8

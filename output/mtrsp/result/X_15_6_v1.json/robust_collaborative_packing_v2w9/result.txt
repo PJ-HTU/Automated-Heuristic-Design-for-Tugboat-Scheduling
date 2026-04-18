@@ -1,0 +1,45 @@
+-data: src\problems\mtrsp\instances\X_15_6_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task6 -> Task10 -> Depot
+  Tugboat 1: Depot -> Task2 -> Task11 -> Task12 -> Depot
+  Tugboat 2: Depot -> Task1 -> Task3 -> Task9 -> Depot
+  Tugboat 3: Depot -> Task1 -> Task3 -> Task6 -> Task10 -> Depot
+  Tugboat 4: Depot -> Task2 -> Task9 -> Task14 -> Depot
+  Tugboat 5: Depot -> Task2 -> Task11 -> Task13 -> Depot
+
+Task Assignments:
+  Task 1: Served by [Tugboat2, Tugboat3] at 1.89h [COLLABORATIVE]
+  Task 2: Served by [Tugboat1, Tugboat4, Tugboat5] at 1.98h [COLLABORATIVE]
+  Task 3: Served by [Tugboat2, Tugboat3] at 4.18h [COLLABORATIVE]
+  Task 6: Served by [Tugboat0, Tugboat3] at 9.28h [COLLABORATIVE]
+  Task 9: Served by [Tugboat2, Tugboat4] at 12.23h [COLLABORATIVE]
+  Task 10: Served by [Tugboat0, Tugboat3] at 13.70h [COLLABORATIVE]
+  Task 11: Served by [Tugboat1, Tugboat5] at 15.17h [COLLABORATIVE]
+  Task 12: Served by [Tugboat1] at 17.43h
+  Task 13: Served by [Tugboat5] at 18.60h
+  Task 14: Served by [Tugboat4] at 19.57h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 94629.07353329999
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[1, 4, 5], task_id=2, start_time=1.982)	robust_collaborative_packing_v2w9
+1	AppendTaskOperator(tugboat_ids=[2, 3], task_id=1, start_time=1.8907)	robust_collaborative_packing_v2w9
+2	AppendTaskOperator(tugboat_ids=[2, 3], task_id=3, start_time=4.1791)	robust_collaborative_packing_v2w9
+3	AppendTaskOperator(tugboat_ids=[1, 5], task_id=11, start_time=15.17)	robust_collaborative_packing_v2w9
+4	AppendTaskOperator(tugboat_ids=[2, 4], task_id=9, start_time=12.23)	robust_collaborative_packing_v2w9
+5	AppendTaskOperator(tugboat_ids=[0, 3], task_id=6, start_time=9.2765)	robust_collaborative_packing_v2w9
+6	AppendTaskOperator(tugboat_ids=[0, 3], task_id=10, start_time=13.7)	robust_collaborative_packing_v2w9
+7	AppendTaskOperator(tugboat_ids=[5], task_id=13, start_time=18.5997)	robust_collaborative_packing_v2w9
+8	AppendTaskOperator(tugboat_ids=[1], task_id=12, start_time=17.427500000000002)	robust_collaborative_packing_v2w9
+9	AppendTaskOperator(tugboat_ids=[4], task_id=14, start_time=19.57)	robust_collaborative_packing_v2w9
+10	None	robust_collaborative_packing_v2w9
+11	None	robust_collaborative_packing_v2w9
+12	None	robust_collaborative_packing_v2w9
+13	None	robust_collaborative_packing_v2w9
+14	None	robust_collaborative_packing_v2w9
+15	None	robust_collaborative_packing_v2w9

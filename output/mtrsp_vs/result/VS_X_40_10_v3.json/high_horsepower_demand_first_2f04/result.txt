@@ -1,0 +1,66 @@
+-data: src\problems\mtrsp_vs\instances_model2_vs\VS_X_40_10_v3.json
+-current_solution:
+MTRSP-VS Solution:
+================================================================================
+Tugboat Routes (with transit speeds):
+  Tugboat 0: Not used
+  Tugboat 1: Not used
+  Tugboat 2: Depot -[Slow]-> Task14 -[Fast]-> Task22 -[Slow]-> Depot
+  Tugboat 3: Depot -[Slow]-> Task14 -[Fast]-> Task22 -[Slow]-> Depot
+  Tugboat 4: Depot -[Slow]-> Task14 -[Fast]-> Task22 -[Slow]-> Depot
+  Tugboat 5: Not used
+  Tugboat 6: Not used
+  Tugboat 7: Not used
+  Tugboat 8: Not used
+  Tugboat 9: Not used
+
+Task Assignments (with service speeds and start times):
+  Task 14: [Tugboat2, Tugboat3, Tugboat4] at 7.65h, Service Speed: Slow [COLLABORATIVE]
+  Task 22: [Tugboat2, Tugboat3, Tugboat4] at 12.49h, Service Speed: Slow [COLLABORATIVE]
+================================================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 3805007.2716041664
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[2, 3, 4], transit_speeds_to=[0, 0, 0], transit_speeds_from=[0, 0, 0], task_id=14, start_time=7.65, service_speed=0)	high_horsepower_demand_first_2f04
+1	AppendTaskOperator(tugboat_ids=[2, 3, 4], transit_speeds_to=[2, 2, 2], transit_speeds_from=[0, 0, 0], task_id=22, start_time=12.48858177128665, service_speed=0)	high_horsepower_demand_first_2f04
+2	None	high_horsepower_demand_first_2f04
+3	None	high_horsepower_demand_first_2f04
+4	None	high_horsepower_demand_first_2f04
+5	None	high_horsepower_demand_first_2f04
+6	None	high_horsepower_demand_first_2f04
+7	None	high_horsepower_demand_first_2f04
+8	None	high_horsepower_demand_first_2f04
+9	None	high_horsepower_demand_first_2f04
+10	None	high_horsepower_demand_first_2f04
+11	None	high_horsepower_demand_first_2f04
+12	None	high_horsepower_demand_first_2f04
+13	None	high_horsepower_demand_first_2f04
+14	None	high_horsepower_demand_first_2f04
+15	None	high_horsepower_demand_first_2f04
+16	None	high_horsepower_demand_first_2f04
+17	None	high_horsepower_demand_first_2f04
+18	None	high_horsepower_demand_first_2f04
+19	None	high_horsepower_demand_first_2f04
+20	None	high_horsepower_demand_first_2f04
+21	None	high_horsepower_demand_first_2f04
+22	None	high_horsepower_demand_first_2f04
+23	None	high_horsepower_demand_first_2f04
+24	None	high_horsepower_demand_first_2f04
+25	None	high_horsepower_demand_first_2f04
+26	None	high_horsepower_demand_first_2f04
+27	None	high_horsepower_demand_first_2f04
+28	None	high_horsepower_demand_first_2f04
+29	None	high_horsepower_demand_first_2f04
+30	None	high_horsepower_demand_first_2f04
+31	None	high_horsepower_demand_first_2f04
+32	None	high_horsepower_demand_first_2f04
+33	None	high_horsepower_demand_first_2f04
+34	None	high_horsepower_demand_first_2f04
+35	None	high_horsepower_demand_first_2f04
+36	None	high_horsepower_demand_first_2f04
+37	None	high_horsepower_demand_first_2f04
+38	None	high_horsepower_demand_first_2f04
+39	None	high_horsepower_demand_first_2f04
+40	None	high_horsepower_demand_first_2f04

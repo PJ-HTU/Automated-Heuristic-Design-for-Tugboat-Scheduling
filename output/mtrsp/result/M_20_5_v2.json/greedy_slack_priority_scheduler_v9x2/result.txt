@@ -1,0 +1,43 @@
+-data: output\mtrsp\data\test_data\M_20_5_v2.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task10 -> Task14 -> Task19 -> Depot
+  Tugboat 1: Depot -> Task10 -> Task14 -> Task19 -> Depot
+  Tugboat 2: Depot -> Task10 -> Task14 -> Task19 -> Depot
+  Tugboat 3: Depot -> Task10 -> Task19 -> Depot
+  Tugboat 4: Depot -> Task14 -> Task20 -> Depot
+
+Task Assignments:
+  Task 10: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 10.40h [COLLABORATIVE]
+  Task 14: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat4] at 14.80h [COLLABORATIVE]
+  Task 19: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 20.30h [COLLABORATIVE]
+  Task 20: Served by [Tugboat4] at 21.47h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 186596.0193848
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0, 1, 2, 3], task_id=10, start_time=10.4)	greedy_slack_priority_scheduler_v9x2
+1	AppendTaskOperator(tugboat_ids=[0, 1, 2, 4], task_id=14, start_time=14.8)	greedy_slack_priority_scheduler_v9x2
+2	AppendTaskOperator(tugboat_ids=[0, 1, 2, 3], task_id=19, start_time=20.3)	greedy_slack_priority_scheduler_v9x2
+3	AppendTaskOperator(tugboat_ids=[4], task_id=20, start_time=21.469)	greedy_slack_priority_scheduler_v9x2
+4	None	greedy_slack_priority_scheduler_v9x2
+5	None	greedy_slack_priority_scheduler_v9x2
+6	None	greedy_slack_priority_scheduler_v9x2
+7	None	greedy_slack_priority_scheduler_v9x2
+8	None	greedy_slack_priority_scheduler_v9x2
+9	None	greedy_slack_priority_scheduler_v9x2
+10	None	greedy_slack_priority_scheduler_v9x2
+11	None	greedy_slack_priority_scheduler_v9x2
+12	None	greedy_slack_priority_scheduler_v9x2
+13	None	greedy_slack_priority_scheduler_v9x2
+14	None	greedy_slack_priority_scheduler_v9x2
+15	None	greedy_slack_priority_scheduler_v9x2
+16	None	greedy_slack_priority_scheduler_v9x2
+17	None	greedy_slack_priority_scheduler_v9x2
+18	None	greedy_slack_priority_scheduler_v9x2
+19	None	greedy_slack_priority_scheduler_v9x2
+20	None	greedy_slack_priority_scheduler_v9x2

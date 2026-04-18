@@ -1,0 +1,37 @@
+-data: output\mtrsp\data\test_data\M_15_4_v2.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task8 -> Task13 -> Depot
+  Tugboat 1: Depot -> Task8 -> Task13 -> Depot
+  Tugboat 2: Depot -> Task8 -> Task13 -> Depot
+  Tugboat 3: Depot -> Task8 -> Task12 -> Task14 -> Depot
+
+Task Assignments:
+  Task 8: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 10.77h [COLLABORATIVE]
+  Task 12: Served by [Tugboat3] at 16.63h
+  Task 13: Served by [Tugboat0, Tugboat1, Tugboat2] at 18.10h [COLLABORATIVE]
+  Task 14: Served by [Tugboat3] at 20.30h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 130822.8586197
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0, 1, 2, 3], task_id=8, start_time=10.77)	spatiotemporal_bottleneck_regret_h9b2
+1	AppendTaskOperator(tugboat_ids=[0, 1, 2], task_id=13, start_time=18.1)	spatiotemporal_bottleneck_regret_h9b2
+2	AppendTaskOperator(tugboat_ids=[3], task_id=12, start_time=16.63)	spatiotemporal_bottleneck_regret_h9b2
+3	AppendTaskOperator(tugboat_ids=[3], task_id=14, start_time=20.300800000000002)	spatiotemporal_bottleneck_regret_h9b2
+4	None	spatiotemporal_bottleneck_regret_h9b2
+5	None	spatiotemporal_bottleneck_regret_h9b2
+6	None	spatiotemporal_bottleneck_regret_h9b2
+7	None	spatiotemporal_bottleneck_regret_h9b2
+8	None	spatiotemporal_bottleneck_regret_h9b2
+9	None	spatiotemporal_bottleneck_regret_h9b2
+10	None	spatiotemporal_bottleneck_regret_h9b2
+11	None	spatiotemporal_bottleneck_regret_h9b2
+12	None	spatiotemporal_bottleneck_regret_h9b2
+13	None	spatiotemporal_bottleneck_regret_h9b2
+14	None	spatiotemporal_bottleneck_regret_h9b2
+15	None	spatiotemporal_bottleneck_regret_h9b2

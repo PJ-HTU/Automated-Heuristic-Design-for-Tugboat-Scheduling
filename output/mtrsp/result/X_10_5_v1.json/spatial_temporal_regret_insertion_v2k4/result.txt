@@ -1,0 +1,39 @@
+-data: src\problems\mtrsp\instances\X_10_5_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task1 -> Task3 -> Task5 -> Task8 -> Task10 -> Depot
+  Tugboat 1: Depot -> Task7 -> Depot
+  Tugboat 2: Depot -> Task7 -> Depot
+  Tugboat 3: Depot -> Task1 -> Task6 -> Task8 -> Depot
+  Tugboat 4: Depot -> Task2 -> Task4 -> Task6 -> Task7 -> Task9 -> Depot
+
+Task Assignments:
+  Task 1: Served by [Tugboat0, Tugboat3] at 1.13h [COLLABORATIVE]
+  Task 2: Served by [Tugboat4] at 2.70h
+  Task 3: Served by [Tugboat0] at 4.90h
+  Task 4: Served by [Tugboat4] at 7.10h
+  Task 5: Served by [Tugboat0] at 9.30h
+  Task 6: Served by [Tugboat3, Tugboat4] at 11.50h [COLLABORATIVE]
+  Task 7: Served by [Tugboat1, Tugboat2, Tugboat4] at 14.14h [COLLABORATIVE]
+  Task 8: Served by [Tugboat0, Tugboat3] at 15.90h [COLLABORATIVE]
+  Task 9: Served by [Tugboat4] at 18.10h
+  Task 10: Served by [Tugboat0] at 20.30h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 29841.926983400004
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0], task_id=10, start_time=20.3)	spatial_temporal_regret_insertion_v2k4
+1	InsertTaskOperator(tugboat_ids=[0], positions=[0], task_id=3, start_time=4.9)	spatial_temporal_regret_insertion_v2k4
+2	InsertTaskOperator(tugboat_ids=[0], positions=[1], task_id=5, start_time=9.3)	spatial_temporal_regret_insertion_v2k4
+3	AppendTaskOperator(tugboat_ids=[4], task_id=4, start_time=7.1)	spatial_temporal_regret_insertion_v2k4
+4	AppendTaskOperator(tugboat_ids=[4], task_id=9, start_time=18.1)	spatial_temporal_regret_insertion_v2k4
+5	InsertTaskOperator(tugboat_ids=[4], positions=[0], task_id=2, start_time=2.7)	spatial_temporal_regret_insertion_v2k4
+6	InsertTaskOperator(tugboat_ids=[4, 3], positions=[2, 0], task_id=6, start_time=11.5)	spatial_temporal_regret_insertion_v2k4
+7	InsertTaskOperator(tugboat_ids=[0, 3], positions=[0, 0], task_id=1, start_time=1.129)	spatial_temporal_regret_insertion_v2k4
+8	InsertTaskOperator(tugboat_ids=[0, 3], positions=[3, 2], task_id=8, start_time=15.9)	spatial_temporal_regret_insertion_v2k4
+9	InsertTaskOperator(tugboat_ids=[2, 1, 4], positions=[0, 0, 3], task_id=7, start_time=14.1366)	spatial_temporal_regret_insertion_v2k4
+10	None	spatial_temporal_regret_insertion_v2k4

@@ -1,0 +1,1013 @@
+-data: output\mtrsp\data\test_data\M_30_7_v2.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Not used
+  Tugboat 1: Not used
+  Tugboat 2: Not used
+  Tugboat 3: Not used
+  Tugboat 4: Not used
+  Tugboat 5: Not used
+  Tugboat 6: Not used
+
+Task Assignments:
+  No tasks executed
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 300000.0
+-trajectory:
+operation_id	operator	heuristic
+0	MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task12 -> Task11 -> Task14 -> Task22 -> Task30 -> Depot
+  Tugboat 1: Not used
+  Tugboat 2: Not used
+  Tugboat 3: Not used
+  Tugboat 4: Depot -> Task3 -> Task8 -> Task13 -> Task17 -> Task20 -> Task21 -> Task26 -> Depot
+  Tugboat 5: Depot -> Task2 -> Task5 -> Task18 -> Task23 -> Task25 -> Task29 -> Depot
+  Tugboat 6: Depot -> Task27 -> Depot
+
+Task Assignments:
+  Task 2: Served by [Tugboat5] at 1.73h
+  Task 3: Served by [Tugboat4] at 1.97h
+  Task 5: Served by [Tugboat5] at 3.93h
+  Task 8: Served by [Tugboat4] at 5.63h
+  Task 11: Served by [Tugboat0] at 7.83h
+  Task 12: Served by [Tugboat0] at 8.57h
+  Task 13: Served by [Tugboat4] at 9.30h
+  Task 14: Served by [Tugboat0] at 10.03h
+  Task 17: Served by [Tugboat4] at 12.23h
+  Task 18: Served by [Tugboat5] at 12.97h
+  Task 20: Served by [Tugboat4] at 14.43h
+  Task 21: Served by [Tugboat4] at 16.17h
+  Task 22: Served by [Tugboat0] at 15.90h
+  Task 23: Served by [Tugboat5] at 16.63h
+  Task 25: Served by [Tugboat5] at 19.10h
+  Task 26: Served by [Tugboat4] at 18.83h
+  Task 27: Served by [Tugboat6] at 19.57h
+  Task 29: Served by [Tugboat5] at 21.03h
+  Task 30: Served by [Tugboat0] at 21.65h
+============================================================	regret_temporal_merge_9k3x
+1	MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task12 -> Task11 -> Task14 -> Task22 -> Task30 -> Depot
+  Tugboat 1: Not used
+  Tugboat 2: Not used
+  Tugboat 3: Not used
+  Tugboat 4: Depot -> Task3 -> Task8 -> Task13 -> Task17 -> Task20 -> Task21 -> Task26 -> Depot
+  Tugboat 5: Depot -> Task2 -> Task5 -> Task18 -> Task23 -> Task25 -> Task29 -> Depot
+  Tugboat 6: Depot -> Task27 -> Depot
+
+Task Assignments:
+  Task 2: Served by [Tugboat5] at 1.73h
+  Task 3: Served by [Tugboat4] at 1.97h
+  Task 5: Served by [Tugboat5] at 3.93h
+  Task 8: Served by [Tugboat4] at 5.63h
+  Task 11: Served by [Tugboat0] at 7.83h
+  Task 12: Served by [Tugboat0] at 8.57h
+  Task 13: Served by [Tugboat4] at 9.30h
+  Task 14: Served by [Tugboat0] at 10.03h
+  Task 17: Served by [Tugboat4] at 12.23h
+  Task 18: Served by [Tugboat5] at 12.97h
+  Task 20: Served by [Tugboat4] at 14.43h
+  Task 21: Served by [Tugboat4] at 16.17h
+  Task 22: Served by [Tugboat0] at 15.90h
+  Task 23: Served by [Tugboat5] at 16.63h
+  Task 25: Served by [Tugboat5] at 19.10h
+  Task 26: Served by [Tugboat4] at 18.83h
+  Task 27: Served by [Tugboat6] at 19.57h
+  Task 29: Served by [Tugboat5] at 21.03h
+  Task 30: Served by [Tugboat0] at 21.65h
+============================================================	regret_temporal_merge_9k3x
+2	MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task12 -> Task11 -> Task14 -> Task22 -> Task30 -> Depot
+  Tugboat 1: Not used
+  Tugboat 2: Not used
+  Tugboat 3: Not used
+  Tugboat 4: Depot -> Task3 -> Task8 -> Task13 -> Task17 -> Task20 -> Task21 -> Task26 -> Depot
+  Tugboat 5: Depot -> Task2 -> Task5 -> Task18 -> Task23 -> Task25 -> Task29 -> Depot
+  Tugboat 6: Depot -> Task27 -> Depot
+
+Task Assignments:
+  Task 2: Served by [Tugboat5] at 1.73h
+  Task 3: Served by [Tugboat4] at 1.97h
+  Task 5: Served by [Tugboat5] at 3.93h
+  Task 8: Served by [Tugboat4] at 5.63h
+  Task 11: Served by [Tugboat0] at 7.83h
+  Task 12: Served by [Tugboat0] at 8.57h
+  Task 13: Served by [Tugboat4] at 9.30h
+  Task 14: Served by [Tugboat0] at 10.03h
+  Task 17: Served by [Tugboat4] at 12.23h
+  Task 18: Served by [Tugboat5] at 12.97h
+  Task 20: Served by [Tugboat4] at 14.43h
+  Task 21: Served by [Tugboat4] at 16.17h
+  Task 22: Served by [Tugboat0] at 15.90h
+  Task 23: Served by [Tugboat5] at 16.63h
+  Task 25: Served by [Tugboat5] at 19.10h
+  Task 26: Served by [Tugboat4] at 18.83h
+  Task 27: Served by [Tugboat6] at 19.57h
+  Task 29: Served by [Tugboat5] at 21.03h
+  Task 30: Served by [Tugboat0] at 21.65h
+============================================================	regret_temporal_merge_9k3x
+3	MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task12 -> Task11 -> Task14 -> Task22 -> Task30 -> Depot
+  Tugboat 1: Not used
+  Tugboat 2: Not used
+  Tugboat 3: Not used
+  Tugboat 4: Depot -> Task3 -> Task8 -> Task13 -> Task17 -> Task20 -> Task21 -> Task26 -> Depot
+  Tugboat 5: Depot -> Task2 -> Task5 -> Task18 -> Task23 -> Task25 -> Task29 -> Depot
+  Tugboat 6: Depot -> Task27 -> Depot
+
+Task Assignments:
+  Task 2: Served by [Tugboat5] at 1.73h
+  Task 3: Served by [Tugboat4] at 1.97h
+  Task 5: Served by [Tugboat5] at 3.93h
+  Task 8: Served by [Tugboat4] at 5.63h
+  Task 11: Served by [Tugboat0] at 7.83h
+  Task 12: Served by [Tugboat0] at 8.57h
+  Task 13: Served by [Tugboat4] at 9.30h
+  Task 14: Served by [Tugboat0] at 10.03h
+  Task 17: Served by [Tugboat4] at 12.23h
+  Task 18: Served by [Tugboat5] at 12.97h
+  Task 20: Served by [Tugboat4] at 14.43h
+  Task 21: Served by [Tugboat4] at 16.17h
+  Task 22: Served by [Tugboat0] at 15.90h
+  Task 23: Served by [Tugboat5] at 16.63h
+  Task 25: Served by [Tugboat5] at 19.10h
+  Task 26: Served by [Tugboat4] at 18.83h
+  Task 27: Served by [Tugboat6] at 19.57h
+  Task 29: Served by [Tugboat5] at 21.03h
+  Task 30: Served by [Tugboat0] at 21.65h
+============================================================	regret_temporal_merge_9k3x
+4	MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task12 -> Task11 -> Task14 -> Task22 -> Task30 -> Depot
+  Tugboat 1: Not used
+  Tugboat 2: Not used
+  Tugboat 3: Not used
+  Tugboat 4: Depot -> Task3 -> Task8 -> Task13 -> Task17 -> Task20 -> Task21 -> Task26 -> Depot
+  Tugboat 5: Depot -> Task2 -> Task5 -> Task18 -> Task23 -> Task25 -> Task29 -> Depot
+  Tugboat 6: Depot -> Task27 -> Depot
+
+Task Assignments:
+  Task 2: Served by [Tugboat5] at 1.73h
+  Task 3: Served by [Tugboat4] at 1.97h
+  Task 5: Served by [Tugboat5] at 3.93h
+  Task 8: Served by [Tugboat4] at 5.63h
+  Task 11: Served by [Tugboat0] at 7.83h
+  Task 12: Served by [Tugboat0] at 8.57h
+  Task 13: Served by [Tugboat4] at 9.30h
+  Task 14: Served by [Tugboat0] at 10.03h
+  Task 17: Served by [Tugboat4] at 12.23h
+  Task 18: Served by [Tugboat5] at 12.97h
+  Task 20: Served by [Tugboat4] at 14.43h
+  Task 21: Served by [Tugboat4] at 16.17h
+  Task 22: Served by [Tugboat0] at 15.90h
+  Task 23: Served by [Tugboat5] at 16.63h
+  Task 25: Served by [Tugboat5] at 19.10h
+  Task 26: Served by [Tugboat4] at 18.83h
+  Task 27: Served by [Tugboat6] at 19.57h
+  Task 29: Served by [Tugboat5] at 21.03h
+  Task 30: Served by [Tugboat0] at 21.65h
+============================================================	regret_temporal_merge_9k3x
+5	MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task12 -> Task11 -> Task14 -> Task22 -> Task30 -> Depot
+  Tugboat 1: Not used
+  Tugboat 2: Not used
+  Tugboat 3: Not used
+  Tugboat 4: Depot -> Task3 -> Task8 -> Task13 -> Task17 -> Task20 -> Task21 -> Task26 -> Depot
+  Tugboat 5: Depot -> Task2 -> Task5 -> Task18 -> Task23 -> Task25 -> Task29 -> Depot
+  Tugboat 6: Depot -> Task27 -> Depot
+
+Task Assignments:
+  Task 2: Served by [Tugboat5] at 1.73h
+  Task 3: Served by [Tugboat4] at 1.97h
+  Task 5: Served by [Tugboat5] at 3.93h
+  Task 8: Served by [Tugboat4] at 5.63h
+  Task 11: Served by [Tugboat0] at 7.83h
+  Task 12: Served by [Tugboat0] at 8.57h
+  Task 13: Served by [Tugboat4] at 9.30h
+  Task 14: Served by [Tugboat0] at 10.03h
+  Task 17: Served by [Tugboat4] at 12.23h
+  Task 18: Served by [Tugboat5] at 12.97h
+  Task 20: Served by [Tugboat4] at 14.43h
+  Task 21: Served by [Tugboat4] at 16.17h
+  Task 22: Served by [Tugboat0] at 15.90h
+  Task 23: Served by [Tugboat5] at 16.63h
+  Task 25: Served by [Tugboat5] at 19.10h
+  Task 26: Served by [Tugboat4] at 18.83h
+  Task 27: Served by [Tugboat6] at 19.57h
+  Task 29: Served by [Tugboat5] at 21.03h
+  Task 30: Served by [Tugboat0] at 21.65h
+============================================================	regret_temporal_merge_9k3x
+6	MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task12 -> Task11 -> Task14 -> Task22 -> Task30 -> Depot
+  Tugboat 1: Not used
+  Tugboat 2: Not used
+  Tugboat 3: Not used
+  Tugboat 4: Depot -> Task3 -> Task8 -> Task13 -> Task17 -> Task20 -> Task21 -> Task26 -> Depot
+  Tugboat 5: Depot -> Task2 -> Task5 -> Task18 -> Task23 -> Task25 -> Task29 -> Depot
+  Tugboat 6: Depot -> Task27 -> Depot
+
+Task Assignments:
+  Task 2: Served by [Tugboat5] at 1.73h
+  Task 3: Served by [Tugboat4] at 1.97h
+  Task 5: Served by [Tugboat5] at 3.93h
+  Task 8: Served by [Tugboat4] at 5.63h
+  Task 11: Served by [Tugboat0] at 7.83h
+  Task 12: Served by [Tugboat0] at 8.57h
+  Task 13: Served by [Tugboat4] at 9.30h
+  Task 14: Served by [Tugboat0] at 10.03h
+  Task 17: Served by [Tugboat4] at 12.23h
+  Task 18: Served by [Tugboat5] at 12.97h
+  Task 20: Served by [Tugboat4] at 14.43h
+  Task 21: Served by [Tugboat4] at 16.17h
+  Task 22: Served by [Tugboat0] at 15.90h
+  Task 23: Served by [Tugboat5] at 16.63h
+  Task 25: Served by [Tugboat5] at 19.10h
+  Task 26: Served by [Tugboat4] at 18.83h
+  Task 27: Served by [Tugboat6] at 19.57h
+  Task 29: Served by [Tugboat5] at 21.03h
+  Task 30: Served by [Tugboat0] at 21.65h
+============================================================	regret_temporal_merge_9k3x
+7	MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task12 -> Task11 -> Task14 -> Task22 -> Task30 -> Depot
+  Tugboat 1: Not used
+  Tugboat 2: Not used
+  Tugboat 3: Not used
+  Tugboat 4: Depot -> Task3 -> Task8 -> Task13 -> Task17 -> Task20 -> Task21 -> Task26 -> Depot
+  Tugboat 5: Depot -> Task2 -> Task5 -> Task18 -> Task23 -> Task25 -> Task29 -> Depot
+  Tugboat 6: Depot -> Task27 -> Depot
+
+Task Assignments:
+  Task 2: Served by [Tugboat5] at 1.73h
+  Task 3: Served by [Tugboat4] at 1.97h
+  Task 5: Served by [Tugboat5] at 3.93h
+  Task 8: Served by [Tugboat4] at 5.63h
+  Task 11: Served by [Tugboat0] at 7.83h
+  Task 12: Served by [Tugboat0] at 8.57h
+  Task 13: Served by [Tugboat4] at 9.30h
+  Task 14: Served by [Tugboat0] at 10.03h
+  Task 17: Served by [Tugboat4] at 12.23h
+  Task 18: Served by [Tugboat5] at 12.97h
+  Task 20: Served by [Tugboat4] at 14.43h
+  Task 21: Served by [Tugboat4] at 16.17h
+  Task 22: Served by [Tugboat0] at 15.90h
+  Task 23: Served by [Tugboat5] at 16.63h
+  Task 25: Served by [Tugboat5] at 19.10h
+  Task 26: Served by [Tugboat4] at 18.83h
+  Task 27: Served by [Tugboat6] at 19.57h
+  Task 29: Served by [Tugboat5] at 21.03h
+  Task 30: Served by [Tugboat0] at 21.65h
+============================================================	regret_temporal_merge_9k3x
+8	MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task12 -> Task11 -> Task14 -> Task22 -> Task30 -> Depot
+  Tugboat 1: Not used
+  Tugboat 2: Not used
+  Tugboat 3: Not used
+  Tugboat 4: Depot -> Task3 -> Task8 -> Task13 -> Task17 -> Task20 -> Task21 -> Task26 -> Depot
+  Tugboat 5: Depot -> Task2 -> Task5 -> Task18 -> Task23 -> Task25 -> Task29 -> Depot
+  Tugboat 6: Depot -> Task27 -> Depot
+
+Task Assignments:
+  Task 2: Served by [Tugboat5] at 1.73h
+  Task 3: Served by [Tugboat4] at 1.97h
+  Task 5: Served by [Tugboat5] at 3.93h
+  Task 8: Served by [Tugboat4] at 5.63h
+  Task 11: Served by [Tugboat0] at 7.83h
+  Task 12: Served by [Tugboat0] at 8.57h
+  Task 13: Served by [Tugboat4] at 9.30h
+  Task 14: Served by [Tugboat0] at 10.03h
+  Task 17: Served by [Tugboat4] at 12.23h
+  Task 18: Served by [Tugboat5] at 12.97h
+  Task 20: Served by [Tugboat4] at 14.43h
+  Task 21: Served by [Tugboat4] at 16.17h
+  Task 22: Served by [Tugboat0] at 15.90h
+  Task 23: Served by [Tugboat5] at 16.63h
+  Task 25: Served by [Tugboat5] at 19.10h
+  Task 26: Served by [Tugboat4] at 18.83h
+  Task 27: Served by [Tugboat6] at 19.57h
+  Task 29: Served by [Tugboat5] at 21.03h
+  Task 30: Served by [Tugboat0] at 21.65h
+============================================================	regret_temporal_merge_9k3x
+9	MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task12 -> Task11 -> Task14 -> Task22 -> Task30 -> Depot
+  Tugboat 1: Not used
+  Tugboat 2: Not used
+  Tugboat 3: Not used
+  Tugboat 4: Depot -> Task3 -> Task8 -> Task13 -> Task17 -> Task20 -> Task21 -> Task26 -> Depot
+  Tugboat 5: Depot -> Task2 -> Task5 -> Task18 -> Task23 -> Task25 -> Task29 -> Depot
+  Tugboat 6: Depot -> Task27 -> Depot
+
+Task Assignments:
+  Task 2: Served by [Tugboat5] at 1.73h
+  Task 3: Served by [Tugboat4] at 1.97h
+  Task 5: Served by [Tugboat5] at 3.93h
+  Task 8: Served by [Tugboat4] at 5.63h
+  Task 11: Served by [Tugboat0] at 7.83h
+  Task 12: Served by [Tugboat0] at 8.57h
+  Task 13: Served by [Tugboat4] at 9.30h
+  Task 14: Served by [Tugboat0] at 10.03h
+  Task 17: Served by [Tugboat4] at 12.23h
+  Task 18: Served by [Tugboat5] at 12.97h
+  Task 20: Served by [Tugboat4] at 14.43h
+  Task 21: Served by [Tugboat4] at 16.17h
+  Task 22: Served by [Tugboat0] at 15.90h
+  Task 23: Served by [Tugboat5] at 16.63h
+  Task 25: Served by [Tugboat5] at 19.10h
+  Task 26: Served by [Tugboat4] at 18.83h
+  Task 27: Served by [Tugboat6] at 19.57h
+  Task 29: Served by [Tugboat5] at 21.03h
+  Task 30: Served by [Tugboat0] at 21.65h
+============================================================	regret_temporal_merge_9k3x
+10	MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task12 -> Task11 -> Task14 -> Task22 -> Task30 -> Depot
+  Tugboat 1: Not used
+  Tugboat 2: Not used
+  Tugboat 3: Not used
+  Tugboat 4: Depot -> Task3 -> Task8 -> Task13 -> Task17 -> Task20 -> Task21 -> Task26 -> Depot
+  Tugboat 5: Depot -> Task2 -> Task5 -> Task18 -> Task23 -> Task25 -> Task29 -> Depot
+  Tugboat 6: Depot -> Task27 -> Depot
+
+Task Assignments:
+  Task 2: Served by [Tugboat5] at 1.73h
+  Task 3: Served by [Tugboat4] at 1.97h
+  Task 5: Served by [Tugboat5] at 3.93h
+  Task 8: Served by [Tugboat4] at 5.63h
+  Task 11: Served by [Tugboat0] at 7.83h
+  Task 12: Served by [Tugboat0] at 8.57h
+  Task 13: Served by [Tugboat4] at 9.30h
+  Task 14: Served by [Tugboat0] at 10.03h
+  Task 17: Served by [Tugboat4] at 12.23h
+  Task 18: Served by [Tugboat5] at 12.97h
+  Task 20: Served by [Tugboat4] at 14.43h
+  Task 21: Served by [Tugboat4] at 16.17h
+  Task 22: Served by [Tugboat0] at 15.90h
+  Task 23: Served by [Tugboat5] at 16.63h
+  Task 25: Served by [Tugboat5] at 19.10h
+  Task 26: Served by [Tugboat4] at 18.83h
+  Task 27: Served by [Tugboat6] at 19.57h
+  Task 29: Served by [Tugboat5] at 21.03h
+  Task 30: Served by [Tugboat0] at 21.65h
+============================================================	regret_temporal_merge_9k3x
+11	MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task12 -> Task11 -> Task14 -> Task22 -> Task30 -> Depot
+  Tugboat 1: Not used
+  Tugboat 2: Not used
+  Tugboat 3: Not used
+  Tugboat 4: Depot -> Task3 -> Task8 -> Task13 -> Task17 -> Task20 -> Task21 -> Task26 -> Depot
+  Tugboat 5: Depot -> Task2 -> Task5 -> Task18 -> Task23 -> Task25 -> Task29 -> Depot
+  Tugboat 6: Depot -> Task27 -> Depot
+
+Task Assignments:
+  Task 2: Served by [Tugboat5] at 1.73h
+  Task 3: Served by [Tugboat4] at 1.97h
+  Task 5: Served by [Tugboat5] at 3.93h
+  Task 8: Served by [Tugboat4] at 5.63h
+  Task 11: Served by [Tugboat0] at 7.83h
+  Task 12: Served by [Tugboat0] at 8.57h
+  Task 13: Served by [Tugboat4] at 9.30h
+  Task 14: Served by [Tugboat0] at 10.03h
+  Task 17: Served by [Tugboat4] at 12.23h
+  Task 18: Served by [Tugboat5] at 12.97h
+  Task 20: Served by [Tugboat4] at 14.43h
+  Task 21: Served by [Tugboat4] at 16.17h
+  Task 22: Served by [Tugboat0] at 15.90h
+  Task 23: Served by [Tugboat5] at 16.63h
+  Task 25: Served by [Tugboat5] at 19.10h
+  Task 26: Served by [Tugboat4] at 18.83h
+  Task 27: Served by [Tugboat6] at 19.57h
+  Task 29: Served by [Tugboat5] at 21.03h
+  Task 30: Served by [Tugboat0] at 21.65h
+============================================================	regret_temporal_merge_9k3x
+12	MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task12 -> Task11 -> Task14 -> Task22 -> Task30 -> Depot
+  Tugboat 1: Not used
+  Tugboat 2: Not used
+  Tugboat 3: Not used
+  Tugboat 4: Depot -> Task3 -> Task8 -> Task13 -> Task17 -> Task20 -> Task21 -> Task26 -> Depot
+  Tugboat 5: Depot -> Task2 -> Task5 -> Task18 -> Task23 -> Task25 -> Task29 -> Depot
+  Tugboat 6: Depot -> Task27 -> Depot
+
+Task Assignments:
+  Task 2: Served by [Tugboat5] at 1.73h
+  Task 3: Served by [Tugboat4] at 1.97h
+  Task 5: Served by [Tugboat5] at 3.93h
+  Task 8: Served by [Tugboat4] at 5.63h
+  Task 11: Served by [Tugboat0] at 7.83h
+  Task 12: Served by [Tugboat0] at 8.57h
+  Task 13: Served by [Tugboat4] at 9.30h
+  Task 14: Served by [Tugboat0] at 10.03h
+  Task 17: Served by [Tugboat4] at 12.23h
+  Task 18: Served by [Tugboat5] at 12.97h
+  Task 20: Served by [Tugboat4] at 14.43h
+  Task 21: Served by [Tugboat4] at 16.17h
+  Task 22: Served by [Tugboat0] at 15.90h
+  Task 23: Served by [Tugboat5] at 16.63h
+  Task 25: Served by [Tugboat5] at 19.10h
+  Task 26: Served by [Tugboat4] at 18.83h
+  Task 27: Served by [Tugboat6] at 19.57h
+  Task 29: Served by [Tugboat5] at 21.03h
+  Task 30: Served by [Tugboat0] at 21.65h
+============================================================	regret_temporal_merge_9k3x
+13	MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task12 -> Task11 -> Task14 -> Task22 -> Task30 -> Depot
+  Tugboat 1: Not used
+  Tugboat 2: Not used
+  Tugboat 3: Not used
+  Tugboat 4: Depot -> Task3 -> Task8 -> Task13 -> Task17 -> Task20 -> Task21 -> Task26 -> Depot
+  Tugboat 5: Depot -> Task2 -> Task5 -> Task18 -> Task23 -> Task25 -> Task29 -> Depot
+  Tugboat 6: Depot -> Task27 -> Depot
+
+Task Assignments:
+  Task 2: Served by [Tugboat5] at 1.73h
+  Task 3: Served by [Tugboat4] at 1.97h
+  Task 5: Served by [Tugboat5] at 3.93h
+  Task 8: Served by [Tugboat4] at 5.63h
+  Task 11: Served by [Tugboat0] at 7.83h
+  Task 12: Served by [Tugboat0] at 8.57h
+  Task 13: Served by [Tugboat4] at 9.30h
+  Task 14: Served by [Tugboat0] at 10.03h
+  Task 17: Served by [Tugboat4] at 12.23h
+  Task 18: Served by [Tugboat5] at 12.97h
+  Task 20: Served by [Tugboat4] at 14.43h
+  Task 21: Served by [Tugboat4] at 16.17h
+  Task 22: Served by [Tugboat0] at 15.90h
+  Task 23: Served by [Tugboat5] at 16.63h
+  Task 25: Served by [Tugboat5] at 19.10h
+  Task 26: Served by [Tugboat4] at 18.83h
+  Task 27: Served by [Tugboat6] at 19.57h
+  Task 29: Served by [Tugboat5] at 21.03h
+  Task 30: Served by [Tugboat0] at 21.65h
+============================================================	regret_temporal_merge_9k3x
+14	MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task12 -> Task11 -> Task14 -> Task22 -> Task30 -> Depot
+  Tugboat 1: Not used
+  Tugboat 2: Not used
+  Tugboat 3: Not used
+  Tugboat 4: Depot -> Task3 -> Task8 -> Task13 -> Task17 -> Task20 -> Task21 -> Task26 -> Depot
+  Tugboat 5: Depot -> Task2 -> Task5 -> Task18 -> Task23 -> Task25 -> Task29 -> Depot
+  Tugboat 6: Depot -> Task27 -> Depot
+
+Task Assignments:
+  Task 2: Served by [Tugboat5] at 1.73h
+  Task 3: Served by [Tugboat4] at 1.97h
+  Task 5: Served by [Tugboat5] at 3.93h
+  Task 8: Served by [Tugboat4] at 5.63h
+  Task 11: Served by [Tugboat0] at 7.83h
+  Task 12: Served by [Tugboat0] at 8.57h
+  Task 13: Served by [Tugboat4] at 9.30h
+  Task 14: Served by [Tugboat0] at 10.03h
+  Task 17: Served by [Tugboat4] at 12.23h
+  Task 18: Served by [Tugboat5] at 12.97h
+  Task 20: Served by [Tugboat4] at 14.43h
+  Task 21: Served by [Tugboat4] at 16.17h
+  Task 22: Served by [Tugboat0] at 15.90h
+  Task 23: Served by [Tugboat5] at 16.63h
+  Task 25: Served by [Tugboat5] at 19.10h
+  Task 26: Served by [Tugboat4] at 18.83h
+  Task 27: Served by [Tugboat6] at 19.57h
+  Task 29: Served by [Tugboat5] at 21.03h
+  Task 30: Served by [Tugboat0] at 21.65h
+============================================================	regret_temporal_merge_9k3x
+15	MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task12 -> Task11 -> Task14 -> Task22 -> Task30 -> Depot
+  Tugboat 1: Not used
+  Tugboat 2: Not used
+  Tugboat 3: Not used
+  Tugboat 4: Depot -> Task3 -> Task8 -> Task13 -> Task17 -> Task20 -> Task21 -> Task26 -> Depot
+  Tugboat 5: Depot -> Task2 -> Task5 -> Task18 -> Task23 -> Task25 -> Task29 -> Depot
+  Tugboat 6: Depot -> Task27 -> Depot
+
+Task Assignments:
+  Task 2: Served by [Tugboat5] at 1.73h
+  Task 3: Served by [Tugboat4] at 1.97h
+  Task 5: Served by [Tugboat5] at 3.93h
+  Task 8: Served by [Tugboat4] at 5.63h
+  Task 11: Served by [Tugboat0] at 7.83h
+  Task 12: Served by [Tugboat0] at 8.57h
+  Task 13: Served by [Tugboat4] at 9.30h
+  Task 14: Served by [Tugboat0] at 10.03h
+  Task 17: Served by [Tugboat4] at 12.23h
+  Task 18: Served by [Tugboat5] at 12.97h
+  Task 20: Served by [Tugboat4] at 14.43h
+  Task 21: Served by [Tugboat4] at 16.17h
+  Task 22: Served by [Tugboat0] at 15.90h
+  Task 23: Served by [Tugboat5] at 16.63h
+  Task 25: Served by [Tugboat5] at 19.10h
+  Task 26: Served by [Tugboat4] at 18.83h
+  Task 27: Served by [Tugboat6] at 19.57h
+  Task 29: Served by [Tugboat5] at 21.03h
+  Task 30: Served by [Tugboat0] at 21.65h
+============================================================	regret_temporal_merge_9k3x
+16	MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task12 -> Task11 -> Task14 -> Task22 -> Task30 -> Depot
+  Tugboat 1: Not used
+  Tugboat 2: Not used
+  Tugboat 3: Not used
+  Tugboat 4: Depot -> Task3 -> Task8 -> Task13 -> Task17 -> Task20 -> Task21 -> Task26 -> Depot
+  Tugboat 5: Depot -> Task2 -> Task5 -> Task18 -> Task23 -> Task25 -> Task29 -> Depot
+  Tugboat 6: Depot -> Task27 -> Depot
+
+Task Assignments:
+  Task 2: Served by [Tugboat5] at 1.73h
+  Task 3: Served by [Tugboat4] at 1.97h
+  Task 5: Served by [Tugboat5] at 3.93h
+  Task 8: Served by [Tugboat4] at 5.63h
+  Task 11: Served by [Tugboat0] at 7.83h
+  Task 12: Served by [Tugboat0] at 8.57h
+  Task 13: Served by [Tugboat4] at 9.30h
+  Task 14: Served by [Tugboat0] at 10.03h
+  Task 17: Served by [Tugboat4] at 12.23h
+  Task 18: Served by [Tugboat5] at 12.97h
+  Task 20: Served by [Tugboat4] at 14.43h
+  Task 21: Served by [Tugboat4] at 16.17h
+  Task 22: Served by [Tugboat0] at 15.90h
+  Task 23: Served by [Tugboat5] at 16.63h
+  Task 25: Served by [Tugboat5] at 19.10h
+  Task 26: Served by [Tugboat4] at 18.83h
+  Task 27: Served by [Tugboat6] at 19.57h
+  Task 29: Served by [Tugboat5] at 21.03h
+  Task 30: Served by [Tugboat0] at 21.65h
+============================================================	regret_temporal_merge_9k3x
+17	MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task12 -> Task11 -> Task14 -> Task22 -> Task30 -> Depot
+  Tugboat 1: Not used
+  Tugboat 2: Not used
+  Tugboat 3: Not used
+  Tugboat 4: Depot -> Task3 -> Task8 -> Task13 -> Task17 -> Task20 -> Task21 -> Task26 -> Depot
+  Tugboat 5: Depot -> Task2 -> Task5 -> Task18 -> Task23 -> Task25 -> Task29 -> Depot
+  Tugboat 6: Depot -> Task27 -> Depot
+
+Task Assignments:
+  Task 2: Served by [Tugboat5] at 1.73h
+  Task 3: Served by [Tugboat4] at 1.97h
+  Task 5: Served by [Tugboat5] at 3.93h
+  Task 8: Served by [Tugboat4] at 5.63h
+  Task 11: Served by [Tugboat0] at 7.83h
+  Task 12: Served by [Tugboat0] at 8.57h
+  Task 13: Served by [Tugboat4] at 9.30h
+  Task 14: Served by [Tugboat0] at 10.03h
+  Task 17: Served by [Tugboat4] at 12.23h
+  Task 18: Served by [Tugboat5] at 12.97h
+  Task 20: Served by [Tugboat4] at 14.43h
+  Task 21: Served by [Tugboat4] at 16.17h
+  Task 22: Served by [Tugboat0] at 15.90h
+  Task 23: Served by [Tugboat5] at 16.63h
+  Task 25: Served by [Tugboat5] at 19.10h
+  Task 26: Served by [Tugboat4] at 18.83h
+  Task 27: Served by [Tugboat6] at 19.57h
+  Task 29: Served by [Tugboat5] at 21.03h
+  Task 30: Served by [Tugboat0] at 21.65h
+============================================================	regret_temporal_merge_9k3x
+18	MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task12 -> Task11 -> Task14 -> Task22 -> Task30 -> Depot
+  Tugboat 1: Not used
+  Tugboat 2: Not used
+  Tugboat 3: Not used
+  Tugboat 4: Depot -> Task3 -> Task8 -> Task13 -> Task17 -> Task20 -> Task21 -> Task26 -> Depot
+  Tugboat 5: Depot -> Task2 -> Task5 -> Task18 -> Task23 -> Task25 -> Task29 -> Depot
+  Tugboat 6: Depot -> Task27 -> Depot
+
+Task Assignments:
+  Task 2: Served by [Tugboat5] at 1.73h
+  Task 3: Served by [Tugboat4] at 1.97h
+  Task 5: Served by [Tugboat5] at 3.93h
+  Task 8: Served by [Tugboat4] at 5.63h
+  Task 11: Served by [Tugboat0] at 7.83h
+  Task 12: Served by [Tugboat0] at 8.57h
+  Task 13: Served by [Tugboat4] at 9.30h
+  Task 14: Served by [Tugboat0] at 10.03h
+  Task 17: Served by [Tugboat4] at 12.23h
+  Task 18: Served by [Tugboat5] at 12.97h
+  Task 20: Served by [Tugboat4] at 14.43h
+  Task 21: Served by [Tugboat4] at 16.17h
+  Task 22: Served by [Tugboat0] at 15.90h
+  Task 23: Served by [Tugboat5] at 16.63h
+  Task 25: Served by [Tugboat5] at 19.10h
+  Task 26: Served by [Tugboat4] at 18.83h
+  Task 27: Served by [Tugboat6] at 19.57h
+  Task 29: Served by [Tugboat5] at 21.03h
+  Task 30: Served by [Tugboat0] at 21.65h
+============================================================	regret_temporal_merge_9k3x
+19	MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task12 -> Task11 -> Task14 -> Task22 -> Task30 -> Depot
+  Tugboat 1: Not used
+  Tugboat 2: Not used
+  Tugboat 3: Not used
+  Tugboat 4: Depot -> Task3 -> Task8 -> Task13 -> Task17 -> Task20 -> Task21 -> Task26 -> Depot
+  Tugboat 5: Depot -> Task2 -> Task5 -> Task18 -> Task23 -> Task25 -> Task29 -> Depot
+  Tugboat 6: Depot -> Task27 -> Depot
+
+Task Assignments:
+  Task 2: Served by [Tugboat5] at 1.73h
+  Task 3: Served by [Tugboat4] at 1.97h
+  Task 5: Served by [Tugboat5] at 3.93h
+  Task 8: Served by [Tugboat4] at 5.63h
+  Task 11: Served by [Tugboat0] at 7.83h
+  Task 12: Served by [Tugboat0] at 8.57h
+  Task 13: Served by [Tugboat4] at 9.30h
+  Task 14: Served by [Tugboat0] at 10.03h
+  Task 17: Served by [Tugboat4] at 12.23h
+  Task 18: Served by [Tugboat5] at 12.97h
+  Task 20: Served by [Tugboat4] at 14.43h
+  Task 21: Served by [Tugboat4] at 16.17h
+  Task 22: Served by [Tugboat0] at 15.90h
+  Task 23: Served by [Tugboat5] at 16.63h
+  Task 25: Served by [Tugboat5] at 19.10h
+  Task 26: Served by [Tugboat4] at 18.83h
+  Task 27: Served by [Tugboat6] at 19.57h
+  Task 29: Served by [Tugboat5] at 21.03h
+  Task 30: Served by [Tugboat0] at 21.65h
+============================================================	regret_temporal_merge_9k3x
+20	MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task12 -> Task11 -> Task14 -> Task22 -> Task30 -> Depot
+  Tugboat 1: Not used
+  Tugboat 2: Not used
+  Tugboat 3: Not used
+  Tugboat 4: Depot -> Task3 -> Task8 -> Task13 -> Task17 -> Task20 -> Task21 -> Task26 -> Depot
+  Tugboat 5: Depot -> Task2 -> Task5 -> Task18 -> Task23 -> Task25 -> Task29 -> Depot
+  Tugboat 6: Depot -> Task27 -> Depot
+
+Task Assignments:
+  Task 2: Served by [Tugboat5] at 1.73h
+  Task 3: Served by [Tugboat4] at 1.97h
+  Task 5: Served by [Tugboat5] at 3.93h
+  Task 8: Served by [Tugboat4] at 5.63h
+  Task 11: Served by [Tugboat0] at 7.83h
+  Task 12: Served by [Tugboat0] at 8.57h
+  Task 13: Served by [Tugboat4] at 9.30h
+  Task 14: Served by [Tugboat0] at 10.03h
+  Task 17: Served by [Tugboat4] at 12.23h
+  Task 18: Served by [Tugboat5] at 12.97h
+  Task 20: Served by [Tugboat4] at 14.43h
+  Task 21: Served by [Tugboat4] at 16.17h
+  Task 22: Served by [Tugboat0] at 15.90h
+  Task 23: Served by [Tugboat5] at 16.63h
+  Task 25: Served by [Tugboat5] at 19.10h
+  Task 26: Served by [Tugboat4] at 18.83h
+  Task 27: Served by [Tugboat6] at 19.57h
+  Task 29: Served by [Tugboat5] at 21.03h
+  Task 30: Served by [Tugboat0] at 21.65h
+============================================================	regret_temporal_merge_9k3x
+21	MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task12 -> Task11 -> Task14 -> Task22 -> Task30 -> Depot
+  Tugboat 1: Not used
+  Tugboat 2: Not used
+  Tugboat 3: Not used
+  Tugboat 4: Depot -> Task3 -> Task8 -> Task13 -> Task17 -> Task20 -> Task21 -> Task26 -> Depot
+  Tugboat 5: Depot -> Task2 -> Task5 -> Task18 -> Task23 -> Task25 -> Task29 -> Depot
+  Tugboat 6: Depot -> Task27 -> Depot
+
+Task Assignments:
+  Task 2: Served by [Tugboat5] at 1.73h
+  Task 3: Served by [Tugboat4] at 1.97h
+  Task 5: Served by [Tugboat5] at 3.93h
+  Task 8: Served by [Tugboat4] at 5.63h
+  Task 11: Served by [Tugboat0] at 7.83h
+  Task 12: Served by [Tugboat0] at 8.57h
+  Task 13: Served by [Tugboat4] at 9.30h
+  Task 14: Served by [Tugboat0] at 10.03h
+  Task 17: Served by [Tugboat4] at 12.23h
+  Task 18: Served by [Tugboat5] at 12.97h
+  Task 20: Served by [Tugboat4] at 14.43h
+  Task 21: Served by [Tugboat4] at 16.17h
+  Task 22: Served by [Tugboat0] at 15.90h
+  Task 23: Served by [Tugboat5] at 16.63h
+  Task 25: Served by [Tugboat5] at 19.10h
+  Task 26: Served by [Tugboat4] at 18.83h
+  Task 27: Served by [Tugboat6] at 19.57h
+  Task 29: Served by [Tugboat5] at 21.03h
+  Task 30: Served by [Tugboat0] at 21.65h
+============================================================	regret_temporal_merge_9k3x
+22	MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task12 -> Task11 -> Task14 -> Task22 -> Task30 -> Depot
+  Tugboat 1: Not used
+  Tugboat 2: Not used
+  Tugboat 3: Not used
+  Tugboat 4: Depot -> Task3 -> Task8 -> Task13 -> Task17 -> Task20 -> Task21 -> Task26 -> Depot
+  Tugboat 5: Depot -> Task2 -> Task5 -> Task18 -> Task23 -> Task25 -> Task29 -> Depot
+  Tugboat 6: Depot -> Task27 -> Depot
+
+Task Assignments:
+  Task 2: Served by [Tugboat5] at 1.73h
+  Task 3: Served by [Tugboat4] at 1.97h
+  Task 5: Served by [Tugboat5] at 3.93h
+  Task 8: Served by [Tugboat4] at 5.63h
+  Task 11: Served by [Tugboat0] at 7.83h
+  Task 12: Served by [Tugboat0] at 8.57h
+  Task 13: Served by [Tugboat4] at 9.30h
+  Task 14: Served by [Tugboat0] at 10.03h
+  Task 17: Served by [Tugboat4] at 12.23h
+  Task 18: Served by [Tugboat5] at 12.97h
+  Task 20: Served by [Tugboat4] at 14.43h
+  Task 21: Served by [Tugboat4] at 16.17h
+  Task 22: Served by [Tugboat0] at 15.90h
+  Task 23: Served by [Tugboat5] at 16.63h
+  Task 25: Served by [Tugboat5] at 19.10h
+  Task 26: Served by [Tugboat4] at 18.83h
+  Task 27: Served by [Tugboat6] at 19.57h
+  Task 29: Served by [Tugboat5] at 21.03h
+  Task 30: Served by [Tugboat0] at 21.65h
+============================================================	regret_temporal_merge_9k3x
+23	MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task12 -> Task11 -> Task14 -> Task22 -> Task30 -> Depot
+  Tugboat 1: Not used
+  Tugboat 2: Not used
+  Tugboat 3: Not used
+  Tugboat 4: Depot -> Task3 -> Task8 -> Task13 -> Task17 -> Task20 -> Task21 -> Task26 -> Depot
+  Tugboat 5: Depot -> Task2 -> Task5 -> Task18 -> Task23 -> Task25 -> Task29 -> Depot
+  Tugboat 6: Depot -> Task27 -> Depot
+
+Task Assignments:
+  Task 2: Served by [Tugboat5] at 1.73h
+  Task 3: Served by [Tugboat4] at 1.97h
+  Task 5: Served by [Tugboat5] at 3.93h
+  Task 8: Served by [Tugboat4] at 5.63h
+  Task 11: Served by [Tugboat0] at 7.83h
+  Task 12: Served by [Tugboat0] at 8.57h
+  Task 13: Served by [Tugboat4] at 9.30h
+  Task 14: Served by [Tugboat0] at 10.03h
+  Task 17: Served by [Tugboat4] at 12.23h
+  Task 18: Served by [Tugboat5] at 12.97h
+  Task 20: Served by [Tugboat4] at 14.43h
+  Task 21: Served by [Tugboat4] at 16.17h
+  Task 22: Served by [Tugboat0] at 15.90h
+  Task 23: Served by [Tugboat5] at 16.63h
+  Task 25: Served by [Tugboat5] at 19.10h
+  Task 26: Served by [Tugboat4] at 18.83h
+  Task 27: Served by [Tugboat6] at 19.57h
+  Task 29: Served by [Tugboat5] at 21.03h
+  Task 30: Served by [Tugboat0] at 21.65h
+============================================================	regret_temporal_merge_9k3x
+24	MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task12 -> Task11 -> Task14 -> Task22 -> Task30 -> Depot
+  Tugboat 1: Not used
+  Tugboat 2: Not used
+  Tugboat 3: Not used
+  Tugboat 4: Depot -> Task3 -> Task8 -> Task13 -> Task17 -> Task20 -> Task21 -> Task26 -> Depot
+  Tugboat 5: Depot -> Task2 -> Task5 -> Task18 -> Task23 -> Task25 -> Task29 -> Depot
+  Tugboat 6: Depot -> Task27 -> Depot
+
+Task Assignments:
+  Task 2: Served by [Tugboat5] at 1.73h
+  Task 3: Served by [Tugboat4] at 1.97h
+  Task 5: Served by [Tugboat5] at 3.93h
+  Task 8: Served by [Tugboat4] at 5.63h
+  Task 11: Served by [Tugboat0] at 7.83h
+  Task 12: Served by [Tugboat0] at 8.57h
+  Task 13: Served by [Tugboat4] at 9.30h
+  Task 14: Served by [Tugboat0] at 10.03h
+  Task 17: Served by [Tugboat4] at 12.23h
+  Task 18: Served by [Tugboat5] at 12.97h
+  Task 20: Served by [Tugboat4] at 14.43h
+  Task 21: Served by [Tugboat4] at 16.17h
+  Task 22: Served by [Tugboat0] at 15.90h
+  Task 23: Served by [Tugboat5] at 16.63h
+  Task 25: Served by [Tugboat5] at 19.10h
+  Task 26: Served by [Tugboat4] at 18.83h
+  Task 27: Served by [Tugboat6] at 19.57h
+  Task 29: Served by [Tugboat5] at 21.03h
+  Task 30: Served by [Tugboat0] at 21.65h
+============================================================	regret_temporal_merge_9k3x
+25	MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task12 -> Task11 -> Task14 -> Task22 -> Task30 -> Depot
+  Tugboat 1: Not used
+  Tugboat 2: Not used
+  Tugboat 3: Not used
+  Tugboat 4: Depot -> Task3 -> Task8 -> Task13 -> Task17 -> Task20 -> Task21 -> Task26 -> Depot
+  Tugboat 5: Depot -> Task2 -> Task5 -> Task18 -> Task23 -> Task25 -> Task29 -> Depot
+  Tugboat 6: Depot -> Task27 -> Depot
+
+Task Assignments:
+  Task 2: Served by [Tugboat5] at 1.73h
+  Task 3: Served by [Tugboat4] at 1.97h
+  Task 5: Served by [Tugboat5] at 3.93h
+  Task 8: Served by [Tugboat4] at 5.63h
+  Task 11: Served by [Tugboat0] at 7.83h
+  Task 12: Served by [Tugboat0] at 8.57h
+  Task 13: Served by [Tugboat4] at 9.30h
+  Task 14: Served by [Tugboat0] at 10.03h
+  Task 17: Served by [Tugboat4] at 12.23h
+  Task 18: Served by [Tugboat5] at 12.97h
+  Task 20: Served by [Tugboat4] at 14.43h
+  Task 21: Served by [Tugboat4] at 16.17h
+  Task 22: Served by [Tugboat0] at 15.90h
+  Task 23: Served by [Tugboat5] at 16.63h
+  Task 25: Served by [Tugboat5] at 19.10h
+  Task 26: Served by [Tugboat4] at 18.83h
+  Task 27: Served by [Tugboat6] at 19.57h
+  Task 29: Served by [Tugboat5] at 21.03h
+  Task 30: Served by [Tugboat0] at 21.65h
+============================================================	regret_temporal_merge_9k3x
+26	MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task12 -> Task11 -> Task14 -> Task22 -> Task30 -> Depot
+  Tugboat 1: Not used
+  Tugboat 2: Not used
+  Tugboat 3: Not used
+  Tugboat 4: Depot -> Task3 -> Task8 -> Task13 -> Task17 -> Task20 -> Task21 -> Task26 -> Depot
+  Tugboat 5: Depot -> Task2 -> Task5 -> Task18 -> Task23 -> Task25 -> Task29 -> Depot
+  Tugboat 6: Depot -> Task27 -> Depot
+
+Task Assignments:
+  Task 2: Served by [Tugboat5] at 1.73h
+  Task 3: Served by [Tugboat4] at 1.97h
+  Task 5: Served by [Tugboat5] at 3.93h
+  Task 8: Served by [Tugboat4] at 5.63h
+  Task 11: Served by [Tugboat0] at 7.83h
+  Task 12: Served by [Tugboat0] at 8.57h
+  Task 13: Served by [Tugboat4] at 9.30h
+  Task 14: Served by [Tugboat0] at 10.03h
+  Task 17: Served by [Tugboat4] at 12.23h
+  Task 18: Served by [Tugboat5] at 12.97h
+  Task 20: Served by [Tugboat4] at 14.43h
+  Task 21: Served by [Tugboat4] at 16.17h
+  Task 22: Served by [Tugboat0] at 15.90h
+  Task 23: Served by [Tugboat5] at 16.63h
+  Task 25: Served by [Tugboat5] at 19.10h
+  Task 26: Served by [Tugboat4] at 18.83h
+  Task 27: Served by [Tugboat6] at 19.57h
+  Task 29: Served by [Tugboat5] at 21.03h
+  Task 30: Served by [Tugboat0] at 21.65h
+============================================================	regret_temporal_merge_9k3x
+27	MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task12 -> Task11 -> Task14 -> Task22 -> Task30 -> Depot
+  Tugboat 1: Not used
+  Tugboat 2: Not used
+  Tugboat 3: Not used
+  Tugboat 4: Depot -> Task3 -> Task8 -> Task13 -> Task17 -> Task20 -> Task21 -> Task26 -> Depot
+  Tugboat 5: Depot -> Task2 -> Task5 -> Task18 -> Task23 -> Task25 -> Task29 -> Depot
+  Tugboat 6: Depot -> Task27 -> Depot
+
+Task Assignments:
+  Task 2: Served by [Tugboat5] at 1.73h
+  Task 3: Served by [Tugboat4] at 1.97h
+  Task 5: Served by [Tugboat5] at 3.93h
+  Task 8: Served by [Tugboat4] at 5.63h
+  Task 11: Served by [Tugboat0] at 7.83h
+  Task 12: Served by [Tugboat0] at 8.57h
+  Task 13: Served by [Tugboat4] at 9.30h
+  Task 14: Served by [Tugboat0] at 10.03h
+  Task 17: Served by [Tugboat4] at 12.23h
+  Task 18: Served by [Tugboat5] at 12.97h
+  Task 20: Served by [Tugboat4] at 14.43h
+  Task 21: Served by [Tugboat4] at 16.17h
+  Task 22: Served by [Tugboat0] at 15.90h
+  Task 23: Served by [Tugboat5] at 16.63h
+  Task 25: Served by [Tugboat5] at 19.10h
+  Task 26: Served by [Tugboat4] at 18.83h
+  Task 27: Served by [Tugboat6] at 19.57h
+  Task 29: Served by [Tugboat5] at 21.03h
+  Task 30: Served by [Tugboat0] at 21.65h
+============================================================	regret_temporal_merge_9k3x
+28	MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task12 -> Task11 -> Task14 -> Task22 -> Task30 -> Depot
+  Tugboat 1: Not used
+  Tugboat 2: Not used
+  Tugboat 3: Not used
+  Tugboat 4: Depot -> Task3 -> Task8 -> Task13 -> Task17 -> Task20 -> Task21 -> Task26 -> Depot
+  Tugboat 5: Depot -> Task2 -> Task5 -> Task18 -> Task23 -> Task25 -> Task29 -> Depot
+  Tugboat 6: Depot -> Task27 -> Depot
+
+Task Assignments:
+  Task 2: Served by [Tugboat5] at 1.73h
+  Task 3: Served by [Tugboat4] at 1.97h
+  Task 5: Served by [Tugboat5] at 3.93h
+  Task 8: Served by [Tugboat4] at 5.63h
+  Task 11: Served by [Tugboat0] at 7.83h
+  Task 12: Served by [Tugboat0] at 8.57h
+  Task 13: Served by [Tugboat4] at 9.30h
+  Task 14: Served by [Tugboat0] at 10.03h
+  Task 17: Served by [Tugboat4] at 12.23h
+  Task 18: Served by [Tugboat5] at 12.97h
+  Task 20: Served by [Tugboat4] at 14.43h
+  Task 21: Served by [Tugboat4] at 16.17h
+  Task 22: Served by [Tugboat0] at 15.90h
+  Task 23: Served by [Tugboat5] at 16.63h
+  Task 25: Served by [Tugboat5] at 19.10h
+  Task 26: Served by [Tugboat4] at 18.83h
+  Task 27: Served by [Tugboat6] at 19.57h
+  Task 29: Served by [Tugboat5] at 21.03h
+  Task 30: Served by [Tugboat0] at 21.65h
+============================================================	regret_temporal_merge_9k3x
+29	MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task12 -> Task11 -> Task14 -> Task22 -> Task30 -> Depot
+  Tugboat 1: Not used
+  Tugboat 2: Not used
+  Tugboat 3: Not used
+  Tugboat 4: Depot -> Task3 -> Task8 -> Task13 -> Task17 -> Task20 -> Task21 -> Task26 -> Depot
+  Tugboat 5: Depot -> Task2 -> Task5 -> Task18 -> Task23 -> Task25 -> Task29 -> Depot
+  Tugboat 6: Depot -> Task27 -> Depot
+
+Task Assignments:
+  Task 2: Served by [Tugboat5] at 1.73h
+  Task 3: Served by [Tugboat4] at 1.97h
+  Task 5: Served by [Tugboat5] at 3.93h
+  Task 8: Served by [Tugboat4] at 5.63h
+  Task 11: Served by [Tugboat0] at 7.83h
+  Task 12: Served by [Tugboat0] at 8.57h
+  Task 13: Served by [Tugboat4] at 9.30h
+  Task 14: Served by [Tugboat0] at 10.03h
+  Task 17: Served by [Tugboat4] at 12.23h
+  Task 18: Served by [Tugboat5] at 12.97h
+  Task 20: Served by [Tugboat4] at 14.43h
+  Task 21: Served by [Tugboat4] at 16.17h
+  Task 22: Served by [Tugboat0] at 15.90h
+  Task 23: Served by [Tugboat5] at 16.63h
+  Task 25: Served by [Tugboat5] at 19.10h
+  Task 26: Served by [Tugboat4] at 18.83h
+  Task 27: Served by [Tugboat6] at 19.57h
+  Task 29: Served by [Tugboat5] at 21.03h
+  Task 30: Served by [Tugboat0] at 21.65h
+============================================================	regret_temporal_merge_9k3x
+30	MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task12 -> Task11 -> Task14 -> Task22 -> Task30 -> Depot
+  Tugboat 1: Not used
+  Tugboat 2: Not used
+  Tugboat 3: Not used
+  Tugboat 4: Depot -> Task3 -> Task8 -> Task13 -> Task17 -> Task20 -> Task21 -> Task26 -> Depot
+  Tugboat 5: Depot -> Task2 -> Task5 -> Task18 -> Task23 -> Task25 -> Task29 -> Depot
+  Tugboat 6: Depot -> Task27 -> Depot
+
+Task Assignments:
+  Task 2: Served by [Tugboat5] at 1.73h
+  Task 3: Served by [Tugboat4] at 1.97h
+  Task 5: Served by [Tugboat5] at 3.93h
+  Task 8: Served by [Tugboat4] at 5.63h
+  Task 11: Served by [Tugboat0] at 7.83h
+  Task 12: Served by [Tugboat0] at 8.57h
+  Task 13: Served by [Tugboat4] at 9.30h
+  Task 14: Served by [Tugboat0] at 10.03h
+  Task 17: Served by [Tugboat4] at 12.23h
+  Task 18: Served by [Tugboat5] at 12.97h
+  Task 20: Served by [Tugboat4] at 14.43h
+  Task 21: Served by [Tugboat4] at 16.17h
+  Task 22: Served by [Tugboat0] at 15.90h
+  Task 23: Served by [Tugboat5] at 16.63h
+  Task 25: Served by [Tugboat5] at 19.10h
+  Task 26: Served by [Tugboat4] at 18.83h
+  Task 27: Served by [Tugboat6] at 19.57h
+  Task 29: Served by [Tugboat5] at 21.03h
+  Task 30: Served by [Tugboat0] at 21.65h
+============================================================	regret_temporal_merge_9k3x

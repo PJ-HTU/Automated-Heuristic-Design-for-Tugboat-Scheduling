@@ -1,0 +1,71 @@
+-data: src\problems\mtrsp_vs\instances_model2_vs\VS_X_40_10_v3.json
+-current_solution:
+MTRSP-VS Solution:
+================================================================================
+Tugboat Routes (with transit speeds):
+  Tugboat 0: Depot -[Slow]-> Task6 -[Medium]-> Task14 -[Slow]-> Depot
+  Tugboat 1: Depot -[Slow]-> Task6 -[Medium]-> Task14 -[Slow]-> Depot
+  Tugboat 2: Depot -[Slow]-> Task8 -[Medium]-> Task12 -[Fast]-> Task14 -[Slow]-> Depot
+  Tugboat 3: Depot -[Slow]-> Task17 -[Fast]-> Task20 -[Fast]-> Task22 -[Slow]-> Depot
+  Tugboat 4: Depot -[Slow]-> Task22 -[Slow]-> Depot
+  Tugboat 5: Depot -[Slow]-> Task22 -[Slow]-> Depot
+  Tugboat 6: Not used
+  Tugboat 7: Not used
+  Tugboat 8: Not used
+  Tugboat 9: Not used
+
+Task Assignments (with service speeds and start times):
+  Task 6: [Tugboat0, Tugboat1] at 3.25h, Service Speed: Slow [COLLABORATIVE]
+  Task 8: [Tugboat2] at 4.35h, Service Speed: Slow
+  Task 12: [Tugboat2] at 6.55h, Service Speed: Medium
+  Task 14: [Tugboat0, Tugboat1, Tugboat2] at 7.65h, Service Speed: Slow [COLLABORATIVE]
+  Task 17: [Tugboat3] at 9.30h, Service Speed: Medium
+  Task 20: [Tugboat3] at 10.95h, Service Speed: Fast
+  Task 22: [Tugboat3, Tugboat4, Tugboat5] at 12.05h, Service Speed: Slow [COLLABORATIVE]
+================================================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 3311923.713027698
+-trajectory:
+operation_id	operator	heuristic
+0	InsertTaskOperator(tugboat_ids=[0, 1, 2], positions=[0, 0, 0], transit_speeds_to=[0, 0, 0], transit_speeds_from=[0, 0, 0], task_id=14, start_time=7.65, service_speed=0)	spatial_temporal_sync_f8b2
+1	InsertTaskOperator(tugboat_ids=[3, 4, 5], positions=[0, 0, 0], transit_speeds_to=[0, 0, 0], transit_speeds_from=[0, 0, 0], task_id=22, start_time=12.05, service_speed=0)	spatial_temporal_sync_f8b2
+2	InsertTaskOperator(tugboat_ids=[0, 1], positions=[0, 0], transit_speeds_to=[0, 0], transit_speeds_from=[1, 1], task_id=6, start_time=3.25, service_speed=0)	spatial_temporal_sync_f8b2
+3	InsertTaskOperator(tugboat_ids=[3], positions=[0], transit_speeds_to=[0], transit_speeds_from=[2], task_id=20, start_time=10.95, service_speed=2)	spatial_temporal_sync_f8b2
+4	InsertTaskOperator(tugboat_ids=[2], positions=[0], transit_speeds_to=[0], transit_speeds_from=[2], task_id=12, start_time=6.55, service_speed=1)	spatial_temporal_sync_f8b2
+5	InsertTaskOperator(tugboat_ids=[2], positions=[0], transit_speeds_to=[0], transit_speeds_from=[1], task_id=8, start_time=4.35, service_speed=0)	spatial_temporal_sync_f8b2
+6	InsertTaskOperator(tugboat_ids=[3], positions=[0], transit_speeds_to=[0], transit_speeds_from=[2], task_id=17, start_time=9.3, service_speed=1)	spatial_temporal_sync_f8b2
+7	None	spatial_temporal_sync_f8b2
+8	None	spatial_temporal_sync_f8b2
+9	None	spatial_temporal_sync_f8b2
+10	None	spatial_temporal_sync_f8b2
+11	None	spatial_temporal_sync_f8b2
+12	None	spatial_temporal_sync_f8b2
+13	None	spatial_temporal_sync_f8b2
+14	None	spatial_temporal_sync_f8b2
+15	None	spatial_temporal_sync_f8b2
+16	None	spatial_temporal_sync_f8b2
+17	None	spatial_temporal_sync_f8b2
+18	None	spatial_temporal_sync_f8b2
+19	None	spatial_temporal_sync_f8b2
+20	None	spatial_temporal_sync_f8b2
+21	None	spatial_temporal_sync_f8b2
+22	None	spatial_temporal_sync_f8b2
+23	None	spatial_temporal_sync_f8b2
+24	None	spatial_temporal_sync_f8b2
+25	None	spatial_temporal_sync_f8b2
+26	None	spatial_temporal_sync_f8b2
+27	None	spatial_temporal_sync_f8b2
+28	None	spatial_temporal_sync_f8b2
+29	None	spatial_temporal_sync_f8b2
+30	None	spatial_temporal_sync_f8b2
+31	None	spatial_temporal_sync_f8b2
+32	None	spatial_temporal_sync_f8b2
+33	None	spatial_temporal_sync_f8b2
+34	None	spatial_temporal_sync_f8b2
+35	None	spatial_temporal_sync_f8b2
+36	None	spatial_temporal_sync_f8b2
+37	None	spatial_temporal_sync_f8b2
+38	None	spatial_temporal_sync_f8b2
+39	None	spatial_temporal_sync_f8b2
+40	None	spatial_temporal_sync_f8b2

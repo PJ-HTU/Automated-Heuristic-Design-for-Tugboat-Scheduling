@@ -1,0 +1,67 @@
+-data: output\mtrsp\data\test_data\X_30_7_v2.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task5 -> Task10 -> Task15 -> Task30 -> Depot
+  Tugboat 1: Depot -> Task5 -> Task15 -> Task23 -> Task27 -> Depot
+  Tugboat 2: Depot -> Task2 -> Task7 -> Task18 -> Task22 -> Task26 -> Task28 -> Depot
+  Tugboat 3: Depot -> Task5 -> Task10 -> Task13 -> Task20 -> Task30 -> Depot
+  Tugboat 4: Depot -> Task2 -> Task9 -> Task15 -> Task22 -> Task26 -> Depot
+  Tugboat 5: Depot -> Task2 -> Task9 -> Task18 -> Task22 -> Task26 -> Depot
+  Tugboat 6: Depot -> Task5 -> Task9 -> Task16 -> Task30 -> Depot
+
+Task Assignments:
+  Task 2: Served by [Tugboat2, Tugboat4, Tugboat5] at 1.93h [COLLABORATIVE]
+  Task 5: Served by [Tugboat0, Tugboat1, Tugboat3, Tugboat6] at 3.43h [COLLABORATIVE]
+  Task 7: Served by [Tugboat2] at 6.16h
+  Task 9: Served by [Tugboat4, Tugboat5, Tugboat6] at 7.75h [COLLABORATIVE]
+  Task 10: Served by [Tugboat0, Tugboat3] at 7.61h [COLLABORATIVE]
+  Task 13: Served by [Tugboat3] at 10.13h
+  Task 15: Served by [Tugboat0, Tugboat1, Tugboat4] at 11.54h [COLLABORATIVE]
+  Task 16: Served by [Tugboat6] at 11.72h
+  Task 18: Served by [Tugboat2, Tugboat5] at 12.97h [COLLABORATIVE]
+  Task 20: Served by [Tugboat3] at 15.04h
+  Task 22: Served by [Tugboat2, Tugboat4, Tugboat5] at 16.68h [COLLABORATIVE]
+  Task 23: Served by [Tugboat1] at 17.74h
+  Task 26: Served by [Tugboat2, Tugboat4, Tugboat5] at 19.38h [COLLABORATIVE]
+  Task 27: Served by [Tugboat1] at 20.31h
+  Task 28: Served by [Tugboat2] at 21.61h
+  Task 30: Served by [Tugboat0, Tugboat3, Tugboat6] at 20.80h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 214123.5799988
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[2, 4, 5], task_id=2, start_time=1.9349)	robust_adaptive_priority_v9f2
+1	AppendTaskOperator(tugboat_ids=[0, 1, 3, 6], task_id=5, start_time=3.43)	robust_adaptive_priority_v9f2
+2	AppendTaskOperator(tugboat_ids=[2], task_id=7, start_time=6.1602)	robust_adaptive_priority_v9f2
+3	AppendTaskOperator(tugboat_ids=[4, 5, 6], task_id=9, start_time=7.7515)	robust_adaptive_priority_v9f2
+4	AppendTaskOperator(tugboat_ids=[0, 3], task_id=10, start_time=7.6073)	robust_adaptive_priority_v9f2
+5	AppendTaskOperator(tugboat_ids=[3], task_id=13, start_time=10.128)	robust_adaptive_priority_v9f2
+6	AppendTaskOperator(tugboat_ids=[0, 1, 4], task_id=15, start_time=11.5447)	robust_adaptive_priority_v9f2
+7	AppendTaskOperator(tugboat_ids=[6], task_id=16, start_time=11.7162)	robust_adaptive_priority_v9f2
+8	AppendTaskOperator(tugboat_ids=[2, 5], task_id=18, start_time=12.97)	robust_adaptive_priority_v9f2
+9	AppendTaskOperator(tugboat_ids=[2, 4, 5], task_id=22, start_time=16.6767)	robust_adaptive_priority_v9f2
+10	AppendTaskOperator(tugboat_ids=[1], task_id=23, start_time=17.735100000000003)	robust_adaptive_priority_v9f2
+11	AppendTaskOperator(tugboat_ids=[3], task_id=20, start_time=15.0365)	robust_adaptive_priority_v9f2
+12	AppendTaskOperator(tugboat_ids=[1], task_id=27, start_time=20.307700000000004)	robust_adaptive_priority_v9f2
+13	AppendTaskOperator(tugboat_ids=[0, 3, 6], task_id=30, start_time=20.8)	robust_adaptive_priority_v9f2
+14	AppendTaskOperator(tugboat_ids=[2, 4, 5], task_id=26, start_time=19.382700000000003)	robust_adaptive_priority_v9f2
+15	AppendTaskOperator(tugboat_ids=[2], task_id=28, start_time=21.612100000000005)	robust_adaptive_priority_v9f2
+16	None	robust_adaptive_priority_v9f2
+17	None	robust_adaptive_priority_v9f2
+18	None	robust_adaptive_priority_v9f2
+19	None	robust_adaptive_priority_v9f2
+20	None	robust_adaptive_priority_v9f2
+21	None	robust_adaptive_priority_v9f2
+22	None	robust_adaptive_priority_v9f2
+23	None	robust_adaptive_priority_v9f2
+24	None	robust_adaptive_priority_v9f2
+25	None	robust_adaptive_priority_v9f2
+26	None	robust_adaptive_priority_v9f2
+27	None	robust_adaptive_priority_v9f2
+28	None	robust_adaptive_priority_v9f2
+29	None	robust_adaptive_priority_v9f2
+30	None	robust_adaptive_priority_v9f2

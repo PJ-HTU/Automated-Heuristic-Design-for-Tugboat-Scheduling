@@ -1,0 +1,45 @@
+-data: output\mtrsp\data\test_data\X_20_5_v2.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task1 -> Task13 -> Task18 -> Depot
+  Tugboat 1: Depot -> Task1 -> Task13 -> Task18 -> Depot
+  Tugboat 2: Depot -> Task14 -> Task18 -> Depot
+  Tugboat 3: Depot -> Task14 -> Task17 -> Task20 -> Depot
+  Tugboat 4: Depot -> Task1 -> Task13 -> Task17 -> Task20 -> Depot
+
+Task Assignments:
+  Task 1: Served by [Tugboat0, Tugboat1, Tugboat4] at 1.99h [COLLABORATIVE]
+  Task 13: Served by [Tugboat0, Tugboat1, Tugboat4] at 13.70h [COLLABORATIVE]
+  Task 14: Served by [Tugboat2, Tugboat3] at 14.80h [COLLABORATIVE]
+  Task 17: Served by [Tugboat3, Tugboat4] at 18.13h [COLLABORATIVE]
+  Task 18: Served by [Tugboat0, Tugboat1, Tugboat2] at 19.27h [COLLABORATIVE]
+  Task 20: Served by [Tugboat3, Tugboat4] at 20.64h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 176090.9574173
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0, 1, 4], task_id=1, start_time=1.9913)	fuel_aware_collaborative_greedy_8h3x
+1	AppendTaskOperator(tugboat_ids=[0, 1, 4], task_id=13, start_time=13.7)	fuel_aware_collaborative_greedy_8h3x
+2	AppendTaskOperator(tugboat_ids=[2, 3], task_id=14, start_time=14.8)	fuel_aware_collaborative_greedy_8h3x
+3	AppendTaskOperator(tugboat_ids=[0, 1, 2], task_id=18, start_time=19.268900000000002)	fuel_aware_collaborative_greedy_8h3x
+4	AppendTaskOperator(tugboat_ids=[3, 4], task_id=17, start_time=18.13)	fuel_aware_collaborative_greedy_8h3x
+5	AppendTaskOperator(tugboat_ids=[3, 4], task_id=20, start_time=20.64)	fuel_aware_collaborative_greedy_8h3x
+6	None	fuel_aware_collaborative_greedy_8h3x
+7	None	fuel_aware_collaborative_greedy_8h3x
+8	None	fuel_aware_collaborative_greedy_8h3x
+9	None	fuel_aware_collaborative_greedy_8h3x
+10	None	fuel_aware_collaborative_greedy_8h3x
+11	None	fuel_aware_collaborative_greedy_8h3x
+12	None	fuel_aware_collaborative_greedy_8h3x
+13	None	fuel_aware_collaborative_greedy_8h3x
+14	None	fuel_aware_collaborative_greedy_8h3x
+15	None	fuel_aware_collaborative_greedy_8h3x
+16	None	fuel_aware_collaborative_greedy_8h3x
+17	None	fuel_aware_collaborative_greedy_8h3x
+18	None	fuel_aware_collaborative_greedy_8h3x
+19	None	fuel_aware_collaborative_greedy_8h3x
+20	None	fuel_aware_collaborative_greedy_8h3x

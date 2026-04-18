@@ -1,0 +1,44 @@
+-data: src\problems\mtrsp\instances\X_15_6_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task7 -> Task11 -> Task14 -> Depot
+  Tugboat 1: Depot -> Task6 -> Task9 -> Depot
+  Tugboat 2: Depot -> Task11 -> Task12 -> Depot
+  Tugboat 3: Depot -> Task5 -> Task15 -> Depot
+  Tugboat 4: Depot -> Task6 -> Task9 -> Depot
+  Tugboat 5: Depot -> Task13 -> Depot
+
+Task Assignments:
+  Task 5: Served by [Tugboat3] at 6.37h
+  Task 6: Served by [Tugboat1, Tugboat4] at 7.83h [COLLABORATIVE]
+  Task 7: Served by [Tugboat0] at 9.30h
+  Task 9: Served by [Tugboat1, Tugboat4] at 12.23h [COLLABORATIVE]
+  Task 11: Served by [Tugboat0, Tugboat2] at 15.17h [COLLABORATIVE]
+  Task 12: Served by [Tugboat2] at 17.43h
+  Task 13: Served by [Tugboat5] at 18.10h
+  Task 14: Served by [Tugboat0] at 19.57h
+  Task 15: Served by [Tugboat3] at 21.03h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 84735.9180461
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0], task_id=7, start_time=9.3)	greedy_collaborative_efficiency_x9r2
+1	AppendTaskOperator(tugboat_ids=[3], task_id=5, start_time=6.37)	greedy_collaborative_efficiency_x9r2
+2	AppendTaskOperator(tugboat_ids=[3], task_id=15, start_time=21.03)	greedy_collaborative_efficiency_x9r2
+3	AppendTaskOperator(tugboat_ids=[0, 2], task_id=11, start_time=15.17)	greedy_collaborative_efficiency_x9r2
+4	AppendTaskOperator(tugboat_ids=[0], task_id=14, start_time=19.57)	greedy_collaborative_efficiency_x9r2
+5	AppendTaskOperator(tugboat_ids=[1, 4], task_id=6, start_time=7.83)	greedy_collaborative_efficiency_x9r2
+6	AppendTaskOperator(tugboat_ids=[1, 4], task_id=9, start_time=12.23)	greedy_collaborative_efficiency_x9r2
+7	AppendTaskOperator(tugboat_ids=[2], task_id=12, start_time=17.427500000000002)	greedy_collaborative_efficiency_x9r2
+8	AppendTaskOperator(tugboat_ids=[5], task_id=13, start_time=18.1)	greedy_collaborative_efficiency_x9r2
+9	None	greedy_collaborative_efficiency_x9r2
+10	None	greedy_collaborative_efficiency_x9r2
+11	None	greedy_collaborative_efficiency_x9r2
+12	None	greedy_collaborative_efficiency_x9r2
+13	None	greedy_collaborative_efficiency_x9r2
+14	None	greedy_collaborative_efficiency_x9r2
+15	None	greedy_collaborative_efficiency_x9r2

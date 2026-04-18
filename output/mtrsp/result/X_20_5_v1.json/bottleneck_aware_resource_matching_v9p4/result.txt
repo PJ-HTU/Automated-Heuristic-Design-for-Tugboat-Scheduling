@@ -1,0 +1,45 @@
+-data: output\mtrsp\data\test_data\X_20_5_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task12 -> Task16 -> Depot
+  Tugboat 1: Depot -> Task1 -> Task12 -> Task14 -> Depot
+  Tugboat 2: Depot -> Task12 -> Task16 -> Depot
+  Tugboat 3: Depot -> Task10 -> Task17 -> Depot
+  Tugboat 4: Depot -> Task1 -> Task12 -> Task14 -> Task17 -> Depot
+
+Task Assignments:
+  Task 1: Served by [Tugboat1, Tugboat4] at 1.62h [COLLABORATIVE]
+  Task 10: Served by [Tugboat3] at 10.40h
+  Task 12: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat4] at 12.60h [COLLABORATIVE]
+  Task 14: Served by [Tugboat1, Tugboat4] at 15.31h [COLLABORATIVE]
+  Task 16: Served by [Tugboat0, Tugboat2] at 17.00h [COLLABORATIVE]
+  Task 17: Served by [Tugboat3, Tugboat4] at 19.14h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 171192.1021128
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[1, 4], task_id=1, start_time=1.6192)	bottleneck_aware_resource_matching_v9p4
+1	AppendTaskOperator(tugboat_ids=[0, 1, 2, 4], task_id=12, start_time=12.6)	bottleneck_aware_resource_matching_v9p4
+2	AppendTaskOperator(tugboat_ids=[3], task_id=10, start_time=10.4)	bottleneck_aware_resource_matching_v9p4
+3	AppendTaskOperator(tugboat_ids=[1, 4], task_id=14, start_time=15.3123)	bottleneck_aware_resource_matching_v9p4
+4	AppendTaskOperator(tugboat_ids=[3, 4], task_id=17, start_time=19.139300000000002)	bottleneck_aware_resource_matching_v9p4
+5	AppendTaskOperator(tugboat_ids=[0, 2], task_id=16, start_time=17.0)	bottleneck_aware_resource_matching_v9p4
+6	None	bottleneck_aware_resource_matching_v9p4
+7	None	bottleneck_aware_resource_matching_v9p4
+8	None	bottleneck_aware_resource_matching_v9p4
+9	None	bottleneck_aware_resource_matching_v9p4
+10	None	bottleneck_aware_resource_matching_v9p4
+11	None	bottleneck_aware_resource_matching_v9p4
+12	None	bottleneck_aware_resource_matching_v9p4
+13	None	bottleneck_aware_resource_matching_v9p4
+14	None	bottleneck_aware_resource_matching_v9p4
+15	None	bottleneck_aware_resource_matching_v9p4
+16	None	bottleneck_aware_resource_matching_v9p4
+17	None	bottleneck_aware_resource_matching_v9p4
+18	None	bottleneck_aware_resource_matching_v9p4
+19	None	bottleneck_aware_resource_matching_v9p4
+20	None	bottleneck_aware_resource_matching_v9p4

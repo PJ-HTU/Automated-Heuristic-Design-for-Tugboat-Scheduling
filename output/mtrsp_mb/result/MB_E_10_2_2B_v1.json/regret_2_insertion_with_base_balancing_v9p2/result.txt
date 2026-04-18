@@ -1,0 +1,31 @@
+-data: src\problems\mtrsp_mb\instances_model3_mb\MB_E_10_2_2B_v1.json
+-current_solution:
+MTRSP-MB Solution (Multi-Base):
+============================================================
+Base Assignments:
+  Base -2: [Tugboat1]
+  Base -1: [Tugboat0]
+
+Tugboat Routes:
+  Tugboat 0 (Base -1): Not used
+  Tugboat 1 (Base -2): Not used
+
+Task Assignments:
+  No tasks executed
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 100000.0
+-trajectory:
+operation_id	operator	heuristic
+0	<src.util.util.AppendTaskOperator object at 0x0000024A7147BB10>	regret_2_insertion_with_base_balancing_v9p2
+1	<src.util.util.AppendTaskOperator object at 0x0000024A691DB210>	regret_2_insertion_with_base_balancing_v9p2
+2	<src.util.util.AppendTaskOperator object at 0x0000024A6BD905D0>	regret_2_insertion_with_base_balancing_v9p2
+3	<src.util.util.AppendTaskOperator object at 0x0000024A6D71A810>	regret_2_insertion_with_base_balancing_v9p2
+4	<src.util.util.AppendTaskOperator object at 0x0000024A6CF86FD0>	regret_2_insertion_with_base_balancing_v9p2
+5	<src.util.util.AppendTaskOperator object at 0x0000024A6CF85C10>	regret_2_insertion_with_base_balancing_v9p2
+6	<src.util.util.AppendTaskOperator object at 0x0000024A6CF86150>	regret_2_insertion_with_base_balancing_v9p2
+7	<src.util.util.AppendTaskOperator object at 0x0000024A6CF87890>	regret_2_insertion_with_base_balancing_v9p2
+8	<src.util.util.AppendTaskOperator object at 0x0000024A6CF84890>	regret_2_insertion_with_base_balancing_v9p2
+9	<src.util.util.AppendTaskOperator object at 0x0000024A6CF85050>	regret_2_insertion_with_base_balancing_v9p2
+10	<src.util.util.AppendTaskOperator object at 0x0000024A6CF85E10>	regret_2_insertion_with_base_balancing_v9p2

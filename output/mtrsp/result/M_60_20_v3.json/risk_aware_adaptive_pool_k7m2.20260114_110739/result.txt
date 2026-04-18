@@ -1,0 +1,154 @@
+-data: src\problems\mtrsp\instances\M_60_20_v3.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task33 -> Task44 -> Task52 -> Task57 -> Depot
+  Tugboat 1: Depot -> Task4 -> Task7 -> Task8 -> Task15 -> Task23 -> Task34 -> Task54 -> Depot
+  Tugboat 2: Depot -> Task42 -> Depot
+  Tugboat 3: Depot -> Task5 -> Task19 -> Task22 -> Task31 -> Task39 -> Task46 -> Task48 -> Task58 -> Depot
+  Tugboat 4: Not used
+  Tugboat 5: Depot -> Task55 -> Depot
+  Tugboat 6: Depot -> Task3 -> Task11 -> Task20 -> Task26 -> Task60 -> Depot
+  Tugboat 7: Depot -> Task1 -> Task13 -> Task17 -> Task47 -> Task51 -> Depot
+  Tugboat 8: Depot -> Task2 -> Task12 -> Task14 -> Task25 -> Task28 -> Task30 -> Depot
+  Tugboat 9: Depot -> Task25 -> Task28 -> Task35 -> Depot
+  Tugboat 10: Depot -> Task18 -> Task51 -> Depot
+  Tugboat 11: Depot -> Task21 -> Task29 -> Task53 -> Depot
+  Tugboat 12: Depot -> Task9 -> Depot
+  Tugboat 13: Depot -> Task6 -> Task11 -> Task27 -> Task36 -> Task38 -> Task56 -> Depot
+  Tugboat 14: Depot -> Task24 -> Task35 -> Task43 -> Task45 -> Depot
+  Tugboat 15: Depot -> Task18 -> Depot
+  Tugboat 16: Depot -> Task9 -> Depot
+  Tugboat 17: Depot -> Task1 -> Task14 -> Task32 -> Task37 -> Task59 -> Depot
+  Tugboat 18: Depot -> Task1 -> Task10 -> Task16 -> Task22 -> Task40 -> Task41 -> Task50 -> Depot
+  Tugboat 19: Depot -> Task5 -> Task18 -> Task49 -> Depot
+
+Task Assignments:
+  Task 1: Served by [Tugboat7, Tugboat17, Tugboat18] at 2.53h [COLLABORATIVE]
+  Task 2: Served by [Tugboat8] at 2.01h
+  Task 3: Served by [Tugboat6] at 2.16h
+  Task 4: Served by [Tugboat1] at 1.60h
+  Task 5: Served by [Tugboat3, Tugboat19] at 3.03h [COLLABORATIVE]
+  Task 6: Served by [Tugboat13] at 2.33h
+  Task 7: Served by [Tugboat1] at 2.81h
+  Task 8: Served by [Tugboat1] at 4.88h
+  Task 9: Served by [Tugboat12, Tugboat16] at 4.12h [COLLABORATIVE]
+  Task 10: Served by [Tugboat18] at 4.39h
+  Task 11: Served by [Tugboat6, Tugboat13] at 5.51h [COLLABORATIVE]
+  Task 12: Served by [Tugboat8] at 4.53h
+  Task 13: Served by [Tugboat7] at 6.55h
+  Task 14: Served by [Tugboat8, Tugboat17] at 7.48h [COLLABORATIVE]
+  Task 15: Served by [Tugboat1] at 7.12h
+  Task 16: Served by [Tugboat18] at 8.28h
+  Task 17: Served by [Tugboat7] at 8.62h
+  Task 18: Served by [Tugboat10, Tugboat15, Tugboat19] at 8.42h [COLLABORATIVE]
+  Task 19: Served by [Tugboat3] at 7.10h
+  Task 20: Served by [Tugboat6] at 8.37h
+  Task 21: Served by [Tugboat11] at 7.83h
+  Task 22: Served by [Tugboat3, Tugboat18] at 10.64h [COLLABORATIVE]
+  Task 23: Served by [Tugboat1] at 8.67h
+  Task 24: Served by [Tugboat14] at 8.93h
+  Task 25: Served by [Tugboat8, Tugboat9] at 9.82h [COLLABORATIVE]
+  Task 26: Served by [Tugboat6] at 9.67h
+  Task 27: Served by [Tugboat13] at 10.03h
+  Task 28: Served by [Tugboat8, Tugboat9] at 11.74h [COLLABORATIVE]
+  Task 29: Served by [Tugboat11] at 10.77h
+  Task 30: Served by [Tugboat8] at 13.13h
+  Task 31: Served by [Tugboat3] at 12.59h
+  Task 32: Served by [Tugboat17] at 11.87h
+  Task 33: Served by [Tugboat0] at 12.23h
+  Task 34: Served by [Tugboat1] at 12.60h
+  Task 35: Served by [Tugboat9, Tugboat14] at 14.40h [COLLABORATIVE]
+  Task 36: Served by [Tugboat13] at 13.33h
+  Task 37: Served by [Tugboat17] at 14.78h
+  Task 38: Served by [Tugboat13] at 15.42h
+  Task 39: Served by [Tugboat3] at 14.43h
+  Task 40: Served by [Tugboat18] at 14.80h
+  Task 41: Served by [Tugboat18] at 16.64h
+  Task 42: Served by [Tugboat2] at 15.53h
+  Task 43: Served by [Tugboat14] at 16.18h
+  Task 44: Served by [Tugboat0] at 16.27h
+  Task 45: Served by [Tugboat14] at 18.93h
+  Task 46: Served by [Tugboat3] at 17.00h
+  Task 47: Served by [Tugboat7] at 17.37h
+  Task 48: Served by [Tugboat3] at 19.31h
+  Task 49: Served by [Tugboat19] at 18.10h
+  Task 50: Served by [Tugboat18] at 20.07h
+  Task 51: Served by [Tugboat7, Tugboat10] at 19.36h [COLLABORATIVE]
+  Task 52: Served by [Tugboat0] at 19.20h
+  Task 53: Served by [Tugboat11] at 19.57h
+  Task 54: Served by [Tugboat1] at 19.93h
+  Task 55: Served by [Tugboat5] at 20.30h
+  Task 56: Served by [Tugboat13] at 20.67h
+  Task 57: Served by [Tugboat0] at 21.03h
+  Task 58: Served by [Tugboat3] at 21.63h
+  Task 59: Served by [Tugboat17] at 21.22h
+  Task 60: Served by [Tugboat6] at 21.39h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 123739.17155019993
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[7, 17, 18], task_id=1, start_time=2.5318)	risk_aware_adaptive_pool_k7m2
+1	AppendTaskOperator(tugboat_ids=[8], task_id=2, start_time=2.011)	risk_aware_adaptive_pool_k7m2
+2	AppendTaskOperator(tugboat_ids=[6], task_id=3, start_time=2.1563)	risk_aware_adaptive_pool_k7m2
+3	AppendTaskOperator(tugboat_ids=[1], task_id=4, start_time=1.6)	risk_aware_adaptive_pool_k7m2
+4	AppendTaskOperator(tugboat_ids=[1], task_id=7, start_time=2.8142)	risk_aware_adaptive_pool_k7m2
+5	AppendTaskOperator(tugboat_ids=[13], task_id=6, start_time=2.33)	risk_aware_adaptive_pool_k7m2
+6	AppendTaskOperator(tugboat_ids=[3, 19], task_id=5, start_time=3.0317)	risk_aware_adaptive_pool_k7m2
+7	AppendTaskOperator(tugboat_ids=[18], task_id=10, start_time=4.3919999999999995)	risk_aware_adaptive_pool_k7m2
+8	AppendTaskOperator(tugboat_ids=[1], task_id=8, start_time=4.8826)	risk_aware_adaptive_pool_k7m2
+9	AppendTaskOperator(tugboat_ids=[12, 16], task_id=9, start_time=4.1155)	risk_aware_adaptive_pool_k7m2
+10	AppendTaskOperator(tugboat_ids=[8], task_id=12, start_time=4.53)	risk_aware_adaptive_pool_k7m2
+11	AppendTaskOperator(tugboat_ids=[6, 13], task_id=11, start_time=5.5133)	risk_aware_adaptive_pool_k7m2
+12	AppendTaskOperator(tugboat_ids=[7], task_id=13, start_time=6.547599999999999)	risk_aware_adaptive_pool_k7m2
+13	AppendTaskOperator(tugboat_ids=[8, 17], task_id=14, start_time=7.476)	risk_aware_adaptive_pool_k7m2
+14	AppendTaskOperator(tugboat_ids=[1], task_id=15, start_time=7.124899999999999)	risk_aware_adaptive_pool_k7m2
+15	AppendTaskOperator(tugboat_ids=[18], task_id=16, start_time=8.279499999999999)	risk_aware_adaptive_pool_k7m2
+16	AppendTaskOperator(tugboat_ids=[7], task_id=17, start_time=8.6249)	risk_aware_adaptive_pool_k7m2
+17	AppendTaskOperator(tugboat_ids=[10, 15, 19], task_id=18, start_time=8.4167)	risk_aware_adaptive_pool_k7m2
+18	AppendTaskOperator(tugboat_ids=[3], task_id=19, start_time=7.1)	risk_aware_adaptive_pool_k7m2
+19	AppendTaskOperator(tugboat_ids=[6], task_id=20, start_time=8.3732)	risk_aware_adaptive_pool_k7m2
+20	AppendTaskOperator(tugboat_ids=[11], task_id=21, start_time=7.83)	risk_aware_adaptive_pool_k7m2
+21	AppendTaskOperator(tugboat_ids=[1], task_id=23, start_time=8.671)	risk_aware_adaptive_pool_k7m2
+22	AppendTaskOperator(tugboat_ids=[14], task_id=24, start_time=8.93)	risk_aware_adaptive_pool_k7m2
+23	AppendTaskOperator(tugboat_ids=[6], task_id=26, start_time=9.67)	risk_aware_adaptive_pool_k7m2
+24	AppendTaskOperator(tugboat_ids=[3, 18], task_id=22, start_time=10.642299999999999)	risk_aware_adaptive_pool_k7m2
+25	AppendTaskOperator(tugboat_ids=[8, 9], task_id=25, start_time=9.8186)	risk_aware_adaptive_pool_k7m2
+26	AppendTaskOperator(tugboat_ids=[13], task_id=27, start_time=10.03)	risk_aware_adaptive_pool_k7m2
+27	AppendTaskOperator(tugboat_ids=[11], task_id=29, start_time=10.77)	risk_aware_adaptive_pool_k7m2
+28	AppendTaskOperator(tugboat_ids=[17], task_id=32, start_time=11.87)	risk_aware_adaptive_pool_k7m2
+29	AppendTaskOperator(tugboat_ids=[8, 9], task_id=28, start_time=11.7407)	risk_aware_adaptive_pool_k7m2
+30	AppendTaskOperator(tugboat_ids=[1], task_id=34, start_time=12.6)	risk_aware_adaptive_pool_k7m2
+31	AppendTaskOperator(tugboat_ids=[8], task_id=30, start_time=13.1308)	risk_aware_adaptive_pool_k7m2
+32	AppendTaskOperator(tugboat_ids=[3], task_id=31, start_time=12.587799999999998)	risk_aware_adaptive_pool_k7m2
+33	AppendTaskOperator(tugboat_ids=[0], task_id=33, start_time=12.23)	risk_aware_adaptive_pool_k7m2
+34	AppendTaskOperator(tugboat_ids=[13], task_id=36, start_time=13.33)	risk_aware_adaptive_pool_k7m2
+35	AppendTaskOperator(tugboat_ids=[9, 14], task_id=35, start_time=14.401200000000001)	risk_aware_adaptive_pool_k7m2
+36	AppendTaskOperator(tugboat_ids=[3], task_id=39, start_time=14.43)	risk_aware_adaptive_pool_k7m2
+37	AppendTaskOperator(tugboat_ids=[17], task_id=37, start_time=14.7836)	risk_aware_adaptive_pool_k7m2
+38	AppendTaskOperator(tugboat_ids=[13], task_id=38, start_time=15.4151)	risk_aware_adaptive_pool_k7m2
+39	AppendTaskOperator(tugboat_ids=[2], task_id=42, start_time=15.53)	risk_aware_adaptive_pool_k7m2
+40	AppendTaskOperator(tugboat_ids=[18], task_id=40, start_time=14.8)	risk_aware_adaptive_pool_k7m2
+41	AppendTaskOperator(tugboat_ids=[0], task_id=44, start_time=16.27)	risk_aware_adaptive_pool_k7m2
+42	AppendTaskOperator(tugboat_ids=[18], task_id=41, start_time=16.642300000000002)	risk_aware_adaptive_pool_k7m2
+43	AppendTaskOperator(tugboat_ids=[14], task_id=43, start_time=16.182000000000002)	risk_aware_adaptive_pool_k7m2
+44	AppendTaskOperator(tugboat_ids=[3], task_id=46, start_time=17.0)	risk_aware_adaptive_pool_k7m2
+45	AppendTaskOperator(tugboat_ids=[7], task_id=47, start_time=17.37)	risk_aware_adaptive_pool_k7m2
+46	AppendTaskOperator(tugboat_ids=[14], task_id=45, start_time=18.926700000000004)	risk_aware_adaptive_pool_k7m2
+47	AppendTaskOperator(tugboat_ids=[3], task_id=48, start_time=19.3109)	risk_aware_adaptive_pool_k7m2
+48	AppendTaskOperator(tugboat_ids=[19], task_id=49, start_time=18.1)	risk_aware_adaptive_pool_k7m2
+49	AppendTaskOperator(tugboat_ids=[18], task_id=50, start_time=20.074800000000003)	risk_aware_adaptive_pool_k7m2
+50	AppendTaskOperator(tugboat_ids=[7, 10], task_id=51, start_time=19.362000000000002)	risk_aware_adaptive_pool_k7m2
+51	AppendTaskOperator(tugboat_ids=[0], task_id=52, start_time=19.2)	risk_aware_adaptive_pool_k7m2
+52	AppendTaskOperator(tugboat_ids=[3], task_id=58, start_time=21.6341)	risk_aware_adaptive_pool_k7m2
+53	AppendTaskOperator(tugboat_ids=[17], task_id=59, start_time=21.22)	risk_aware_adaptive_pool_k7m2
+54	AppendTaskOperator(tugboat_ids=[6], task_id=60, start_time=21.39)	risk_aware_adaptive_pool_k7m2
+55	AppendTaskOperator(tugboat_ids=[11], task_id=53, start_time=19.57)	risk_aware_adaptive_pool_k7m2
+56	AppendTaskOperator(tugboat_ids=[13], task_id=56, start_time=20.67)	risk_aware_adaptive_pool_k7m2
+57	AppendTaskOperator(tugboat_ids=[0], task_id=57, start_time=21.03)	risk_aware_adaptive_pool_k7m2
+58	AppendTaskOperator(tugboat_ids=[5], task_id=55, start_time=20.3)	risk_aware_adaptive_pool_k7m2
+59	AppendTaskOperator(tugboat_ids=[1], task_id=54, start_time=19.93)	risk_aware_adaptive_pool_k7m2
+60	None	risk_aware_adaptive_pool_k7m2

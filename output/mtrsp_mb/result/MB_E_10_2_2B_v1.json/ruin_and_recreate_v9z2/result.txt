@@ -1,0 +1,31 @@
+-data: src\problems\mtrsp_mb\instances_model3_mb\MB_E_10_2_2B_v1.json
+-current_solution:
+MTRSP-MB Solution (Multi-Base):
+============================================================
+Base Assignments:
+  Base -2: [Tugboat1]
+  Base -1: [Tugboat0]
+
+Tugboat Routes:
+  Tugboat 0 (Base -1): Not used
+  Tugboat 1 (Base -2): Not used
+
+Task Assignments:
+  No tasks executed
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 100000.0
+-trajectory:
+operation_id	operator	heuristic
+0	None	ruin_and_recreate_v9z2
+1	<src.util.util.AppendTaskOperator object at 0x0000024A6B8C3DD0>	ruin_and_recreate_v9z2
+2	<src.util.util.AppendTaskOperator object at 0x0000024A6FA9E310>	ruin_and_recreate_v9z2
+3	<src.util.util.AppendTaskOperator object at 0x0000024A6FA9E290>	ruin_and_recreate_v9z2
+4	<src.util.util.AppendTaskOperator object at 0x0000024A6FA9DDD0>	ruin_and_recreate_v9z2
+5	None	ruin_and_recreate_v9z2
+6	None	ruin_and_recreate_v9z2
+7	None	ruin_and_recreate_v9z2
+8	<src.util.util.AppendTaskOperator object at 0x0000024A6FA9DE90>	ruin_and_recreate_v9z2
+9	None	ruin_and_recreate_v9z2
+10	<src.util.util.AppendTaskOperator object at 0x0000024A6FA9DB50>	ruin_and_recreate_v9z2

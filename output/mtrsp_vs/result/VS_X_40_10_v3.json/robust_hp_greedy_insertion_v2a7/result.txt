@@ -1,0 +1,77 @@
+-data: src\problems\mtrsp_vs\instances_model2_vs\VS_X_40_10_v3.json
+-current_solution:
+MTRSP-VS Solution:
+================================================================================
+Tugboat Routes (with transit speeds):
+  Tugboat 0: Not used
+  Tugboat 1: Not used
+  Tugboat 2: Depot -[Medium]-> Task4 -[Medium]-> Task5 -[Medium]-> Task8 -[Medium]-> Task12 -[Medium]-> Task14 -[Medium]-> Task17 -[Medium]-> Depot
+  Tugboat 3: Depot -[Medium]-> Task6 -[Medium]-> Task9 -[Medium]-> Task14 -[Medium]-> Depot
+  Tugboat 4: Depot -[Medium]-> Task6 -[Medium]-> Task7 -[Medium]-> Task13 -[Medium]-> Depot
+  Tugboat 5: Depot -[Medium]-> Task11 -[Medium]-> Task15 -[Medium]-> Depot
+  Tugboat 6: Not used
+  Tugboat 7: Not used
+  Tugboat 8: Depot -[Medium]-> Task10 -[Medium]-> Task14 -[Medium]-> Depot
+  Tugboat 9: Not used
+
+Task Assignments (with service speeds and start times):
+  Task 4: [Tugboat2] at 2.15h, Service Speed: Medium
+  Task 5: [Tugboat2] at 3.23h, Service Speed: Medium
+  Task 6: [Tugboat3, Tugboat4] at 3.25h, Service Speed: Medium [COLLABORATIVE]
+  Task 7: [Tugboat4] at 4.40h, Service Speed: Medium
+  Task 8: [Tugboat2] at 4.92h, Service Speed: Medium
+  Task 9: [Tugboat3] at 4.90h, Service Speed: Medium
+  Task 10: [Tugboat8] at 5.45h, Service Speed: Medium
+  Task 11: [Tugboat5] at 6.00h, Service Speed: Medium
+  Task 12: [Tugboat2] at 6.73h, Service Speed: Medium
+  Task 13: [Tugboat4] at 7.40h, Service Speed: Medium
+  Task 14: [Tugboat2, Tugboat3, Tugboat8] at 8.06h, Service Speed: Medium [COLLABORATIVE]
+  Task 15: [Tugboat5] at 8.20h, Service Speed: Medium
+  Task 17: [Tugboat2] at 9.53h, Service Speed: Medium
+================================================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 2722111.9160736585
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[2], transit_speeds_to=[1], transit_speeds_from=[1], task_id=4, start_time=2.15, service_speed=1)	robust_hp_greedy_insertion_v2a7
+1	AppendTaskOperator(tugboat_ids=[2], transit_speeds_to=[1], transit_speeds_from=[1], task_id=5, start_time=3.2347064266212833, service_speed=1)	robust_hp_greedy_insertion_v2a7
+2	AppendTaskOperator(tugboat_ids=[3, 4], transit_speeds_to=[1, 1], transit_speeds_from=[1, 1], task_id=6, start_time=3.25, service_speed=1)	robust_hp_greedy_insertion_v2a7
+3	AppendTaskOperator(tugboat_ids=[4], transit_speeds_to=[1], transit_speeds_from=[1], task_id=7, start_time=4.398396990954942, service_speed=1)	robust_hp_greedy_insertion_v2a7
+4	AppendTaskOperator(tugboat_ids=[2], transit_speeds_to=[1], transit_speeds_from=[1], task_id=8, start_time=4.915011204591027, service_speed=1)	robust_hp_greedy_insertion_v2a7
+5	AppendTaskOperator(tugboat_ids=[3], transit_speeds_to=[1], transit_speeds_from=[1], task_id=9, start_time=4.9, service_speed=1)	robust_hp_greedy_insertion_v2a7
+6	AppendTaskOperator(tugboat_ids=[2], transit_speeds_to=[1], transit_speeds_from=[1], task_id=12, start_time=6.731603414224773, service_speed=1)	robust_hp_greedy_insertion_v2a7
+7	AppendTaskOperator(tugboat_ids=[8], transit_speeds_to=[1], transit_speeds_from=[1], task_id=10, start_time=5.45, service_speed=1)	robust_hp_greedy_insertion_v2a7
+8	AppendTaskOperator(tugboat_ids=[4], transit_speeds_to=[1], transit_speeds_from=[1], task_id=13, start_time=7.404465301286034, service_speed=1)	robust_hp_greedy_insertion_v2a7
+9	AppendTaskOperator(tugboat_ids=[2, 3, 8], transit_speeds_to=[1, 1, 1], transit_speeds_from=[1, 1, 1], task_id=14, start_time=8.057648165355888, service_speed=1)	robust_hp_greedy_insertion_v2a7
+10	AppendTaskOperator(tugboat_ids=[5], transit_speeds_to=[1], transit_speeds_from=[1], task_id=11, start_time=6.0, service_speed=1)	robust_hp_greedy_insertion_v2a7
+11	AppendTaskOperator(tugboat_ids=[5], transit_speeds_to=[1], transit_speeds_from=[1], task_id=15, start_time=8.2, service_speed=1)	robust_hp_greedy_insertion_v2a7
+12	AppendTaskOperator(tugboat_ids=[2], transit_speeds_to=[1], transit_speeds_from=[1], task_id=17, start_time=9.531931345454979, service_speed=1)	robust_hp_greedy_insertion_v2a7
+13	None	robust_hp_greedy_insertion_v2a7
+14	None	robust_hp_greedy_insertion_v2a7
+15	None	robust_hp_greedy_insertion_v2a7
+16	None	robust_hp_greedy_insertion_v2a7
+17	None	robust_hp_greedy_insertion_v2a7
+18	None	robust_hp_greedy_insertion_v2a7
+19	None	robust_hp_greedy_insertion_v2a7
+20	None	robust_hp_greedy_insertion_v2a7
+21	None	robust_hp_greedy_insertion_v2a7
+22	None	robust_hp_greedy_insertion_v2a7
+23	None	robust_hp_greedy_insertion_v2a7
+24	None	robust_hp_greedy_insertion_v2a7
+25	None	robust_hp_greedy_insertion_v2a7
+26	None	robust_hp_greedy_insertion_v2a7
+27	None	robust_hp_greedy_insertion_v2a7
+28	None	robust_hp_greedy_insertion_v2a7
+29	None	robust_hp_greedy_insertion_v2a7
+30	None	robust_hp_greedy_insertion_v2a7
+31	None	robust_hp_greedy_insertion_v2a7
+32	None	robust_hp_greedy_insertion_v2a7
+33	None	robust_hp_greedy_insertion_v2a7
+34	None	robust_hp_greedy_insertion_v2a7
+35	None	robust_hp_greedy_insertion_v2a7
+36	None	robust_hp_greedy_insertion_v2a7
+37	None	robust_hp_greedy_insertion_v2a7
+38	None	robust_hp_greedy_insertion_v2a7
+39	None	robust_hp_greedy_insertion_v2a7
+40	None	robust_hp_greedy_insertion_v2a7

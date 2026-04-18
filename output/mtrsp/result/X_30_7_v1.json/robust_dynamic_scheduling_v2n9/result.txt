@@ -1,0 +1,70 @@
+-data: output\mtrsp\data\test_data\X_30_7_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task4 -> Task10 -> Task16 -> Task23 -> Depot
+  Tugboat 1: Depot -> Task4 -> Task10 -> Task16 -> Task23 -> Task27 -> Depot
+  Tugboat 2: Depot -> Task4 -> Task6 -> Task10 -> Task16 -> Task25 -> Depot
+  Tugboat 3: Depot -> Task8 -> Task13 -> Task15 -> Task19 -> Task26 -> Depot
+  Tugboat 4: Depot -> Task3 -> Task11 -> Task19 -> Depot
+  Tugboat 5: Depot -> Task2 -> Task7 -> Task18 -> Task20 -> Task29 -> Depot
+  Tugboat 6: Depot -> Task8 -> Task13 -> Task19 -> Task27 -> Depot
+
+Task Assignments:
+  Task 2: Served by [Tugboat5] at 1.23h
+  Task 3: Served by [Tugboat4] at 1.97h
+  Task 4: Served by [Tugboat0, Tugboat1, Tugboat2] at 2.70h [COLLABORATIVE]
+  Task 6: Served by [Tugboat2] at 5.59h
+  Task 7: Served by [Tugboat5] at 6.32h
+  Task 8: Served by [Tugboat3, Tugboat6] at 5.63h [COLLABORATIVE]
+  Task 10: Served by [Tugboat0, Tugboat1, Tugboat2] at 8.06h [COLLABORATIVE]
+  Task 11: Served by [Tugboat4] at 7.83h
+  Task 13: Served by [Tugboat3, Tugboat6] at 9.50h [COLLABORATIVE]
+  Task 15: Served by [Tugboat3] at 12.13h
+  Task 16: Served by [Tugboat0, Tugboat1, Tugboat2] at 12.99h [COLLABORATIVE]
+  Task 18: Served by [Tugboat5] at 12.97h
+  Task 19: Served by [Tugboat3, Tugboat4, Tugboat6] at 15.06h [COLLABORATIVE]
+  Task 20: Served by [Tugboat5] at 15.50h
+  Task 23: Served by [Tugboat0, Tugboat1] at 17.16h [COLLABORATIVE]
+  Task 25: Served by [Tugboat2] at 19.27h
+  Task 26: Served by [Tugboat3] at 20.27h
+  Task 27: Served by [Tugboat1, Tugboat6] at 20.61h [COLLABORATIVE]
+  Task 29: Served by [Tugboat5] at 20.89h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 178563.4707783
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0, 1, 2], task_id=4, start_time=2.7)	robust_dynamic_scheduling_v2n9
+1	AppendTaskOperator(tugboat_ids=[2], task_id=6, start_time=5.589300000000001)	robust_dynamic_scheduling_v2n9
+2	AppendTaskOperator(tugboat_ids=[0, 1, 2], task_id=10, start_time=8.0639)	robust_dynamic_scheduling_v2n9
+3	AppendTaskOperator(tugboat_ids=[0, 1, 2], task_id=16, start_time=12.987)	robust_dynamic_scheduling_v2n9
+4	AppendTaskOperator(tugboat_ids=[3, 6], task_id=8, start_time=5.63)	robust_dynamic_scheduling_v2n9
+5	AppendTaskOperator(tugboat_ids=[4], task_id=3, start_time=1.97)	robust_dynamic_scheduling_v2n9
+6	AppendTaskOperator(tugboat_ids=[5], task_id=2, start_time=1.23)	robust_dynamic_scheduling_v2n9
+7	AppendTaskOperator(tugboat_ids=[5], task_id=7, start_time=6.3231)	robust_dynamic_scheduling_v2n9
+8	AppendTaskOperator(tugboat_ids=[4], task_id=11, start_time=7.83)	robust_dynamic_scheduling_v2n9
+9	AppendTaskOperator(tugboat_ids=[3, 6], task_id=13, start_time=9.5024)	robust_dynamic_scheduling_v2n9
+10	AppendTaskOperator(tugboat_ids=[3], task_id=15, start_time=12.1279)	robust_dynamic_scheduling_v2n9
+11	AppendTaskOperator(tugboat_ids=[3, 4, 6], task_id=19, start_time=15.0586)	robust_dynamic_scheduling_v2n9
+12	AppendTaskOperator(tugboat_ids=[2], task_id=25, start_time=19.2694)	robust_dynamic_scheduling_v2n9
+13	AppendTaskOperator(tugboat_ids=[5], task_id=18, start_time=12.97)	robust_dynamic_scheduling_v2n9
+14	AppendTaskOperator(tugboat_ids=[5], task_id=20, start_time=15.498000000000001)	robust_dynamic_scheduling_v2n9
+15	AppendTaskOperator(tugboat_ids=[0, 1], task_id=23, start_time=17.1631)	robust_dynamic_scheduling_v2n9
+16	AppendTaskOperator(tugboat_ids=[3], task_id=26, start_time=20.2741)	robust_dynamic_scheduling_v2n9
+17	AppendTaskOperator(tugboat_ids=[1, 6], task_id=27, start_time=20.6131)	robust_dynamic_scheduling_v2n9
+18	AppendTaskOperator(tugboat_ids=[5], task_id=29, start_time=20.89)	robust_dynamic_scheduling_v2n9
+19	None	robust_dynamic_scheduling_v2n9
+20	None	robust_dynamic_scheduling_v2n9
+21	None	robust_dynamic_scheduling_v2n9
+22	None	robust_dynamic_scheduling_v2n9
+23	None	robust_dynamic_scheduling_v2n9
+24	None	robust_dynamic_scheduling_v2n9
+25	None	robust_dynamic_scheduling_v2n9
+26	None	robust_dynamic_scheduling_v2n9
+27	None	robust_dynamic_scheduling_v2n9
+28	None	robust_dynamic_scheduling_v2n9
+29	None	robust_dynamic_scheduling_v2n9
+30	None	robust_dynamic_scheduling_v2n9

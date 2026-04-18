@@ -1,0 +1,45 @@
+-data: output\mtrsp\data\test_data\X_20_5_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task2 -> Task4 -> Task19 -> Depot
+  Tugboat 1: Depot -> Task2 -> Task4 -> Task12 -> Task14 -> Task17 -> Depot
+  Tugboat 2: Depot -> Task2 -> Task4 -> Task12 -> Task14 -> Task17 -> Depot
+  Tugboat 3: Depot -> Task2 -> Task4 -> Task12 -> Task19 -> Depot
+  Tugboat 4: Depot -> Task12 -> Task19 -> Depot
+
+Task Assignments:
+  Task 2: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 1.61h [COLLABORATIVE]
+  Task 4: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 3.80h [COLLABORATIVE]
+  Task 12: Served by [Tugboat1, Tugboat2, Tugboat3, Tugboat4] at 12.60h [COLLABORATIVE]
+  Task 14: Served by [Tugboat1, Tugboat2] at 15.31h [COLLABORATIVE]
+  Task 17: Served by [Tugboat1, Tugboat2] at 19.14h [COLLABORATIVE]
+  Task 19: Served by [Tugboat0, Tugboat3, Tugboat4] at 20.30h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 177924.8779428
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0, 1, 2, 3], task_id=2, start_time=1.6099)	adaptive_regret_minimize_k7m2
+1	AppendTaskOperator(tugboat_ids=[0, 1, 2, 3], task_id=4, start_time=3.8)	adaptive_regret_minimize_k7m2
+2	AppendTaskOperator(tugboat_ids=[1, 2, 3, 4], task_id=12, start_time=12.6)	adaptive_regret_minimize_k7m2
+3	AppendTaskOperator(tugboat_ids=[0, 3, 4], task_id=19, start_time=20.3)	adaptive_regret_minimize_k7m2
+4	AppendTaskOperator(tugboat_ids=[1, 2], task_id=14, start_time=15.3123)	adaptive_regret_minimize_k7m2
+5	AppendTaskOperator(tugboat_ids=[1, 2], task_id=17, start_time=19.139300000000002)	adaptive_regret_minimize_k7m2
+6	None	adaptive_regret_minimize_k7m2
+7	None	adaptive_regret_minimize_k7m2
+8	None	adaptive_regret_minimize_k7m2
+9	None	adaptive_regret_minimize_k7m2
+10	None	adaptive_regret_minimize_k7m2
+11	None	adaptive_regret_minimize_k7m2
+12	None	adaptive_regret_minimize_k7m2
+13	None	adaptive_regret_minimize_k7m2
+14	None	adaptive_regret_minimize_k7m2
+15	None	adaptive_regret_minimize_k7m2
+16	None	adaptive_regret_minimize_k7m2
+17	None	adaptive_regret_minimize_k7m2
+18	None	adaptive_regret_minimize_k7m2
+19	None	adaptive_regret_minimize_k7m2
+20	None	adaptive_regret_minimize_k7m2

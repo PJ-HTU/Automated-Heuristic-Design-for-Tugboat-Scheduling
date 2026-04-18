@@ -1,0 +1,64 @@
+-data: output\mtrsp\data\test_data\M_30_7_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task1 -> Task30 -> Depot
+  Tugboat 1: Depot -> Task19 -> Task26 -> Depot
+  Tugboat 2: Depot -> Task5 -> Task6 -> Task15 -> Task22 -> Task27 -> Depot
+  Tugboat 3: Depot -> Task5 -> Task25 -> Depot
+  Tugboat 4: Depot -> Task30 -> Depot
+  Tugboat 5: Depot -> Task6 -> Task30 -> Depot
+  Tugboat 6: Depot -> Task5 -> Task6 -> Task11 -> Task15 -> Task23 -> Task24 -> Depot
+
+Task Assignments:
+  Task 1: Served by [Tugboat0] at 0.80h
+  Task 5: Served by [Tugboat2, Tugboat3, Tugboat6] at 3.43h [COLLABORATIVE]
+  Task 6: Served by [Tugboat2, Tugboat5, Tugboat6] at 5.79h [COLLABORATIVE]
+  Task 11: Served by [Tugboat6] at 8.78h
+  Task 15: Served by [Tugboat2, Tugboat6] at 12.33h [COLLABORATIVE]
+  Task 19: Served by [Tugboat1] at 13.70h
+  Task 22: Served by [Tugboat2] at 15.90h
+  Task 23: Served by [Tugboat6] at 16.63h
+  Task 24: Served by [Tugboat6] at 19.09h
+  Task 25: Served by [Tugboat3] at 18.10h
+  Task 26: Served by [Tugboat1] at 18.83h
+  Task 27: Served by [Tugboat2] at 19.57h
+  Task 30: Served by [Tugboat0, Tugboat4, Tugboat5] at 21.43h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 210557.9087829
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[2, 3, 6], task_id=5, start_time=3.43)	pareto_compact_lookahead_x9k4
+1	AppendTaskOperator(tugboat_ids=[3], task_id=25, start_time=18.1)	pareto_compact_lookahead_x9k4
+2	AppendTaskOperator(tugboat_ids=[1], task_id=19, start_time=13.7)	pareto_compact_lookahead_x9k4
+3	AppendTaskOperator(tugboat_ids=[2, 5, 6], task_id=6, start_time=5.7877)	pareto_compact_lookahead_x9k4
+4	AppendTaskOperator(tugboat_ids=[0], task_id=1, start_time=0.8037)	pareto_compact_lookahead_x9k4
+5	AppendTaskOperator(tugboat_ids=[0, 4, 5], task_id=30, start_time=21.43)	pareto_compact_lookahead_x9k4
+6	AppendTaskOperator(tugboat_ids=[6], task_id=11, start_time=8.7792)	pareto_compact_lookahead_x9k4
+7	AppendTaskOperator(tugboat_ids=[1], task_id=26, start_time=18.83)	pareto_compact_lookahead_x9k4
+8	AppendTaskOperator(tugboat_ids=[2, 6], task_id=15, start_time=12.325299999999999)	pareto_compact_lookahead_x9k4
+9	AppendTaskOperator(tugboat_ids=[2], task_id=22, start_time=15.9)	pareto_compact_lookahead_x9k4
+10	AppendTaskOperator(tugboat_ids=[2], task_id=27, start_time=19.57)	pareto_compact_lookahead_x9k4
+11	AppendTaskOperator(tugboat_ids=[6], task_id=23, start_time=16.63)	pareto_compact_lookahead_x9k4
+12	AppendTaskOperator(tugboat_ids=[6], task_id=24, start_time=19.0949)	pareto_compact_lookahead_x9k4
+13	None	pareto_compact_lookahead_x9k4
+14	None	pareto_compact_lookahead_x9k4
+15	None	pareto_compact_lookahead_x9k4
+16	None	pareto_compact_lookahead_x9k4
+17	None	pareto_compact_lookahead_x9k4
+18	None	pareto_compact_lookahead_x9k4
+19	None	pareto_compact_lookahead_x9k4
+20	None	pareto_compact_lookahead_x9k4
+21	None	pareto_compact_lookahead_x9k4
+22	None	pareto_compact_lookahead_x9k4
+23	None	pareto_compact_lookahead_x9k4
+24	None	pareto_compact_lookahead_x9k4
+25	None	pareto_compact_lookahead_x9k4
+26	None	pareto_compact_lookahead_x9k4
+27	None	pareto_compact_lookahead_x9k4
+28	None	pareto_compact_lookahead_x9k4
+29	None	pareto_compact_lookahead_x9k4
+30	None	pareto_compact_lookahead_x9k4

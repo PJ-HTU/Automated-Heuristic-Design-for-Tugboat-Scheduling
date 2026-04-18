@@ -1,0 +1,65 @@
+-data: src\problems\mtrsp_vs\instances_model2_vs\VS_X_40_10_v3.json
+-current_solution:
+MTRSP-VS Solution:
+================================================================================
+Tugboat Routes (with transit speeds):
+  Tugboat 0: Not used
+  Tugboat 1: Not used
+  Tugboat 2: Not used
+  Tugboat 3: Not used
+  Tugboat 4: Not used
+  Tugboat 5: Not used
+  Tugboat 6: Not used
+  Tugboat 7: Not used
+  Tugboat 8: Not used
+  Tugboat 9: Not used
+
+Task Assignments (with service speeds and start times):
+  No tasks executed
+================================================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 4000000.0
+-trajectory:
+operation_id	operator	heuristic
+0	<src.util.util.AppendTaskOperator object at 0x000002AA1C380A90>	adaptive_multi_tug_sync_insertion_v4k8
+1	<src.util.util.AppendTaskOperator object at 0x000002AA1C1D2310>	adaptive_multi_tug_sync_insertion_v4k8
+2	<src.util.util.AppendTaskOperator object at 0x000002AA1C380650>	adaptive_multi_tug_sync_insertion_v4k8
+3	<src.util.util.AppendTaskOperator object at 0x000002AA1C351150>	adaptive_multi_tug_sync_insertion_v4k8
+4	<src.util.util.AppendTaskOperator object at 0x000002AA1C351210>	adaptive_multi_tug_sync_insertion_v4k8
+5	<src.util.util.AppendTaskOperator object at 0x000002AA1C3511D0>	adaptive_multi_tug_sync_insertion_v4k8
+6	<src.util.util.AppendTaskOperator object at 0x000002AA1C351310>	adaptive_multi_tug_sync_insertion_v4k8
+7	<src.util.util.AppendTaskOperator object at 0x000002AA1C351390>	adaptive_multi_tug_sync_insertion_v4k8
+8	<src.util.util.AppendTaskOperator object at 0x000002AA1C351410>	adaptive_multi_tug_sync_insertion_v4k8
+9	<src.util.util.AppendTaskOperator object at 0x000002AA1C351490>	adaptive_multi_tug_sync_insertion_v4k8
+10	<src.util.util.AppendTaskOperator object at 0x000002AA1C351510>	adaptive_multi_tug_sync_insertion_v4k8
+11	<src.util.util.AppendTaskOperator object at 0x000002AA1C351550>	adaptive_multi_tug_sync_insertion_v4k8
+12	<src.util.util.AppendTaskOperator object at 0x000002AA1C350A10>	adaptive_multi_tug_sync_insertion_v4k8
+13	<src.util.util.AppendTaskOperator object at 0x000002AA1C351610>	adaptive_multi_tug_sync_insertion_v4k8
+14	<src.util.util.AppendTaskOperator object at 0x000002AA1C6B57D0>	adaptive_multi_tug_sync_insertion_v4k8
+15	<src.util.util.AppendTaskOperator object at 0x000002AA1C6B7450>	adaptive_multi_tug_sync_insertion_v4k8
+16	<src.util.util.AppendTaskOperator object at 0x000002AA1C6B7590>	adaptive_multi_tug_sync_insertion_v4k8
+17	<src.util.util.AppendTaskOperator object at 0x000002AA1C359D90>	adaptive_multi_tug_sync_insertion_v4k8
+18	<src.util.util.AppendTaskOperator object at 0x000002AA1C35A110>	adaptive_multi_tug_sync_insertion_v4k8
+19	<src.util.util.AppendTaskOperator object at 0x000002AA1C359F10>	adaptive_multi_tug_sync_insertion_v4k8
+20	<src.util.util.AppendTaskOperator object at 0x000002AA1C35A010>	adaptive_multi_tug_sync_insertion_v4k8
+21	<src.util.util.AppendTaskOperator object at 0x000002AA1C35A210>	adaptive_multi_tug_sync_insertion_v4k8
+22	<src.util.util.AppendTaskOperator object at 0x000002AA1C35A310>	adaptive_multi_tug_sync_insertion_v4k8
+23	<src.util.util.AppendTaskOperator object at 0x000002AA1C35A350>	adaptive_multi_tug_sync_insertion_v4k8
+24	<src.util.util.AppendTaskOperator object at 0x000002AA1C35A410>	adaptive_multi_tug_sync_insertion_v4k8
+25	<src.util.util.AppendTaskOperator object at 0x000002AA1C35A490>	adaptive_multi_tug_sync_insertion_v4k8
+26	<src.util.util.AppendTaskOperator object at 0x000002AA1C35A590>	adaptive_multi_tug_sync_insertion_v4k8
+27	<src.util.util.AppendTaskOperator object at 0x000002AA1C35A610>	adaptive_multi_tug_sync_insertion_v4k8
+28	<src.util.util.AppendTaskOperator object at 0x000002AA1C35A6D0>	adaptive_multi_tug_sync_insertion_v4k8
+29	<src.util.util.AppendTaskOperator object at 0x000002AA1C35A710>	adaptive_multi_tug_sync_insertion_v4k8
+30	<src.util.util.AppendTaskOperator object at 0x000002AA1C35A7D0>	adaptive_multi_tug_sync_insertion_v4k8
+31	<src.util.util.AppendTaskOperator object at 0x000002AA1C35A850>	adaptive_multi_tug_sync_insertion_v4k8
+32	<src.util.util.AppendTaskOperator object at 0x000002AA1C35A9D0>	adaptive_multi_tug_sync_insertion_v4k8
+33	<src.util.util.AppendTaskOperator object at 0x000002AA1C35AB50>	adaptive_multi_tug_sync_insertion_v4k8
+34	<src.util.util.AppendTaskOperator object at 0x000002AA1C35ACD0>	adaptive_multi_tug_sync_insertion_v4k8
+35	<src.util.util.AppendTaskOperator object at 0x000002AA1C35AC90>	adaptive_multi_tug_sync_insertion_v4k8
+36	<src.util.util.AppendTaskOperator object at 0x000002AA1C35AF10>	adaptive_multi_tug_sync_insertion_v4k8
+37	<src.util.util.AppendTaskOperator object at 0x000002AA1C35B050>	adaptive_multi_tug_sync_insertion_v4k8
+38	<src.util.util.AppendTaskOperator object at 0x000002AA1C35B1D0>	adaptive_multi_tug_sync_insertion_v4k8
+39	<src.util.util.AppendTaskOperator object at 0x000002AA1C35B110>	adaptive_multi_tug_sync_insertion_v4k8
+40	<src.util.util.AppendTaskOperator object at 0x000002AA1C35B590>	adaptive_multi_tug_sync_insertion_v4k8

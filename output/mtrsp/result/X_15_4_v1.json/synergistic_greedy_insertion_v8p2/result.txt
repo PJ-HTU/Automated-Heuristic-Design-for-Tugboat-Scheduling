@@ -1,0 +1,39 @@
+-data: output\mtrsp\data\test_data\X_15_4_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task2 -> Task13 -> Depot
+  Tugboat 1: Depot -> Task2 -> Task8 -> Task11 -> Task14 -> Depot
+  Tugboat 2: Depot -> Task2 -> Task8 -> Task13 -> Depot
+  Tugboat 3: Depot -> Task2 -> Task8 -> Task11 -> Task15 -> Depot
+
+Task Assignments:
+  Task 2: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 1.98h [COLLABORATIVE]
+  Task 8: Served by [Tugboat1, Tugboat2, Tugboat3] at 10.77h [COLLABORATIVE]
+  Task 11: Served by [Tugboat1, Tugboat3] at 15.17h [COLLABORATIVE]
+  Task 13: Served by [Tugboat0, Tugboat2] at 18.10h [COLLABORATIVE]
+  Task 14: Served by [Tugboat1] at 19.57h
+  Task 15: Served by [Tugboat3] at 21.03h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 121256.75005
+-trajectory:
+operation_id	operator	heuristic
+0	InsertTaskOperator(tugboat_ids=[3, 1, 2, 0], positions=[0, 0, 0, 0], task_id=2, start_time=1.982)	synergistic_greedy_insertion_v8p2
+1	InsertTaskOperator(tugboat_ids=[3, 1, 2], positions=[1, 1, 1], task_id=8, start_time=10.77)	synergistic_greedy_insertion_v8p2
+2	InsertTaskOperator(tugboat_ids=[3, 1], positions=[2, 2], task_id=11, start_time=15.17)	synergistic_greedy_insertion_v8p2
+3	InsertTaskOperator(tugboat_ids=[2, 0], positions=[2, 1], task_id=13, start_time=18.1)	synergistic_greedy_insertion_v8p2
+4	InsertTaskOperator(tugboat_ids=[3], positions=[3], task_id=15, start_time=21.03)	synergistic_greedy_insertion_v8p2
+5	InsertTaskOperator(tugboat_ids=[1], positions=[3], task_id=14, start_time=19.57)	synergistic_greedy_insertion_v8p2
+6	None	synergistic_greedy_insertion_v8p2
+7	None	synergistic_greedy_insertion_v8p2
+8	None	synergistic_greedy_insertion_v8p2
+9	None	synergistic_greedy_insertion_v8p2
+10	None	synergistic_greedy_insertion_v8p2
+11	None	synergistic_greedy_insertion_v8p2
+12	None	synergistic_greedy_insertion_v8p2
+13	None	synergistic_greedy_insertion_v8p2
+14	None	synergistic_greedy_insertion_v8p2
+15	None	synergistic_greedy_insertion_v8p2

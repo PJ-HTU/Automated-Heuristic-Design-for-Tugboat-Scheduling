@@ -1,0 +1,36 @@
+-data: src\problems\mtrsp\instances_dense\M_10_2_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task2 -> Task4 -> Task6 -> Task9 -> Depot
+  Tugboat 1: Depot -> Task1 -> Task2 -> Task3 -> Task5 -> Task6 -> Task7 -> Task8 -> Task10 -> Depot
+
+Task Assignments:
+  Task 1: Served by [Tugboat1] at 1.77h
+  Task 2: Served by [Tugboat0, Tugboat1] at 3.67h [COLLABORATIVE]
+  Task 3: Served by [Tugboat1] at 5.30h
+  Task 4: Served by [Tugboat0] at 7.10h
+  Task 5: Served by [Tugboat1] at 9.30h
+  Task 6: Served by [Tugboat0, Tugboat1] at 11.50h [COLLABORATIVE]
+  Task 7: Served by [Tugboat1] at 13.70h
+  Task 8: Served by [Tugboat1] at 15.90h
+  Task 9: Served by [Tugboat0] at 18.10h
+  Task 10: Served by [Tugboat1] at 20.30h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 17705.490323399998
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[1], task_id=1, start_time=1.7682)	balanced_synergy_explorer_h4m9
+1	AppendTaskOperator(tugboat_ids=[0, 1], task_id=2, start_time=3.6672000000000002)	balanced_synergy_explorer_h4m9
+2	AppendTaskOperator(tugboat_ids=[1], task_id=3, start_time=5.296500000000001)	balanced_synergy_explorer_h4m9
+3	AppendTaskOperator(tugboat_ids=[0], task_id=4, start_time=7.1)	balanced_synergy_explorer_h4m9
+4	AppendTaskOperator(tugboat_ids=[1], task_id=5, start_time=9.3)	balanced_synergy_explorer_h4m9
+5	AppendTaskOperator(tugboat_ids=[0, 1], task_id=6, start_time=11.5)	balanced_synergy_explorer_h4m9
+6	AppendTaskOperator(tugboat_ids=[1], task_id=7, start_time=13.7)	balanced_synergy_explorer_h4m9
+7	AppendTaskOperator(tugboat_ids=[1], task_id=8, start_time=15.9)	balanced_synergy_explorer_h4m9
+8	AppendTaskOperator(tugboat_ids=[0], task_id=9, start_time=18.1)	balanced_synergy_explorer_h4m9
+9	AppendTaskOperator(tugboat_ids=[1], task_id=10, start_time=20.3)	balanced_synergy_explorer_h4m9
+10	None	balanced_synergy_explorer_h4m9

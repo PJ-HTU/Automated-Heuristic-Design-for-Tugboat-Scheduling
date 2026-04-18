@@ -1,0 +1,35 @@
+-data: output\mtrsp\data\test_data\X_15_4_v2.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Not used
+  Tugboat 1: Not used
+  Tugboat 2: Depot -> Task9 -> Task15 -> Depot
+  Tugboat 3: Not used
+
+Task Assignments:
+  Task 9: Served by [Tugboat2] at 12.23h
+  Task 15: Served by [Tugboat2] at 21.03h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 134081.6190184
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[2], task_id=9, start_time=12.23)	fuel_optimized_early_pack_m3r8
+1	AppendTaskOperator(tugboat_ids=[2], task_id=15, start_time=21.03)	fuel_optimized_early_pack_m3r8
+2	None	fuel_optimized_early_pack_m3r8
+3	None	fuel_optimized_early_pack_m3r8
+4	None	fuel_optimized_early_pack_m3r8
+5	None	fuel_optimized_early_pack_m3r8
+6	None	fuel_optimized_early_pack_m3r8
+7	None	fuel_optimized_early_pack_m3r8
+8	None	fuel_optimized_early_pack_m3r8
+9	None	fuel_optimized_early_pack_m3r8
+10	None	fuel_optimized_early_pack_m3r8
+11	None	fuel_optimized_early_pack_m3r8
+12	None	fuel_optimized_early_pack_m3r8
+13	None	fuel_optimized_early_pack_m3r8
+14	None	fuel_optimized_early_pack_m3r8
+15	None	fuel_optimized_early_pack_m3r8

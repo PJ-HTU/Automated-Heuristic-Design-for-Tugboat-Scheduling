@@ -1,0 +1,58 @@
+-data: output\mtrsp\data\test_data\X_30_7_v2.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task5 -> Task19 -> Task30 -> Depot
+  Tugboat 1: Depot -> Task5 -> Task26 -> Depot
+  Tugboat 2: Depot -> Task5 -> Task26 -> Depot
+  Tugboat 3: Depot -> Task5 -> Task26 -> Task28 -> Depot
+  Tugboat 4: Depot -> Task19 -> Task30 -> Depot
+  Tugboat 5: Depot -> Task19 -> Task30 -> Depot
+  Tugboat 6: Depot -> Task19 -> Task23 -> Task27 -> Depot
+
+Task Assignments:
+  Task 5: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 3.43h [COLLABORATIVE]
+  Task 19: Served by [Tugboat0, Tugboat4, Tugboat5, Tugboat6] at 13.70h [COLLABORATIVE]
+  Task 23: Served by [Tugboat6] at 16.63h
+  Task 26: Served by [Tugboat1, Tugboat2, Tugboat3] at 18.83h [COLLABORATIVE]
+  Task 27: Served by [Tugboat6] at 19.57h
+  Task 28: Served by [Tugboat3] at 21.06h
+  Task 30: Served by [Tugboat0, Tugboat4, Tugboat5] at 20.80h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 276514.052189
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0, 1, 2, 3], task_id=5, start_time=3.43)	spatiotemporal_bottleneck_regret_h9b2
+1	AppendTaskOperator(tugboat_ids=[0, 4, 5, 6], task_id=19, start_time=13.7)	spatiotemporal_bottleneck_regret_h9b2
+2	AppendTaskOperator(tugboat_ids=[1, 2, 3], task_id=26, start_time=18.83)	spatiotemporal_bottleneck_regret_h9b2
+3	AppendTaskOperator(tugboat_ids=[0, 4, 5], task_id=30, start_time=20.8)	spatiotemporal_bottleneck_regret_h9b2
+4	AppendTaskOperator(tugboat_ids=[6], task_id=23, start_time=16.63)	spatiotemporal_bottleneck_regret_h9b2
+5	AppendTaskOperator(tugboat_ids=[6], task_id=27, start_time=19.57)	spatiotemporal_bottleneck_regret_h9b2
+6	AppendTaskOperator(tugboat_ids=[3], task_id=28, start_time=21.0594)	spatiotemporal_bottleneck_regret_h9b2
+7	None	spatiotemporal_bottleneck_regret_h9b2
+8	None	spatiotemporal_bottleneck_regret_h9b2
+9	None	spatiotemporal_bottleneck_regret_h9b2
+10	None	spatiotemporal_bottleneck_regret_h9b2
+11	None	spatiotemporal_bottleneck_regret_h9b2
+12	None	spatiotemporal_bottleneck_regret_h9b2
+13	None	spatiotemporal_bottleneck_regret_h9b2
+14	None	spatiotemporal_bottleneck_regret_h9b2
+15	None	spatiotemporal_bottleneck_regret_h9b2
+16	None	spatiotemporal_bottleneck_regret_h9b2
+17	None	spatiotemporal_bottleneck_regret_h9b2
+18	None	spatiotemporal_bottleneck_regret_h9b2
+19	None	spatiotemporal_bottleneck_regret_h9b2
+20	None	spatiotemporal_bottleneck_regret_h9b2
+21	None	spatiotemporal_bottleneck_regret_h9b2
+22	None	spatiotemporal_bottleneck_regret_h9b2
+23	None	spatiotemporal_bottleneck_regret_h9b2
+24	None	spatiotemporal_bottleneck_regret_h9b2
+25	None	spatiotemporal_bottleneck_regret_h9b2
+26	None	spatiotemporal_bottleneck_regret_h9b2
+27	None	spatiotemporal_bottleneck_regret_h9b2
+28	None	spatiotemporal_bottleneck_regret_h9b2
+29	None	spatiotemporal_bottleneck_regret_h9b2
+30	None	spatiotemporal_bottleneck_regret_h9b2

@@ -1,0 +1,30 @@
+-data: output\mtrsp\data\test_data\X_10_3_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task1 -> Task3 -> Task10 -> Depot
+  Tugboat 1: Depot -> Task1 -> Task10 -> Depot
+  Tugboat 2: Depot -> Task1 -> Task10 -> Depot
+
+Task Assignments:
+  Task 1: Served by [Tugboat0, Tugboat1, Tugboat2] at 1.13h [COLLABORATIVE]
+  Task 3: Served by [Tugboat0] at 4.90h
+  Task 10: Served by [Tugboat0, Tugboat1, Tugboat2] at 20.30h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 82396.0830096
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0, 1, 2], task_id=1, start_time=1.129)	clarke_wright_robust_v2f9
+1	AppendTaskOperator(tugboat_ids=[0], task_id=3, start_time=4.9)	clarke_wright_robust_v2f9
+2	AppendTaskOperator(tugboat_ids=[0, 1, 2], task_id=10, start_time=20.3)	clarke_wright_robust_v2f9
+3	None	clarke_wright_robust_v2f9
+4	None	clarke_wright_robust_v2f9
+5	None	clarke_wright_robust_v2f9
+6	None	clarke_wright_robust_v2f9
+7	None	clarke_wright_robust_v2f9
+8	None	clarke_wright_robust_v2f9
+9	None	clarke_wright_robust_v2f9
+10	None	clarke_wright_robust_v2f9

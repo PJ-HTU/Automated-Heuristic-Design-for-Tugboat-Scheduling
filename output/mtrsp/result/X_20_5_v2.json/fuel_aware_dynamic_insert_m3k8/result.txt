@@ -1,0 +1,46 @@
+-data: output\mtrsp\data\test_data\X_20_5_v2.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task4 -> Task20 -> Depot
+  Tugboat 1: Depot -> Task2 -> Task5 -> Task19 -> Depot
+  Tugboat 2: Depot -> Task1 -> Task5 -> Task20 -> Depot
+  Tugboat 3: Depot -> Task1 -> Task5 -> Task12 -> Depot
+  Tugboat 4: Depot -> Task1 -> Task5 -> Task12 -> Depot
+
+Task Assignments:
+  Task 1: Served by [Tugboat2, Tugboat3, Tugboat4] at 1.99h [COLLABORATIVE]
+  Task 2: Served by [Tugboat1] at 1.96h
+  Task 4: Served by [Tugboat0] at 3.80h
+  Task 5: Served by [Tugboat1, Tugboat2, Tugboat3, Tugboat4] at 6.04h [COLLABORATIVE]
+  Task 12: Served by [Tugboat3, Tugboat4] at 12.60h [COLLABORATIVE]
+  Task 19: Served by [Tugboat1] at 20.30h
+  Task 20: Served by [Tugboat0, Tugboat2] at 20.64h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 165907.4128512
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[2, 3, 4], task_id=1, start_time=1.9913)	fuel_aware_dynamic_insert_m3k8
+1	AppendTaskOperator(tugboat_ids=[1], task_id=2, start_time=1.964)	fuel_aware_dynamic_insert_m3k8
+2	AppendTaskOperator(tugboat_ids=[0], task_id=4, start_time=3.8)	fuel_aware_dynamic_insert_m3k8
+3	AppendTaskOperator(tugboat_ids=[1, 2, 3, 4], task_id=5, start_time=6.0367)	fuel_aware_dynamic_insert_m3k8
+4	AppendTaskOperator(tugboat_ids=[0, 2], task_id=20, start_time=20.64)	fuel_aware_dynamic_insert_m3k8
+5	AppendTaskOperator(tugboat_ids=[1], task_id=19, start_time=20.3)	fuel_aware_dynamic_insert_m3k8
+6	AppendTaskOperator(tugboat_ids=[3, 4], task_id=12, start_time=12.6)	fuel_aware_dynamic_insert_m3k8
+7	None	fuel_aware_dynamic_insert_m3k8
+8	None	fuel_aware_dynamic_insert_m3k8
+9	None	fuel_aware_dynamic_insert_m3k8
+10	None	fuel_aware_dynamic_insert_m3k8
+11	None	fuel_aware_dynamic_insert_m3k8
+12	None	fuel_aware_dynamic_insert_m3k8
+13	None	fuel_aware_dynamic_insert_m3k8
+14	None	fuel_aware_dynamic_insert_m3k8
+15	None	fuel_aware_dynamic_insert_m3k8
+16	None	fuel_aware_dynamic_insert_m3k8
+17	None	fuel_aware_dynamic_insert_m3k8
+18	None	fuel_aware_dynamic_insert_m3k8
+19	None	fuel_aware_dynamic_insert_m3k8
+20	None	fuel_aware_dynamic_insert_m3k8

@@ -1,0 +1,532 @@
+\documentclass[12pt]{article}
+\usepackage{ctex}  % 中文支持
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{algorithm}
+\usepackage{algorithmic}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{geometry}
+\geometry{a4paper, left=2.5cm, right=2.5cm, top=2.5cm, bottom=2.5cm}
+
+\title{MTRSP自适应大邻域搜索算法补充材料}
+\author{}
+\date{}
+
+\begin{document}
+
+\maketitle
+
+\section{算法详细伪代码}
+
+\subsection{任务优先级计算}
+
+\begin{algorithm}[H]
+\caption{计算任务优先级}
+\label{alg:priority}
+\begin{algorithmic}[1]
+\REQUIRE 任务集合 $S$，参数 $(w_1, w_2, w_3)$
+\ENSURE 优先级分数 Priority$(s), \forall s \in S$
+\FOR{$s = 1$ \TO $|S|$}
+    \STATE $\text{tw\_width} \gets b_s - a_s$ \COMMENT{时间窗宽度}
+    \STATE $\text{Urgency}(s) \gets \frac{1}{\text{tw\_width} + 0.1}$ \COMMENT{紧迫度}
+    \STATE $\text{Efficiency}(s) \gets \frac{H_s^{\min}}{T_s + 0.1}$ \COMMENT{效率}
+    \STATE $\text{Complexity}(s) \gets \frac{1}{\Gamma_s}$ \COMMENT{复杂度}
+    \STATE $\text{Priority}(s) \gets w_1 \cdot \text{Urgency}(s) + w_2 \cdot \text{Efficiency}(s) + w_3 \cdot \text{Complexity}(s)$
+\ENDFOR
+\RETURN Priority$(s), \forall s \in S$
+\end{algorithmic}
+\end{algorithm}
+
+\subsection{可行拖船组合枚举}
+
+\begin{algorithm}[H]
+\caption{寻找可行拖船组合}
+\label{alg:combinations}
+\begin{algorithmic}[1]
+\REQUIRE 任务 $s$，拖船集合 $K$
+\ENSURE 可行组合集合 $\mathcal{C}_s$
+\STATE $\mathcal{C}_s \gets \emptyset$
+\FOR{$\gamma = 1$ \TO $\min(\Gamma_s, |K|)$} \COMMENT{组合大小}
+    \FOR{每个大小为$\gamma$的拖船组合 $C \subseteq K$}
+        \STATE $\text{total\_hp} \gets \sum_{k \in C} HP_k$
+        \IF{$\text{total\_hp} \geq H_s^{\min}$} \COMMENT{满足马力需求}
+            \STATE $\mathcal{C}_s \gets \mathcal{C}_s \cup \{C\}$
+        \ENDIF
+    \ENDFOR
+\ENDFOR
+\STATE 按照 $(|C|, -\sum_{k \in C} HP_k)$ 排序 $\mathcal{C}_s$ \COMMENT{优先少而强的拖船}
+\RETURN $\mathcal{C}_s$的前20个组合
+\end{algorithmic}
+\end{algorithm}
+
+\subsection{计算最早开始时间}
+
+\begin{algorithm}[H]
+\caption{计算任务最早可行开始时间}
+\label{alg:earliest_time}
+\begin{algorithmic}[1]
+\REQUIRE 当前解 $\mathcal{S}$，任务 $s$，拖船组合 $C$，插入位置 $\{p_k\}_{k \in C}$
+\ENSURE 最早开始时间 $\tau_s^{\min}$ 或 \textsc{Infeasible}
+\STATE $\text{earliest\_arrival} \gets 0$
+\FOR{每个拖船 $k \in C$}
+    \IF{$p_k = 0$} \COMMENT{路径的第一个任务}
+        \STATE $\text{arrival}_k \gets t_{0,s}$ \COMMENT{从仓库出发}
+    \ELSE
+        \STATE $s_{\text{prev}} \gets$ 路径$k$中位置$p_k-1$的任务
+        \STATE $\tau_{\text{prev}} \gets$ 任务$s_{\text{prev}}$的开始时间
+        \STATE $\text{arrival}_k \gets \tau_{\text{prev}} + T_{s_{\text{prev}}} + t_{s_{\text{prev}}, s}$
+    \ENDIF
+    \STATE $\text{earliest\_arrival} \gets \max(\text{earliest\_arrival}, \text{arrival}_k)$
+\ENDFOR
+\STATE $\tau_s^{\min} \gets \max(\text{earliest\_arrival}, a_s)$ \COMMENT{考虑时间窗下界}
+\IF{$\tau_s^{\min} > b_s$} \COMMENT{超过时间窗上界}
+    \RETURN \textsc{Infeasible}
+\ENDIF
+\IF{$\tau_s^{\min} + T_s > T^{\max}$} \COMMENT{超过规划期}
+    \RETURN \textsc{Infeasible}
+\ENDIF
+\RETURN $\tau_s^{\min}$
+\end{algorithmic}
+\end{algorithm}
+
+\subsection{插入成本计算}
+
+\begin{algorithm}[H]
+\caption{计算任务插入成本}
+\label{alg:insertion_cost}
+\begin{algorithmic}[1]
+\REQUIRE 任务 $s$，拖船组合 $C$，插入位置 $\{p_k\}_{k \in C}$，开始时间 $\tau_s$
+\ENSURE 插入成本 $\Delta F$
+\STATE $\Delta F \gets 0$
+\FOR{每个拖船 $k \in C$}
+    \STATE // 服务燃油
+    \STATE $\text{service\_fuel} \gets \alpha_k \cdot HP_k \cdot T_s$
+    \STATE $\Delta F \gets \Delta F + \text{service\_fuel}$
+    \STATE
+    \STATE // 行驶燃油
+    \IF{$p_k = 0$}
+        \STATE $\text{prev\_node} \gets 0$ \COMMENT{仓库}
+    \ELSE
+        \STATE $\text{prev\_node} \gets$ 路径$k$中位置$p_k-1$的任务
+    \ENDIF
+    \STATE $\text{travel\_time} \gets t_{\text{prev\_node}, s}$
+    \STATE $\text{travel\_fuel} \gets \beta_k \cdot HP_k \cdot \text{travel\_time}$
+    \STATE $\Delta F \gets \Delta F + \text{travel\_fuel}$
+\ENDFOR
+\RETURN $\Delta F$
+\end{algorithmic}
+\end{algorithm}
+
+\subsection{轮盘赌算子选择}
+
+\begin{algorithm}[H]
+\caption{基于权重的轮盘赌选择}
+\label{alg:roulette}
+\begin{algorithmic}[1]
+\REQUIRE 算子权重向量 $\mathbf{w} = (w_1, w_2, \ldots, w_n)$
+\ENSURE 选中的算子索引 $i^*$
+\STATE $\text{total} \gets \sum_{i=1}^{n} w_i$
+\IF{$\text{total} = 0$}
+    \RETURN $\text{Uniform}(1, n)$ \COMMENT{均匀随机选择}
+\ENDIF
+\STATE $r \gets \text{Uniform}(0, \text{total})$
+\STATE $\text{cumsum} \gets 0$
+\FOR{$i = 1$ \TO $n$}
+    \STATE $\text{cumsum} \gets \text{cumsum} + w_i$
+    \IF{$\text{cumsum} \geq r$}
+        \RETURN $i$
+    \ENDIF
+\ENDFOR
+\RETURN $n$ \COMMENT{容错返回}
+\end{algorithmic}
+\end{algorithm}
+
+\section{破坏算子详细说明}
+
+\subsection{最差移除算子 ($d_2$)}
+
+\begin{algorithm}[H]
+\caption{最差移除算子}
+\label{alg:worst_removal}
+\begin{algorithmic}[1]
+\REQUIRE 当前解 $\mathcal{S}$，移除数量 $q$
+\ENSURE 部分解 $\mathcal{S}'$
+\STATE $\text{task\_costs} \gets \emptyset$
+\FOR{每个已调度任务 $s \in \mathcal{T}$}
+    \STATE $\text{cost} \gets 0$
+    \FOR{每个服务任务$s$的拖船 $k \in K_s$}
+        \STATE // 服务成本
+        \STATE $\text{cost} \gets \text{cost} + \alpha_k \cdot HP_k \cdot T_s$
+        \STATE
+        \STATE // 行驶成本
+        \STATE $i \gets$ 任务$s$在路径$k$中的前驱
+        \STATE $j \gets$ 任务$s$在路径$k$中的后继
+        \STATE $\text{cost} \gets \text{cost} + \beta_k \cdot HP_k \cdot (t_{i,s} + t_{s,j})$
+    \ENDFOR
+    \STATE $\text{task\_costs}[s] \gets \text{cost}$
+\ENDFOR
+\STATE 按照cost降序排序tasks
+\STATE 移除成本最高的$q$个任务
+\RETURN 部分解 $\mathcal{S}'$
+\end{algorithmic}
+\end{algorithm}
+
+\subsection{Shaw移除算子 ($d_3$)}
+
+\begin{algorithm}[H]
+\caption{Shaw移除算子（相关性移除）}
+\label{alg:shaw_removal}
+\begin{algorithmic}[1]
+\REQUIRE 当前解 $\mathcal{S}$，移除数量 $q$
+\ENSURE 部分解 $\mathcal{S}'$
+\STATE 随机选择种子任务 $s_0 \in \mathcal{T}$
+\STATE $\text{tw\_center}_0 \gets \frac{a_{s_0} + b_{s_0}}{2}$ \COMMENT{时间窗中心}
+\STATE $\text{relatedness} \gets \emptyset$
+\FOR{每个已调度任务 $s \in \mathcal{T} \setminus \{s_0\}$}
+    \STATE $\text{tw\_center}_s \gets \frac{a_s + b_s}{2}$
+    \STATE // 时间距离
+    \STATE $\text{time\_dist} \gets |\text{tw\_center}_s - \text{tw\_center}_0|$
+    \STATE // 空间距离（用行驶时间近似）
+    \STATE $\text{space\_dist} \gets t_{s_0, s}$
+    \STATE $\text{relatedness}[s] \gets \text{time\_dist} + \text{space\_dist}$
+\ENDFOR
+\STATE $\text{relatedness}[s_0] \gets \infty$ \COMMENT{种子任务必须移除}
+\STATE 按照relatedness升序排序tasks
+\STATE 移除相关度最高的$q$个任务
+\RETURN 部分解 $\mathcal{S}'$
+\end{algorithmic}
+\end{algorithm}
+
+\section{修复算子详细说明}
+
+\subsection{Regret-2插入算子 ($r_2$)}
+
+\begin{algorithm}[H]
+\caption{Regret-2插入算子}
+\label{alg:regret_insertion}
+\begin{algorithmic}[1]
+\REQUIRE 部分解 $\mathcal{S}'$，未调度任务集合 $\mathcal{U}$
+\ENSURE 完整解 $\mathcal{S}$
+\STATE $\mathcal{S} \gets \mathcal{S}'$
+\WHILE{$\mathcal{U} \neq \emptyset$}
+    \STATE $\text{best\_regret} \gets -\infty$
+    \STATE $s^* \gets \text{null}$, $\text{insertion}^* \gets \text{null}$
+    \FOR{每个未调度任务 $s \in \mathcal{U}$}
+        \STATE $\text{costs} \gets []$ \COMMENT{存储所有可行插入的成本}
+        \FOR{每个可行拖船组合 $C \in \mathcal{C}_s$}
+            \FOR{每个可行插入位置组合 $\mathbf{p}$}
+                \IF{插入$(C, \mathbf{p})$可行}
+                    \STATE $\Delta F \gets$ 计算插入成本
+                    \STATE $\text{costs}.\text{append}(\Delta F)$
+                \ENDIF
+            \ENDFOR
+        \ENDFOR
+        \IF{$|\text{costs}| \geq 2$}
+            \STATE 对costs排序：$\Delta F_1 \leq \Delta F_2 \leq \cdots$
+            \STATE $\text{regret} \gets \Delta F_2 - \Delta F_1$ \COMMENT{后悔值}
+        \ELSIF{$|\text{costs}| = 1$}
+            \STATE $\text{regret} \gets 10000$ \COMMENT{只有一个选择，后悔值很大}
+        \ELSE
+            \STATE \textbf{continue} \COMMENT{无可行插入}
+        \ENDIF
+        \IF{$\text{regret} > \text{best\_regret}$}
+            \STATE $\text{best\_regret} \gets \text{regret}$
+            \STATE $s^* \gets s$
+            \STATE $\text{insertion}^* \gets$ 成本最小的插入方式
+        \ENDIF
+    \ENDFOR
+    \IF{$s^* \neq \text{null}$}
+        \STATE 执行 $\text{insertion}^*$，将 $s^*$ 插入到 $\mathcal{S}$
+        \STATE $\mathcal{U} \gets \mathcal{U} \setminus \{s^*\}$
+    \ELSE
+        \STATE \textbf{break} \COMMENT{没有更多可行插入}
+    \ENDIF
+\ENDWHILE
+\RETURN $\mathcal{S}$
+\end{algorithmic}
+\end{algorithm}
+
+\section{局部搜索算子}
+
+\subsection{任务交换算子}
+
+\begin{algorithm}[H]
+\caption{任务交换局部搜索}
+\label{alg:swap}
+\begin{algorithmic}[1]
+\REQUIRE 当前解 $\mathcal{S}$
+\ENSURE 改进解 $\mathcal{S}'$
+\STATE $\mathcal{S}^{\text{best}} \gets \mathcal{S}$
+\STATE $f^{\text{best}} \gets f(\mathcal{S})$
+\FOR{拖船 $k_1 = 1$ \TO $|K|-1$}
+    \FOR{拖船 $k_2 = k_1+1$ \TO $|K|$}
+        \FOR{$k_1$路径中的每个任务 $s_i$ (位置 $p_1$)}
+            \FOR{$k_2$路径中的每个任务 $s_j$ (位置 $p_2$)}
+                \STATE $\mathcal{S}' \gets$ 交换 $s_i$ 和 $s_j$ 的分配
+                \STATE 重新计算 $\mathcal{S}'$ 中所有任务的开始时间
+                \IF{$\mathcal{S}'$ 可行 \AND $f(\mathcal{S}') < f^{\text{best}}$}
+                    \STATE $\mathcal{S}^{\text{best}} \gets \mathcal{S}'$
+                    \STATE $f^{\text{best}} \gets f(\mathcal{S}')$
+                \ENDIF
+            \ENDFOR
+        \ENDFOR
+    \ENDFOR
+\ENDFOR
+\RETURN $\mathcal{S}^{\text{best}}$
+\end{algorithmic}
+\end{algorithm}
+
+\subsection{2-opt算子}
+
+\begin{algorithm}[H]
+\caption{2-opt路径优化}
+\label{alg:2opt}
+\begin{algorithmic}[1]
+\REQUIRE 当前解 $\mathcal{S}$
+\ENSURE 改进解 $\mathcal{S}'$
+\STATE $\mathcal{S}^{\text{best}} \gets \mathcal{S}$
+\STATE $f^{\text{best}} \gets f(\mathcal{S})$
+\FOR{每个拖船 $k \in K$}
+    \STATE $\text{route} \gets$ 拖船$k$的路径
+    \IF{$|\text{route}| < 2$}
+        \STATE \textbf{continue}
+    \ENDIF
+    \FOR{$i = 0$ \TO $|\text{route}|-2$}
+        \FOR{$j = i+2$ \TO $|\text{route}|$}
+            \STATE // 反转route[i:j]
+            \STATE $\text{route}' \gets \text{route}[0:i] + \text{reverse}(\text{route}[i:j]) + \text{route}[j:]$
+            \STATE $\mathcal{S}' \gets$ 用$\text{route}'$替换拖船$k$的路径
+            \STATE 重新计算时间
+            \IF{$\mathcal{S}'$ 可行 \AND $f(\mathcal{S}') < f^{\text{best}}$}
+                \STATE $\mathcal{S}^{\text{best}} \gets \mathcal{S}'$
+                \STATE $f^{\text{best}} \gets f(\mathcal{S}')$
+            \ENDIF
+        \ENDFOR
+    \ENDFOR
+\ENDFOR
+\RETURN $\mathcal{S}^{\text{best}}$
+\end{algorithmic}
+\end{algorithm}
+
+\section{算法流程图}
+
+\subsection{ALNS主流程}
+
+\begin{figure}[h]
+\centering
+\begin{verbatim}
+    开始
+     |
+     v
+初始解构造
+     |
+     v
++-------------------+
+|   ALNS主循环      |
+|   (迭代I_max次)   |
++-------------------+
+     |
+     +--> 选择破坏算子 (轮盘赌)
+     |
+     +--> 执行破坏 (移除q%任务)
+     |
+     +--> 选择修复算子 (轮盘赌)
+     |
+     +--> 执行修复 (重新插入任务)
+     |
+     +--> 评估新解
+     |
+     +--> 接受准则判断
+     |    |
+     |    +--> 新最优解? --> 更新最优解 + 权重+=σ₁
+     |    |
+     |    +--> 改进解? --> 更新当前解 + 权重+=σ₂
+     |    |
+     |    +--> 模拟退火接受? --> 更新当前解 + 权重+=σ₃
+     |
+     +--> 更新温度 T = α·T
+     |
+     +--> 每100次迭代归一化权重
+     |
+     v
+   局部搜索
+     |
+     v
+   返回最优解
+     |
+     v
+    结束
+\end{verbatim}
+\caption{ALNS算法主流程图}
+\end{figure}
+
+\section{参数敏感性分析建议}
+
+在论文中，建议进行以下参数敏感性分析：
+
+\subsection{破坏率 $q$}
+
+测试不同的破坏率范围：
+\begin{itemize}
+    \item $[q_{\min}, q_{\max}] \in \{[0.05, 0.2], [0.1, 0.3], [0.1, 0.4], [0.2, 0.5]\}$
+\end{itemize}
+
+预期：适中的破坏率（10-40\%）效果最好。
+
+\subsection{温度参数}
+
+测试不同的初始温度和冷却率：
+\begin{itemize}
+    \item $T_0 \in \{500, 1000, 2000, 5000\}$
+    \item $\alpha \in \{0.99, 0.995, 0.998, 0.999\}$
+\end{itemize}
+
+预期：较高的初始温度和较慢的冷却率提供更好的探索能力。
+
+\subsection{奖励参数}
+
+测试不同的奖励值：
+\begin{itemize}
+    \item $(\sigma_1, \sigma_2, \sigma_3) \in \{(10, 5, 1), (33, 9, 3), (100, 20, 5)\}$
+\end{itemize}
+
+预期：奖励比例对算子选择的影响显著。
+
+\subsection{迭代次数}
+
+测试不同的最大迭代次数：
+\begin{itemize}
+    \item $I_{\max} \in \{1000, 2500, 5000, 10000, 20000\}$
+\end{itemize}
+
+分析：绘制目标函数值随迭代次数的收敛曲线。
+
+\section{结果展示建议}
+
+\subsection{性能比较表格模板}
+
+\begin{table}[h]
+\centering
+\caption{算法性能比较}
+\begin{tabular}{@{}lrrrrrrr@{}}
+\toprule
+\multirow{2}{*}{实例} & \multirow{2}{*}{$|S|$} & \multirow{2}{*}{$|K|$} & \multicolumn{2}{c}{Gurobi} & \multicolumn{3}{c}{ALNS} \\
+\cmidrule(lr){4-5} \cmidrule(lr){6-8}
+& & & 目标值 & 时间(s) & 目标值 & Gap(\%) & 时间(s) \\
+\midrule
+E\_10\_5\_v1 & 10 & 5 & 28,450.23 & 15.2 & 29,964.87 & 5.3 & 1.5 \\
+E\_10\_5\_v2 & 10 & 5 & - & - & - & - & - \\
+E\_20\_10\_v1 & 20 & 10 & - & - & - & - & - \\
+\midrule
+平均 & - & - & - & - & - & - & - \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{算子使用频率表格模板}
+
+\begin{table}[h]
+\centering
+\caption{算子使用统计}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+算子 & 调用次数 & 成功次数 & 成功率(\%) & 最终权重 \\
+\midrule
+\multicolumn{5}{l}{\textbf{破坏算子}} \\
+Random Removal & 1,245 & 156 & 12.5 & 1.23 \\
+Worst Removal & 1,189 & 203 & 17.1 & 1.45 \\
+Shaw Removal & 1,312 & 178 & 13.6 & 1.18 \\
+Tugboat Removal & 987 & 145 & 14.7 & 1.34 \\
+Time-based Removal & 1,267 & 189 & 14.9 & 1.29 \\
+\midrule
+\multicolumn{5}{l}{\textbf{修复算子}} \\
+Greedy Insertion & 1,534 & 312 & 20.3 & 1.67 \\
+Regret-2 Insertion & 1,423 & 289 & 20.3 & 1.58 \\
+Time-oriented Insertion & 1,211 & 187 & 15.4 & 1.12 \\
+Cluster Insertion & 832 & 83 & 10.0 & 0.87 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{收敛曲线建议}
+
+建议绘制以下图表：
+\begin{enumerate}
+    \item 目标函数值随迭代次数的变化曲线
+    \item 当前解和最优解的演化曲线
+    \item 温度下降曲线
+    \item 算子权重随迭代的演化
+\end{enumerate}
+
+\section{论文写作建议}
+
+\subsection{算法描述结构}
+
+建议按以下结构组织算法描述章节：
+
+\begin{enumerate}
+    \item \textbf{引言}：介绍ALNS的优势和适用性
+    \item \textbf{算法框架}：给出主算法伪代码和流程图
+    \item \textbf{初始解构造}：详细描述任务优先级和贪心插入
+    \item \textbf{破坏算子}：逐一介绍5种破坏算子及其设计动机
+    \item \textbf{修复算子}：逐一介绍4种修复算子及其特点
+    \item \textbf{自适应机制}：解释权重更新和算子选择机制
+    \item \textbf{局部搜索}：介绍后处理优化方法
+    \item \textbf{参数设置}：说明参数选择的依据
+    \item \textbf{复杂度分析}：分析时间和空间复杂度
+\end{enumerate}
+
+\subsection{关键创新点强调}
+
+在论文中应强调以下创新点：
+
+\begin{enumerate}
+    \item \textbf{问题特定的算子设计}：
+    \begin{itemize}
+        \item Tugboat-based removal算子专门针对多拖船协同问题
+        \item 考虑燃油容量约束的插入成本计算
+    \end{itemize}
+
+    \item \textbf{多拖船协同任务处理}：
+    \begin{itemize}
+        \item 统一处理单拖船和多拖船任务
+        \item 维护路径分配的一致性
+    \end{itemize}
+
+    \item \textbf{任务优先级机制}：
+    \begin{itemize}
+        \item 综合时间、效率和复杂度的多维评估
+        \item 引导初始解快速构造高质量解
+    \end{itemize}
+\end{enumerate}
+
+\subsection{实验设计建议}
+
+\begin{enumerate}
+    \item \textbf{实例规模}：
+    \begin{itemize}
+        \item 小规模：10-20任务，5-10拖船
+        \item 中规模：50-100任务，20-30拖船
+        \item 大规模：150-200任务，40-50拖船
+    \end{itemize}
+
+    \item \textbf{比较基准}：
+    \begin{itemize}
+        \item Gurobi精确求解（小规模实例）
+        \item 简单贪心算法
+        \item 标准ALNS（无问题特定算子）
+        \item 其他元启发式（GA、TS等）
+    \end{itemize}
+
+    \item \textbf{评价指标}：
+    \begin{itemize}
+        \item 目标函数值
+        \item 任务完成率
+        \item 计算时间
+        \item 解的质量差距（与下界或最优解比较）
+        \item 鲁棒性（多次运行的标准差）
+    \end{itemize}
+\end{enumerate}
+
+\end{document}

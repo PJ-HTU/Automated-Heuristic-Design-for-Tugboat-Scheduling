@@ -1,0 +1,40 @@
+-data: output\mtrsp\data\test_data\M_15_4_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task1 -> Task6 -> Task10 -> Task14 -> Task15 -> Depot
+  Tugboat 1: Depot -> Task2 -> Task6 -> Task10 -> Task15 -> Depot
+  Tugboat 2: Depot -> Task2 -> Task6 -> Task10 -> Task15 -> Depot
+  Tugboat 3: Depot -> Task13 -> Depot
+
+Task Assignments:
+  Task 1: Served by [Tugboat0] at 1.66h
+  Task 2: Served by [Tugboat1, Tugboat2] at 1.97h [COLLABORATIVE]
+  Task 6: Served by [Tugboat0, Tugboat1, Tugboat2] at 7.83h [COLLABORATIVE]
+  Task 10: Served by [Tugboat0, Tugboat1, Tugboat2] at 13.70h [COLLABORATIVE]
+  Task 13: Served by [Tugboat3] at 18.10h
+  Task 14: Served by [Tugboat0] at 19.57h
+  Task 15: Served by [Tugboat0, Tugboat1, Tugboat2] at 22.00h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 106649.4322017
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0], task_id=1, start_time=1.6605)	clarke_wright_robust_v2f9
+1	AppendTaskOperator(tugboat_ids=[1, 2], task_id=2, start_time=1.97)	clarke_wright_robust_v2f9
+2	AppendTaskOperator(tugboat_ids=[3], task_id=13, start_time=18.1)	clarke_wright_robust_v2f9
+3	AppendTaskOperator(tugboat_ids=[0, 1, 2], task_id=6, start_time=7.83)	clarke_wright_robust_v2f9
+4	AppendTaskOperator(tugboat_ids=[0, 1, 2], task_id=10, start_time=13.7)	clarke_wright_robust_v2f9
+5	AppendTaskOperator(tugboat_ids=[0], task_id=14, start_time=19.57)	clarke_wright_robust_v2f9
+6	AppendTaskOperator(tugboat_ids=[0, 1, 2], task_id=15, start_time=21.999000000000002)	clarke_wright_robust_v2f9
+7	None	clarke_wright_robust_v2f9
+8	None	clarke_wright_robust_v2f9
+9	None	clarke_wright_robust_v2f9
+10	None	clarke_wright_robust_v2f9
+11	None	clarke_wright_robust_v2f9
+12	None	clarke_wright_robust_v2f9
+13	None	clarke_wright_robust_v2f9
+14	None	clarke_wright_robust_v2f9
+15	None	clarke_wright_robust_v2f9

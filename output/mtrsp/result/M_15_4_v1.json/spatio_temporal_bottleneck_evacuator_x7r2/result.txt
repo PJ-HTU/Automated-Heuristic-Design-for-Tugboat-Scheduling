@@ -1,0 +1,39 @@
+-data: output\mtrsp\data\test_data\M_15_4_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task4 -> Task8 -> Task10 -> Task13 -> Depot
+  Tugboat 1: Depot -> Task10 -> Depot
+  Tugboat 2: Depot -> Task10 -> Depot
+  Tugboat 3: Depot -> Task5 -> Task14 -> Depot
+
+Task Assignments:
+  Task 4: Served by [Tugboat0] at 4.90h
+  Task 5: Served by [Tugboat3] at 6.37h
+  Task 8: Served by [Tugboat0] at 10.77h
+  Task 10: Served by [Tugboat0, Tugboat1, Tugboat2] at 15.55h [COLLABORATIVE]
+  Task 13: Served by [Tugboat0] at 19.53h
+  Task 14: Served by [Tugboat3] at 19.57h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 107249.78861399999
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[3], task_id=5, start_time=6.37)	spatio_temporal_bottleneck_evacuator_x7r2
+1	AppendTaskOperator(tugboat_ids=[0], task_id=4, start_time=4.9)	spatio_temporal_bottleneck_evacuator_x7r2
+2	AppendTaskOperator(tugboat_ids=[3], task_id=14, start_time=19.57)	spatio_temporal_bottleneck_evacuator_x7r2
+3	AppendTaskOperator(tugboat_ids=[0], task_id=8, start_time=10.77)	spatio_temporal_bottleneck_evacuator_x7r2
+4	AppendTaskOperator(tugboat_ids=[0, 1, 2], task_id=10, start_time=15.553799999999999)	spatio_temporal_bottleneck_evacuator_x7r2
+5	AppendTaskOperator(tugboat_ids=[0], task_id=13, start_time=19.5261)	spatio_temporal_bottleneck_evacuator_x7r2
+6	None	spatio_temporal_bottleneck_evacuator_x7r2
+7	None	spatio_temporal_bottleneck_evacuator_x7r2
+8	None	spatio_temporal_bottleneck_evacuator_x7r2
+9	None	spatio_temporal_bottleneck_evacuator_x7r2
+10	None	spatio_temporal_bottleneck_evacuator_x7r2
+11	None	spatio_temporal_bottleneck_evacuator_x7r2
+12	None	spatio_temporal_bottleneck_evacuator_x7r2
+13	None	spatio_temporal_bottleneck_evacuator_x7r2
+14	None	spatio_temporal_bottleneck_evacuator_x7r2
+15	None	spatio_temporal_bottleneck_evacuator_x7r2

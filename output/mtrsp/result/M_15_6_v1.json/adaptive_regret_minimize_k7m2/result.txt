@@ -1,0 +1,49 @@
+-data: src\problems\mtrsp\instances\M_15_6_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task10 -> Task11 -> Depot
+  Tugboat 1: Depot -> Task10 -> Depot
+  Tugboat 2: Depot -> Task13 -> Depot
+  Tugboat 3: Depot -> Task1 -> Task2 -> Task4 -> Task5 -> Task7 -> Task9 -> Depot
+  Tugboat 4: Depot -> Task13 -> Task14 -> Depot
+  Tugboat 5: Depot -> Task6 -> Task8 -> Task12 -> Task15 -> Depot
+
+Task Assignments:
+  Task 1: Served by [Tugboat3] at 1.66h
+  Task 2: Served by [Tugboat3] at 3.81h
+  Task 4: Served by [Tugboat3] at 5.42h
+  Task 5: Served by [Tugboat3] at 7.15h
+  Task 6: Served by [Tugboat5] at 7.83h
+  Task 7: Served by [Tugboat3] at 10.02h
+  Task 8: Served by [Tugboat5] at 12.05h
+  Task 9: Served by [Tugboat3] at 13.78h
+  Task 10: Served by [Tugboat0, Tugboat1] at 13.70h [COLLABORATIVE]
+  Task 11: Served by [Tugboat0] at 15.54h
+  Task 12: Served by [Tugboat5] at 16.63h
+  Task 13: Served by [Tugboat2, Tugboat4] at 18.10h [COLLABORATIVE]
+  Task 14: Served by [Tugboat4] at 20.42h
+  Task 15: Served by [Tugboat5] at 21.03h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 38735.5133432
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[2, 4], task_id=13, start_time=18.1)	adaptive_regret_minimize_k7m2
+1	AppendTaskOperator(tugboat_ids=[0, 1], task_id=10, start_time=13.7)	adaptive_regret_minimize_k7m2
+2	AppendTaskOperator(tugboat_ids=[3], task_id=1, start_time=1.6605)	adaptive_regret_minimize_k7m2
+3	AppendTaskOperator(tugboat_ids=[3], task_id=2, start_time=3.8117)	adaptive_regret_minimize_k7m2
+4	AppendTaskOperator(tugboat_ids=[5], task_id=6, start_time=7.83)	adaptive_regret_minimize_k7m2
+5	AppendTaskOperator(tugboat_ids=[3], task_id=4, start_time=5.4236)	adaptive_regret_minimize_k7m2
+6	AppendTaskOperator(tugboat_ids=[3], task_id=5, start_time=7.1501)	adaptive_regret_minimize_k7m2
+7	AppendTaskOperator(tugboat_ids=[3], task_id=7, start_time=10.021600000000001)	adaptive_regret_minimize_k7m2
+8	AppendTaskOperator(tugboat_ids=[5], task_id=8, start_time=12.0526)	adaptive_regret_minimize_k7m2
+9	AppendTaskOperator(tugboat_ids=[3], task_id=9, start_time=13.784400000000002)	adaptive_regret_minimize_k7m2
+10	AppendTaskOperator(tugboat_ids=[0], task_id=11, start_time=15.54)	adaptive_regret_minimize_k7m2
+11	AppendTaskOperator(tugboat_ids=[5], task_id=12, start_time=16.63)	adaptive_regret_minimize_k7m2
+12	AppendTaskOperator(tugboat_ids=[5], task_id=15, start_time=21.03)	adaptive_regret_minimize_k7m2
+13	AppendTaskOperator(tugboat_ids=[4], task_id=14, start_time=20.4236)	adaptive_regret_minimize_k7m2
+14	None	adaptive_regret_minimize_k7m2
+15	None	adaptive_regret_minimize_k7m2

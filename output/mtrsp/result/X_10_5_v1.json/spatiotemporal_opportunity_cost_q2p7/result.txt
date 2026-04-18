@@ -1,0 +1,36 @@
+-data: src\problems\mtrsp\instances\X_10_5_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task1 -> Task4 -> Task9 -> Depot
+  Tugboat 1: Depot -> Task1 -> Task7 -> Depot
+  Tugboat 2: Depot -> Task6 -> Task7 -> Depot
+  Tugboat 3: Depot -> Task6 -> Depot
+  Tugboat 4: Depot -> Task2 -> Task7 -> Task10 -> Depot
+
+Task Assignments:
+  Task 1: Served by [Tugboat0, Tugboat1] at 1.13h [COLLABORATIVE]
+  Task 2: Served by [Tugboat4] at 2.70h
+  Task 4: Served by [Tugboat0] at 7.10h
+  Task 6: Served by [Tugboat2, Tugboat3] at 11.50h [COLLABORATIVE]
+  Task 7: Served by [Tugboat1, Tugboat2, Tugboat4] at 14.14h [COLLABORATIVE]
+  Task 9: Served by [Tugboat0] at 18.10h
+  Task 10: Served by [Tugboat4] at 20.30h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 50473.761037200005
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0, 1], task_id=1, start_time=1.129)	spatiotemporal_opportunity_cost_q2p7
+1	AppendTaskOperator(tugboat_ids=[0], task_id=4, start_time=7.1)	spatiotemporal_opportunity_cost_q2p7
+2	AppendTaskOperator(tugboat_ids=[0], task_id=9, start_time=18.1)	spatiotemporal_opportunity_cost_q2p7
+3	AppendTaskOperator(tugboat_ids=[2, 3], task_id=6, start_time=11.5)	spatiotemporal_opportunity_cost_q2p7
+4	AppendTaskOperator(tugboat_ids=[4], task_id=2, start_time=2.7)	spatiotemporal_opportunity_cost_q2p7
+5	AppendTaskOperator(tugboat_ids=[1, 2, 4], task_id=7, start_time=14.1366)	spatiotemporal_opportunity_cost_q2p7
+6	AppendTaskOperator(tugboat_ids=[4], task_id=10, start_time=20.3)	spatiotemporal_opportunity_cost_q2p7
+7	None	spatiotemporal_opportunity_cost_q2p7
+8	None	spatiotemporal_opportunity_cost_q2p7
+9	None	spatiotemporal_opportunity_cost_q2p7
+10	None	spatiotemporal_opportunity_cost_q2p7

@@ -1,0 +1,32 @@
+-data: output\mtrsp\data\test_data\X_10_3_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task1 -> Task2 -> Task4 -> Task8 -> Depot
+  Tugboat 1: Depot -> Task1 -> Task2 -> Task4 -> Task8 -> Depot
+  Tugboat 2: Depot -> Task1 -> Task2 -> Task4 -> Task9 -> Depot
+
+Task Assignments:
+  Task 1: Served by [Tugboat0, Tugboat1, Tugboat2] at 1.13h [COLLABORATIVE]
+  Task 2: Served by [Tugboat0, Tugboat1, Tugboat2] at 4.00h [COLLABORATIVE]
+  Task 4: Served by [Tugboat0, Tugboat1, Tugboat2] at 8.00h [COLLABORATIVE]
+  Task 8: Served by [Tugboat0, Tugboat1] at 15.90h [COLLABORATIVE]
+  Task 9: Served by [Tugboat2] at 18.10h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 77014.7603616
+-trajectory:
+operation_id	operator	heuristic
+0	InsertTaskOperator(tugboat_ids=[0, 1, 2], positions=[0, 0, 0], task_id=1, start_time=1.129)	hybrid_urgency_fuel_m8r4
+1	InsertTaskOperator(tugboat_ids=[0, 1, 2], positions=[1, 1, 1], task_id=2, start_time=3.998)	hybrid_urgency_fuel_m8r4
+2	InsertTaskOperator(tugboat_ids=[2], positions=[2], task_id=9, start_time=18.1)	hybrid_urgency_fuel_m8r4
+3	InsertTaskOperator(tugboat_ids=[0, 1], positions=[2, 2], task_id=8, start_time=15.9)	hybrid_urgency_fuel_m8r4
+4	InsertTaskOperator(tugboat_ids=[0, 1, 2], positions=[2, 2, 2], task_id=4, start_time=7.9998000000000005)	hybrid_urgency_fuel_m8r4
+5	None	hybrid_urgency_fuel_m8r4
+6	None	hybrid_urgency_fuel_m8r4
+7	None	hybrid_urgency_fuel_m8r4
+8	None	hybrid_urgency_fuel_m8r4
+9	None	hybrid_urgency_fuel_m8r4
+10	None	hybrid_urgency_fuel_m8r4

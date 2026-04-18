@@ -1,0 +1,60 @@
+-data: output\mtrsp\data\test_data\X_30_7_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task8 -> Task14 -> Task24 -> Task28 -> Depot
+  Tugboat 1: Depot -> Task3 -> Task15 -> Task20 -> Task24 -> Task28 -> Depot
+  Tugboat 2: Depot -> Task8 -> Task14 -> Task28 -> Depot
+  Tugboat 3: Depot -> Task29 -> Depot
+  Tugboat 4: Depot -> Task30 -> Depot
+  Tugboat 5: Depot -> Task30 -> Depot
+  Tugboat 6: Depot -> Task30 -> Depot
+
+Task Assignments:
+  Task 3: Served by [Tugboat1] at 1.97h
+  Task 8: Served by [Tugboat0, Tugboat2] at 5.63h [COLLABORATIVE]
+  Task 14: Served by [Tugboat0, Tugboat2] at 10.03h [COLLABORATIVE]
+  Task 15: Served by [Tugboat1] at 10.77h
+  Task 20: Served by [Tugboat1] at 14.43h
+  Task 24: Served by [Tugboat0, Tugboat1] at 17.37h [COLLABORATIVE]
+  Task 28: Served by [Tugboat0, Tugboat1, Tugboat2] at 21.43h [COLLABORATIVE]
+  Task 29: Served by [Tugboat3] at 20.89h
+  Task 30: Served by [Tugboat4, Tugboat5, Tugboat6] at 21.06h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 243410.4657797
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[4, 5, 6], task_id=30, start_time=21.06)	stabilized_regret_s9m4
+1	AppendTaskOperator(tugboat_ids=[3], task_id=29, start_time=20.89)	stabilized_regret_s9m4
+2	AppendTaskOperator(tugboat_ids=[1], task_id=3, start_time=1.97)	stabilized_regret_s9m4
+3	AppendTaskOperator(tugboat_ids=[0, 2], task_id=8, start_time=5.63)	stabilized_regret_s9m4
+4	AppendTaskOperator(tugboat_ids=[1], task_id=15, start_time=10.77)	stabilized_regret_s9m4
+5	AppendTaskOperator(tugboat_ids=[0, 2], task_id=14, start_time=10.03)	stabilized_regret_s9m4
+6	AppendTaskOperator(tugboat_ids=[1], task_id=20, start_time=14.43)	stabilized_regret_s9m4
+7	AppendTaskOperator(tugboat_ids=[0, 1], task_id=24, start_time=17.37)	stabilized_regret_s9m4
+8	AppendTaskOperator(tugboat_ids=[0, 1, 2], task_id=28, start_time=21.4296)	stabilized_regret_s9m4
+9	None	stabilized_regret_s9m4
+10	None	stabilized_regret_s9m4
+11	None	stabilized_regret_s9m4
+12	None	stabilized_regret_s9m4
+13	None	stabilized_regret_s9m4
+14	None	stabilized_regret_s9m4
+15	None	stabilized_regret_s9m4
+16	None	stabilized_regret_s9m4
+17	None	stabilized_regret_s9m4
+18	None	stabilized_regret_s9m4
+19	None	stabilized_regret_s9m4
+20	None	stabilized_regret_s9m4
+21	None	stabilized_regret_s9m4
+22	None	stabilized_regret_s9m4
+23	None	stabilized_regret_s9m4
+24	None	stabilized_regret_s9m4
+25	None	stabilized_regret_s9m4
+26	None	stabilized_regret_s9m4
+27	None	stabilized_regret_s9m4
+28	None	stabilized_regret_s9m4
+29	None	stabilized_regret_s9m4
+30	None	stabilized_regret_s9m4

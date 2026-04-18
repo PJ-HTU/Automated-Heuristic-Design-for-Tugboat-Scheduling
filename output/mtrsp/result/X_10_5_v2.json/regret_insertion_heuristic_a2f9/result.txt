@@ -1,0 +1,31 @@
+-data: src\problems\mtrsp\instances\X_10_5_v2.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Not used
+  Tugboat 1: Depot -> Task3 -> Task4 -> Depot
+  Tugboat 2: Not used
+  Tugboat 3: Not used
+  Tugboat 4: Not used
+
+Task Assignments:
+  Task 3: Served by [Tugboat1] at 4.90h
+  Task 4: Served by [Tugboat1] at 8.60h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 84321.4384948
+-trajectory:
+operation_id	operator	heuristic
+0	InsertTaskOperator(tugboat_ids=[1], positions=[0], task_id=3, start_time=4.9)	regret_insertion_heuristic_a2f9
+1	InsertTaskOperator(tugboat_ids=[1], positions=[1], task_id=4, start_time=8.595)	regret_insertion_heuristic_a2f9
+2	None	regret_insertion_heuristic_a2f9
+3	None	regret_insertion_heuristic_a2f9
+4	None	regret_insertion_heuristic_a2f9
+5	None	regret_insertion_heuristic_a2f9
+6	None	regret_insertion_heuristic_a2f9
+7	None	regret_insertion_heuristic_a2f9
+8	None	regret_insertion_heuristic_a2f9
+9	None	regret_insertion_heuristic_a2f9
+10	None	regret_insertion_heuristic_a2f9

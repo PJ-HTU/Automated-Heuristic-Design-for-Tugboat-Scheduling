@@ -1,0 +1,63 @@
+-data: output\mtrsp\data\test_data\M_30_7_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task30 -> Depot
+  Tugboat 1: Depot -> Task2 -> Task4 -> Task7 -> Task13 -> Task19 -> Task22 -> Depot
+  Tugboat 2: Depot -> Task1 -> Task8 -> Task11 -> Task27 -> Depot
+  Tugboat 3: Depot -> Task29 -> Depot
+  Tugboat 4: Depot -> Task30 -> Depot
+  Tugboat 5: Depot -> Task30 -> Depot
+  Tugboat 6: Depot -> Task29 -> Depot
+
+Task Assignments:
+  Task 1: Served by [Tugboat2] at 0.80h
+  Task 2: Served by [Tugboat1] at 2.00h
+  Task 4: Served by [Tugboat1] at 4.38h
+  Task 7: Served by [Tugboat1] at 7.05h
+  Task 8: Served by [Tugboat2] at 5.63h
+  Task 11: Served by [Tugboat2] at 9.33h
+  Task 13: Served by [Tugboat1] at 11.61h
+  Task 19: Served by [Tugboat1] at 15.71h
+  Task 22: Served by [Tugboat1] at 18.18h
+  Task 27: Served by [Tugboat2] at 19.57h
+  Task 29: Served by [Tugboat3, Tugboat6] at 21.03h [COLLABORATIVE]
+  Task 30: Served by [Tugboat0, Tugboat4, Tugboat5] at 21.43h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 215026.730072
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0, 4, 5], task_id=30, start_time=21.43)	adaptive_route_balance_w5n2
+1	AppendTaskOperator(tugboat_ids=[3, 6], task_id=29, start_time=21.03)	adaptive_route_balance_w5n2
+2	AppendTaskOperator(tugboat_ids=[2], task_id=1, start_time=0.8037)	adaptive_route_balance_w5n2
+3	AppendTaskOperator(tugboat_ids=[1], task_id=2, start_time=2.0032)	adaptive_route_balance_w5n2
+4	AppendTaskOperator(tugboat_ids=[1], task_id=4, start_time=4.3804)	adaptive_route_balance_w5n2
+5	AppendTaskOperator(tugboat_ids=[1], task_id=7, start_time=7.045299999999999)	adaptive_route_balance_w5n2
+6	AppendTaskOperator(tugboat_ids=[2], task_id=8, start_time=5.63)	adaptive_route_balance_w5n2
+7	AppendTaskOperator(tugboat_ids=[2], task_id=11, start_time=9.3303)	adaptive_route_balance_w5n2
+8	AppendTaskOperator(tugboat_ids=[1], task_id=13, start_time=11.6054)	adaptive_route_balance_w5n2
+9	AppendTaskOperator(tugboat_ids=[2], task_id=27, start_time=19.57)	adaptive_route_balance_w5n2
+10	AppendTaskOperator(tugboat_ids=[1], task_id=19, start_time=15.712599999999998)	adaptive_route_balance_w5n2
+11	AppendTaskOperator(tugboat_ids=[1], task_id=22, start_time=18.178499999999996)	adaptive_route_balance_w5n2
+12	None	adaptive_route_balance_w5n2
+13	None	adaptive_route_balance_w5n2
+14	None	adaptive_route_balance_w5n2
+15	None	adaptive_route_balance_w5n2
+16	None	adaptive_route_balance_w5n2
+17	None	adaptive_route_balance_w5n2
+18	None	adaptive_route_balance_w5n2
+19	None	adaptive_route_balance_w5n2
+20	None	adaptive_route_balance_w5n2
+21	None	adaptive_route_balance_w5n2
+22	None	adaptive_route_balance_w5n2
+23	None	adaptive_route_balance_w5n2
+24	None	adaptive_route_balance_w5n2
+25	None	adaptive_route_balance_w5n2
+26	None	adaptive_route_balance_w5n2
+27	None	adaptive_route_balance_w5n2
+28	None	adaptive_route_balance_w5n2
+29	None	adaptive_route_balance_w5n2
+30	None	adaptive_route_balance_w5n2

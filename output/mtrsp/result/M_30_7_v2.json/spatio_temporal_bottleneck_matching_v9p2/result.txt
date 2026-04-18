@@ -1,0 +1,64 @@
+-data: output\mtrsp\data\test_data\M_30_7_v2.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task16 -> Task19 -> Task24 -> Task28 -> Depot
+  Tugboat 1: Depot -> Task1 -> Task10 -> Task9 -> Task21 -> Task28 -> Depot
+  Tugboat 2: Depot -> Task16 -> Task19 -> Task24 -> Task26 -> Depot
+  Tugboat 3: Depot -> Task1 -> Task10 -> Task9 -> Task11 -> Task28 -> Depot
+  Tugboat 4: Depot -> Task15 -> Task29 -> Depot
+  Tugboat 5: Depot -> Task15 -> Task16 -> Task19 -> Task30 -> Depot
+  Tugboat 6: Depot -> Task16 -> Task19 -> Task24 -> Task28 -> Depot
+
+Task Assignments:
+  Task 1: Served by [Tugboat1, Tugboat3] at 1.45h [COLLABORATIVE]
+  Task 9: Served by [Tugboat1, Tugboat3] at 8.30h [COLLABORATIVE]
+  Task 10: Served by [Tugboat1, Tugboat3] at 7.10h [COLLABORATIVE]
+  Task 11: Served by [Tugboat3] at 10.31h
+  Task 15: Served by [Tugboat4, Tugboat5] at 10.77h [COLLABORATIVE]
+  Task 16: Served by [Tugboat0, Tugboat2, Tugboat5, Tugboat6] at 12.21h [COLLABORATIVE]
+  Task 19: Served by [Tugboat0, Tugboat2, Tugboat5, Tugboat6] at 14.27h [COLLABORATIVE]
+  Task 21: Served by [Tugboat1] at 15.17h
+  Task 24: Served by [Tugboat0, Tugboat2, Tugboat6] at 18.70h [COLLABORATIVE]
+  Task 26: Served by [Tugboat2] at 21.12h
+  Task 28: Served by [Tugboat0, Tugboat1, Tugboat3, Tugboat6] at 22.38h [COLLABORATIVE]
+  Task 29: Served by [Tugboat4] at 21.03h
+  Task 30: Served by [Tugboat5] at 21.65h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 217899.61248840002
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[4, 5], task_id=15, start_time=10.77)	spatio_temporal_bottleneck_matching_v9p2
+1	AppendTaskOperator(tugboat_ids=[4], task_id=29, start_time=21.03)	spatio_temporal_bottleneck_matching_v9p2
+2	AppendTaskOperator(tugboat_ids=[0, 2, 5, 6], task_id=16, start_time=12.2078)	spatio_temporal_bottleneck_matching_v9p2
+3	AppendTaskOperator(tugboat_ids=[1, 3], task_id=1, start_time=1.4456)	spatio_temporal_bottleneck_matching_v9p2
+4	AppendTaskOperator(tugboat_ids=[1, 3], task_id=10, start_time=7.1)	spatio_temporal_bottleneck_matching_v9p2
+5	AppendTaskOperator(tugboat_ids=[0, 2, 5, 6], task_id=19, start_time=14.273900000000001)	spatio_temporal_bottleneck_matching_v9p2
+6	AppendTaskOperator(tugboat_ids=[1, 3], task_id=9, start_time=8.2997)	spatio_temporal_bottleneck_matching_v9p2
+7	AppendTaskOperator(tugboat_ids=[5], task_id=30, start_time=21.65)	spatio_temporal_bottleneck_matching_v9p2
+8	AppendTaskOperator(tugboat_ids=[1], task_id=21, start_time=15.17)	spatio_temporal_bottleneck_matching_v9p2
+9	AppendTaskOperator(tugboat_ids=[0, 2, 6], task_id=24, start_time=18.7037)	spatio_temporal_bottleneck_matching_v9p2
+10	AppendTaskOperator(tugboat_ids=[3], task_id=11, start_time=10.3073)	spatio_temporal_bottleneck_matching_v9p2
+11	AppendTaskOperator(tugboat_ids=[2], task_id=26, start_time=21.116500000000002)	spatio_temporal_bottleneck_matching_v9p2
+12	AppendTaskOperator(tugboat_ids=[0, 1, 3, 6], task_id=28, start_time=22.3836)	spatio_temporal_bottleneck_matching_v9p2
+13	None	spatio_temporal_bottleneck_matching_v9p2
+14	None	spatio_temporal_bottleneck_matching_v9p2
+15	None	spatio_temporal_bottleneck_matching_v9p2
+16	None	spatio_temporal_bottleneck_matching_v9p2
+17	None	spatio_temporal_bottleneck_matching_v9p2
+18	None	spatio_temporal_bottleneck_matching_v9p2
+19	None	spatio_temporal_bottleneck_matching_v9p2
+20	None	spatio_temporal_bottleneck_matching_v9p2
+21	None	spatio_temporal_bottleneck_matching_v9p2
+22	None	spatio_temporal_bottleneck_matching_v9p2
+23	None	spatio_temporal_bottleneck_matching_v9p2
+24	None	spatio_temporal_bottleneck_matching_v9p2
+25	None	spatio_temporal_bottleneck_matching_v9p2
+26	None	spatio_temporal_bottleneck_matching_v9p2
+27	None	spatio_temporal_bottleneck_matching_v9p2
+28	None	spatio_temporal_bottleneck_matching_v9p2
+29	None	spatio_temporal_bottleneck_matching_v9p2
+30	None	spatio_temporal_bottleneck_matching_v9p2

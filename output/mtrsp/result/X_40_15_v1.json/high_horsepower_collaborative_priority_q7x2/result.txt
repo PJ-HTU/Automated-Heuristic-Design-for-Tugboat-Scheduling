@@ -1,0 +1,88 @@
+-data: src\problems\mtrsp\instances\X_40_15_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task2 -> Task39 -> Depot
+  Tugboat 1: Depot -> Task2 -> Task39 -> Depot
+  Tugboat 2: Depot -> Task2 -> Task37 -> Depot
+  Tugboat 3: Depot -> Task23 -> Task34 -> Depot
+  Tugboat 4: Depot -> Task23 -> Task33 -> Depot
+  Tugboat 5: Depot -> Task23 -> Depot
+  Tugboat 6: Depot -> Task19 -> Task21 -> Task35 -> Depot
+  Tugboat 7: Depot -> Task19 -> Task21 -> Task35 -> Depot
+  Tugboat 8: Depot -> Task37 -> Depot
+  Tugboat 9: Depot -> Task30 -> Task40 -> Depot
+  Tugboat 10: Depot -> Task30 -> Task38 -> Depot
+  Tugboat 11: Depot -> Task4 -> Task24 -> Task31 -> Depot
+  Tugboat 12: Depot -> Task4 -> Task24 -> Task36 -> Depot
+  Tugboat 13: Depot -> Task15 -> Task29 -> Task32 -> Depot
+  Tugboat 14: Depot -> Task15 -> Task29 -> Depot
+
+Task Assignments:
+  Task 2: Served by [Tugboat0, Tugboat1, Tugboat2] at 1.83h [COLLABORATIVE]
+  Task 4: Served by [Tugboat11, Tugboat12] at 2.36h [COLLABORATIVE]
+  Task 15: Served by [Tugboat13, Tugboat14] at 8.20h [COLLABORATIVE]
+  Task 19: Served by [Tugboat6, Tugboat7] at 10.40h [COLLABORATIVE]
+  Task 21: Served by [Tugboat6, Tugboat7] at 12.97h [COLLABORATIVE]
+  Task 23: Served by [Tugboat3, Tugboat4, Tugboat5] at 12.60h [COLLABORATIVE]
+  Task 24: Served by [Tugboat11, Tugboat12] at 13.15h [COLLABORATIVE]
+  Task 29: Served by [Tugboat13, Tugboat14] at 15.90h [COLLABORATIVE]
+  Task 30: Served by [Tugboat9, Tugboat10] at 16.45h [COLLABORATIVE]
+  Task 31: Served by [Tugboat11] at 17.03h
+  Task 32: Served by [Tugboat13] at 18.57h
+  Task 33: Served by [Tugboat4] at 18.10h
+  Task 34: Served by [Tugboat3] at 18.65h
+  Task 35: Served by [Tugboat6, Tugboat7] at 19.20h [COLLABORATIVE]
+  Task 36: Served by [Tugboat12] at 19.75h
+  Task 37: Served by [Tugboat2, Tugboat8] at 20.30h [COLLABORATIVE]
+  Task 38: Served by [Tugboat10] at 20.85h
+  Task 39: Served by [Tugboat0, Tugboat1] at 21.04h [COLLABORATIVE]
+  Task 40: Served by [Tugboat9] at 20.50h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 293349.792884
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0, 1, 2], task_id=2, start_time=1.8258)	high_horsepower_collaborative_priority_q7x2
+1	AppendTaskOperator(tugboat_ids=[3, 4, 5], task_id=23, start_time=12.6)	high_horsepower_collaborative_priority_q7x2
+2	AppendTaskOperator(tugboat_ids=[6, 7], task_id=19, start_time=10.4)	high_horsepower_collaborative_priority_q7x2
+3	AppendTaskOperator(tugboat_ids=[0, 1], task_id=39, start_time=21.04)	high_horsepower_collaborative_priority_q7x2
+4	AppendTaskOperator(tugboat_ids=[2, 8], task_id=37, start_time=20.3)	high_horsepower_collaborative_priority_q7x2
+5	AppendTaskOperator(tugboat_ids=[9, 10], task_id=30, start_time=16.45)	high_horsepower_collaborative_priority_q7x2
+6	AppendTaskOperator(tugboat_ids=[11, 12], task_id=4, start_time=2.3607)	high_horsepower_collaborative_priority_q7x2
+7	AppendTaskOperator(tugboat_ids=[11, 12], task_id=24, start_time=13.15)	high_horsepower_collaborative_priority_q7x2
+8	AppendTaskOperator(tugboat_ids=[13, 14], task_id=15, start_time=8.2)	high_horsepower_collaborative_priority_q7x2
+9	AppendTaskOperator(tugboat_ids=[6, 7], task_id=21, start_time=12.9682)	high_horsepower_collaborative_priority_q7x2
+10	AppendTaskOperator(tugboat_ids=[13, 14], task_id=29, start_time=15.9)	high_horsepower_collaborative_priority_q7x2
+11	AppendTaskOperator(tugboat_ids=[6, 7], task_id=35, start_time=19.2)	high_horsepower_collaborative_priority_q7x2
+12	AppendTaskOperator(tugboat_ids=[9], task_id=40, start_time=20.5)	high_horsepower_collaborative_priority_q7x2
+13	AppendTaskOperator(tugboat_ids=[11], task_id=31, start_time=17.0329)	high_horsepower_collaborative_priority_q7x2
+14	AppendTaskOperator(tugboat_ids=[3], task_id=34, start_time=18.65)	high_horsepower_collaborative_priority_q7x2
+15	AppendTaskOperator(tugboat_ids=[12], task_id=36, start_time=19.75)	high_horsepower_collaborative_priority_q7x2
+16	AppendTaskOperator(tugboat_ids=[10], task_id=38, start_time=20.85)	high_horsepower_collaborative_priority_q7x2
+17	AppendTaskOperator(tugboat_ids=[13], task_id=32, start_time=18.5658)	high_horsepower_collaborative_priority_q7x2
+18	AppendTaskOperator(tugboat_ids=[4], task_id=33, start_time=18.1)	high_horsepower_collaborative_priority_q7x2
+19	None	high_horsepower_collaborative_priority_q7x2
+20	None	high_horsepower_collaborative_priority_q7x2
+21	None	high_horsepower_collaborative_priority_q7x2
+22	None	high_horsepower_collaborative_priority_q7x2
+23	None	high_horsepower_collaborative_priority_q7x2
+24	None	high_horsepower_collaborative_priority_q7x2
+25	None	high_horsepower_collaborative_priority_q7x2
+26	None	high_horsepower_collaborative_priority_q7x2
+27	None	high_horsepower_collaborative_priority_q7x2
+28	None	high_horsepower_collaborative_priority_q7x2
+29	None	high_horsepower_collaborative_priority_q7x2
+30	None	high_horsepower_collaborative_priority_q7x2
+31	None	high_horsepower_collaborative_priority_q7x2
+32	None	high_horsepower_collaborative_priority_q7x2
+33	None	high_horsepower_collaborative_priority_q7x2
+34	None	high_horsepower_collaborative_priority_q7x2
+35	None	high_horsepower_collaborative_priority_q7x2
+36	None	high_horsepower_collaborative_priority_q7x2
+37	None	high_horsepower_collaborative_priority_q7x2
+38	None	high_horsepower_collaborative_priority_q7x2
+39	None	high_horsepower_collaborative_priority_q7x2
+40	None	high_horsepower_collaborative_priority_q7x2

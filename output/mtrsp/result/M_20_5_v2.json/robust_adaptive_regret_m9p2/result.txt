@@ -1,0 +1,48 @@
+-data: output\mtrsp\data\test_data\M_20_5_v2.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task19 -> Depot
+  Tugboat 1: Depot -> Task3 -> Task6 -> Task9 -> Task12 -> Task15 -> Task16 -> Task18 -> Depot
+  Tugboat 2: Depot -> Task19 -> Depot
+  Tugboat 3: Depot -> Task19 -> Depot
+  Tugboat 4: Depot -> Task2 -> Task19 -> Depot
+
+Task Assignments:
+  Task 2: Served by [Tugboat4] at 2.53h
+  Task 3: Served by [Tugboat1] at 2.70h
+  Task 6: Served by [Tugboat1] at 7.27h
+  Task 9: Served by [Tugboat1] at 11.35h
+  Task 12: Served by [Tugboat1] at 14.83h
+  Task 15: Served by [Tugboat1] at 17.27h
+  Task 16: Served by [Tugboat1] at 18.73h
+  Task 18: Served by [Tugboat1] at 21.12h
+  Task 19: Served by [Tugboat0, Tugboat2, Tugboat3, Tugboat4] at 20.30h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 133438.8702667
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[4], task_id=2, start_time=2.5331)	robust_adaptive_regret_m9p2
+1	AppendTaskOperator(tugboat_ids=[0, 2, 3, 4], task_id=19, start_time=20.3)	robust_adaptive_regret_m9p2
+2	AppendTaskOperator(tugboat_ids=[1], task_id=3, start_time=2.7)	robust_adaptive_regret_m9p2
+3	AppendTaskOperator(tugboat_ids=[1], task_id=6, start_time=7.269399999999999)	robust_adaptive_regret_m9p2
+4	AppendTaskOperator(tugboat_ids=[1], task_id=9, start_time=11.353599999999998)	robust_adaptive_regret_m9p2
+5	AppendTaskOperator(tugboat_ids=[1], task_id=12, start_time=14.834899999999998)	robust_adaptive_regret_m9p2
+6	AppendTaskOperator(tugboat_ids=[1], task_id=15, start_time=17.2734)	robust_adaptive_regret_m9p2
+7	AppendTaskOperator(tugboat_ids=[1], task_id=16, start_time=18.7289)	robust_adaptive_regret_m9p2
+8	AppendTaskOperator(tugboat_ids=[1], task_id=18, start_time=21.1214)	robust_adaptive_regret_m9p2
+9	None	robust_adaptive_regret_m9p2
+10	None	robust_adaptive_regret_m9p2
+11	None	robust_adaptive_regret_m9p2
+12	None	robust_adaptive_regret_m9p2
+13	None	robust_adaptive_regret_m9p2
+14	None	robust_adaptive_regret_m9p2
+15	None	robust_adaptive_regret_m9p2
+16	None	robust_adaptive_regret_m9p2
+17	None	robust_adaptive_regret_m9p2
+18	None	robust_adaptive_regret_m9p2
+19	None	robust_adaptive_regret_m9p2
+20	None	robust_adaptive_regret_m9p2

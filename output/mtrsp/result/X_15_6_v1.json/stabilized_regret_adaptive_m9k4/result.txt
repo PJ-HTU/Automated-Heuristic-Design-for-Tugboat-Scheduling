@@ -1,0 +1,45 @@
+-data: src\problems\mtrsp\instances\X_15_6_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task11 -> Task14 -> Depot
+  Tugboat 1: Depot -> Task7 -> Task10 -> Depot
+  Tugboat 2: Depot -> Task1 -> Task5 -> Task10 -> Depot
+  Tugboat 3: Depot -> Task11 -> Task12 -> Depot
+  Tugboat 4: Depot -> Task1 -> Task8 -> Depot
+  Tugboat 5: Depot -> Task13 -> Task15 -> Depot
+
+Task Assignments:
+  Task 1: Served by [Tugboat2, Tugboat4] at 1.89h [COLLABORATIVE]
+  Task 5: Served by [Tugboat2] at 6.37h
+  Task 7: Served by [Tugboat1] at 9.30h
+  Task 8: Served by [Tugboat4] at 10.77h
+  Task 10: Served by [Tugboat1, Tugboat2] at 13.70h [COLLABORATIVE]
+  Task 11: Served by [Tugboat0, Tugboat3] at 15.17h [COLLABORATIVE]
+  Task 12: Served by [Tugboat3] at 17.43h
+  Task 13: Served by [Tugboat5] at 18.10h
+  Task 14: Served by [Tugboat0] at 19.57h
+  Task 15: Served by [Tugboat5] at 21.03h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 79116.92815260001
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0, 3], task_id=11, start_time=15.17)	stabilized_regret_adaptive_m9k4
+1	AppendTaskOperator(tugboat_ids=[2, 4], task_id=1, start_time=1.8907)	stabilized_regret_adaptive_m9k4
+2	AppendTaskOperator(tugboat_ids=[1], task_id=7, start_time=9.3)	stabilized_regret_adaptive_m9k4
+3	AppendTaskOperator(tugboat_ids=[0], task_id=14, start_time=19.57)	stabilized_regret_adaptive_m9k4
+4	AppendTaskOperator(tugboat_ids=[5], task_id=13, start_time=18.1)	stabilized_regret_adaptive_m9k4
+5	AppendTaskOperator(tugboat_ids=[3], task_id=12, start_time=17.427500000000002)	stabilized_regret_adaptive_m9k4
+6	AppendTaskOperator(tugboat_ids=[2], task_id=5, start_time=6.37)	stabilized_regret_adaptive_m9k4
+7	AppendTaskOperator(tugboat_ids=[5], task_id=15, start_time=21.03)	stabilized_regret_adaptive_m9k4
+8	AppendTaskOperator(tugboat_ids=[1, 2], task_id=10, start_time=13.7)	stabilized_regret_adaptive_m9k4
+9	AppendTaskOperator(tugboat_ids=[4], task_id=8, start_time=10.77)	stabilized_regret_adaptive_m9k4
+10	None	stabilized_regret_adaptive_m9k4
+11	None	stabilized_regret_adaptive_m9k4
+12	None	stabilized_regret_adaptive_m9k4
+13	None	stabilized_regret_adaptive_m9k4
+14	None	stabilized_regret_adaptive_m9k4
+15	None	stabilized_regret_adaptive_m9k4

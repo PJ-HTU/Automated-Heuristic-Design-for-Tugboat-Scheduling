@@ -1,0 +1,55 @@
+-data: output\mtrsp\data\test_data\M_30_7_v2.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task28 -> Depot
+  Tugboat 1: Depot -> Task28 -> Depot
+  Tugboat 2: Depot -> Task29 -> Depot
+  Tugboat 3: Depot -> Task28 -> Depot
+  Tugboat 4: Depot -> Task21 -> Depot
+  Tugboat 5: Depot -> Task27 -> Depot
+  Tugboat 6: Depot -> Task28 -> Depot
+
+Task Assignments:
+  Task 21: Served by [Tugboat4] at 15.17h
+  Task 27: Served by [Tugboat5] at 19.57h
+  Task 28: Served by [Tugboat0, Tugboat1, Tugboat3, Tugboat6] at 20.30h [COLLABORATIVE]
+  Task 29: Served by [Tugboat2] at 21.03h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 276364.3491747
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0, 1, 3, 6], task_id=28, start_time=20.3)	adaptive_collaborative_priority_k9m2
+1	AppendTaskOperator(tugboat_ids=[2], task_id=29, start_time=21.03)	adaptive_collaborative_priority_k9m2
+2	AppendTaskOperator(tugboat_ids=[5], task_id=27, start_time=19.57)	adaptive_collaborative_priority_k9m2
+3	AppendTaskOperator(tugboat_ids=[4], task_id=21, start_time=15.17)	adaptive_collaborative_priority_k9m2
+4	None	adaptive_collaborative_priority_k9m2
+5	None	adaptive_collaborative_priority_k9m2
+6	None	adaptive_collaborative_priority_k9m2
+7	None	adaptive_collaborative_priority_k9m2
+8	None	adaptive_collaborative_priority_k9m2
+9	None	adaptive_collaborative_priority_k9m2
+10	None	adaptive_collaborative_priority_k9m2
+11	None	adaptive_collaborative_priority_k9m2
+12	None	adaptive_collaborative_priority_k9m2
+13	None	adaptive_collaborative_priority_k9m2
+14	None	adaptive_collaborative_priority_k9m2
+15	None	adaptive_collaborative_priority_k9m2
+16	None	adaptive_collaborative_priority_k9m2
+17	None	adaptive_collaborative_priority_k9m2
+18	None	adaptive_collaborative_priority_k9m2
+19	None	adaptive_collaborative_priority_k9m2
+20	None	adaptive_collaborative_priority_k9m2
+21	None	adaptive_collaborative_priority_k9m2
+22	None	adaptive_collaborative_priority_k9m2
+23	None	adaptive_collaborative_priority_k9m2
+24	None	adaptive_collaborative_priority_k9m2
+25	None	adaptive_collaborative_priority_k9m2
+26	None	adaptive_collaborative_priority_k9m2
+27	None	adaptive_collaborative_priority_k9m2
+28	None	adaptive_collaborative_priority_k9m2
+29	None	adaptive_collaborative_priority_k9m2
+30	None	adaptive_collaborative_priority_k9m2

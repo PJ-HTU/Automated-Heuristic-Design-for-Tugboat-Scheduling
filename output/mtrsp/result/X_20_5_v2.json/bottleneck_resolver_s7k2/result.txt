@@ -1,0 +1,44 @@
+-data: output\mtrsp\data\test_data\X_20_5_v2.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task11 -> Task16 -> Depot
+  Tugboat 1: Depot -> Task15 -> Depot
+  Tugboat 2: Depot -> Task1 -> Task11 -> Task15 -> Task18 -> Depot
+  Tugboat 3: Depot -> Task1 -> Task11 -> Task15 -> Task18 -> Depot
+  Tugboat 4: Depot -> Task1 -> Task11 -> Task18 -> Depot
+
+Task Assignments:
+  Task 1: Served by [Tugboat2, Tugboat3, Tugboat4] at 1.99h [COLLABORATIVE]
+  Task 11: Served by [Tugboat0, Tugboat2, Tugboat3, Tugboat4] at 11.50h [COLLABORATIVE]
+  Task 15: Served by [Tugboat1, Tugboat2, Tugboat3] at 16.85h [COLLABORATIVE]
+  Task 16: Served by [Tugboat0] at 17.00h
+  Task 18: Served by [Tugboat2, Tugboat3, Tugboat4] at 19.20h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 185836.4171007
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[2, 3, 4], task_id=1, start_time=1.9913)	bottleneck_resolver_s7k2
+1	AppendTaskOperator(tugboat_ids=[0, 2, 3, 4], task_id=11, start_time=11.5)	bottleneck_resolver_s7k2
+2	AppendTaskOperator(tugboat_ids=[1, 2, 3], task_id=15, start_time=16.8503)	bottleneck_resolver_s7k2
+3	AppendTaskOperator(tugboat_ids=[2, 3, 4], task_id=18, start_time=19.2)	bottleneck_resolver_s7k2
+4	AppendTaskOperator(tugboat_ids=[0], task_id=16, start_time=17.0)	bottleneck_resolver_s7k2
+5	None	bottleneck_resolver_s7k2
+6	None	bottleneck_resolver_s7k2
+7	None	bottleneck_resolver_s7k2
+8	None	bottleneck_resolver_s7k2
+9	None	bottleneck_resolver_s7k2
+10	None	bottleneck_resolver_s7k2
+11	None	bottleneck_resolver_s7k2
+12	None	bottleneck_resolver_s7k2
+13	None	bottleneck_resolver_s7k2
+14	None	bottleneck_resolver_s7k2
+15	None	bottleneck_resolver_s7k2
+16	None	bottleneck_resolver_s7k2
+17	None	bottleneck_resolver_s7k2
+18	None	bottleneck_resolver_s7k2
+19	None	bottleneck_resolver_s7k2
+20	None	bottleneck_resolver_s7k2

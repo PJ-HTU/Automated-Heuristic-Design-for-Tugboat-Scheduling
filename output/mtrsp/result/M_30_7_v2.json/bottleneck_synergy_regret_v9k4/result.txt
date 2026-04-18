@@ -1,0 +1,64 @@
+-data: output\mtrsp\data\test_data\M_30_7_v2.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task1 -> Task4 -> Task19 -> Task24 -> Depot
+  Tugboat 1: Depot -> Task4 -> Task19 -> Task23 -> Task26 -> Depot
+  Tugboat 2: Depot -> Task1 -> Task4 -> Task19 -> Task22 -> Depot
+  Tugboat 3: Depot -> Task2 -> Task8 -> Task14 -> Task20 -> Task24 -> Depot
+  Tugboat 4: Depot -> Task29 -> Depot
+  Tugboat 5: Depot -> Task30 -> Depot
+  Tugboat 6: Depot -> Task1 -> Task4 -> Task19 -> Task24 -> Depot
+
+Task Assignments:
+  Task 1: Served by [Tugboat0, Tugboat2, Tugboat6] at 1.45h [COLLABORATIVE]
+  Task 2: Served by [Tugboat3] at 2.22h
+  Task 4: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat6] at 4.81h [COLLABORATIVE]
+  Task 8: Served by [Tugboat3] at 6.94h
+  Task 14: Served by [Tugboat3] at 11.40h
+  Task 19: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat6] at 13.70h [COLLABORATIVE]
+  Task 20: Served by [Tugboat3] at 16.85h
+  Task 22: Served by [Tugboat2] at 18.39h
+  Task 23: Served by [Tugboat1] at 16.63h
+  Task 24: Served by [Tugboat0, Tugboat3, Tugboat6] at 19.86h [COLLABORATIVE]
+  Task 26: Served by [Tugboat1] at 20.79h
+  Task 29: Served by [Tugboat4] at 21.03h
+  Task 30: Served by [Tugboat5] at 21.65h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 216800.73901000002
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[5], task_id=30, start_time=21.65)	bottleneck_synergy_regret_v9k4
+1	AppendTaskOperator(tugboat_ids=[4], task_id=29, start_time=21.03)	bottleneck_synergy_regret_v9k4
+2	AppendTaskOperator(tugboat_ids=[0, 2, 6], task_id=1, start_time=1.4456)	bottleneck_synergy_regret_v9k4
+3	AppendTaskOperator(tugboat_ids=[0, 1, 2, 6], task_id=4, start_time=4.8118)	bottleneck_synergy_regret_v9k4
+4	AppendTaskOperator(tugboat_ids=[3], task_id=2, start_time=2.2169)	bottleneck_synergy_regret_v9k4
+5	AppendTaskOperator(tugboat_ids=[3], task_id=8, start_time=6.936999999999999)	bottleneck_synergy_regret_v9k4
+6	AppendTaskOperator(tugboat_ids=[0, 1, 2, 6], task_id=19, start_time=13.7)	bottleneck_synergy_regret_v9k4
+7	AppendTaskOperator(tugboat_ids=[3], task_id=14, start_time=11.4042)	bottleneck_synergy_regret_v9k4
+8	AppendTaskOperator(tugboat_ids=[2], task_id=22, start_time=18.3903)	bottleneck_synergy_regret_v9k4
+9	AppendTaskOperator(tugboat_ids=[3], task_id=20, start_time=16.852899999999998)	bottleneck_synergy_regret_v9k4
+10	AppendTaskOperator(tugboat_ids=[0, 3, 6], task_id=24, start_time=19.863599999999998)	bottleneck_synergy_regret_v9k4
+11	AppendTaskOperator(tugboat_ids=[1], task_id=23, start_time=16.63)	bottleneck_synergy_regret_v9k4
+12	AppendTaskOperator(tugboat_ids=[1], task_id=26, start_time=20.789399999999997)	bottleneck_synergy_regret_v9k4
+13	None	bottleneck_synergy_regret_v9k4
+14	None	bottleneck_synergy_regret_v9k4
+15	None	bottleneck_synergy_regret_v9k4
+16	None	bottleneck_synergy_regret_v9k4
+17	None	bottleneck_synergy_regret_v9k4
+18	None	bottleneck_synergy_regret_v9k4
+19	None	bottleneck_synergy_regret_v9k4
+20	None	bottleneck_synergy_regret_v9k4
+21	None	bottleneck_synergy_regret_v9k4
+22	None	bottleneck_synergy_regret_v9k4
+23	None	bottleneck_synergy_regret_v9k4
+24	None	bottleneck_synergy_regret_v9k4
+25	None	bottleneck_synergy_regret_v9k4
+26	None	bottleneck_synergy_regret_v9k4
+27	None	bottleneck_synergy_regret_v9k4
+28	None	bottleneck_synergy_regret_v9k4
+29	None	bottleneck_synergy_regret_v9k4
+30	None	bottleneck_synergy_regret_v9k4

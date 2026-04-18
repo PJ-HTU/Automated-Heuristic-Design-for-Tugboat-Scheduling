@@ -1,0 +1,80 @@
+-data: src\problems\mtrsp_vs\instances_model2_vs\VS_X_40_10_v3.json
+-current_solution:
+MTRSP-VS Solution:
+================================================================================
+Tugboat Routes (with transit speeds):
+  Tugboat 0: Depot -[Fast]-> Task14 -[Fast]-> Task27 -[Fast]-> Task36 -[Medium]-> Depot
+  Tugboat 1: Depot -[Fast]-> Task14 -[Fast]-> Task33 -[Medium]-> Depot
+  Tugboat 2: Depot -[Fast]-> Task14 -[Fast]-> Task30 -[Medium]-> Depot
+  Tugboat 3: Depot -[Fast]-> Task21 -[Fast]-> Task30 -[Medium]-> Depot
+  Tugboat 4: Depot -[Fast]-> Task22 -[Fast]-> Task31 -[Medium]-> Depot
+  Tugboat 5: Depot -[Fast]-> Task22 -[Fast]-> Task28 -[Fast]-> Task37 -[Medium]-> Depot
+  Tugboat 6: Depot -[Fast]-> Task22 -[Fast]-> Task32 -[Medium]-> Depot
+  Tugboat 7: Depot -[Fast]-> Task20 -[Fast]-> Task34 -[Medium]-> Depot
+  Tugboat 8: Depot -[Fast]-> Task23 -[Fast]-> Task29 -[Medium]-> Depot
+  Tugboat 9: Depot -[Fast]-> Task27 -[Fast]-> Task35 -[Medium]-> Depot
+
+Task Assignments (with service speeds and start times):
+  Task 14: [Tugboat0, Tugboat1, Tugboat2] at 7.65h, Service Speed: Slow [COLLABORATIVE]
+  Task 20: [Tugboat7] at 10.95h, Service Speed: Slow
+  Task 21: [Tugboat3] at 11.50h, Service Speed: Slow
+  Task 22: [Tugboat4, Tugboat5, Tugboat6] at 12.05h, Service Speed: Slow [COLLABORATIVE]
+  Task 23: [Tugboat8] at 12.60h, Service Speed: Slow
+  Task 27: [Tugboat0, Tugboat9] at 14.80h, Service Speed: Slow [COLLABORATIVE]
+  Task 28: [Tugboat5] at 15.35h, Service Speed: Slow
+  Task 29: [Tugboat8] at 15.90h, Service Speed: Slow
+  Task 30: [Tugboat2, Tugboat3] at 16.45h, Service Speed: Slow [COLLABORATIVE]
+  Task 31: [Tugboat4] at 17.00h, Service Speed: Slow
+  Task 32: [Tugboat6] at 17.55h, Service Speed: Slow
+  Task 33: [Tugboat1] at 18.10h, Service Speed: Slow
+  Task 34: [Tugboat7] at 18.65h, Service Speed: Slow
+  Task 35: [Tugboat9] at 19.20h, Service Speed: Slow
+  Task 36: [Tugboat0] at 19.75h, Service Speed: Slow
+  Task 37: [Tugboat5] at 20.30h, Service Speed: Slow
+================================================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 2448266.2369689755
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0, 1, 2], transit_speeds_to=[2, 2, 2], transit_speeds_from=[1, 1, 1], task_id=14, start_time=7.65, service_speed=0)	cluster_spatio_temporal_insertion_m3q1
+1	AppendTaskOperator(tugboat_ids=[3], transit_speeds_to=[2], transit_speeds_from=[1], task_id=21, start_time=11.5, service_speed=0)	cluster_spatio_temporal_insertion_m3q1
+2	AppendTaskOperator(tugboat_ids=[4, 5, 6], transit_speeds_to=[2, 2, 2], transit_speeds_from=[1, 1, 1], task_id=22, start_time=12.05, service_speed=0)	cluster_spatio_temporal_insertion_m3q1
+3	AppendTaskOperator(tugboat_ids=[7], transit_speeds_to=[2], transit_speeds_from=[1], task_id=20, start_time=10.95, service_speed=0)	cluster_spatio_temporal_insertion_m3q1
+4	AppendTaskOperator(tugboat_ids=[8], transit_speeds_to=[2], transit_speeds_from=[1], task_id=23, start_time=12.6, service_speed=0)	cluster_spatio_temporal_insertion_m3q1
+5	AppendTaskOperator(tugboat_ids=[0, 9], transit_speeds_to=[2, 2], transit_speeds_from=[1, 1], task_id=27, start_time=14.8, service_speed=0)	cluster_spatio_temporal_insertion_m3q1
+6	AppendTaskOperator(tugboat_ids=[1], transit_speeds_to=[2], transit_speeds_from=[1], task_id=33, start_time=18.1, service_speed=0)	cluster_spatio_temporal_insertion_m3q1
+7	AppendTaskOperator(tugboat_ids=[2, 3], transit_speeds_to=[2, 2], transit_speeds_from=[1, 1], task_id=30, start_time=16.45, service_speed=0)	cluster_spatio_temporal_insertion_m3q1
+8	AppendTaskOperator(tugboat_ids=[7], transit_speeds_to=[2], transit_speeds_from=[1], task_id=34, start_time=18.65, service_speed=0)	cluster_spatio_temporal_insertion_m3q1
+9	AppendTaskOperator(tugboat_ids=[4], transit_speeds_to=[2], transit_speeds_from=[1], task_id=31, start_time=17.0, service_speed=0)	cluster_spatio_temporal_insertion_m3q1
+10	AppendTaskOperator(tugboat_ids=[5], transit_speeds_to=[2], transit_speeds_from=[1], task_id=28, start_time=15.35, service_speed=0)	cluster_spatio_temporal_insertion_m3q1
+11	AppendTaskOperator(tugboat_ids=[6], transit_speeds_to=[2], transit_speeds_from=[1], task_id=32, start_time=17.55, service_speed=0)	cluster_spatio_temporal_insertion_m3q1
+12	AppendTaskOperator(tugboat_ids=[8], transit_speeds_to=[2], transit_speeds_from=[1], task_id=29, start_time=15.9, service_speed=0)	cluster_spatio_temporal_insertion_m3q1
+13	AppendTaskOperator(tugboat_ids=[0], transit_speeds_to=[2], transit_speeds_from=[1], task_id=36, start_time=19.75, service_speed=0)	cluster_spatio_temporal_insertion_m3q1
+14	AppendTaskOperator(tugboat_ids=[9], transit_speeds_to=[2], transit_speeds_from=[1], task_id=35, start_time=19.2, service_speed=0)	cluster_spatio_temporal_insertion_m3q1
+15	AppendTaskOperator(tugboat_ids=[5], transit_speeds_to=[2], transit_speeds_from=[1], task_id=37, start_time=20.3, service_speed=0)	cluster_spatio_temporal_insertion_m3q1
+16	None	cluster_spatio_temporal_insertion_m3q1
+17	None	cluster_spatio_temporal_insertion_m3q1
+18	None	cluster_spatio_temporal_insertion_m3q1
+19	None	cluster_spatio_temporal_insertion_m3q1
+20	None	cluster_spatio_temporal_insertion_m3q1
+21	None	cluster_spatio_temporal_insertion_m3q1
+22	None	cluster_spatio_temporal_insertion_m3q1
+23	None	cluster_spatio_temporal_insertion_m3q1
+24	None	cluster_spatio_temporal_insertion_m3q1
+25	None	cluster_spatio_temporal_insertion_m3q1
+26	None	cluster_spatio_temporal_insertion_m3q1
+27	None	cluster_spatio_temporal_insertion_m3q1
+28	None	cluster_spatio_temporal_insertion_m3q1
+29	None	cluster_spatio_temporal_insertion_m3q1
+30	None	cluster_spatio_temporal_insertion_m3q1
+31	None	cluster_spatio_temporal_insertion_m3q1
+32	None	cluster_spatio_temporal_insertion_m3q1
+33	None	cluster_spatio_temporal_insertion_m3q1
+34	None	cluster_spatio_temporal_insertion_m3q1
+35	None	cluster_spatio_temporal_insertion_m3q1
+36	None	cluster_spatio_temporal_insertion_m3q1
+37	None	cluster_spatio_temporal_insertion_m3q1
+38	None	cluster_spatio_temporal_insertion_m3q1
+39	None	cluster_spatio_temporal_insertion_m3q1
+40	None	cluster_spatio_temporal_insertion_m3q1

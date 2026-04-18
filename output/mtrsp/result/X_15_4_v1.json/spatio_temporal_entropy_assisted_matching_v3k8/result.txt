@@ -1,0 +1,38 @@
+-data: output\mtrsp\data\test_data\X_15_4_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task11 -> Task13 -> Depot
+  Tugboat 1: Depot -> Task5 -> Task9 -> Task13 -> Depot
+  Tugboat 2: Depot -> Task5 -> Task11 -> Depot
+  Tugboat 3: Depot -> Task14 -> Depot
+
+Task Assignments:
+  Task 5: Served by [Tugboat1, Tugboat2] at 6.37h [COLLABORATIVE]
+  Task 9: Served by [Tugboat1] at 12.23h
+  Task 11: Served by [Tugboat0, Tugboat2] at 15.17h [COLLABORATIVE]
+  Task 13: Served by [Tugboat0, Tugboat1] at 18.42h [COLLABORATIVE]
+  Task 14: Served by [Tugboat3] at 19.57h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 114722.6677632
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[3], task_id=14, start_time=19.57)	spatio_temporal_entropy_assisted_matching_v3k8
+1	AppendTaskOperator(tugboat_ids=[1, 2], task_id=5, start_time=6.37)	spatio_temporal_entropy_assisted_matching_v3k8
+2	AppendTaskOperator(tugboat_ids=[0, 2], task_id=11, start_time=15.17)	spatio_temporal_entropy_assisted_matching_v3k8
+3	AppendTaskOperator(tugboat_ids=[1], task_id=9, start_time=12.23)	spatio_temporal_entropy_assisted_matching_v3k8
+4	AppendTaskOperator(tugboat_ids=[0, 1], task_id=13, start_time=18.418200000000002)	spatio_temporal_entropy_assisted_matching_v3k8
+5	None	spatio_temporal_entropy_assisted_matching_v3k8
+6	None	spatio_temporal_entropy_assisted_matching_v3k8
+7	None	spatio_temporal_entropy_assisted_matching_v3k8
+8	None	spatio_temporal_entropy_assisted_matching_v3k8
+9	None	spatio_temporal_entropy_assisted_matching_v3k8
+10	None	spatio_temporal_entropy_assisted_matching_v3k8
+11	None	spatio_temporal_entropy_assisted_matching_v3k8
+12	None	spatio_temporal_entropy_assisted_matching_v3k8
+13	None	spatio_temporal_entropy_assisted_matching_v3k8
+14	None	spatio_temporal_entropy_assisted_matching_v3k8
+15	None	spatio_temporal_entropy_assisted_matching_v3k8

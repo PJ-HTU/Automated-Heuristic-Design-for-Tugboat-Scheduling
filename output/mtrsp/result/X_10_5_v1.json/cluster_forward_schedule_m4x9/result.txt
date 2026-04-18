@@ -1,0 +1,36 @@
+-data: src\problems\mtrsp\instances\X_10_5_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task6 -> Task8 -> Depot
+  Tugboat 1: Depot -> Task6 -> Task8 -> Depot
+  Tugboat 2: Depot -> Task4 -> Task7 -> Task9 -> Depot
+  Tugboat 3: Depot -> Task2 -> Task7 -> Task10 -> Depot
+  Tugboat 4: Depot -> Task7 -> Depot
+
+Task Assignments:
+  Task 2: Served by [Tugboat3] at 2.70h
+  Task 4: Served by [Tugboat2] at 7.10h
+  Task 6: Served by [Tugboat0, Tugboat1] at 11.50h [COLLABORATIVE]
+  Task 7: Served by [Tugboat2, Tugboat3, Tugboat4] at 13.70h [COLLABORATIVE]
+  Task 8: Served by [Tugboat0, Tugboat1] at 15.90h [COLLABORATIVE]
+  Task 9: Served by [Tugboat2] at 18.10h
+  Task 10: Served by [Tugboat3] at 20.30h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 53988.7016992
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0, 1], task_id=6, start_time=11.5)	cluster_forward_schedule_m4x9
+1	AppendTaskOperator(tugboat_ids=[2], task_id=4, start_time=7.1)	cluster_forward_schedule_m4x9
+2	AppendTaskOperator(tugboat_ids=[3], task_id=2, start_time=2.7)	cluster_forward_schedule_m4x9
+3	AppendTaskOperator(tugboat_ids=[2, 3, 4], task_id=7, start_time=13.7)	cluster_forward_schedule_m4x9
+4	AppendTaskOperator(tugboat_ids=[0, 1], task_id=8, start_time=15.9)	cluster_forward_schedule_m4x9
+5	AppendTaskOperator(tugboat_ids=[2], task_id=9, start_time=18.1)	cluster_forward_schedule_m4x9
+6	AppendTaskOperator(tugboat_ids=[3], task_id=10, start_time=20.3)	cluster_forward_schedule_m4x9
+7	None	cluster_forward_schedule_m4x9
+8	None	cluster_forward_schedule_m4x9
+9	None	cluster_forward_schedule_m4x9
+10	None	cluster_forward_schedule_m4x9

@@ -1,0 +1,65 @@
+-data: src\problems\mtrsp_vs\instances_model2_vs\VS_X_40_10_v3.json
+-current_solution:
+MTRSP-VS Solution:
+================================================================================
+Tugboat Routes (with transit speeds):
+  Tugboat 0: Not used
+  Tugboat 1: Not used
+  Tugboat 2: Not used
+  Tugboat 3: Not used
+  Tugboat 4: Not used
+  Tugboat 5: Not used
+  Tugboat 6: Not used
+  Tugboat 7: Not used
+  Tugboat 8: Not used
+  Tugboat 9: Not used
+
+Task Assignments (with service speeds and start times):
+  No tasks executed
+================================================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 4000000.0
+-trajectory:
+operation_id	operator	heuristic
+0	<src.util.util.AppendTaskOperator object at 0x000001C61BD711D0>	greedy_dynamic_hp_matching_x7k2
+1	<src.util.util.AppendTaskOperator object at 0x000001C61BF12C10>	greedy_dynamic_hp_matching_x7k2
+2	<src.util.util.AppendTaskOperator object at 0x000001C61B849650>	greedy_dynamic_hp_matching_x7k2
+3	<src.util.util.AppendTaskOperator object at 0x000001C61BDC8B50>	greedy_dynamic_hp_matching_x7k2
+4	<src.util.util.AppendTaskOperator object at 0x000001C61BDCBCD0>	greedy_dynamic_hp_matching_x7k2
+5	<src.util.util.AppendTaskOperator object at 0x000001C61BDCB010>	greedy_dynamic_hp_matching_x7k2
+6	<src.util.util.AppendTaskOperator object at 0x000001C61BDC8D90>	greedy_dynamic_hp_matching_x7k2
+7	<src.util.util.AppendTaskOperator object at 0x000001C61BD89BD0>	greedy_dynamic_hp_matching_x7k2
+8	<src.util.util.AppendTaskOperator object at 0x000001C61BD8BF90>	greedy_dynamic_hp_matching_x7k2
+9	<src.util.util.AppendTaskOperator object at 0x000001C61BDC9110>	greedy_dynamic_hp_matching_x7k2
+10	<src.util.util.AppendTaskOperator object at 0x000001C61BD88450>	greedy_dynamic_hp_matching_x7k2
+11	<src.util.util.AppendTaskOperator object at 0x000001C61BD8A350>	greedy_dynamic_hp_matching_x7k2
+12	<src.util.util.AppendTaskOperator object at 0x000001C61BD8A1D0>	greedy_dynamic_hp_matching_x7k2
+13	<src.util.util.AppendTaskOperator object at 0x000001C61BD8A510>	greedy_dynamic_hp_matching_x7k2
+14	<src.util.util.AppendTaskOperator object at 0x000001C61BD88810>	greedy_dynamic_hp_matching_x7k2
+15	<src.util.util.AppendTaskOperator object at 0x000001C61BD8A7D0>	greedy_dynamic_hp_matching_x7k2
+16	<src.util.util.AppendTaskOperator object at 0x000001C61BD8AC90>	greedy_dynamic_hp_matching_x7k2
+17	<src.util.util.AppendTaskOperator object at 0x000001C61BD8A3D0>	greedy_dynamic_hp_matching_x7k2
+18	<src.util.util.AppendTaskOperator object at 0x000001C61BD89550>	greedy_dynamic_hp_matching_x7k2
+19	<src.util.util.AppendTaskOperator object at 0x000001C61BD8A4D0>	greedy_dynamic_hp_matching_x7k2
+20	<src.util.util.AppendTaskOperator object at 0x000001C61BD8AE90>	greedy_dynamic_hp_matching_x7k2
+21	<src.util.util.AppendTaskOperator object at 0x000001C61BD8B210>	greedy_dynamic_hp_matching_x7k2
+22	<src.util.util.AppendTaskOperator object at 0x000001C61BD8AD90>	greedy_dynamic_hp_matching_x7k2
+23	<src.util.util.AppendTaskOperator object at 0x000001C61BD89790>	greedy_dynamic_hp_matching_x7k2
+24	<src.util.util.AppendTaskOperator object at 0x000001C61BD88A90>	greedy_dynamic_hp_matching_x7k2
+25	<src.util.util.AppendTaskOperator object at 0x000001C61BD8ADD0>	greedy_dynamic_hp_matching_x7k2
+26	<src.util.util.AppendTaskOperator object at 0x000001C61BD88E50>	greedy_dynamic_hp_matching_x7k2
+27	<src.util.util.AppendTaskOperator object at 0x000001C61BD88590>	greedy_dynamic_hp_matching_x7k2
+28	<src.util.util.AppendTaskOperator object at 0x000001C61BD8B990>	greedy_dynamic_hp_matching_x7k2
+29	<src.util.util.AppendTaskOperator object at 0x000001C61BD88F10>	greedy_dynamic_hp_matching_x7k2
+30	<src.util.util.AppendTaskOperator object at 0x000001C61BD88610>	greedy_dynamic_hp_matching_x7k2
+31	<src.util.util.AppendTaskOperator object at 0x000001C61BD887D0>	greedy_dynamic_hp_matching_x7k2
+32	<src.util.util.AppendTaskOperator object at 0x000001C61BD8B5D0>	greedy_dynamic_hp_matching_x7k2
+33	<src.util.util.AppendTaskOperator object at 0x000001C61BD8AA90>	greedy_dynamic_hp_matching_x7k2
+34	<src.util.util.AppendTaskOperator object at 0x000001C61BD89490>	greedy_dynamic_hp_matching_x7k2
+35	<src.util.util.AppendTaskOperator object at 0x000001C61BD8A5D0>	greedy_dynamic_hp_matching_x7k2
+36	<src.util.util.AppendTaskOperator object at 0x000001C61BD89590>	greedy_dynamic_hp_matching_x7k2
+37	<src.util.util.AppendTaskOperator object at 0x000001C61BD89650>	greedy_dynamic_hp_matching_x7k2
+38	<src.util.util.AppendTaskOperator object at 0x000001C61BD8BE10>	greedy_dynamic_hp_matching_x7k2
+39	<src.util.util.AppendTaskOperator object at 0x000001C61BD8B790>	greedy_dynamic_hp_matching_x7k2
+40	<src.util.util.AppendTaskOperator object at 0x000001C61BD8B910>	greedy_dynamic_hp_matching_x7k2

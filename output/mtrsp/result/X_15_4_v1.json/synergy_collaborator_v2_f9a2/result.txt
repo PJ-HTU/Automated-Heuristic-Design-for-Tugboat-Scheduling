@@ -1,0 +1,40 @@
+-data: output\mtrsp\data\test_data\X_15_4_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task1 -> Task3 -> Task6 -> Task8 -> Task11 -> Task14 -> Depot
+  Tugboat 1: Depot -> Task1 -> Task6 -> Task11 -> Depot
+  Tugboat 2: Depot -> Task3 -> Task8 -> Task12 -> Depot
+  Tugboat 3: Depot -> Task3 -> Task8 -> Task12 -> Depot
+
+Task Assignments:
+  Task 1: Served by [Tugboat0, Tugboat1] at 1.89h [COLLABORATIVE]
+  Task 3: Served by [Tugboat0, Tugboat2, Tugboat3] at 4.18h [COLLABORATIVE]
+  Task 6: Served by [Tugboat0, Tugboat1] at 8.40h [COLLABORATIVE]
+  Task 8: Served by [Tugboat0, Tugboat2, Tugboat3] at 11.34h [COLLABORATIVE]
+  Task 11: Served by [Tugboat0, Tugboat1] at 15.70h [COLLABORATIVE]
+  Task 12: Served by [Tugboat2, Tugboat3] at 16.63h [COLLABORATIVE]
+  Task 14: Served by [Tugboat0] at 19.57h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 114019.49876519998
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0, 1], task_id=1, start_time=1.8907)	synergy_collaborator_v2_f9a2
+1	AppendTaskOperator(tugboat_ids=[0, 2, 3], task_id=3, start_time=4.1791)	synergy_collaborator_v2_f9a2
+2	AppendTaskOperator(tugboat_ids=[0, 1], task_id=6, start_time=8.4024)	synergy_collaborator_v2_f9a2
+3	AppendTaskOperator(tugboat_ids=[0, 2, 3], task_id=8, start_time=11.3403)	synergy_collaborator_v2_f9a2
+4	AppendTaskOperator(tugboat_ids=[0, 1], task_id=11, start_time=15.7041)	synergy_collaborator_v2_f9a2
+5	AppendTaskOperator(tugboat_ids=[2, 3], task_id=12, start_time=16.63)	synergy_collaborator_v2_f9a2
+6	AppendTaskOperator(tugboat_ids=[0], task_id=14, start_time=19.57)	synergy_collaborator_v2_f9a2
+7	None	synergy_collaborator_v2_f9a2
+8	None	synergy_collaborator_v2_f9a2
+9	None	synergy_collaborator_v2_f9a2
+10	None	synergy_collaborator_v2_f9a2
+11	None	synergy_collaborator_v2_f9a2
+12	None	synergy_collaborator_v2_f9a2
+13	None	synergy_collaborator_v2_f9a2
+14	None	synergy_collaborator_v2_f9a2
+15	None	synergy_collaborator_v2_f9a2

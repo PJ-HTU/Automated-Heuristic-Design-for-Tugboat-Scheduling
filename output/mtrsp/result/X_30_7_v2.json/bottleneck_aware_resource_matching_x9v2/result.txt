@@ -1,0 +1,70 @@
+-data: output\mtrsp\data\test_data\X_30_7_v2.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task2 -> Task7 -> Task13 -> Task21 -> Task24 -> Task27 -> Depot
+  Tugboat 1: Depot -> Task2 -> Task8 -> Task14 -> Task20 -> Task23 -> Depot
+  Tugboat 2: Depot -> Task2 -> Task12 -> Task17 -> Task22 -> Task30 -> Depot
+  Tugboat 3: Depot -> Task4 -> Task6 -> Task12 -> Task16 -> Task22 -> Task30 -> Depot
+  Tugboat 4: Depot -> Task4 -> Task6 -> Task12 -> Task17 -> Task22 -> Task28 -> Depot
+  Tugboat 5: Depot -> Task6 -> Task12 -> Task30 -> Depot
+  Tugboat 6: Depot -> Task25 -> Depot
+
+Task Assignments:
+  Task 2: Served by [Tugboat0, Tugboat1, Tugboat2] at 1.93h [COLLABORATIVE]
+  Task 4: Served by [Tugboat3, Tugboat4] at 2.70h [COLLABORATIVE]
+  Task 6: Served by [Tugboat3, Tugboat4, Tugboat5] at 5.63h [COLLABORATIVE]
+  Task 7: Served by [Tugboat0] at 6.16h
+  Task 8: Served by [Tugboat1] at 6.72h
+  Task 12: Served by [Tugboat2, Tugboat3, Tugboat4, Tugboat5] at 8.57h [COLLABORATIVE]
+  Task 13: Served by [Tugboat0] at 10.50h
+  Task 14: Served by [Tugboat1] at 10.03h
+  Task 16: Served by [Tugboat3] at 11.50h
+  Task 17: Served by [Tugboat2, Tugboat4] at 12.36h [COLLABORATIVE]
+  Task 20: Served by [Tugboat1] at 14.43h
+  Task 21: Served by [Tugboat0] at 15.17h
+  Task 22: Served by [Tugboat2, Tugboat3, Tugboat4] at 16.47h [COLLABORATIVE]
+  Task 23: Served by [Tugboat1] at 17.55h
+  Task 24: Served by [Tugboat0] at 18.21h
+  Task 25: Served by [Tugboat6] at 18.10h
+  Task 27: Served by [Tugboat0] at 20.97h
+  Task 28: Served by [Tugboat4] at 20.30h
+  Task 30: Served by [Tugboat2, Tugboat3, Tugboat5] at 21.61h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 176645.1742023
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0, 1, 2], task_id=2, start_time=1.9349)	bottleneck_aware_resource_matching_x9v2
+1	AppendTaskOperator(tugboat_ids=[0], task_id=7, start_time=6.1602)	bottleneck_aware_resource_matching_x9v2
+2	AppendTaskOperator(tugboat_ids=[0], task_id=13, start_time=10.5038)	bottleneck_aware_resource_matching_x9v2
+3	AppendTaskOperator(tugboat_ids=[0], task_id=21, start_time=15.17)	bottleneck_aware_resource_matching_x9v2
+4	AppendTaskOperator(tugboat_ids=[0], task_id=24, start_time=18.2115)	bottleneck_aware_resource_matching_x9v2
+5	AppendTaskOperator(tugboat_ids=[0], task_id=27, start_time=20.9718)	bottleneck_aware_resource_matching_x9v2
+6	AppendTaskOperator(tugboat_ids=[1], task_id=8, start_time=6.7248)	bottleneck_aware_resource_matching_x9v2
+7	AppendTaskOperator(tugboat_ids=[1], task_id=14, start_time=10.03)	bottleneck_aware_resource_matching_x9v2
+8	AppendTaskOperator(tugboat_ids=[1], task_id=20, start_time=14.43)	bottleneck_aware_resource_matching_x9v2
+9	AppendTaskOperator(tugboat_ids=[1], task_id=23, start_time=17.549)	bottleneck_aware_resource_matching_x9v2
+10	AppendTaskOperator(tugboat_ids=[3, 4], task_id=4, start_time=2.7)	bottleneck_aware_resource_matching_x9v2
+11	AppendTaskOperator(tugboat_ids=[3, 4, 5], task_id=6, start_time=5.635)	bottleneck_aware_resource_matching_x9v2
+12	AppendTaskOperator(tugboat_ids=[2, 3, 4, 5], task_id=12, start_time=8.57)	bottleneck_aware_resource_matching_x9v2
+13	AppendTaskOperator(tugboat_ids=[3], task_id=16, start_time=11.5)	bottleneck_aware_resource_matching_x9v2
+14	AppendTaskOperator(tugboat_ids=[2, 4], task_id=17, start_time=12.3636)	bottleneck_aware_resource_matching_x9v2
+15	AppendTaskOperator(tugboat_ids=[2, 3, 4], task_id=22, start_time=16.4743)	bottleneck_aware_resource_matching_x9v2
+16	AppendTaskOperator(tugboat_ids=[2, 3, 5], task_id=30, start_time=21.6149)	bottleneck_aware_resource_matching_x9v2
+17	AppendTaskOperator(tugboat_ids=[4], task_id=28, start_time=20.3)	bottleneck_aware_resource_matching_x9v2
+18	AppendTaskOperator(tugboat_ids=[6], task_id=25, start_time=18.1)	bottleneck_aware_resource_matching_x9v2
+19	None	bottleneck_aware_resource_matching_x9v2
+20	None	bottleneck_aware_resource_matching_x9v2
+21	None	bottleneck_aware_resource_matching_x9v2
+22	None	bottleneck_aware_resource_matching_x9v2
+23	None	bottleneck_aware_resource_matching_x9v2
+24	None	bottleneck_aware_resource_matching_x9v2
+25	None	bottleneck_aware_resource_matching_x9v2
+26	None	bottleneck_aware_resource_matching_x9v2
+27	None	bottleneck_aware_resource_matching_x9v2
+28	None	bottleneck_aware_resource_matching_x9v2
+29	None	bottleneck_aware_resource_matching_x9v2
+30	None	bottleneck_aware_resource_matching_x9v2

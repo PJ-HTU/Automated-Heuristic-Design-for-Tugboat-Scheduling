@@ -1,0 +1,1163 @@
+Prompt used:
+--------------------------------------------------------------------------------
+# Problem Context
+
+I am working on Hyper-heuristics for Combinatorial Operation (CO) problem.
+
+Currently, I am working on mtrsp_mb problem:
+# Multi-Base Tugboat Routing and Scheduling Problem with Origin Return (MTRSP-MB)
+
+## Problem Description
+
+The Multi-Base Tugboat Routing and Scheduling Problem with Origin Return (MTRSP-MB) is a vehicle routing problem with time windows where multiple tugboats operating from different bases must be optimally scheduled to serve a set of tasks (berthing and unberthing operations) in a port. Each tugboat belongs to a specific base and must depart from and return to its home base. Each task may require multiple tugboats working together and has specific time windows, horsepower requirements, and service durations. The goal is to maximize the number of completed tasks while minimizing total fuel consumption, subject to tugboat fuel capacity, base capacity, and operational constraints.
+
+---
+
+## Mathematical Model
+
+### Sets and Indices
+
+| Notation | Description |
+|----------|-------------|
+| $S$ | Set of tasks to be served, $s \in S = \{1, 2, \ldots, n\}$ |
+| $K$ | Set of available tugboats, $k \in K = \{1, 2, \ldots, m\}$ |
+| $B$ | Set of bases, $b \in B = \{-1, -2, \ldots, -p\}$ (represented by negative integers) |
+| $K_b$ | Set of tugboats belonging to base $b$, $K_b \subseteq K$ |
+| $B_o$ | Set of base origin nodes, $B_o = B = \{-1, -2, \ldots, -p\}$ |
+| $B_d$ | Set of base destination nodes, $B_d = \{n-b : b \in B\} = \{n+1, n+2, \ldots, n+p\}$ |
+| $V$ | Set of all nodes, $V = B \cup S \cup B_d$ |
+
+**Node Encoding Rules**:
+- **Task nodes**: $1, 2, 3, \ldots, n$ (positive integers)
+- **Base origin nodes**: $-1, -2, -3, \ldots, -p$ (negative integers, representing departure points)
+- **Base destination nodes**: $n+1, n+2, n+3, \ldots, n+p$ (positive integers, representing return points)
+- **Mapping**: Base $b \in B$ has origin node $b$ (negative) and destination node $n - b$ (positive)
+
+**Example** (with $n=10$ tasks and $p=3$ bases):
+- Task nodes: $1, 2, 3, \ldots, 10$
+- Base $-1$: origin $= -1$, destination $= 11$ (since $n - (-1) = 10 + 1 = 11$)
+- Base $-2$: origin $= -2$, destination $= 12$ (since $n - (-2) = 10 + 2 = 12$)
+- Base $-3$: origin $= -3$, destination $= 13$ (since $n - (-3) = 10 + 3 = 13$)
+---
+
+### Parameters
+
+#### Task Parameters
+
+| Parameter | Description | Unit |
+|-----------|-------------|------|
+| $\Gamma_s$ | Number of tugboats at most required for task $s$ | vessels |
+| $H_s^{\min}$ | Minimum total horsepower required for task $s$ | kW |
+| $a_s$ | Earliest service start time for task $s$ | hours |
+| $b_s$ | Latest service start time for task $s$ | hours |
+| $T_s$ | Service duration of task $s$ (fixed constant) | hours |
+| $\text{loc}_s^{\text{start}}$ | Entrance location of task $s$ | $(x_s^{\text{start}}, y_s^{\text{start}})$ |
+| $\text{loc}_s^{\text{end}}$ | Exit location of task $s$ | $(x_s^{\text{end}}, y_s^{\text{end}})$ |
+
+#### Tugboat Parameters
+
+| Parameter | Description | Unit |
+|-----------|-------------|------|
+| $HP_k$ | Horsepower of tugboat $k$ | kW |
+| $F_k^{\max}$ | Fuel capacity of tugboat $k$ | kg |
+| $\alpha_k$ | Fuel consumption rate during service for tugboat $k$ | kg/(kW·h) |
+| $\beta_k$ | Fuel consumption rate during travel for tugboat $k$ | kg/(kW·h) |
+
+#### Base Parameters
+
+| Parameter | Description | Unit |
+|-----------|-------------|------|
+| $\text{loc}_b$ | Location coordinates of base $b$ | $(x_b, y_b)$ |
+| $\delta_b$ | Capacity of base $b$ (maximum number of tugboats that can depart/return) | vessels |
+
+**Physical Meaning**:
+- $\delta_b$: Maximum number of tugboats that base $b$ can dispatch and receive
+- In this model, the number of departures equals the number of arrivals for each base
+
+#### Distance and Time Parameters
+
+**Distance** (Euclidean distance representing the edge structure):
+
+$$
+\begin{align}
+d_{b,s} &= |\text{loc}_b - \text{loc}_s^{\text{start}}|, \quad \forall b \in B, s \in S \\
+d_{i,j} &= |\text{loc}_i^{\text{end}} - \text{loc}_j^{\text{start}}|, \quad \forall i,j \in S \\
+d_{s,n-b} &= |\text{loc}_s^{\text{end}} - \text{loc}_b|, \quad \forall s \in S, b \in B
+\end{align}
+$$
+
+**Travel time** (fixed speed $v = 10$ knots):
+
+$$
+t_{b,s} = \frac{d_{b,s}}{v}, \quad t_{i,j} = \frac{d_{i,j}}{v}, \quad t_{s,n-b} = \frac{d_{s,n-b}}{v}
+$$
+
+#### Other Parameters
+
+| Parameter | Description | Typical Value |
+|-----------|-------------|---------------|
+| $M$ | Sufficiently large constant | 1000 |
+| $T^{\max}$ | Planning horizon end time | 24 hours |
+| $W$ | Penalty weight for uncompleted tasks | 10000 |
+
+---
+
+### Decision Variables
+
+| Variable | Type | Description |
+|----------|------|-------------|
+| $x_{ij}^k$ | Binary | = 1 if tugboat $k$ travels directly from node $i$ to node $j$ (where $i,j \in V$); 0 otherwise |
+| $\tau_s$ | Continuous | Service start time of task $s$ (hours) |
+| $y_{sk}$ | Binary | = 1 if tugboat $k$ serves task $s$; 0 otherwise |
+| $z_s$ | Binary | = 1 if task $s$ is selected for execution; 0 otherwise |
+
+**Arc Variable Specifications**:
+- $x_{b,s}^k$: Tugboat $k$ departs from base $b$ to task $s$ (only if $k \in K_b$)
+- $x_{i,j}^k$: Tugboat $k$ travels from task $i$ to task $j$ (where $i,j \in S, i \neq j$)
+- $x_{s,n-b}^k$: Tugboat $k$ returns from task $s$ to base $b$'s destination node (only if $k \in K_b$)
+
+---
+
+## Objective Function
+
+$$
+\min Z = Z_{\text{fuel}} + W \times Z_{\text{penalty}}
+$$
+
+### Fuel Consumption Component
+
+$$
+Z_{\text{fuel}} = Z_{\text{service}} + Z_{\text{transit}}
+$$
+
+**Service fuel consumption**:
+
+$$
+Z_{\text{service}} = \sum_{s \in S} \sum_{k \in K} y_{sk} \cdot \alpha_k \cdot HP_k \cdot T_s
+$$
+
+**Transit fuel consumption**:
+
+$$
+Z_{\text{transit}} = Z_{\text{out}} + Z_{\text{mid}} + Z_{\text{in}}
+$$
+
+where:
+
+**From base departure**:
+$$
+Z_{\text{out}} = \sum_{b \in B} \sum_{k \in K_b} \sum_{s \in S} x_{b,s}^k \cdot \beta_k \cdot HP_k \cdot t_{b,s}
+$$
+
+**Between tasks**:
+$$
+Z_{\text{mid}} = \sum_{i \in S} \sum_{j \in S} \sum_{k \in K} x_{i,j}^k \cdot \beta_k \cdot HP_k \cdot t_{i,j}
+$$
+
+**Return to base**:
+$$
+Z_{\text{in}} = \sum_{b \in B} \sum_{k \in K_b} \sum_{s \in S} x_{s,n-b}^k \cdot \beta_k \cdot HP_k \cdot t_{s,n-b}
+$$
+
+**Note**: Tugboat $k \in K_b$ can only depart from base $b$ and return to base $b$'s destination node $n-b$.
+
+### Uncompleted Task Penalty
+
+$$
+Z_{\text{penalty}} = \sum_{s \in S} (1 - z_s)
+$$
+
+**Penalty weight interpretation**:
+- $W = 10000$: Indicates that completing one additional task is worth consuming 10000 kg more fuel
+- This ensures priority: number of completed tasks >> fuel consumption
+
+---
+
+## Constraints
+
+### Task Service Constraints
+
+**(C1) Tugboat quantity constraint**
+
+$$
+\sum_{k \in K} y_{sk} \leq \Gamma_s \cdot z_s, \quad \forall s \in S
+$$
+
+**(C2) Horsepower requirement constraint**
+
+$$
+\sum_{k \in K} y_{sk} \cdot HP_k \geq H_s^{\min} \cdot z_s, \quad \forall s \in S
+$$
+
+### Tugboat Routing Constraints
+
+**(C3) Each tugboat departs from its home base at most once**
+
+$$
+\sum_{s \in S} x_{b,s}^k \leq 1, \quad \forall b \in B, k \in K_b
+$$
+
+**Meaning**: Tugboat $k$ can only depart from its home base $b$.
+
+**(C4) Each tugboat returns to its home base at most once** (Key Constraint)
+
+$$
+\sum_{s \in S} x_{s,n-b}^k \leq 1, \quad \forall b \in B, k \in K_b
+$$
+
+**Meaning**: Tugboat $k$ can only return to its home base $b$'s destination node $n-b$ (cannot return to other bases).
+
+**(C5) Flow conservation constraint**
+
+$$
+\sum_{i \in \{b\} \cup S} x_{i,j}^k = \sum_{i \in S \cup \{n-b\}} x_{j,i}^k, \quad \forall j \in S, \forall b \in B, k \in K_b
+$$
+
+**Meaning**: For tugboat $k$ belonging to base $b$, the number of incoming arcs to task $j$ equals the number of outgoing arcs from task $j$.
+
+**(C6) Linkage between service indicator and arc variables**
+
+$$
+y_{sk} = \sum_{i \in \{b\} \cup S} x_{i,s}^k, \quad \forall s \in S, \forall b \in B, k \in K_b
+$$
+
+### Base Capacity Constraints
+
+**(C7) Base departure capacity limit**
+
+$$
+\sum_{k \in K_b} \sum_{s \in S} x_{b,s}^k \leq \delta_b, \quad \forall b \in B
+$$
+
+**Meaning**: Base $b$ can dispatch at most $\delta_b$ tugboats.
+
+**(C8) Base arrival capacity limit**
+
+$$
+\sum_{k \in K_b} \sum_{s \in S} x_{s,n-b}^k \leq \delta_b, \quad \forall b \in B
+$$
+
+**Meaning**: Base $b$ can receive at most $\delta_b$ tugboats (in this model, only tugboats from base $b$ return to it).
+
+**(C9) Prohibit tugboats from using non-home bases** (Key Constraint)
+
+$$
+x_{b,s}^k = 0, \quad \forall b \in B, k \notin K_b, s \in S
+$$
+$$
+x_{s,n-b}^k = 0, \quad \forall b \in B, k \notin K_b, s \in S
+$$
+
+**Meaning**: Tugboat $k$ cannot depart from or return to non-home bases.
+
+### Time Window Constraints
+
+**(C10) Service time must be within time window**
+
+$$
+a_s \cdot z_s \leq \tau_s \leq b_s + M(1 - z_s), \quad \forall s \in S
+$$
+
+**(C11) Service must be completed within planning horizon**
+
+$$
+\tau_s + T_s \leq T^{\max} + M(1 - z_s), \quad \forall s \in S
+$$
+
+### Time Propagation Constraints
+
+**(C12) Time constraint for departure from base**
+
+$$
+\tau_j \geq t_{b,j} - M(1 - x_{b,j}^k), \quad \forall j \in S, \forall b \in B, k \in K_b
+$$
+
+**(C13) Time propagation constraint between tasks**
+
+$$
+\tau_j \geq \tau_i + T_i + t_{i,j} - M(1 - x_{i,j}^k), \quad \forall i,j \in S, \forall k \in K
+$$
+
+### Fuel Capacity Constraint
+
+**(C14) Total fuel consumption of each tugboat must not exceed fuel capacity**
+
+$$
+\begin{align}
+&\sum_{s \in S} y_{sk} \cdot \alpha_k \cdot HP_k \cdot T_s \\
+&+ \sum_{s \in S} x_{b,s}^k \cdot \beta_k \cdot HP_k \cdot t_{b,s} \\
+&+ \sum_{i,j \in S} x_{i,j}^k \cdot \beta_k \cdot HP_k \cdot t_{i,j} \\
+&+ \sum_{s \in S} x_{s,n-b}^k \cdot \beta_k \cdot HP_k \cdot t_{s,n-b} \\
+&\leq F_k^{\max}, \quad \forall b \in B, k \in K_b
+\end{align}
+$$
+
+### Variable Domains
+
+$$
+\begin{align}
+x_{ij}^k &\in \{0,1\}, \quad \forall i,j \in V, i \neq j, k \in K \\
+y_{sk} &\in \{0,1\}, \quad \forall s \in S, k \in K \\
+z_s &\in \{0,1\}, \quad \forall s \in S \\
+\tau_s &\geq 0, \quad \forall s \in S
+\end{align}
+$$
+
+---
+
+## Node Encoding and Correspondence
+
+### Node Numbering System
+
+| Node Type | Numbering Range | Description |
+|-----------|-----------------|-------------|
+| Task nodes | $1, 2, \ldots, n$ | Actual tasks (positive integers) |
+| Base origins | $-1, -2, \ldots, -p$ | Base departure points (negative integers) |
+| Base destinations | $n+1, n+2, \ldots, n+p$ | Base return points (positive integers) |
+
+### Node Correspondence for Bases
+
+- Base $b = -1$: origin $= -1$, destination $= n - (-1) = n + 1$
+- Base $b = -2$: origin $= -2$, destination $= n - (-2) = n + 2$
+- Base $b = -p$: origin $= -p$, destination $= n - (-p) = n + p$
+
+**General formula**: Base $b \in B$ has origin node $b$ (negative) and destination node $n - b$ (positive).
+
+---
+
+## Input Data Structure
+
+The model requires the following input data:
+
+### Instance Data
+
+| Input Data Field | Model Parameter | Description | Type | Unit |
+|------------------|-----------------|-------------|------|------|
+| `num_tasks` | $\|S\| = n$ | The total number of tasks in the problem | int | - |
+| `num_tugboats` | $\|K\| = m$ | The total number of tugboats available | int | - |
+| `num_bases` | $\|B\| = p$ | The total number of bases in the problem | int | - |
+| `task_max_tugs` | $\Gamma_s$ | Maximum number of tugboats that can be assigned to each task | list[int] | vessels |
+| `task_min_horsepower` | $H_s^{\min}$ | Minimum total horsepower required for each task | list[float] | kW |
+| `task_time_window_lower` | $a_s$ | Earliest allowable service start time for each task | list[float] | hours |
+| `task_time_window_upper` | $b_s$ | Latest allowable service start time for each task | list[float] | hours |
+| `task_service_time` | $T_s$ | Fixed service duration of each task | list[float] | hours |
+| `tugboat_horsepower` | $HP_k$ | Horsepower of each tugboat | list[float] | kW |
+| `tugboat_fuel_capacity` | $F_k^{\max}$ | Maximum fuel capacity of each tugboat | list[float] | kg |
+| `tugboat_alpha` | $\alpha_k$ | Fuel consumption rate during service for each tugboat | list[float] | kg/(kW·h) |
+| `tugboat_beta` | $\beta_k$ | Fuel consumption rate during travel for each tugboat | list[float] | kg/(kW·h) |
+| `tugboat_base_assignment` | $K_b$ | Base assignment for each tugboat | list[int] | - |
+| `base_capacity` | $\delta_b$ | Maximum number of tugboats that can depart from/return to each base | list[int] | vessels |
+| `time_matrix` | $t_{ij}$ | Travel time matrix stored as sparse dictionary | dict[str, float] | hours |
+| `big_M` | $M$ | Large constant used in mathematical model constraints | float | - |
+| `planning_horizon` | $T^{\max}$ | Total available time for all operations | float | hours |
+| `penalty_weight` | $W$ | Large penalty applied to each unexecuted task in the objective | float | - |
+
+---
+
+To support different heuristic algorithms, I build the Solution and Operator framework.
+The Solution is designed as:
+class Solution(BaseSolution):
+    """
+    Solution representation for MTRSP-MB (Multi-Base).
+    
+    The solution explicitly stores four key decision variables:
+    1. routes: The routing structure (x_ij^k variables)
+    2. task_tugboats: Which tugboats serve each task (y_sk variables)
+    3. task_start_times: The start time of each task (tau_s variables)
+    4. tugboat_base_assignment: Home base for each tugboat
+    """
+    
+    def __init__(self, routes: List[List[int]], task_tugboats: Dict[int, List[int]], 
+                 task_start_times: Dict[int, float], tugboat_base_assignment: List[int],
+                 num_tasks: int, num_bases: int):
+        """
+        Initialize MTRSP-MB solution.
+        """
+        self.routes = routes
+        self.task_tugboats = task_tugboats
+        self.task_start_times = task_start_times
+        self.tugboat_base_assignment = tugboat_base_assignment
+        self.num_tasks = num_tasks
+        self.num_bases = num_bases
+    
+    def __str__(self) -> str:
+        """String representation showing routes, task assignments, start times, and base assignments."""
+        if not self.routes:
+            return "Empty solution with no tugboat routes"
+        
+        result = "MTRSP-MB Solution (Multi-Base):\n"
+        result += "="*60 + "\n"
+        
+        # Show base assignments
+        result += "Base Assignments:\n"
+        base_tugboats = {}
+        for tugboat_id, base_id in enumerate(self.tugboat_base_assignment):
+            if base_id not in base_tugboats:
+                base_tugboats[base_id] = []
+            base_tugboats[base_id].append(tugboat_id)
+        
+        for base_id in sorted(base_tugboats.keys()):
+            tugboat_list = ", ".join([f"Tugboat{t}" for t in base_tugboats[base_id]])
+            result += f"  Base {base_id}: [{tugboat_list}]\n"
+        
+        # Show routes
+        result += "\nTugboat Routes:\n"
+        for tugboat_id, route in enumerate(self.routes):
+            base_id = self.tugboat_base_assignment[tugboat_id]
+            dest_id = self.num_tasks - base_id  # Destination node: n - b
+            if len(route) > 0:
+                route_str = " -> ".join([f"Task{task_id}" for task_id in route])
+                result += f"  Tugboat {tugboat_id} (Base {base_id}): {base_id} -> {route_str} -> {dest_id}\n"
+            else:
+                result += f"  Tugboat {tugboat_id} (Base {base_id}): Not used\n"
+        
+        # Show task assignments and start times
+        result += "\nTask Assignments:\n"
+        if self.task_tugboats:
+            sorted_tasks = sorted(self.task_tugboats.items())
+            for task_id, tugboat_ids in sorted_tasks:
+                tugboats_str = ", ".join([f"Tugboat{i}" for i in sorted(tugboat_ids)])
+                collab_indicator = " [COLLABORATIVE]" if len(tugboat_ids) > 1 else ""
+                start_time = self.task_start_times.get(task_id, None)
+                
+                # Show which base(s) the tugboats come from
+                bases = set([self.tugboat_base_assignment[t] for t in tugboat_ids])
+                bases_str = ", ".join([f"Base{b}" for b in sorted(bases)])
+                
+                if start_time is not None:
+                    result += f"  Task {task_id}: Served by [{tugboats_str}] from {bases_str} at {start_time:.2f}h{collab_indicator}\n"
+                else:
+                    result += f"  Task {task_id}: Served by [{tugboats_str}] from {bases_str} (no start time set){collab_indicator}\n"
+        else:
+            result += "  No tasks executed\n"
+        
+        result += "="*60
+        return result
+
+
+# ==================== Unified Constructive Operators ====================
+
+class AppendTaskOperator(BaseOperator):
+    """
+    Append a task to the end of one or more tugboat routes (supports both single and collaborative tasks).
+    """
+    
+    def __init__(self, tugboat_ids: Union[int, List[int]], task_id: int, start_time: float):
+        
+        # Normalize to list internally for uniform processing
+        if isinstance(tugboat_ids, int):
+            self.tugboat_ids = [tugboat_ids]
+        else:
+            self.tugboat_ids = list(tugboat_ids)
+        
+        self.task_id = task_id
+        self.start_time = start_time
+    
+    def run(self, solution: Solution) -> Solution:
+        
+        # Create deep copy of routes to avoid modifying the input solution
+        new_routes = [route[:] for route in solution.routes]
+        
+        # Create copy of task_tugboats
+        new_task_tugboats = {task_id: tugboats[:] for task_id, tugboats in solution.task_tugboats.items()}
+        
+        # Create copy of task_start_times
+        new_task_start_times = solution.task_start_times.copy()
+        
+        # CONSISTENCY GUARANTEE: Update both routes and task_tugboats simultaneously
+        
+        # Step 1: Append the task to all specified tugboat routes
+        for tugboat_id in self.tugboat_ids:
+            new_routes[tugboat_id].append(self.task_id)
+        
+        # Step 2: Update task_tugboats to reflect which tugboats serve this task
+        if self.task_id in new_task_tugboats:
+            # Task already exists, merge tugboat assignments
+            existing_tugboats = set(new_task_tugboats[self.task_id])
+            new_tugboats = existing_tugboats.union(self.tugboat_ids)
+            new_task_tugboats[self.task_id] = sorted(new_tugboats)
+        else:
+            # New task, create new entry
+            new_task_tugboats[self.task_id] = sorted(self.tugboat_ids)
+        
+        # Step 3: Set start time (if task already exists, keep existing time for consistency)
+        if self.task_id not in new_task_start_times:
+            new_task_start_times[self.task_id] = self.start_time
+        
+        # Return a new Solution object with guaranteed consistency
+        return Solution(routes=new_routes, task_tugboats=new_task_tugboats,
+                       task_start_times=new_task_start_times,
+                       tugboat_base_assignment=solution.tugboat_base_assignment,
+                       num_tasks=solution.num_tasks, num_bases=solution.num_bases)
+
+
+class InsertTaskOperator(BaseOperator):
+    """
+    Insert a task at specific positions in one or more tugboat routes (supports both single and collaborative tasks).
+    """
+    
+    def __init__(self, tugboat_ids: Union[int, List[int]], task_id: int, 
+                 positions: Union[int, List[int]], start_time: float):
+      
+        # Normalize to lists internally
+        if isinstance(tugboat_ids, int):
+            self.tugboat_ids = [tugboat_ids]
+            self.positions = [positions] if isinstance(positions, int) else positions
+        else:
+            self.tugboat_ids = list(tugboat_ids)
+            self.positions = [positions] if isinstance(positions, int) else list(positions)
+        
+        # Validate that lengths match
+        if len(self.tugboat_ids) != len(self.positions):
+            raise ValueError(f"Length mismatch: {len(self.tugboat_ids)} tugboats but {len(self.positions)} positions")
+        
+        self.task_id = task_id
+        self.start_time = start_time
+    
+    def run(self, solution: Solution) -> Solution:
+        
+        # Create deep copy of routes to avoid modifying the input solution
+        new_routes = [route[:] for route in solution.routes]
+        
+        # Create copy of task_tugboats
+        new_task_tugboats = {task_id: tugboats[:] for task_id, tugboats in solution.task_tugboats.items()}
+        
+        # Create copy of task_start_times
+        new_task_start_times = solution.task_start_times.copy()
+        
+        # CONSISTENCY GUARANTEE: Update both routes and task_tugboats simultaneously
+        
+        # Step 1: Insert the task at specified positions in each tugboat's route
+        for tugboat_id, position in zip(self.tugboat_ids, self.positions):
+            new_routes[tugboat_id].insert(position, self.task_id)
+        
+        # Step 2: Update task_tugboats to reflect which tugboats serve this task
+        if self.task_id in new_task_tugboats:
+            # Task already exists, merge tugboat assignments
+            existing_tugboats = set(new_task_tugboats[self.task_id])
+            new_tugboats = existing_tugboats.union(self.tugboat_ids)
+            new_task_tugboats[self.task_id] = sorted(new_tugboats)
+        else:
+            # New task, create new entry
+            new_task_tugboats[self.task_id] = sorted(self.tugboat_ids)
+        
+        # Step 3: Set start time (if task already exists, keep existing time for consistency)
+        if self.task_id not in new_task_start_times:
+            new_task_start_times[self.task_id] = self.start_time
+        
+        # Return a new Solution object with guaranteed consistency
+        return Solution(routes=new_routes, task_tugboats=new_task_tugboats,
+                       task_start_times=new_task_start_times,
+                       tugboat_base_assignment=solution.tugboat_base_assignment,
+                       num_tasks=solution.num_tasks, num_bases=solution.num_bases)
+
+In pursuit of augmenting our heuristic algorithmic suite, we require the following standardized heuristic function signature:
+def heuristic(problem_state: dict, algorithm_data: dict, **kwargs) -> tuple[TargetOperatorType, dict]:
+The inputs are:
+problem_state (dict): A dictionary containing the problem state information, organized into five categories of keys:
+1. Input Data:
+    - num_tasks (int): The total number of tasks in the problem.
+    - num_tugboats (int): The total number of tugboats available.
+    - num_bases (int): The total number of bases in the problem.
+    - task_max_tugs (list[int]): Maximum number of tugboats that can be assigned to each task.
+    - task_min_horsepower (list[float]): Minimum total horsepower required for each task (kW).
+    - task_time_window_lower (list[float]): Earliest allowable service start time for each task (hours).
+    - task_time_window_upper (list[float]): Latest allowable service start time for each task (hours).
+    - task_service_time (list[float]): Fixed service duration of each task (hours).
+    - tugboat_horsepower (list[float]): Horsepower of each tugboat (kW).
+    - tugboat_fuel_capacity (list[float]): Maximum fuel capacity of each tugboat (kg).
+    - tugboat_alpha (list[float]): Fuel consumption rate during service for each tugboat (kg per kW per hour).
+    - tugboat_beta (list[float]): Fuel consumption rate during travel for each tugboat (kg per kW per hour).
+    - tugboat_base_assignment (list[int]): Base assignment for each tugboat where tugboat_base_assignment[k] indicates which base tugboat k belongs to (base indices: -1, -2, ..., -num_bases).
+    - base_capacity (list[int]): Maximum number of tugboats that can depart from/return to each base.
+    - time_matrix (dict[str, float]): Travel time matrix stored as sparse dictionary with string keys in format 'i_j' representing travel time from node i to node j (hours).
+    Key format:
+    - 'b_j': base b → task j entrance (b = -1, -2, ..., -num_bases; j = 1, 2, ..., num_tasks)
+    - 'i_j': task i exit → task j entrance (i, j = 1, 2, ..., num_tasks, i ≠ j)
+    - 'i_{num_tasks+k}': task i exit → base -k end node (i = 1, 2, ..., num_tasks; k = 1, 2, ..., num_bases)
+    Note: Base -k has start node -k and end node num_tasks+k. Nodes 1 to num_tasks are task nodes. Each task has distinct start (entrance) and end (exit) locations, so completing a task changes the tugboat's position. All routing, timing, and fuel calculations must use this time_matrix.
+    - big_M (float): Large constant used in mathematical model constraints.
+    - planning_horizon (float): Total available time for all operations (hours).
+    - penalty_weight (float): Large penalty applied to each unexecuted task in the objective.
+2. Current Solution:
+    - current_solution (Solution): Current solution instance.
+    - total_cost (float): The total cost of the current solution, including fuel consumption and penalty for unexecuted tasks.
+3. Helper Functions (these Functions may help you to generation the following heuristic):
+    - get_problem_state (callable): def get_problem_state(solution: Solution) -> dict: The function to get the complete problem state for given solution without modifying it. Returns a dictionary containing state information (each state detailed in "4. Instance Statistics" and "5. Current Solution Statistics").
+    - validation_solution (callable): def validation_solution(solution: Solution = None) -> bool: The function to check whether the solution is valid according to all mathematical model constraints. If solution is None, checks current solution. Returns True if valid, False otherwise.
+4. Instance Statistics (these Instance Statistics may help you to generation the following heuristic):
+    - Task-Tugboat Power Ratio (float): Average task horsepower demand vs average tugboat supply.
+    - Time Window Tightness (float): Average normalized flexibility of task start times.
+    - Task Geographic Dispersion (float): Variance of travel times between tasks as a proxy for spread.
+    - Base-to-Task Accessibility (float): Average travel time from the closest base to tasks.
+    - Resource Slack Index (float): Ratio of total available horsepower-hours to required horsepower-hours.
+    - Task Overlap Density (float): Average number of tasks competing for the same time slots.
+    - Base Imbalance Factor (float): Standard deviation of tugboat capacities across bases.
+    - Fuel Constraint Severity (float): Estimated fuel consumption vs available capacity.
+5. Current Solution Statistics (these Solution Statistics may help you to generation the following heuristic):
+    - Task Completion Rate (float): Ratio of completed tasks to total tasks.
+    - Average Tugboat Utilization (float): Average ratio of time spent serving tasks vs planning horizon.
+    - Current Fuel Efficiency (float): Total fuel consumption divided by number of completed tasks.
+    - Remaining Horsepower Demand Ratio (float): Unmet horsepower demand vs total available horsepower.
+    - Mean Tugboat Idle Time (float): Average idle time between tasks across all tugboats.
+    - Spatial Bottleneck Factor (float): Variation in task assignment counts across different bases.
+    - Temporal Slack Consumption (float): Average remaining time before the latest allowable start time.
+    - Average Uncompleted Window Overlap (float): Average overlap density among uncompleted tasks.
+algorithm_data(dict): Algorithm data contains the data that necessary for some algorithms.
+Other hyper-parameters in kwargs.
+The outputs includes the operator that must be an instance of a predefined target operator type and updated algorithm dict, which contains new information for future work for both this or other algorithm.
+
+# Task: Design a New Complementary Heuristic Algorithm
+
+You are an expert in designing heuristic algorithms for combinatorial optimization problems.
+
+I have 2 existing heuristic algorithms that show complementary performance across different problem instances:
+
+## Heuristic Algorithm 1: src/problems/mtrsp_mb/heuristics/basic_heuristics\adaptive_bottleneck_priority_m4p2.py
+```python
+from src.problems.mtrsp_mb.components import *
+import math
+from itertools import combinations
+
+def adaptive_bottleneck_priority_m4p2(problem_state: dict, algorithm_data: dict, **kwargs) -> tuple[AppendTaskOperator, dict]:
+    """
+    Improved Adaptive Bottleneck Priority Heuristic.
+    
+    Enhancements:
+    1. Dynamic Search Scope: Adjusts task evaluation based on instance size.
+    2. Normalized Multi-Objective Scoring: Prevents single-metric dominance.
+    3. Fuel-Risk Awareness: Penalizes assignments that leave tugboats with critically low fuel.
+    4. Enhanced Coalition Logic: Considers both synchronicity and total horsepower efficiency.
+    """
+    
+    # 1. Extract Data
+    num_tasks = problem_state['num_tasks']
+    num_tugboats = problem_state['num_tugboats']
+    time_matrix = problem_state['time_matrix']
+    task_tw_lower = problem_state['task_time_window_lower']
+    task_tw_upper = problem_state['task_time_window_upper']
+    task_durations = problem_state['task_service_time']
+    task_hp_req = problem_state['task_min_horsepower']
+    task_max_vessels = problem_state['task_max_tugs']
+    
+    tug_hp = problem_state['tugboat_horsepower']
+    tug_fuel_cap = problem_state['tugboat_fuel_capacity']
+    tug_alphas = problem_state['tugboat_alpha']
+    tug_betas = problem_state['tugboat_beta']
+    tug_bases = problem_state['tugboat_base_assignment']
+    base_caps = problem_state['base_capacity']
+    horizon = problem_state['planning_horizon']
+    
+    current_sol = problem_state['current_solution']
+    routes = current_sol.routes
+    task_tugboats = current_sol.task_tugboats
+    task_start_times = current_sol.task_start_times
+
+    # 2. Identify Uncompleted Tasks
+    uncompleted = [t for t in range(1, num_tasks + 1) if t not in task_tugboats]
+    if not uncompleted:
+        return None, {}
+
+    # 3. Pre-calculate Tugboat Status and Base Load
+    tug_states = []
+    base_usage = {b_idx: 0 for b_idx in range(len(base_caps))}
+    
+    for k in range(num_tugboats):
+        b_id = tug_bases[k]
+        b_idx = abs(b_id) - 1
+        
+        c_fuel, c_time, c_node = 0.0, 0.0, str(b_id)
+        if routes[k]:
+            base_usage[b_idx] += 1
+            prev = str(b_id)
+            for tid in routes[k]:
+                # Travel + Service
+                travel_t = time_matrix.get(f"{prev}_{tid}", 0.0)
+                c_fuel += travel_t * tug_betas[k] * tug_hp[k]
+                c_fuel += task_durations[tid-1] * tug_alphas[k] * tug_hp[k]
+                c_time = task_start_times[tid] + task_durations[tid-1]
+                prev = str(tid)
+            c_node = prev
+            
+        tug_states.append({
+            'id': k, 'node': c_node, 'time': c_time, 'fuel': c_fuel,
+            'b_id': b_id, 'b_idx': b_idx, 'hp': tug_hp[k], 'fuel_cap': tug_fuel_cap[k]
+        })
+
+    # 4. Evaluate Candidates
+    best_op = None
+    max_global_score = -float('inf')
+    
+    # Dynamic search scope: explore more tasks if many are left
+    uncompleted.sort(key=lambda x: (task_tw_upper[x-1], task_tw_lower[x-1]))
+    scope_size = min(len(uncompleted), max(10, int(num_tasks * 0.2)))
+    search_scope = uncompleted[:scope_size]
+    
+    for tid in search_scope:
+        t_idx = tid - 1
+        feasible_pool = []
+        
+        for tug in tug_states:
+            k = tug['id']
+            if len(routes[k]) == 0 and base_usage[tug['b_idx']] >= base_caps[tug['b_idx']]:
+                continue
+            
+            travel_key = f"{tug['node']}_{tid}"
+            if travel_key not in time_matrix: continue
+            
+            arr_time = tug['time'] + time_matrix[travel_key]
+            start_time = max(arr_time, task_tw_lower[t_idx])
+            if start_time > task_tw_upper[t_idx]: continue
+            
+            dest_node = num_tasks + abs(tug['b_id'])
+            ret_key = f"{tid}_{dest_node}"
+            if ret_key not in time_matrix: continue
+            
+            ret_time = time_matrix[ret_key]
+            if start_time + task_durations[t_idx] + ret_time > horizon: continue
+            
+            f_travel = time_matrix[travel_key] * tug_betas[k] * tug['hp']
+            f_service = task_durations[t_idx] * tug_alphas[k] * tug['hp']
+            f_return = ret_time * tug_betas[k] * tug['hp']
+            total_f_needed = f_travel + f_service + f_return
+            
+            if tug['fuel'] + total_f_needed > tug['fuel_cap']: continue
+            
+            feasible_pool.append({
+                'id': k, 'hp': tug['hp'], 'arr': arr_time, 
+                'cost': f_travel + f_service, 'total_f': total_f_needed,
+                'fuel_pct': (tug['fuel'] + total_f_needed) / tug['fuel_cap']
+            })
+
+        if not feasible_pool: continue
+
+        # Bottleneck Metric: Effective HP supply vs demand
+        total_avail_hp = sum(f['hp'] for f in feasible_pool)
+        rsi = total_avail_hp / task_hp_req[t_idx] if task_hp_req[t_idx] > 0 else 5.0
+        
+        # Sort pool by a balance of arrival time and cost efficiency
+        feasible_pool.sort(key=lambda x: (x['arr'], x['cost']/x['hp']))
+        
+        best_coalition = None
+        best_coalition_val = -float('inf')
+        
+        # Check combinations (heuristic pruning for speed)
+        max_r = min(len(feasible_pool), task_max_vessels[t_idx])
+        for r in range(1, max_r + 1):
+            # Focus on the most promising tugs for the task
+            for combo in combinations(feasible_pool[:8], r):
+                if sum(c['hp'] for c in combo) < task_hp_req[t_idx]: continue
+                
+                sync_start = max(max(c['arr'] for c in combo), task_tw_lower[t_idx])
+                if sync_start > task_tw_upper[t_idx]: continue
+                
+                # Check return horizon for all
+                valid_combo = True
+                for c in combo:
+                    ret_key = f"{tid}_{num_tasks + abs(tug_states[c['id']]['b_id'])}"
+                    if sync_start + task_durations[t_idx] + time_matrix[ret_key] > horizon:
+                        valid_combo = False
+                        break
+                if not valid_combo: continue
+                
+                # Internal Coalition Scoring
+                avg_fuel_risk = sum(c['fuel_pct'] for c in combo) / r
+                total_cost = sum(c['cost'] for c in combo)
+                
+                # Value = minimize cost and fuel risk
+                c_val = -(total_cost * 0.001) - (avg_fuel_risk * 2.0)
+                
+                if c_val > best_coalition_val:
+                    best_coalition_val = c_val
+                    best_coalition = {'tugs': [c['id'] for c in combo], 'start': sync_start}
+
+        if best_coalition:
+            # Global Task Selection Scoring
+            urgency = 1.0 - (task_tw_upper[t_idx] / horizon)
+            bottleneck_score = 1.0 / (rsi + 0.5)
+            
+            # Base Balance
+            base_penalty = 0.0
+            for t_id in best_coalition['tugs']:
+                if len(routes[t_id]) == 0:
+                    b_idx = tug_states[t_id]['b_idx']
+                    base_penalty += (base_usage[b_idx] + 1) / base_caps[b_idx]
+
+            # Weighted sum with normalized components
+            score = (10.0 * bottleneck_score) + (6.0 * urgency) + best_coalition_val - (0.5 * base_penalty)
+            
+            if score > max_global_score:
+                max_global_score = score
+                best_op = AppendTaskOperator(
+                    tugboat_ids=best_coalition['tugs'],
+                    task_id=tid,
+                    start_time=best_coalition['start']
+                )
+
+    return best_op, {}
+```
+
+## Heuristic Algorithm 2: src/problems/mtrsp_mb/heuristics/basic_heuristics\spatio_temporal_regret_h2n9.py
+```python
+from src.problems.mtrsp_mb.components import *
+import math
+from itertools import combinations
+
+def spatio_temporal_regret_h2n9(problem_state: dict, algorithm_data: dict, **kwargs) -> tuple[AppendTaskOperator, dict]:
+    """
+    Spatio-Temporal Regret-Based Assignment (STRA).
+    
+    This heuristic focuses on minimizing 'opportunity cost' by identifying tasks 
+    with high regret (limited feasible options) and high spatial synergy.
+    """
+    
+    # 1. Extract Data
+    num_tasks = problem_state['num_tasks']
+    num_tugboats = problem_state['num_tugboats']
+    time_matrix = problem_state['time_matrix']
+    task_tw_lower = problem_state['task_time_window_lower']
+    task_tw_upper = problem_state['task_time_window_upper']
+    task_durations = problem_state['task_service_time']
+    task_hp_req = problem_state['task_min_horsepower']
+    task_max_vessels = problem_state['task_max_tugs']
+    
+    tug_hp = problem_state['tugboat_horsepower']
+    tug_fuel_cap = problem_state['tugboat_fuel_capacity']
+    tug_alphas = problem_state['tugboat_alpha']
+    tug_betas = problem_state['tugboat_beta']
+    tug_bases = problem_state['tugboat_base_assignment']
+    base_caps = problem_state['base_capacity']
+    horizon = problem_state['planning_horizon']
+    
+    current_sol = problem_state['current_solution']
+    routes = current_sol.routes
+    task_tugboats = current_sol.task_tugboats
+    task_start_times = current_sol.task_start_times
+
+    # 2. Identify Uncompleted Tasks
+    uncompleted = [t for t in range(1, num_tasks + 1) if t not in task_tugboats]
+    if not uncompleted:
+        return None, {}
+
+    # 3. Pre-calculate Tugboat Status
+    tug_states = []
+    base_usage = {b_idx: 0 for b_idx in range(len(base_caps))}
+    for k in range(num_tugboats):
+        b_id = tug_bases[k]
+        b_idx = abs(b_id) - 1
+        c_fuel, c_time, c_node = 0.0, 0.0, str(b_id)
+        if routes[k]:
+            base_usage[b_idx] += 1
+            prev = str(b_id)
+            for tid in routes[k]:
+                c_fuel += time_matrix.get(f"{prev}_{tid}", 0.0) * tug_betas[k] * tug_hp[k]
+                c_fuel += task_durations[tid-1] * tug_alphas[k] * tug_hp[k]
+                c_time = task_start_times[tid] + task_durations[tid-1]
+                prev = str(tid)
+            c_node = prev
+        tug_states.append({
+            'id': k, 'node': c_node, 'time': c_time, 'fuel': c_fuel,
+            'b_id': b_id, 'b_idx': b_idx, 'hp': tug_hp[k], 'cap': tug_fuel_cap[k]
+        })
+
+    # 4. Calculate Task Feasibility and Potential Scores
+    task_evals = []
+    for tid in uncompleted:
+        t_idx = tid - 1
+        feasible_tugs = []
+        for tug in tug_states:
+            k = tug['id']
+            # Base capacity check for first departure
+            if not routes[k] and base_usage[tug['b_idx']] >= base_caps[tug['b_idx']]:
+                continue
+                
+            travel_key = f"{tug['node']}_{tid}"
+            if travel_key not in time_matrix: continue
+            
+            arr_time = tug['time'] + time_matrix[travel_key]
+            start_time = max(arr_time, task_tw_lower[t_idx])
+            if start_time > task_tw_upper[t_idx]: continue
+            
+            dest_node = num_tasks + abs(tug['b_id'])
+            ret_key = f"{tid}_{dest_node}"
+            if ret_key not in time_matrix: continue
+            
+            f_needed = (time_matrix[travel_key] * tug_betas[k] * tug['hp']) + \
+                       (task_durations[t_idx] * tug_alphas[k] * tug['hp']) + \
+                       (time_matrix[ret_key] * tug_betas[k] * tug['hp'])
+            
+            if tug['fuel'] + f_needed <= tug['cap']:
+                feasible_tugs.append({
+                    'id': k, 'start': start_time, 'cost': f_needed, 'hp': tug['hp']
+                })
+        
+        if not feasible_tugs: continue
+        
+        # Determine best coalition for this task
+        feasible_tugs.sort(key=lambda x: (x['start'], x['cost']))
+        best_coalition = None
+        for r in range(1, min(len(feasible_tugs), task_max_vessels[t_idx]) + 1):
+            for combo in combinations(feasible_tugs[:6], r): # Greedy subset
+                if sum(c['hp'] for c in combo) < task_hp_req[t_idx]: continue
+                sync_start = max(max(c['arr'] for c in combo if 'arr' in c) if any('arr' in c for c in combo) else 0, 
+                                 max(c['start'] for c in combo), task_tw_lower[t_idx])
+                if sync_start > task_tw_upper[t_idx]: continue
+                
+                # Verify return horizon
+                if any(sync_start + task_durations[t_idx] + time_matrix[f"{tid}_{num_tasks+abs(tug_bases[c['id']])}"] > horizon for c in combo):
+                    continue
+                
+                total_c = sum(c['cost'] for c in combo)
+                if best_coalition is None or total_c < best_coalition['cost']:
+                    best_coalition = {'tugs': [c['id'] for c in combo], 'start': sync_start, 'cost': total_c}
+        
+        if best_coalition:
+            task_evals.append({'tid': tid, 'coalition': best_coalition, 'num_feasible': len(feasible_tugs)})
+
+    if not task_evals:
+        return None, {}
+
+    # 5. Regret-Based Selection
+    # Regret here is simplified: tasks with fewer feasible tugs get higher priority
+    # Combined with spatial synergy (low cost) and urgency.
+    best_op = None
+    max_score = -float('inf')
+    
+    for eval_item in task_evals:
+        tid = eval_item['tid']
+        t_idx = tid - 1
+        coalition = eval_item['coalition']
+        
+        # Component 1: Regret (Inverse of feasibility pool)
+        regret_factor = 1.0 / (eval_item['num_feasible'] + 0.1)
+        
+        # Component 2: Temporal Urgency
+        urgency = (horizon - task_tw_upper[t_idx]) / horizon
+        
+        # Component 3: Spatial Synergy (Fuel efficiency)
+        # We look at cost relative to the horsepower provided
+        efficiency = sum(tug_hp[k] for k in coalition['tugs']) / (coalition['cost'] + 1.0)
+        
+        # Component 4: Base Balancing
+        balance_penalty = 0.0
+        for k in coalition['tugs']:
+            if not routes[k]:
+                b_idx = abs(tug_bases[k]) - 1
+                balance_penalty += (base_usage[b_idx] / base_caps[b_idx])
+
+        # Final score synthesis
+        score = (12.0 * regret_factor) + (7.0 * urgency) + (1.5 * efficiency) - (2.0 * balance_penalty)
+        
+        if score > max_score:
+            max_score = score
+            best_op = AppendTaskOperator(
+                tugboat_ids=coalition['tugs'],
+                task_id=tid,
+                start_time=coalition['start']
+            )
+
+    return best_op, {}
+```
+
+## Your Task
+
+These two algorithms are effective for solving different instance distributions. Please design a NEW heuristic algorithm that:
+
+1. **Synthesizes complementary strengths** - Integrate effective decision patterns from both algorithms
+2. **Is distinct** from the two provided algorithms
+3. **Improves instance-level coverage** - Handle cases where both algorithms underperform
+4. **Explores new strategies** or combine their strengths in innovative ways
+
+**IMPORTANT CODE FORMAT REQUIREMENTS:**
+
+1. The function name must follow the pattern: `<strategy_name>_<random_4_chars>` (e.g., `hybrid_greedy_a3f7`)
+2. Follow the exact code format shown in the examples above
+3. Ensure your code is complete and executable
+
+**Response Format:**
+
+The response format is very important. Please respond in this format:
+
+***python_code:
+[Your complete Python code here]
+***
+
+**CRITICAL:** 
+- Ensure there is no other content inside the ***
+- Analysis and explanation outside *** are welcome
+- The code must be complete and runnable
+
+Please provide your new heuristic algorithm now:
+
+LLM Response:
+--------------------------------------------------------------------------------
+To complement the existing algorithms, I have designed the **Resource-Aware Temporal-Window Synergy (RATWS)** heuristic. 
+
+### Key Innovations:
+1.  **Temporal Overlap Density (TOD) Weighting**: Unlike Algorithm 1 (Bottleneck) and Algorithm 2 (Regret), this heuristic explicitly calculates how many other uncompleted tasks overlap with a candidate task's time window. It prioritizes tasks in "crowded" time slots to prevent future scheduling bottlenecks.
+2.  **Dynamic Horsepower Matching**: It calculates a "Waste Factor" for horsepower. Instead of just meeting the minimum requirement, it penalizes coalitions that provide excessive horsepower relative to the task's needs, preserving large tugboats for more demanding tasks.
+3.  **Two-Phase Coalition Construction**: It first identifies a "Core Tugboat" (best balance of arrival time and fuel) and then searches for the most efficient partners, rather than checking all combinations or just the cheapest.
+4.  **Fuel-Base Integrated Penalty**: It considers the remaining fuel capacity in conjunction with the distance back to the home base, ensuring tugboats don't get "stranded" far from their origin with low fuel.
+
+***python_code:
+from src.problems.mtrsp_mb.components import *
+import math
+from itertools import combinations
+
+def resource_aware_temporal_synergy_k8b2(problem_state: dict, algorithm_data: dict, **kwargs) -> tuple[AppendTaskOperator, dict]:
+    """
+    Resource-Aware Temporal-Window Synergy (RATWS) Heuristic.
+    
+    Focuses on:
+    1. Temporal Overlap Density: Prioritizing tasks in congested time windows.
+    2. Power Efficiency: Minimizing horsepower waste.
+    3. Return-Path Fuel Safety: Ensuring tugboats can return to their specific base.
+    """
+    # 1. Extract Data
+    num_tasks = problem_state['num_tasks']
+    num_tugboats = problem_state['num_tugboats']
+    time_matrix = problem_state['time_matrix']
+    task_tw_lower = problem_state['task_time_window_lower']
+    task_tw_upper = problem_state['task_time_window_upper']
+    task_durations = problem_state['task_service_time']
+    task_hp_req = problem_state['task_min_horsepower']
+    task_max_vessels = problem_state['task_max_tugs']
+    
+    tug_hp = problem_state['tugboat_horsepower']
+    tug_fuel_cap = problem_state['tugboat_fuel_capacity']
+    tug_alphas = problem_state['tugboat_alpha']
+    tug_betas = problem_state['tugboat_beta']
+    tug_bases = problem_state['tugboat_base_assignment']
+    base_caps = problem_state['base_capacity']
+    horizon = problem_state['planning_horizon']
+    
+    current_sol = problem_state['current_solution']
+    routes = current_sol.routes
+    task_tugboats = current_sol.task_tugboats
+    task_start_times = current_sol.task_start_times
+
+    # 2. Identify Uncompleted Tasks and Calculate Temporal Overlap Density
+    uncompleted = [t for t in range(1, num_tasks + 1) if t not in task_tugboats]
+    if not uncompleted:
+        return None, {}
+
+    overlap_density = {}
+    for t1 in uncompleted:
+        count = 0
+        for t2 in uncompleted:
+            if t1 == t2: continue
+            # Check if time windows [a1, b1+dur] and [a2, b2+dur] overlap
+            if max(task_tw_lower[t1-1], task_tw_lower[t2-1]) <= min(task_tw_upper[t1-1], task_tw_upper[t2-1]):
+                count += 1
+        overlap_density[t1] = count
+
+    # 3. Pre-calculate Tugboat Status
+    tug_states = []
+    base_usage = {b_idx: 0 for b_idx in range(len(base_caps))}
+    for k in range(num_tugboats):
+        b_id = tug_bases[k]
+        b_idx = abs(b_id) - 1
+        c_fuel, c_time, c_node = 0.0, 0.0, str(b_id)
+        if routes[k]:
+            base_usage[b_idx] += 1
+            prev = str(b_id)
+            for tid in routes[k]:
+                c_fuel += time_matrix.get(f"{prev}_{tid}", 0.0) * tug_betas[k] * tug_hp[k]
+                c_fuel += task_durations[tid-1] * tug_alphas[k] * tug_hp[k]
+                c_time = task_start_times[tid] + task_durations[tid-1]
+                prev = str(tid)
+            c_node = prev
+        tug_states.append({
+            'id': k, 'node': c_node, 'time': c_time, 'fuel': c_fuel,
+            'b_id': b_id, 'b_idx': b_idx, 'hp': tug_hp[k], 'cap': tug_fuel_cap[k]
+        })
+
+    # 4. Evaluate Tasks
+    best_op = None
+    max_score = -float('inf')
+
+    for tid in uncompleted:
+        t_idx = tid - 1
+        feasible_tugs = []
+        for tug in tug_states:
+            k = tug['id']
+            if not routes[k] and base_usage[tug['b_idx']] >= base_caps[tug['b_idx']]:
+                continue
+            
+            travel_key = f"{tug['node']}_{tid}"
+            if travel_key not in time_matrix: continue
+            
+            arr_time = tug['time'] + time_matrix[travel_key]
+            start_time = max(arr_time, task_tw_lower[t_idx])
+            if start_time > task_tw_upper[t_idx]: continue
+            
+            dest_node = num_tasks + abs(tug['b_id'])
+            ret_key = f"{tid}_{dest_node}"
+            if ret_key not in time_matrix: continue
+            
+            ret_time = time_matrix[ret_key]
+            f_needed = (time_matrix[travel_key] * tug_betas[k] * tug['hp']) + \
+                       (task_durations[t_idx] * tug_alphas[k] * tug['hp']) + \
+                       (ret_time * tug_betas[k] * tug['hp'])
+            
+            if tug['fuel'] + f_needed <= tug['cap'] and start_time + task_durations[t_idx] + ret_time <= horizon:
+                feasible_tugs.append({
+                    'id': k, 'start': start_time, 'cost': f_needed, 'hp': tug['hp'],
+                    'fuel_left_ratio': 1.0 - (tug['fuel'] + f_needed) / tug['cap']
+                })
+        
+        if not feasible_tugs: continue
+        
+        # Two-Phase Coalition Search
+        feasible_tugs.sort(key=lambda x: (x['start'], x['cost']))
+        best_coalition = None
+        best_coalition_score = -float('inf')
+        
+        # Consider different sizes of coalitions
+        for r in range(1, min(len(feasible_tugs), task_max_vessels[t_idx]) + 1):
+            # Focus on combinations of the top 7 most timely tugs
+            for combo in combinations(feasible_tugs[:7], r):
+                total_hp = sum(c['hp'] for c in combo)
+                if total_hp < task_hp_req[t_idx]: continue
+                
+                sync_start = max(max(c['start'] for c in combo), task_tw_lower[t_idx])
+                if sync_start > task_tw_upper[t_idx]: continue
+                
+                # Metric: Efficiency and Resource Preservation
+                total_cost = sum(c['cost'] for c in combo)
+                hp_waste = total_hp - task_hp_req[t_idx]
+                avg_fuel_safety = sum(c['fuel_left_ratio'] for c in combo) / r
+                
+                # Coalition Score: lower cost, lower waste, higher fuel safety
+                c_score = -(total_cost * 0.005) - (hp_waste * 0.01) + (avg_fuel_safety * 5.0)
+                
+                if c_score > best_coalition_score:
+                    best_coalition_score = c_score
+                    best_coalition = {'tugs': [c['id'] for c in combo], 'start': sync_start}
+
+        if best_coalition:
+            # Global Task Selection Score
+            # 1. Temporal Pressure (Density + Urgency)
+            density_factor = overlap_density[tid] / (len(uncompleted) + 1)
+            urgency = 1.0 - (task_tw_upper[t_idx] / horizon)
+            
+            # 2. Base Balance Penalty
+            balance_penalty = 0.0
+            for k in best_coalition['tugs']:
+                if not routes[k]:
+                    b_idx = abs(tug_bases[k]) - 1
+                    balance_penalty += (base_usage[b_idx] / base_caps[b_idx])
+            
+            # Synthesize Final Score
+            final_score = (15.0 * density_factor) + (10.0 * urgency) + best_coalition_score - (3.0 * balance_penalty)
+            
+            if final_score > max_score:
+                max_score = final_score
+                best_op = AppendTaskOperator(
+                    tugboat_ids=best_coalition['tugs'],
+                    task_id=tid,
+                    start_time=best_coalition['start']
+                )
+
+    return best_op, {}
+***

@@ -1,0 +1,65 @@
+-data: output\mtrsp\data\test_data\X_30_7_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task16 -> Task25 -> Depot
+  Tugboat 1: Depot -> Task16 -> Task29 -> Depot
+  Tugboat 2: Depot -> Task16 -> Task20 -> Depot
+  Tugboat 3: Depot -> Task4 -> Task8 -> Task19 -> Task28 -> Depot
+  Tugboat 4: Depot -> Task4 -> Task12 -> Task18 -> Task26 -> Depot
+  Tugboat 5: Depot -> Task3 -> Task8 -> Task19 -> Task28 -> Depot
+  Tugboat 6: Depot -> Task4 -> Task6 -> Task11 -> Task19 -> Task28 -> Depot
+
+Task Assignments:
+  Task 3: Served by [Tugboat5] at 1.97h
+  Task 4: Served by [Tugboat3, Tugboat4, Tugboat6] at 2.70h [COLLABORATIVE]
+  Task 6: Served by [Tugboat6] at 5.59h
+  Task 8: Served by [Tugboat3, Tugboat5] at 5.63h [COLLABORATIVE]
+  Task 11: Served by [Tugboat6] at 8.64h
+  Task 12: Served by [Tugboat4] at 8.57h
+  Task 16: Served by [Tugboat0, Tugboat1, Tugboat2] at 11.50h [COLLABORATIVE]
+  Task 18: Served by [Tugboat4] at 12.97h
+  Task 19: Served by [Tugboat3, Tugboat5, Tugboat6] at 13.70h [COLLABORATIVE]
+  Task 20: Served by [Tugboat2] at 15.19h
+  Task 25: Served by [Tugboat0] at 18.10h
+  Task 26: Served by [Tugboat4] at 18.83h
+  Task 28: Served by [Tugboat3, Tugboat5, Tugboat6] at 20.30h [COLLABORATIVE]
+  Task 29: Served by [Tugboat1] at 20.89h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 207581.9315113
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0, 1, 2], task_id=16, start_time=11.5)	adaptive_greedy_collaborative_insertion_i31_x8q2
+1	AppendTaskOperator(tugboat_ids=[3, 4, 6], task_id=4, start_time=2.7)	adaptive_greedy_collaborative_insertion_i31_x8q2
+2	AppendTaskOperator(tugboat_ids=[5], task_id=3, start_time=1.97)	adaptive_greedy_collaborative_insertion_i31_x8q2
+3	AppendTaskOperator(tugboat_ids=[3, 5], task_id=8, start_time=5.63)	adaptive_greedy_collaborative_insertion_i31_x8q2
+4	AppendTaskOperator(tugboat_ids=[6], task_id=6, start_time=5.589300000000001)	adaptive_greedy_collaborative_insertion_i31_x8q2
+5	AppendTaskOperator(tugboat_ids=[4], task_id=12, start_time=8.57)	adaptive_greedy_collaborative_insertion_i31_x8q2
+6	AppendTaskOperator(tugboat_ids=[6], task_id=11, start_time=8.644100000000002)	adaptive_greedy_collaborative_insertion_i31_x8q2
+7	AppendTaskOperator(tugboat_ids=[3, 5, 6], task_id=19, start_time=13.7)	adaptive_greedy_collaborative_insertion_i31_x8q2
+8	AppendTaskOperator(tugboat_ids=[4], task_id=18, start_time=12.97)	adaptive_greedy_collaborative_insertion_i31_x8q2
+9	AppendTaskOperator(tugboat_ids=[3, 5, 6], task_id=28, start_time=20.3)	adaptive_greedy_collaborative_insertion_i31_x8q2
+10	AppendTaskOperator(tugboat_ids=[2], task_id=20, start_time=15.1922)	adaptive_greedy_collaborative_insertion_i31_x8q2
+11	AppendTaskOperator(tugboat_ids=[0], task_id=25, start_time=18.1)	adaptive_greedy_collaborative_insertion_i31_x8q2
+12	AppendTaskOperator(tugboat_ids=[1], task_id=29, start_time=20.89)	adaptive_greedy_collaborative_insertion_i31_x8q2
+13	AppendTaskOperator(tugboat_ids=[4], task_id=26, start_time=18.83)	adaptive_greedy_collaborative_insertion_i31_x8q2
+14	None	adaptive_greedy_collaborative_insertion_i31_x8q2
+15	None	adaptive_greedy_collaborative_insertion_i31_x8q2
+16	None	adaptive_greedy_collaborative_insertion_i31_x8q2
+17	None	adaptive_greedy_collaborative_insertion_i31_x8q2
+18	None	adaptive_greedy_collaborative_insertion_i31_x8q2
+19	None	adaptive_greedy_collaborative_insertion_i31_x8q2
+20	None	adaptive_greedy_collaborative_insertion_i31_x8q2
+21	None	adaptive_greedy_collaborative_insertion_i31_x8q2
+22	None	adaptive_greedy_collaborative_insertion_i31_x8q2
+23	None	adaptive_greedy_collaborative_insertion_i31_x8q2
+24	None	adaptive_greedy_collaborative_insertion_i31_x8q2
+25	None	adaptive_greedy_collaborative_insertion_i31_x8q2
+26	None	adaptive_greedy_collaborative_insertion_i31_x8q2
+27	None	adaptive_greedy_collaborative_insertion_i31_x8q2
+28	None	adaptive_greedy_collaborative_insertion_i31_x8q2
+29	None	adaptive_greedy_collaborative_insertion_i31_x8q2
+30	None	adaptive_greedy_collaborative_insertion_i31_x8q2

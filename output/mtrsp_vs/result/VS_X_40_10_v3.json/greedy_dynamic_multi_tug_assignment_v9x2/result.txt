@@ -1,0 +1,65 @@
+-data: src\problems\mtrsp_vs\instances_model2_vs\VS_X_40_10_v3.json
+-current_solution:
+MTRSP-VS Solution:
+================================================================================
+Tugboat Routes (with transit speeds):
+  Tugboat 0: Not used
+  Tugboat 1: Not used
+  Tugboat 2: Not used
+  Tugboat 3: Not used
+  Tugboat 4: Not used
+  Tugboat 5: Not used
+  Tugboat 6: Not used
+  Tugboat 7: Not used
+  Tugboat 8: Not used
+  Tugboat 9: Not used
+
+Task Assignments (with service speeds and start times):
+  No tasks executed
+================================================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 4000000.0
+-trajectory:
+operation_id	operator	heuristic
+0	<src.util.util.AppendTaskOperator object at 0x000002AA1C3E4D50>	greedy_dynamic_multi_tug_assignment_v9x2
+1	<src.util.util.AppendTaskOperator object at 0x000002AA1C3E66D0>	greedy_dynamic_multi_tug_assignment_v9x2
+2	<src.util.util.AppendTaskOperator object at 0x000002AA1C3E47D0>	greedy_dynamic_multi_tug_assignment_v9x2
+3	<src.util.util.AppendTaskOperator object at 0x000002AA1C3E5F90>	greedy_dynamic_multi_tug_assignment_v9x2
+4	<src.util.util.AppendTaskOperator object at 0x000002AA1C3E7010>	greedy_dynamic_multi_tug_assignment_v9x2
+5	<src.util.util.AppendTaskOperator object at 0x000002AA1C3E6B50>	greedy_dynamic_multi_tug_assignment_v9x2
+6	<src.util.util.AppendTaskOperator object at 0x000002AA1C3E5290>	greedy_dynamic_multi_tug_assignment_v9x2
+7	<src.util.util.AppendTaskOperator object at 0x000002AA1A7D4CD0>	greedy_dynamic_multi_tug_assignment_v9x2
+8	<src.util.util.AppendTaskOperator object at 0x000002AA1A7D43D0>	greedy_dynamic_multi_tug_assignment_v9x2
+9	<src.util.util.AppendTaskOperator object at 0x000002AA1A96E310>	greedy_dynamic_multi_tug_assignment_v9x2
+10	<src.util.util.AppendTaskOperator object at 0x000002AA1A384A10>	greedy_dynamic_multi_tug_assignment_v9x2
+11	<src.util.util.AppendTaskOperator object at 0x000002AA1C3E4090>	greedy_dynamic_multi_tug_assignment_v9x2
+12	<src.util.util.AppendTaskOperator object at 0x000002AA1C3E74D0>	greedy_dynamic_multi_tug_assignment_v9x2
+13	<src.util.util.AppendTaskOperator object at 0x000002AA1A938AD0>	greedy_dynamic_multi_tug_assignment_v9x2
+14	<src.util.util.AppendTaskOperator object at 0x000002AA1A93AE90>	greedy_dynamic_multi_tug_assignment_v9x2
+15	<src.util.util.AppendTaskOperator object at 0x000002AA1A953650>	greedy_dynamic_multi_tug_assignment_v9x2
+16	<src.util.util.AppendTaskOperator object at 0x000002AA1A3C8D50>	greedy_dynamic_multi_tug_assignment_v9x2
+17	<src.util.util.AppendTaskOperator object at 0x000002AA1A93A910>	greedy_dynamic_multi_tug_assignment_v9x2
+18	<src.util.util.AppendTaskOperator object at 0x000002AA19EB9A10>	greedy_dynamic_multi_tug_assignment_v9x2
+19	<src.util.util.AppendTaskOperator object at 0x000002AA0E278D90>	greedy_dynamic_multi_tug_assignment_v9x2
+20	<src.util.util.AppendTaskOperator object at 0x000002AA100509D0>	greedy_dynamic_multi_tug_assignment_v9x2
+21	<src.util.util.AppendTaskOperator object at 0x000002AA19EB9A90>	greedy_dynamic_multi_tug_assignment_v9x2
+22	<src.util.util.AppendTaskOperator object at 0x000002AA1C18DAD0>	greedy_dynamic_multi_tug_assignment_v9x2
+23	<src.util.util.AppendTaskOperator object at 0x000002AA1A487CD0>	greedy_dynamic_multi_tug_assignment_v9x2
+24	<src.util.util.AppendTaskOperator object at 0x000002AA1A485CD0>	greedy_dynamic_multi_tug_assignment_v9x2
+25	<src.util.util.AppendTaskOperator object at 0x000002AA1AB37890>	greedy_dynamic_multi_tug_assignment_v9x2
+26	<src.util.util.AppendTaskOperator object at 0x000002AA1AB36E50>	greedy_dynamic_multi_tug_assignment_v9x2
+27	<src.util.util.AppendTaskOperator object at 0x000002AA1AB36ED0>	greedy_dynamic_multi_tug_assignment_v9x2
+28	<src.util.util.AppendTaskOperator object at 0x000002AA1AB37B50>	greedy_dynamic_multi_tug_assignment_v9x2
+29	<src.util.util.AppendTaskOperator object at 0x000002AA1AB37AD0>	greedy_dynamic_multi_tug_assignment_v9x2
+30	<src.util.util.AppendTaskOperator object at 0x000002AA1AB37190>	greedy_dynamic_multi_tug_assignment_v9x2
+31	<src.util.util.AppendTaskOperator object at 0x000002AA1AB37A50>	greedy_dynamic_multi_tug_assignment_v9x2
+32	<src.util.util.AppendTaskOperator object at 0x000002AA1AB37410>	greedy_dynamic_multi_tug_assignment_v9x2
+33	<src.util.util.AppendTaskOperator object at 0x000002AA1AB37B10>	greedy_dynamic_multi_tug_assignment_v9x2
+34	<src.util.util.AppendTaskOperator object at 0x000002AA1AB35A90>	greedy_dynamic_multi_tug_assignment_v9x2
+35	<src.util.util.AppendTaskOperator object at 0x000002AA1AB37810>	greedy_dynamic_multi_tug_assignment_v9x2
+36	<src.util.util.AppendTaskOperator object at 0x000002AA1AB36C10>	greedy_dynamic_multi_tug_assignment_v9x2
+37	<src.util.util.AppendTaskOperator object at 0x000002AA1AB37950>	greedy_dynamic_multi_tug_assignment_v9x2
+38	<src.util.util.AppendTaskOperator object at 0x000002AA1AB36F10>	greedy_dynamic_multi_tug_assignment_v9x2
+39	<src.util.util.AppendTaskOperator object at 0x000002AA1AB37110>	greedy_dynamic_multi_tug_assignment_v9x2
+40	<src.util.util.AppendTaskOperator object at 0x000002AA1AB37E50>	greedy_dynamic_multi_tug_assignment_v9x2

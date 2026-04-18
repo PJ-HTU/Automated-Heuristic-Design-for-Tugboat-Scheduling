@@ -1,0 +1,63 @@
+-data: output\mtrsp\data\test_data\X_30_7_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Not used
+  Tugboat 1: Not used
+  Tugboat 2: Not used
+  Tugboat 3: Not used
+  Tugboat 4: Depot -> Task3 -> Task6 -> Task11 -> Task15 -> Task25 -> Depot
+  Tugboat 5: Depot -> Task12 -> Task18 -> Task20 -> Task29 -> Depot
+  Tugboat 6: Depot -> Task2 -> Task7 -> Task26 -> Depot
+
+Task Assignments:
+  Task 2: Served by [Tugboat6] at 1.23h
+  Task 3: Served by [Tugboat4] at 1.97h
+  Task 6: Served by [Tugboat4] at 5.18h
+  Task 7: Served by [Tugboat6] at 6.32h
+  Task 11: Served by [Tugboat4] at 8.24h
+  Task 12: Served by [Tugboat5] at 8.57h
+  Task 15: Served by [Tugboat4] at 11.47h
+  Task 18: Served by [Tugboat5] at 12.97h
+  Task 20: Served by [Tugboat5] at 15.50h
+  Task 25: Served by [Tugboat4] at 18.10h
+  Task 26: Served by [Tugboat6] at 18.83h
+  Task 29: Served by [Tugboat5] at 20.89h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 203173.4582515
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[5], task_id=12, start_time=8.57)	robust_adaptive_prioritization_v2b8
+1	AppendTaskOperator(tugboat_ids=[4], task_id=3, start_time=1.97)	robust_adaptive_prioritization_v2b8
+2	AppendTaskOperator(tugboat_ids=[4], task_id=6, start_time=5.1827000000000005)	robust_adaptive_prioritization_v2b8
+3	AppendTaskOperator(tugboat_ids=[4], task_id=11, start_time=8.2375)	robust_adaptive_prioritization_v2b8
+4	AppendTaskOperator(tugboat_ids=[4], task_id=15, start_time=11.4677)	robust_adaptive_prioritization_v2b8
+5	AppendTaskOperator(tugboat_ids=[5], task_id=18, start_time=12.97)	robust_adaptive_prioritization_v2b8
+6	AppendTaskOperator(tugboat_ids=[5], task_id=20, start_time=15.498000000000001)	robust_adaptive_prioritization_v2b8
+7	AppendTaskOperator(tugboat_ids=[5], task_id=29, start_time=20.89)	robust_adaptive_prioritization_v2b8
+8	AppendTaskOperator(tugboat_ids=[4], task_id=25, start_time=18.1)	robust_adaptive_prioritization_v2b8
+9	AppendTaskOperator(tugboat_ids=[6], task_id=2, start_time=1.23)	robust_adaptive_prioritization_v2b8
+10	AppendTaskOperator(tugboat_ids=[6], task_id=7, start_time=6.3231)	robust_adaptive_prioritization_v2b8
+11	AppendTaskOperator(tugboat_ids=[6], task_id=26, start_time=18.83)	robust_adaptive_prioritization_v2b8
+12	None	robust_adaptive_prioritization_v2b8
+13	None	robust_adaptive_prioritization_v2b8
+14	None	robust_adaptive_prioritization_v2b8
+15	None	robust_adaptive_prioritization_v2b8
+16	None	robust_adaptive_prioritization_v2b8
+17	None	robust_adaptive_prioritization_v2b8
+18	None	robust_adaptive_prioritization_v2b8
+19	None	robust_adaptive_prioritization_v2b8
+20	None	robust_adaptive_prioritization_v2b8
+21	None	robust_adaptive_prioritization_v2b8
+22	None	robust_adaptive_prioritization_v2b8
+23	None	robust_adaptive_prioritization_v2b8
+24	None	robust_adaptive_prioritization_v2b8
+25	None	robust_adaptive_prioritization_v2b8
+26	None	robust_adaptive_prioritization_v2b8
+27	None	robust_adaptive_prioritization_v2b8
+28	None	robust_adaptive_prioritization_v2b8
+29	None	robust_adaptive_prioritization_v2b8
+30	None	robust_adaptive_prioritization_v2b8

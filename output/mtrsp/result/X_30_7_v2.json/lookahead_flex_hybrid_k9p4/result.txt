@@ -1,0 +1,58 @@
+-data: output\mtrsp\data\test_data\X_30_7_v2.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task6 -> Task30 -> Depot
+  Tugboat 1: Depot -> Task4 -> Task6 -> Task21 -> Task30 -> Depot
+  Tugboat 2: Depot -> Task29 -> Depot
+  Tugboat 3: Depot -> Task4 -> Task6 -> Task30 -> Depot
+  Tugboat 4: Depot -> Task27 -> Depot
+  Tugboat 5: Depot -> Task28 -> Depot
+  Tugboat 6: Depot -> Task29 -> Depot
+
+Task Assignments:
+  Task 4: Served by [Tugboat1, Tugboat3] at 2.70h [COLLABORATIVE]
+  Task 6: Served by [Tugboat0, Tugboat1, Tugboat3] at 5.63h [COLLABORATIVE]
+  Task 21: Served by [Tugboat1] at 15.17h
+  Task 27: Served by [Tugboat4] at 19.57h
+  Task 28: Served by [Tugboat5] at 20.30h
+  Task 29: Served by [Tugboat2, Tugboat6] at 21.03h [COLLABORATIVE]
+  Task 30: Served by [Tugboat0, Tugboat1, Tugboat3] at 20.80h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 259664.95344830002
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[1, 3], task_id=4, start_time=2.7)	lookahead_flex_hybrid_k9p4
+1	AppendTaskOperator(tugboat_ids=[0, 1, 3], task_id=6, start_time=5.635)	lookahead_flex_hybrid_k9p4
+2	AppendTaskOperator(tugboat_ids=[1], task_id=21, start_time=15.17)	lookahead_flex_hybrid_k9p4
+3	AppendTaskOperator(tugboat_ids=[0, 1, 3], task_id=30, start_time=20.8)	lookahead_flex_hybrid_k9p4
+4	AppendTaskOperator(tugboat_ids=[2, 6], task_id=29, start_time=21.03)	lookahead_flex_hybrid_k9p4
+5	AppendTaskOperator(tugboat_ids=[5], task_id=28, start_time=20.3)	lookahead_flex_hybrid_k9p4
+6	AppendTaskOperator(tugboat_ids=[4], task_id=27, start_time=19.57)	lookahead_flex_hybrid_k9p4
+7	None	lookahead_flex_hybrid_k9p4
+8	None	lookahead_flex_hybrid_k9p4
+9	None	lookahead_flex_hybrid_k9p4
+10	None	lookahead_flex_hybrid_k9p4
+11	None	lookahead_flex_hybrid_k9p4
+12	None	lookahead_flex_hybrid_k9p4
+13	None	lookahead_flex_hybrid_k9p4
+14	None	lookahead_flex_hybrid_k9p4
+15	None	lookahead_flex_hybrid_k9p4
+16	None	lookahead_flex_hybrid_k9p4
+17	None	lookahead_flex_hybrid_k9p4
+18	None	lookahead_flex_hybrid_k9p4
+19	None	lookahead_flex_hybrid_k9p4
+20	None	lookahead_flex_hybrid_k9p4
+21	None	lookahead_flex_hybrid_k9p4
+22	None	lookahead_flex_hybrid_k9p4
+23	None	lookahead_flex_hybrid_k9p4
+24	None	lookahead_flex_hybrid_k9p4
+25	None	lookahead_flex_hybrid_k9p4
+26	None	lookahead_flex_hybrid_k9p4
+27	None	lookahead_flex_hybrid_k9p4
+28	None	lookahead_flex_hybrid_k9p4
+29	None	lookahead_flex_hybrid_k9p4
+30	None	lookahead_flex_hybrid_k9p4

@@ -1,0 +1,38 @@
+-data: output\mtrsp\data\test_data\X_15_4_v2.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task1 -> Task7 -> Task12 -> Depot
+  Tugboat 1: Depot -> Task2 -> Task9 -> Depot
+  Tugboat 2: Not used
+  Tugboat 3: Not used
+
+Task Assignments:
+  Task 1: Served by [Tugboat0] at 0.92h
+  Task 2: Served by [Tugboat1] at 1.97h
+  Task 7: Served by [Tugboat0] at 9.30h
+  Task 9: Served by [Tugboat1] at 12.23h
+  Task 12: Served by [Tugboat0] at 16.63h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 111264.537862
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0], task_id=1, start_time=0.9216)	savings_fast_k7p3
+1	AppendTaskOperator(tugboat_ids=[0], task_id=7, start_time=9.3)	savings_fast_k7p3
+2	AppendTaskOperator(tugboat_ids=[1], task_id=2, start_time=1.97)	savings_fast_k7p3
+3	AppendTaskOperator(tugboat_ids=[1], task_id=9, start_time=12.23)	savings_fast_k7p3
+4	AppendTaskOperator(tugboat_ids=[0], task_id=12, start_time=16.63)	savings_fast_k7p3
+5	None	savings_fast_k7p3
+6	None	savings_fast_k7p3
+7	None	savings_fast_k7p3
+8	None	savings_fast_k7p3
+9	None	savings_fast_k7p3
+10	None	savings_fast_k7p3
+11	None	savings_fast_k7p3
+12	None	savings_fast_k7p3
+13	None	savings_fast_k7p3
+14	None	savings_fast_k7p3
+15	None	savings_fast_k7p3

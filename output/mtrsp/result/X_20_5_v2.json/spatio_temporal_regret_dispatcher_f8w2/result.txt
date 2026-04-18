@@ -1,0 +1,48 @@
+-data: output\mtrsp\data\test_data\X_20_5_v2.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task1 -> Task7 -> Task11 -> Task15 -> Depot
+  Tugboat 1: Depot -> Task1 -> Task7 -> Task11 -> Task15 -> Depot
+  Tugboat 2: Depot -> Task3 -> Task8 -> Task14 -> Depot
+  Tugboat 3: Depot -> Task3 -> Task7 -> Task11 -> Task14 -> Depot
+  Tugboat 4: Depot -> Task1 -> Task4 -> Task9 -> Task11 -> Task15 -> Depot
+
+Task Assignments:
+  Task 1: Served by [Tugboat0, Tugboat1, Tugboat4] at 1.99h [COLLABORATIVE]
+  Task 3: Served by [Tugboat2, Tugboat3] at 2.70h [COLLABORATIVE]
+  Task 4: Served by [Tugboat4] at 4.09h
+  Task 7: Served by [Tugboat0, Tugboat1, Tugboat3] at 7.10h [COLLABORATIVE]
+  Task 8: Served by [Tugboat2] at 8.20h
+  Task 9: Served by [Tugboat4] at 9.45h
+  Task 11: Served by [Tugboat0, Tugboat1, Tugboat3, Tugboat4] at 11.89h [COLLABORATIVE]
+  Task 14: Served by [Tugboat2, Tugboat3] at 15.69h [COLLABORATIVE]
+  Task 15: Served by [Tugboat0, Tugboat1, Tugboat4] at 17.24h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 161874.9369051
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0, 1, 4], task_id=1, start_time=1.9913)	spatio_temporal_regret_dispatcher_f8w2
+1	AppendTaskOperator(tugboat_ids=[2, 3], task_id=3, start_time=2.7)	spatio_temporal_regret_dispatcher_f8w2
+2	AppendTaskOperator(tugboat_ids=[0, 1, 3], task_id=7, start_time=7.1)	spatio_temporal_regret_dispatcher_f8w2
+3	AppendTaskOperator(tugboat_ids=[4], task_id=4, start_time=4.0937)	spatio_temporal_regret_dispatcher_f8w2
+4	AppendTaskOperator(tugboat_ids=[2], task_id=8, start_time=8.2)	spatio_temporal_regret_dispatcher_f8w2
+5	AppendTaskOperator(tugboat_ids=[4], task_id=9, start_time=9.448699999999999)	spatio_temporal_regret_dispatcher_f8w2
+6	AppendTaskOperator(tugboat_ids=[0, 1, 3, 4], task_id=11, start_time=11.8904)	spatio_temporal_regret_dispatcher_f8w2
+7	AppendTaskOperator(tugboat_ids=[0, 1, 4], task_id=15, start_time=17.2407)	spatio_temporal_regret_dispatcher_f8w2
+8	AppendTaskOperator(tugboat_ids=[2, 3], task_id=14, start_time=15.6854)	spatio_temporal_regret_dispatcher_f8w2
+9	None	spatio_temporal_regret_dispatcher_f8w2
+10	None	spatio_temporal_regret_dispatcher_f8w2
+11	None	spatio_temporal_regret_dispatcher_f8w2
+12	None	spatio_temporal_regret_dispatcher_f8w2
+13	None	spatio_temporal_regret_dispatcher_f8w2
+14	None	spatio_temporal_regret_dispatcher_f8w2
+15	None	spatio_temporal_regret_dispatcher_f8w2
+16	None	spatio_temporal_regret_dispatcher_f8w2
+17	None	spatio_temporal_regret_dispatcher_f8w2
+18	None	spatio_temporal_regret_dispatcher_f8w2
+19	None	spatio_temporal_regret_dispatcher_f8w2
+20	None	spatio_temporal_regret_dispatcher_f8w2

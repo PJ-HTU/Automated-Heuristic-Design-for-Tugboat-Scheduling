@@ -1,0 +1,44 @@
+-data: src\problems\mtrsp\instances\M_15_6_v2.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task9 -> Task12 -> Depot
+  Tugboat 1: Depot -> Task11 -> Task15 -> Depot
+  Tugboat 2: Depot -> Task5 -> Task8 -> Task10 -> Depot
+  Tugboat 3: Depot -> Task9 -> Task13 -> Depot
+  Tugboat 4: Depot -> Task5 -> Task8 -> Depot
+  Tugboat 5: Depot -> Task11 -> Task14 -> Depot
+
+Task Assignments:
+  Task 5: Served by [Tugboat2, Tugboat4] at 6.37h [COLLABORATIVE]
+  Task 8: Served by [Tugboat2, Tugboat4] at 10.77h [COLLABORATIVE]
+  Task 9: Served by [Tugboat0, Tugboat3] at 12.23h [COLLABORATIVE]
+  Task 10: Served by [Tugboat2] at 14.46h
+  Task 11: Served by [Tugboat1, Tugboat5] at 15.17h [COLLABORATIVE]
+  Task 12: Served by [Tugboat0] at 16.63h
+  Task 13: Served by [Tugboat3] at 18.10h
+  Task 14: Served by [Tugboat5] at 19.57h
+  Task 15: Served by [Tugboat1] at 21.03h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 83114.958013
+-trajectory:
+operation_id	operator	heuristic
+0	InsertTaskOperator(tugboat_ids=[1, 5], positions=[0, 0], task_id=11, start_time=15.17)	synergistic_greedy_insertion_v8p2
+1	InsertTaskOperator(tugboat_ids=[0, 3], positions=[0, 0], task_id=9, start_time=12.23)	synergistic_greedy_insertion_v8p2
+2	InsertTaskOperator(tugboat_ids=[2, 4], positions=[0, 0], task_id=5, start_time=6.37)	synergistic_greedy_insertion_v8p2
+3	InsertTaskOperator(tugboat_ids=[1], positions=[1], task_id=15, start_time=21.03)	synergistic_greedy_insertion_v8p2
+4	InsertTaskOperator(tugboat_ids=[0], positions=[1], task_id=12, start_time=16.63)	synergistic_greedy_insertion_v8p2
+5	InsertTaskOperator(tugboat_ids=[2, 4], positions=[1, 1], task_id=8, start_time=10.77)	synergistic_greedy_insertion_v8p2
+6	InsertTaskOperator(tugboat_ids=[2], positions=[2], task_id=10, start_time=14.456100000000001)	synergistic_greedy_insertion_v8p2
+7	InsertTaskOperator(tugboat_ids=[5], positions=[1], task_id=14, start_time=19.57)	synergistic_greedy_insertion_v8p2
+8	InsertTaskOperator(tugboat_ids=[3], positions=[1], task_id=13, start_time=18.1)	synergistic_greedy_insertion_v8p2
+9	None	synergistic_greedy_insertion_v8p2
+10	None	synergistic_greedy_insertion_v8p2
+11	None	synergistic_greedy_insertion_v8p2
+12	None	synergistic_greedy_insertion_v8p2
+13	None	synergistic_greedy_insertion_v8p2
+14	None	synergistic_greedy_insertion_v8p2
+15	None	synergistic_greedy_insertion_v8p2

@@ -1,0 +1,41 @@
+- instance_data:
+    - num_tasks (int): The total number of tasks in the problem.
+    - num_tugboats (int): The total number of tugboats available.
+    - task_max_tugs (list[int]): Maximum number of tugboats that can be assigned to each task.
+    - task_min_horsepower (list[float]): Minimum total horsepower required for each task (kW).
+    - task_time_window_lower (list[float]): Earliest allowable service start time for each task (hours).
+    - task_time_window_upper (list[float]): Latest allowable service start time for each task (hours).
+    - task_service_time (list[float]): Fixed service duration of each task (hours).
+    - tugboat_horsepower (list[float]): Horsepower of each tugboat (kW).
+    - tugboat_fuel_capacity (list[float]): Maximum fuel capacity of each tugboat (kg).
+    - tugboat_alpha (list[float]): Fuel consumption rate during service for each tugboat (kg per kW per hour).
+    - tugboat_beta (list[float]): Fuel consumption rate during travel for each tugboat (kg per kW per hour).
+    - time_matrix (dict[str, float]): Travel time matrix stored as sparse dictionary with string keys in format 'i_j' representing travel time from node i to node j (hours).
+        Key format:
+        - '0_j': depot → task j entrance (j = 1, 2, ..., num_tasks)
+        - 'i_j': task i exit → task j entrance (i, j = 1, 2, ..., num_tasks, i ≠ j)
+        - 'i_{num_tasks+1}': task i exit → depot (i = 1, 2, ..., num_tasks)
+        Note: Node 0 is the start depot, nodes 1 to num_tasks are task nodes, and node num_tasks+1 is the end depot. Each task has distinct start (entrance) and end (exit) locations, so completing a task changes the tugboat's position. All routing, timing, and fuel calculations must use this time_matrix.
+    - big_M (float): Large constant used in mathematical model constraints.
+    - planning_horizon (float): Total available time for all operations (hours).
+    - penalty_weight (float): Large penalty applied to each unexecuted task in the objective.
+
+- solution:
+    - current_solution (Solution): Current solution instance.
+
+- key_item:
+    - total_cost (float): The total cost of the current solution, including fuel consumption and penalty for unexecuted tasks.
+
+- helper_function:
+    - get_problem_state (callable): def get_problem_state(solution: Solution) -> dict: The function to get the complete problem state for given solution without modifying it. Returns a dictionary containing state information (each state detailed in "4. Instance Statistics" and "5. Current Solution Statistics").
+    - validation_solution (callable): def validation_solution(solution: Solution = None) -> bool: The function to check whether the solution is valid according to all mathematical model constraints. If solution is None, checks current solution. Returns True if valid, False otherwise.
+   - get_unassigned_tasks (callable): def get_unassigned_tasks(solution: Solution = None) -> List[int]: Get list of task IDs that have not been assigned to any tugboat route. Returns all task IDs from 1 to num_tasks that are not present in any tugboat's route. If solution is None, uses current solution. Returns list of integers representing unassigned task IDs (1-indexed).
+    - get_tugboat_state (callable): def get_tugboat_state(tugboat_id: int, solution: Solution = None) -> Dict[str, float]: Get the current state of a tugboat including its location and time. Returns dictionary with 'current_location' (last task ID in route, or 0 if at depot), 'current_time' (time when tugboat finishes its last task, or 0.0 if no tasks), and 'num_tasks_assigned' (number of tasks in tugboat's route). If solution is None, uses current solution.  
+    - compute_arrival_time (callable): def compute_arrival_time(tugboat_id: int, task_id: int, solution: Solution = None) -> float: Compute the arrival time of a tugboat at a task entrance location. Gets tugboat's current location and time, looks up travel time from current location to task, and returns current_time plus travel_time. If solution is None, uses current solution. Returns arrival time in hours.
+    - get_tugboat_fuel_used (callable): def get_tugboat_fuel_used(tugboat_id: int, solution: Solution = None) -> float: Calculate total fuel consumed by a tugboat based on its current route. This includes: (1) travel from depot to first task, (2) service fuel for all tasks in route, (3) travel between consecutive tasks, and (4) return travel from last task to depot. Uses formulas: travel_fuel = β_k × HP_k × travel_time and service_fuel = α_k × HP_k × T_s. If solution is None, uses current solution. Returns total fuel consumed in kg.
+
+- instance_problem_state:
+    ...
+
+- solution_problem_state:
+    ...

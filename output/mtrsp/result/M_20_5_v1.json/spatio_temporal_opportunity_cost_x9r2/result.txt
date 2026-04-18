@@ -1,0 +1,53 @@
+-data: output\mtrsp\data\test_data\M_20_5_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task2 -> Depot
+  Tugboat 1: Depot -> Task3 -> Task4 -> Task9 -> Task10 -> Task15 -> Task16 -> Depot
+  Tugboat 2: Depot -> Task2 -> Task7 -> Task19 -> Depot
+  Tugboat 3: Depot -> Task2 -> Task7 -> Task17 -> Task19 -> Depot
+  Tugboat 4: Depot -> Task2 -> Task6 -> Task8 -> Task11 -> Task14 -> Task16 -> Depot
+
+Task Assignments:
+  Task 2: Served by [Tugboat0, Tugboat2, Tugboat3, Tugboat4] at 1.60h [COLLABORATIVE]
+  Task 3: Served by [Tugboat1] at 2.70h
+  Task 4: Served by [Tugboat1] at 4.22h
+  Task 6: Served by [Tugboat4] at 6.00h
+  Task 7: Served by [Tugboat2, Tugboat3] at 7.10h [COLLABORATIVE]
+  Task 8: Served by [Tugboat4] at 8.59h
+  Task 9: Served by [Tugboat1] at 9.30h
+  Task 10: Served by [Tugboat1] at 11.65h
+  Task 11: Served by [Tugboat4] at 11.52h
+  Task 14: Served by [Tugboat4] at 14.80h
+  Task 15: Served by [Tugboat1] at 16.32h
+  Task 16: Served by [Tugboat1, Tugboat4] at 18.75h [COLLABORATIVE]
+  Task 17: Served by [Tugboat3] at 18.10h
+  Task 19: Served by [Tugboat2, Tugboat3] at 20.30h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 95280.9374471
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[1], task_id=3, start_time=2.7)	spatio_temporal_opportunity_cost_x9r2
+1	AppendTaskOperator(tugboat_ids=[1], task_id=4, start_time=4.2174000000000005)	spatio_temporal_opportunity_cost_x9r2
+2	AppendTaskOperator(tugboat_ids=[1], task_id=9, start_time=9.3)	spatio_temporal_opportunity_cost_x9r2
+3	AppendTaskOperator(tugboat_ids=[1], task_id=10, start_time=11.6455)	spatio_temporal_opportunity_cost_x9r2
+4	AppendTaskOperator(tugboat_ids=[0, 2, 3, 4], task_id=2, start_time=1.6)	spatio_temporal_opportunity_cost_x9r2
+5	AppendTaskOperator(tugboat_ids=[2, 3], task_id=7, start_time=7.1)	spatio_temporal_opportunity_cost_x9r2
+6	AppendTaskOperator(tugboat_ids=[4], task_id=6, start_time=6.0)	spatio_temporal_opportunity_cost_x9r2
+7	AppendTaskOperator(tugboat_ids=[4], task_id=8, start_time=8.5889)	spatio_temporal_opportunity_cost_x9r2
+8	AppendTaskOperator(tugboat_ids=[1], task_id=15, start_time=16.3213)	spatio_temporal_opportunity_cost_x9r2
+9	AppendTaskOperator(tugboat_ids=[4], task_id=11, start_time=11.5204)	spatio_temporal_opportunity_cost_x9r2
+10	AppendTaskOperator(tugboat_ids=[4], task_id=14, start_time=14.8)	spatio_temporal_opportunity_cost_x9r2
+11	AppendTaskOperator(tugboat_ids=[1, 4], task_id=16, start_time=18.753700000000002)	spatio_temporal_opportunity_cost_x9r2
+12	AppendTaskOperator(tugboat_ids=[3], task_id=17, start_time=18.1)	spatio_temporal_opportunity_cost_x9r2
+13	AppendTaskOperator(tugboat_ids=[2, 3], task_id=19, start_time=20.3)	spatio_temporal_opportunity_cost_x9r2
+14	None	spatio_temporal_opportunity_cost_x9r2
+15	None	spatio_temporal_opportunity_cost_x9r2
+16	None	spatio_temporal_opportunity_cost_x9r2
+17	None	spatio_temporal_opportunity_cost_x9r2
+18	None	spatio_temporal_opportunity_cost_x9r2
+19	None	spatio_temporal_opportunity_cost_x9r2
+20	None	spatio_temporal_opportunity_cost_x9r2

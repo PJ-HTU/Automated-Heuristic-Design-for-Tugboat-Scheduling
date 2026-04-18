@@ -1,0 +1,37 @@
+-data: output\mtrsp\data\test_data\M_15_4_v2.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task8 -> Task12 -> Task14 -> Depot
+  Tugboat 1: Depot -> Task8 -> Task13 -> Depot
+  Tugboat 2: Depot -> Task8 -> Task13 -> Depot
+  Tugboat 3: Depot -> Task8 -> Task13 -> Depot
+
+Task Assignments:
+  Task 8: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 10.77h [COLLABORATIVE]
+  Task 12: Served by [Tugboat0] at 16.63h
+  Task 13: Served by [Tugboat1, Tugboat2, Tugboat3] at 18.10h [COLLABORATIVE]
+  Task 14: Served by [Tugboat0] at 20.30h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 130926.93291219999
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0, 1, 2, 3], task_id=8, start_time=10.77)	robust_adaptive_regret_v2n8
+1	AppendTaskOperator(tugboat_ids=[1, 2, 3], task_id=13, start_time=18.1)	robust_adaptive_regret_v2n8
+2	AppendTaskOperator(tugboat_ids=[0], task_id=12, start_time=16.63)	robust_adaptive_regret_v2n8
+3	AppendTaskOperator(tugboat_ids=[0], task_id=14, start_time=20.300800000000002)	robust_adaptive_regret_v2n8
+4	None	robust_adaptive_regret_v2n8
+5	None	robust_adaptive_regret_v2n8
+6	None	robust_adaptive_regret_v2n8
+7	None	robust_adaptive_regret_v2n8
+8	None	robust_adaptive_regret_v2n8
+9	None	robust_adaptive_regret_v2n8
+10	None	robust_adaptive_regret_v2n8
+11	None	robust_adaptive_regret_v2n8
+12	None	robust_adaptive_regret_v2n8
+13	None	robust_adaptive_regret_v2n8
+14	None	robust_adaptive_regret_v2n8
+15	None	robust_adaptive_regret_v2n8

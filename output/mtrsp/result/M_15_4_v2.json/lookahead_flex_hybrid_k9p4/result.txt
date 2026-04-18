@@ -1,0 +1,35 @@
+-data: output\mtrsp\data\test_data\M_15_4_v2.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task13 -> Depot
+  Tugboat 1: Depot -> Task15 -> Depot
+  Tugboat 2: Depot -> Task15 -> Depot
+  Tugboat 3: Depot -> Task13 -> Depot
+
+Task Assignments:
+  Task 13: Served by [Tugboat0, Tugboat3] at 18.10h [COLLABORATIVE]
+  Task 15: Served by [Tugboat1, Tugboat2] at 21.03h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 139459.6191897
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[1, 2], task_id=15, start_time=21.03)	lookahead_flex_hybrid_k9p4
+1	AppendTaskOperator(tugboat_ids=[0, 3], task_id=13, start_time=18.1)	lookahead_flex_hybrid_k9p4
+2	None	lookahead_flex_hybrid_k9p4
+3	None	lookahead_flex_hybrid_k9p4
+4	None	lookahead_flex_hybrid_k9p4
+5	None	lookahead_flex_hybrid_k9p4
+6	None	lookahead_flex_hybrid_k9p4
+7	None	lookahead_flex_hybrid_k9p4
+8	None	lookahead_flex_hybrid_k9p4
+9	None	lookahead_flex_hybrid_k9p4
+10	None	lookahead_flex_hybrid_k9p4
+11	None	lookahead_flex_hybrid_k9p4
+12	None	lookahead_flex_hybrid_k9p4
+13	None	lookahead_flex_hybrid_k9p4
+14	None	lookahead_flex_hybrid_k9p4
+15	None	lookahead_flex_hybrid_k9p4

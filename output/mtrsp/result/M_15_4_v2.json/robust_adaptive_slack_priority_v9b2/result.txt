@@ -1,0 +1,40 @@
+-data: output\mtrsp\data\test_data\M_15_4_v2.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task10 -> Task11 -> Task13 -> Depot
+  Tugboat 1: Depot -> Task10 -> Task13 -> Depot
+  Tugboat 2: Depot -> Task10 -> Task12 -> Task13 -> Depot
+  Tugboat 3: Depot -> Task1 -> Task2 -> Task11 -> Task14 -> Depot
+
+Task Assignments:
+  Task 1: Served by [Tugboat3] at 1.72h
+  Task 2: Served by [Tugboat3] at 4.44h
+  Task 10: Served by [Tugboat0, Tugboat1, Tugboat2] at 13.70h [COLLABORATIVE]
+  Task 11: Served by [Tugboat0, Tugboat3] at 16.63h [COLLABORATIVE]
+  Task 12: Served by [Tugboat2] at 16.63h
+  Task 13: Served by [Tugboat0, Tugboat1, Tugboat2] at 19.82h [COLLABORATIVE]
+  Task 14: Served by [Tugboat3] at 20.95h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 100919.0821364
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0, 1, 2], task_id=10, start_time=13.7)	robust_adaptive_slack_priority_v9b2
+1	AppendTaskOperator(tugboat_ids=[3], task_id=1, start_time=1.7153)	robust_adaptive_slack_priority_v9b2
+2	AppendTaskOperator(tugboat_ids=[3], task_id=2, start_time=4.442)	robust_adaptive_slack_priority_v9b2
+3	AppendTaskOperator(tugboat_ids=[0, 3], task_id=11, start_time=16.6338)	robust_adaptive_slack_priority_v9b2
+4	AppendTaskOperator(tugboat_ids=[2], task_id=12, start_time=16.63)	robust_adaptive_slack_priority_v9b2
+5	AppendTaskOperator(tugboat_ids=[0, 1, 2], task_id=13, start_time=19.8176)	robust_adaptive_slack_priority_v9b2
+6	AppendTaskOperator(tugboat_ids=[3], task_id=14, start_time=20.9455)	robust_adaptive_slack_priority_v9b2
+7	None	robust_adaptive_slack_priority_v9b2
+8	None	robust_adaptive_slack_priority_v9b2
+9	None	robust_adaptive_slack_priority_v9b2
+10	None	robust_adaptive_slack_priority_v9b2
+11	None	robust_adaptive_slack_priority_v9b2
+12	None	robust_adaptive_slack_priority_v9b2
+13	None	robust_adaptive_slack_priority_v9b2
+14	None	robust_adaptive_slack_priority_v9b2
+15	None	robust_adaptive_slack_priority_v9b2

@@ -1,0 +1,45 @@
+-data: src\problems\mtrsp\instances\X_15_6_v2.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task14 -> Depot
+  Tugboat 1: Depot -> Task5 -> Task7 -> Task13 -> Depot
+  Tugboat 2: Depot -> Task15 -> Depot
+  Tugboat 3: Depot -> Task4 -> Task6 -> Task8 -> Depot
+  Tugboat 4: Depot -> Task15 -> Depot
+  Tugboat 5: Depot -> Task5 -> Task10 -> Task12 -> Depot
+
+Task Assignments:
+  Task 4: Served by [Tugboat3] at 4.90h
+  Task 5: Served by [Tugboat1, Tugboat5] at 6.37h [COLLABORATIVE]
+  Task 6: Served by [Tugboat3] at 8.80h
+  Task 7: Served by [Tugboat1] at 9.30h
+  Task 8: Served by [Tugboat3] at 11.55h
+  Task 10: Served by [Tugboat5] at 13.70h
+  Task 12: Served by [Tugboat5] at 16.63h
+  Task 13: Served by [Tugboat1] at 18.10h
+  Task 14: Served by [Tugboat0] at 19.57h
+  Task 15: Served by [Tugboat2, Tugboat4] at 20.64h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 74391.7413869
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0], task_id=14, start_time=19.57)	stabilized_regret_smooth_a8x3
+1	AppendTaskOperator(tugboat_ids=[2, 4], task_id=15, start_time=20.64)	stabilized_regret_smooth_a8x3
+2	AppendTaskOperator(tugboat_ids=[3], task_id=4, start_time=4.9)	stabilized_regret_smooth_a8x3
+3	AppendTaskOperator(tugboat_ids=[1, 5], task_id=5, start_time=6.37)	stabilized_regret_smooth_a8x3
+4	AppendTaskOperator(tugboat_ids=[3], task_id=6, start_time=8.7972)	stabilized_regret_smooth_a8x3
+5	AppendTaskOperator(tugboat_ids=[1], task_id=7, start_time=9.3)	stabilized_regret_smooth_a8x3
+6	AppendTaskOperator(tugboat_ids=[5], task_id=10, start_time=13.7)	stabilized_regret_smooth_a8x3
+7	AppendTaskOperator(tugboat_ids=[3], task_id=8, start_time=11.554900000000002)	stabilized_regret_smooth_a8x3
+8	AppendTaskOperator(tugboat_ids=[1], task_id=13, start_time=18.1)	stabilized_regret_smooth_a8x3
+9	AppendTaskOperator(tugboat_ids=[5], task_id=12, start_time=16.63)	stabilized_regret_smooth_a8x3
+10	None	stabilized_regret_smooth_a8x3
+11	None	stabilized_regret_smooth_a8x3
+12	None	stabilized_regret_smooth_a8x3
+13	None	stabilized_regret_smooth_a8x3
+14	None	stabilized_regret_smooth_a8x3
+15	None	stabilized_regret_smooth_a8x3

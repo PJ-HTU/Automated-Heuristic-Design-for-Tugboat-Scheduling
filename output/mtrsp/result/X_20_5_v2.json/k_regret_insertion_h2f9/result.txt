@@ -1,0 +1,45 @@
+-data: output\mtrsp\data\test_data\X_20_5_v2.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task20 -> Depot
+  Tugboat 1: Depot -> Task19 -> Depot
+  Tugboat 2: Depot -> Task20 -> Depot
+  Tugboat 3: Depot -> Task3 -> Task6 -> Task12 -> Task17 -> Depot
+  Tugboat 4: Depot -> Task3 -> Task6 -> Task12 -> Task17 -> Depot
+
+Task Assignments:
+  Task 3: Served by [Tugboat3, Tugboat4] at 2.70h [COLLABORATIVE]
+  Task 6: Served by [Tugboat3, Tugboat4] at 6.00h [COLLABORATIVE]
+  Task 12: Served by [Tugboat3, Tugboat4] at 12.60h [COLLABORATIVE]
+  Task 17: Served by [Tugboat3, Tugboat4] at 18.10h [COLLABORATIVE]
+  Task 19: Served by [Tugboat1] at 20.30h
+  Task 20: Served by [Tugboat0, Tugboat2] at 20.64h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 167858.8355638
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[1], task_id=19, start_time=20.3)	k_regret_insertion_h2f9
+1	AppendTaskOperator(tugboat_ids=[0, 2], task_id=20, start_time=20.64)	k_regret_insertion_h2f9
+2	AppendTaskOperator(tugboat_ids=[3, 4], task_id=3, start_time=2.7)	k_regret_insertion_h2f9
+3	AppendTaskOperator(tugboat_ids=[3, 4], task_id=6, start_time=6.0)	k_regret_insertion_h2f9
+4	AppendTaskOperator(tugboat_ids=[3, 4], task_id=12, start_time=12.6)	k_regret_insertion_h2f9
+5	AppendTaskOperator(tugboat_ids=[3, 4], task_id=17, start_time=18.1)	k_regret_insertion_h2f9
+6	None	k_regret_insertion_h2f9
+7	None	k_regret_insertion_h2f9
+8	None	k_regret_insertion_h2f9
+9	None	k_regret_insertion_h2f9
+10	None	k_regret_insertion_h2f9
+11	None	k_regret_insertion_h2f9
+12	None	k_regret_insertion_h2f9
+13	None	k_regret_insertion_h2f9
+14	None	k_regret_insertion_h2f9
+15	None	k_regret_insertion_h2f9
+16	None	k_regret_insertion_h2f9
+17	None	k_regret_insertion_h2f9
+18	None	k_regret_insertion_h2f9
+19	None	k_regret_insertion_h2f9
+20	None	k_regret_insertion_h2f9

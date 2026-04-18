@@ -1,0 +1,37 @@
+-data: output\mtrsp\data\test_data\M_15_4_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task15 -> Depot
+  Tugboat 1: Depot -> Task15 -> Depot
+  Tugboat 2: Depot -> Task15 -> Depot
+  Tugboat 3: Depot -> Task1 -> Task11 -> Task13 -> Depot
+
+Task Assignments:
+  Task 1: Served by [Tugboat3] at 1.66h
+  Task 11: Served by [Tugboat3] at 15.17h
+  Task 13: Served by [Tugboat3] at 19.03h
+  Task 15: Served by [Tugboat0, Tugboat1, Tugboat2] at 21.03h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 122871.4238579
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0, 1, 2], task_id=15, start_time=21.03)	greedy_collaborative_synergy_h2n8
+1	AppendTaskOperator(tugboat_ids=[3], task_id=1, start_time=1.6605)	greedy_collaborative_synergy_h2n8
+2	AppendTaskOperator(tugboat_ids=[3], task_id=11, start_time=15.17)	greedy_collaborative_synergy_h2n8
+3	AppendTaskOperator(tugboat_ids=[3], task_id=13, start_time=19.0253)	greedy_collaborative_synergy_h2n8
+4	None	greedy_collaborative_synergy_h2n8
+5	None	greedy_collaborative_synergy_h2n8
+6	None	greedy_collaborative_synergy_h2n8
+7	None	greedy_collaborative_synergy_h2n8
+8	None	greedy_collaborative_synergy_h2n8
+9	None	greedy_collaborative_synergy_h2n8
+10	None	greedy_collaborative_synergy_h2n8
+11	None	greedy_collaborative_synergy_h2n8
+12	None	greedy_collaborative_synergy_h2n8
+13	None	greedy_collaborative_synergy_h2n8
+14	None	greedy_collaborative_synergy_h2n8
+15	None	greedy_collaborative_synergy_h2n8

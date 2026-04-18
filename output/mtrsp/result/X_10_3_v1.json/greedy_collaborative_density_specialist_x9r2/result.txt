@@ -1,0 +1,29 @@
+-data: output\mtrsp\data\test_data\X_10_3_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task4 -> Task10 -> Depot
+  Tugboat 1: Depot -> Task4 -> Task10 -> Depot
+  Tugboat 2: Depot -> Task4 -> Task10 -> Depot
+
+Task Assignments:
+  Task 4: Served by [Tugboat0, Tugboat1, Tugboat2] at 7.10h [COLLABORATIVE]
+  Task 10: Served by [Tugboat0, Tugboat1, Tugboat2] at 20.30h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 94792.5316248
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0, 1, 2], task_id=4, start_time=7.1)	greedy_collaborative_density_specialist_x9r2
+1	AppendTaskOperator(tugboat_ids=[0, 1, 2], task_id=10, start_time=20.3)	greedy_collaborative_density_specialist_x9r2
+2	None	greedy_collaborative_density_specialist_x9r2
+3	None	greedy_collaborative_density_specialist_x9r2
+4	None	greedy_collaborative_density_specialist_x9r2
+5	None	greedy_collaborative_density_specialist_x9r2
+6	None	greedy_collaborative_density_specialist_x9r2
+7	None	greedy_collaborative_density_specialist_x9r2
+8	None	greedy_collaborative_density_specialist_x9r2
+9	None	greedy_collaborative_density_specialist_x9r2
+10	None	greedy_collaborative_density_specialist_x9r2

@@ -1,0 +1,64 @@
+-data: output\mtrsp\data\test_data\X_30_7_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task4 -> Task8 -> Task14 -> Task23 -> Task30 -> Depot
+  Tugboat 1: Depot -> Task4 -> Task8 -> Task14 -> Task30 -> Depot
+  Tugboat 2: Depot -> Task4 -> Task9 -> Task17 -> Task27 -> Depot
+  Tugboat 3: Depot -> Task5 -> Task9 -> Task17 -> Task27 -> Depot
+  Tugboat 4: Depot -> Task5 -> Task17 -> Task23 -> Task30 -> Depot
+  Tugboat 5: Depot -> Task13 -> Task15 -> Task18 -> Task24 -> Depot
+  Tugboat 6: Depot -> Task13 -> Task24 -> Depot
+
+Task Assignments:
+  Task 4: Served by [Tugboat0, Tugboat1, Tugboat2] at 2.70h [COLLABORATIVE]
+  Task 5: Served by [Tugboat3, Tugboat4] at 3.43h [COLLABORATIVE]
+  Task 8: Served by [Tugboat0, Tugboat1] at 5.63h [COLLABORATIVE]
+  Task 9: Served by [Tugboat2, Tugboat3] at 7.84h [COLLABORATIVE]
+  Task 13: Served by [Tugboat5, Tugboat6] at 9.30h [COLLABORATIVE]
+  Task 14: Served by [Tugboat0, Tugboat1] at 10.03h [COLLABORATIVE]
+  Task 15: Served by [Tugboat5] at 11.93h
+  Task 17: Served by [Tugboat2, Tugboat3, Tugboat4] at 13.38h [COLLABORATIVE]
+  Task 18: Served by [Tugboat5] at 14.42h
+  Task 23: Served by [Tugboat0, Tugboat4] at 16.66h [COLLABORATIVE]
+  Task 24: Served by [Tugboat5, Tugboat6] at 18.41h [COLLABORATIVE]
+  Task 27: Served by [Tugboat2, Tugboat3] at 19.57h [COLLABORATIVE]
+  Task 30: Served by [Tugboat0, Tugboat1, Tugboat4] at 21.06h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 226046.11084520002
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0, 1, 2], task_id=4, start_time=2.7)	spatiotemporal_bottleneck_matching_f2r9
+1	AppendTaskOperator(tugboat_ids=[0, 1], task_id=8, start_time=5.63)	spatiotemporal_bottleneck_matching_f2r9
+2	AppendTaskOperator(tugboat_ids=[0, 1], task_id=14, start_time=10.03)	spatiotemporal_bottleneck_matching_f2r9
+3	AppendTaskOperator(tugboat_ids=[3, 4], task_id=5, start_time=3.43)	spatiotemporal_bottleneck_matching_f2r9
+4	AppendTaskOperator(tugboat_ids=[2, 3], task_id=9, start_time=7.8354)	spatiotemporal_bottleneck_matching_f2r9
+5	AppendTaskOperator(tugboat_ids=[2, 3, 4], task_id=17, start_time=13.3848)	spatiotemporal_bottleneck_matching_f2r9
+6	AppendTaskOperator(tugboat_ids=[2, 3], task_id=27, start_time=19.57)	spatiotemporal_bottleneck_matching_f2r9
+7	AppendTaskOperator(tugboat_ids=[0, 4], task_id=23, start_time=16.6586)	spatiotemporal_bottleneck_matching_f2r9
+8	AppendTaskOperator(tugboat_ids=[0, 1, 4], task_id=30, start_time=21.06)	spatiotemporal_bottleneck_matching_f2r9
+9	AppendTaskOperator(tugboat_ids=[5, 6], task_id=13, start_time=9.3)	spatiotemporal_bottleneck_matching_f2r9
+10	AppendTaskOperator(tugboat_ids=[5], task_id=15, start_time=11.925500000000001)	spatiotemporal_bottleneck_matching_f2r9
+11	AppendTaskOperator(tugboat_ids=[5], task_id=18, start_time=14.415500000000002)	spatiotemporal_bottleneck_matching_f2r9
+12	AppendTaskOperator(tugboat_ids=[5, 6], task_id=24, start_time=18.410500000000003)	spatiotemporal_bottleneck_matching_f2r9
+13	None	spatiotemporal_bottleneck_matching_f2r9
+14	None	spatiotemporal_bottleneck_matching_f2r9
+15	None	spatiotemporal_bottleneck_matching_f2r9
+16	None	spatiotemporal_bottleneck_matching_f2r9
+17	None	spatiotemporal_bottleneck_matching_f2r9
+18	None	spatiotemporal_bottleneck_matching_f2r9
+19	None	spatiotemporal_bottleneck_matching_f2r9
+20	None	spatiotemporal_bottleneck_matching_f2r9
+21	None	spatiotemporal_bottleneck_matching_f2r9
+22	None	spatiotemporal_bottleneck_matching_f2r9
+23	None	spatiotemporal_bottleneck_matching_f2r9
+24	None	spatiotemporal_bottleneck_matching_f2r9
+25	None	spatiotemporal_bottleneck_matching_f2r9
+26	None	spatiotemporal_bottleneck_matching_f2r9
+27	None	spatiotemporal_bottleneck_matching_f2r9
+28	None	spatiotemporal_bottleneck_matching_f2r9
+29	None	spatiotemporal_bottleneck_matching_f2r9
+30	None	spatiotemporal_bottleneck_matching_f2r9

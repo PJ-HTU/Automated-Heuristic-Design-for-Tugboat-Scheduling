@@ -1,0 +1,95 @@
+-data: src\problems\mtrsp_vs\instances_model2_vs\VS_X_40_10_v3.json
+-current_solution:
+MTRSP-VS Solution:
+================================================================================
+Tugboat Routes (with transit speeds):
+  Tugboat 0: Depot -[Slow]-> Task10 -[Fast]-> Task12 -[Slow]-> Task18 -[Slow]-> Task26 -[Medium]-> Task33 -[Fast]-> Task37 -[Slow]-> Depot
+  Tugboat 1: Depot -[Medium]-> Task4 -[Slow]-> Task8 -[Medium]-> Task11 -[Slow]-> Task17 -[Slow]-> Task24 -[Slow]-> Task29 -[Fast]-> Task35 -[Slow]-> Task40 -[Slow]-> Depot
+  Tugboat 2: Depot -[Medium]-> Task5 -[Slow]-> Task15 -[Medium]-> Task21 -[Slow]-> Task23 -[Fast]-> Task28 -[Slow]-> Task36 -[Slow]-> Depot
+  Tugboat 3: Depot -[Slow]-> Task16 -[Medium]-> Task20 -[Slow]-> Task32 -[Fast]-> Task34 -[Slow]-> Depot
+  Tugboat 4: Depot -[Slow]-> Task7 -[Medium]-> Task13 -[Slow]-> Task31 -[Fast]-> Task39 -[Slow]-> Depot
+  Tugboat 5: Depot -[Slow]-> Task9 -[Medium]-> Task19 -[Fast]-> Task25 -[Slow]-> Depot
+  Tugboat 6: Not used
+  Tugboat 7: Not used
+  Tugboat 8: Not used
+  Tugboat 9: Not used
+
+Task Assignments (with service speeds and start times):
+  Task 4: [Tugboat1] at 2.15h, Service Speed: Slow
+  Task 5: [Tugboat2] at 2.70h, Service Speed: Slow
+  Task 7: [Tugboat4] at 3.80h, Service Speed: Slow
+  Task 8: [Tugboat1] at 4.35h, Service Speed: Slow
+  Task 9: [Tugboat5] at 4.90h, Service Speed: Slow
+  Task 10: [Tugboat0] at 5.45h, Service Speed: Slow
+  Task 11: [Tugboat1] at 6.55h, Service Speed: Slow
+  Task 12: [Tugboat0] at 7.00h, Service Speed: Slow
+  Task 13: [Tugboat4] at 7.43h, Service Speed: Slow
+  Task 15: [Tugboat2] at 8.20h, Service Speed: Slow
+  Task 16: [Tugboat3] at 8.75h, Service Speed: Slow
+  Task 17: [Tugboat1] at 9.30h, Service Speed: Slow
+  Task 18: [Tugboat0] at 9.85h, Service Speed: Slow
+  Task 19: [Tugboat5] at 10.40h, Service Speed: Slow
+  Task 20: [Tugboat3] at 10.95h, Service Speed: Slow
+  Task 21: [Tugboat2] at 11.50h, Service Speed: Slow
+  Task 23: [Tugboat2] at 13.02h, Service Speed: Slow
+  Task 24: [Tugboat1] at 13.15h, Service Speed: Slow
+  Task 25: [Tugboat5] at 13.72h, Service Speed: Slow
+  Task 26: [Tugboat0] at 14.25h, Service Speed: Slow
+  Task 28: [Tugboat2] at 15.38h, Service Speed: Slow
+  Task 29: [Tugboat1] at 15.90h, Service Speed: Slow
+  Task 31: [Tugboat4] at 17.00h, Service Speed: Slow
+  Task 32: [Tugboat3] at 17.55h, Service Speed: Slow
+  Task 33: [Tugboat0] at 18.25h, Service Speed: Slow
+  Task 34: [Tugboat3] at 19.10h, Service Speed: Slow
+  Task 35: [Tugboat1] at 19.39h, Service Speed: Slow
+  Task 36: [Tugboat2] at 19.75h, Service Speed: Slow
+  Task 37: [Tugboat0] at 20.73h, Service Speed: Slow
+  Task 39: [Tugboat4] at 21.40h, Service Speed: Slow
+  Task 40: [Tugboat1] at 22.46h, Service Speed: Slow
+================================================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 929442.0945958188
+-trajectory:
+operation_id	operator	heuristic
+0	InsertTaskOperator(tugboat_ids=[0], positions=[0], transit_speeds_to=[0], transit_speeds_from=[0], task_id=10, start_time=5.45, service_speed=0)	cheapest_fuel_insertion_9808
+1	InsertTaskOperator(tugboat_ids=[0], positions=[1], transit_speeds_to=[2], transit_speeds_from=[0], task_id=12, start_time=7.000534034655195, service_speed=0)	cheapest_fuel_insertion_9808
+2	InsertTaskOperator(tugboat_ids=[1], positions=[0], transit_speeds_to=[0], transit_speeds_from=[0], task_id=8, start_time=4.35, service_speed=0)	cheapest_fuel_insertion_9808
+3	InsertTaskOperator(tugboat_ids=[0], positions=[2], transit_speeds_to=[0], transit_speeds_from=[0], task_id=18, start_time=9.85, service_speed=0)	cheapest_fuel_insertion_9808
+4	InsertTaskOperator(tugboat_ids=[1], positions=[1], transit_speeds_to=[0], transit_speeds_from=[0], task_id=17, start_time=9.3, service_speed=0)	cheapest_fuel_insertion_9808
+5	InsertTaskOperator(tugboat_ids=[0], positions=[3], transit_speeds_to=[0], transit_speeds_from=[0], task_id=26, start_time=14.25, service_speed=0)	cheapest_fuel_insertion_9808
+6	InsertTaskOperator(tugboat_ids=[2], positions=[0], transit_speeds_to=[0], transit_speeds_from=[0], task_id=15, start_time=8.2, service_speed=0)	cheapest_fuel_insertion_9808
+7	InsertTaskOperator(tugboat_ids=[1], positions=[2], transit_speeds_to=[0], transit_speeds_from=[0], task_id=24, start_time=13.15, service_speed=0)	cheapest_fuel_insertion_9808
+8	InsertTaskOperator(tugboat_ids=[0], positions=[4], transit_speeds_to=[1], transit_speeds_from=[0], task_id=33, start_time=18.24830041089351, service_speed=0)	cheapest_fuel_insertion_9808
+9	InsertTaskOperator(tugboat_ids=[1], positions=[0], transit_speeds_to=[1], transit_speeds_from=[0], task_id=4, start_time=2.15, service_speed=0)	cheapest_fuel_insertion_9808
+10	InsertTaskOperator(tugboat_ids=[2], positions=[1], transit_speeds_to=[1], transit_speeds_from=[0], task_id=21, start_time=11.5, service_speed=0)	cheapest_fuel_insertion_9808
+11	InsertTaskOperator(tugboat_ids=[1], positions=[4], transit_speeds_to=[0], transit_speeds_from=[0], task_id=29, start_time=15.9, service_speed=0)	cheapest_fuel_insertion_9808
+12	InsertTaskOperator(tugboat_ids=[2], positions=[2], transit_speeds_to=[0], transit_speeds_from=[0], task_id=23, start_time=13.016356945250694, service_speed=0)	cheapest_fuel_insertion_9808
+13	InsertTaskOperator(tugboat_ids=[3], positions=[0], transit_speeds_to=[0], transit_speeds_from=[0], task_id=16, start_time=8.75, service_speed=0)	cheapest_fuel_insertion_9808
+14	InsertTaskOperator(tugboat_ids=[1], positions=[2], transit_speeds_to=[1], transit_speeds_from=[0], task_id=11, start_time=6.552223786900262, service_speed=0)	cheapest_fuel_insertion_9808
+15	InsertTaskOperator(tugboat_ids=[1], positions=[6], transit_speeds_to=[2], transit_speeds_from=[0], task_id=35, start_time=19.38625039248151, service_speed=0)	cheapest_fuel_insertion_9808
+16	InsertTaskOperator(tugboat_ids=[2], positions=[0], transit_speeds_to=[1], transit_speeds_from=[0], task_id=5, start_time=2.7, service_speed=0)	cheapest_fuel_insertion_9808
+17	InsertTaskOperator(tugboat_ids=[2], positions=[4], transit_speeds_to=[0], transit_speeds_from=[0], task_id=36, start_time=19.75, service_speed=0)	cheapest_fuel_insertion_9808
+18	InsertTaskOperator(tugboat_ids=[3], positions=[1], transit_speeds_to=[0], transit_speeds_from=[0], task_id=32, start_time=17.55, service_speed=0)	cheapest_fuel_insertion_9808
+19	InsertTaskOperator(tugboat_ids=[0], positions=[5], transit_speeds_to=[2], transit_speeds_from=[0], task_id=37, start_time=20.727394784157582, service_speed=0)	cheapest_fuel_insertion_9808
+20	InsertTaskOperator(tugboat_ids=[3], positions=[2], transit_speeds_to=[2], transit_speeds_from=[0], task_id=34, start_time=19.102462164612668, service_speed=0)	cheapest_fuel_insertion_9808
+21	InsertTaskOperator(tugboat_ids=[4], positions=[0], transit_speeds_to=[0], transit_speeds_from=[0], task_id=31, start_time=17.0, service_speed=0)	cheapest_fuel_insertion_9808
+22	InsertTaskOperator(tugboat_ids=[4], positions=[0], transit_speeds_to=[0], transit_speeds_from=[0], task_id=7, start_time=3.8, service_speed=0)	cheapest_fuel_insertion_9808
+23	InsertTaskOperator(tugboat_ids=[3], positions=[1], transit_speeds_to=[1], transit_speeds_from=[0], task_id=20, start_time=10.95, service_speed=0)	cheapest_fuel_insertion_9808
+24	InsertTaskOperator(tugboat_ids=[2], positions=[4], transit_speeds_to=[2], transit_speeds_from=[0], task_id=28, start_time=15.378922210494208, service_speed=0)	cheapest_fuel_insertion_9808
+25	InsertTaskOperator(tugboat_ids=[1], positions=[7], transit_speeds_to=[0], transit_speeds_from=[0], task_id=40, start_time=22.464180950469142, service_speed=0)	cheapest_fuel_insertion_9808
+26	InsertTaskOperator(tugboat_ids=[4], positions=[1], transit_speeds_to=[1], transit_speeds_from=[0], task_id=13, start_time=7.428068310331092, service_speed=0)	cheapest_fuel_insertion_9808
+27	InsertTaskOperator(tugboat_ids=[5], positions=[0], transit_speeds_to=[0], transit_speeds_from=[0], task_id=9, start_time=4.9, service_speed=0)	cheapest_fuel_insertion_9808
+28	InsertTaskOperator(tugboat_ids=[5], positions=[1], transit_speeds_to=[1], transit_speeds_from=[0], task_id=19, start_time=10.4, service_speed=0)	cheapest_fuel_insertion_9808
+29	InsertTaskOperator(tugboat_ids=[4], positions=[3], transit_speeds_to=[2], transit_speeds_from=[0], task_id=39, start_time=21.4, service_speed=0)	cheapest_fuel_insertion_9808
+30	InsertTaskOperator(tugboat_ids=[5], positions=[2], transit_speeds_to=[2], transit_speeds_from=[0], task_id=25, start_time=13.718114573125781, service_speed=0)	cheapest_fuel_insertion_9808
+31	None	cheapest_fuel_insertion_9808
+32	None	cheapest_fuel_insertion_9808
+33	None	cheapest_fuel_insertion_9808
+34	None	cheapest_fuel_insertion_9808
+35	None	cheapest_fuel_insertion_9808
+36	None	cheapest_fuel_insertion_9808
+37	None	cheapest_fuel_insertion_9808
+38	None	cheapest_fuel_insertion_9808
+39	None	cheapest_fuel_insertion_9808
+40	None	cheapest_fuel_insertion_9808

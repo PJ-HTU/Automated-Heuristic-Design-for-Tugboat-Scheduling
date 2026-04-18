@@ -1,0 +1,60 @@
+-data: output\mtrsp\data\test_data\M_30_7_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task30 -> Depot
+  Tugboat 1: Depot -> Task27 -> Depot
+  Tugboat 2: Depot -> Task5 -> Task26 -> Depot
+  Tugboat 3: Depot -> Task5 -> Task7 -> Task13 -> Task19 -> Task22 -> Task29 -> Depot
+  Tugboat 4: Depot -> Task30 -> Depot
+  Tugboat 5: Depot -> Task30 -> Depot
+  Tugboat 6: Depot -> Task5 -> Task29 -> Depot
+
+Task Assignments:
+  Task 5: Served by [Tugboat2, Tugboat3, Tugboat6] at 3.43h [COLLABORATIVE]
+  Task 7: Served by [Tugboat3] at 7.22h
+  Task 13: Served by [Tugboat3] at 11.78h
+  Task 19: Served by [Tugboat3] at 15.88h
+  Task 22: Served by [Tugboat3] at 18.35h
+  Task 26: Served by [Tugboat2] at 18.83h
+  Task 27: Served by [Tugboat1] at 19.57h
+  Task 29: Served by [Tugboat3, Tugboat6] at 22.11h [COLLABORATIVE]
+  Task 30: Served by [Tugboat0, Tugboat4, Tugboat5] at 21.43h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 240991.9346624
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0, 4, 5], task_id=30, start_time=21.43)	lookahead_flex_hybrid_k9p4
+1	AppendTaskOperator(tugboat_ids=[2, 3, 6], task_id=5, start_time=3.43)	lookahead_flex_hybrid_k9p4
+2	AppendTaskOperator(tugboat_ids=[3], task_id=7, start_time=7.217600000000001)	lookahead_flex_hybrid_k9p4
+3	AppendTaskOperator(tugboat_ids=[3], task_id=13, start_time=11.777700000000001)	lookahead_flex_hybrid_k9p4
+4	AppendTaskOperator(tugboat_ids=[3], task_id=19, start_time=15.8849)	lookahead_flex_hybrid_k9p4
+5	AppendTaskOperator(tugboat_ids=[3], task_id=22, start_time=18.3508)	lookahead_flex_hybrid_k9p4
+6	AppendTaskOperator(tugboat_ids=[3, 6], task_id=29, start_time=22.1079)	lookahead_flex_hybrid_k9p4
+7	AppendTaskOperator(tugboat_ids=[2], task_id=26, start_time=18.83)	lookahead_flex_hybrid_k9p4
+8	AppendTaskOperator(tugboat_ids=[1], task_id=27, start_time=19.57)	lookahead_flex_hybrid_k9p4
+9	None	lookahead_flex_hybrid_k9p4
+10	None	lookahead_flex_hybrid_k9p4
+11	None	lookahead_flex_hybrid_k9p4
+12	None	lookahead_flex_hybrid_k9p4
+13	None	lookahead_flex_hybrid_k9p4
+14	None	lookahead_flex_hybrid_k9p4
+15	None	lookahead_flex_hybrid_k9p4
+16	None	lookahead_flex_hybrid_k9p4
+17	None	lookahead_flex_hybrid_k9p4
+18	None	lookahead_flex_hybrid_k9p4
+19	None	lookahead_flex_hybrid_k9p4
+20	None	lookahead_flex_hybrid_k9p4
+21	None	lookahead_flex_hybrid_k9p4
+22	None	lookahead_flex_hybrid_k9p4
+23	None	lookahead_flex_hybrid_k9p4
+24	None	lookahead_flex_hybrid_k9p4
+25	None	lookahead_flex_hybrid_k9p4
+26	None	lookahead_flex_hybrid_k9p4
+27	None	lookahead_flex_hybrid_k9p4
+28	None	lookahead_flex_hybrid_k9p4
+29	None	lookahead_flex_hybrid_k9p4
+30	None	lookahead_flex_hybrid_k9p4

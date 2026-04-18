@@ -1,0 +1,79 @@
+-data: src\problems\mtrsp_vs\instances_model2_vs\VS_X_40_10_v3.json
+-current_solution:
+MTRSP-VS Solution:
+================================================================================
+Tugboat Routes (with transit speeds):
+  Tugboat 0: Depot -[Slow]-> Task27 -[Slow]-> Task37 -[Fast]-> Depot
+  Tugboat 1: Depot -[Slow]-> Task30 -[Slow]-> Depot
+  Tugboat 2: Depot -[Slow]-> Task14 -[Slow]-> Task22 -[Slow]-> Task29 -[Fast]-> Task35 -[Slow]-> Depot
+  Tugboat 3: Depot -[Fast]-> Task3 -[Slow]-> Task38 -[Fast]-> Depot
+  Tugboat 4: Depot -[Slow]-> Task14 -[Slow]-> Task22 -[Medium]-> Task25 -[Slow]-> Depot
+  Tugboat 5: Depot -[Slow]-> Task14 -[Slow]-> Task22 -[Medium]-> Task26 -[Medium]-> Task34 -[Slow]-> Depot
+  Tugboat 6: Depot -[Slow]-> Task27 -[Slow]-> Task33 -[Slow]-> Depot
+  Tugboat 7: Depot -[Fast]-> Task3 -[Fast]-> Task6 -[Slow]-> Task31 -[Slow]-> Depot
+  Tugboat 8: Depot -[Slow]-> Task30 -[Slow]-> Depot
+  Tugboat 9: Depot -[Fast]-> Task3 -[Fast]-> Task6 -[Slow]-> Task38 -[Fast]-> Depot
+
+Task Assignments (with service speeds and start times):
+  Task 3: [Tugboat3, Tugboat7, Tugboat9] at 1.60h, Service Speed: Slow [COLLABORATIVE]
+  Task 6: [Tugboat7, Tugboat9] at 3.49h, Service Speed: Slow [COLLABORATIVE]
+  Task 14: [Tugboat2, Tugboat4, Tugboat5] at 7.65h, Service Speed: Slow [COLLABORATIVE]
+  Task 22: [Tugboat2, Tugboat4, Tugboat5] at 12.05h, Service Speed: Slow [COLLABORATIVE]
+  Task 25: [Tugboat4] at 14.23h, Service Speed: Slow
+  Task 26: [Tugboat5] at 14.25h, Service Speed: Slow
+  Task 27: [Tugboat0, Tugboat6] at 14.80h, Service Speed: Slow [COLLABORATIVE]
+  Task 29: [Tugboat2] at 15.90h, Service Speed: Slow
+  Task 30: [Tugboat1, Tugboat8] at 16.45h, Service Speed: Slow [COLLABORATIVE]
+  Task 31: [Tugboat7] at 17.00h, Service Speed: Slow
+  Task 33: [Tugboat6] at 18.10h, Service Speed: Slow
+  Task 34: [Tugboat5] at 18.65h, Service Speed: Slow
+  Task 35: [Tugboat2] at 19.39h, Service Speed: Slow
+  Task 37: [Tugboat0] at 20.30h, Service Speed: Slow
+  Task 38: [Tugboat3, Tugboat9] at 20.85h, Service Speed: Slow [COLLABORATIVE]
+================================================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 2530590.999014887
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[2, 4, 5], transit_speeds_to=[0, 0, 0], transit_speeds_from=[0, 0, 0], task_id=14, start_time=7.65, service_speed=0)	fuel_efficient_dynamic_window_slack_v9r4
+1	AppendTaskOperator(tugboat_ids=[0, 6], transit_speeds_to=[0, 0], transit_speeds_from=[0, 0], task_id=27, start_time=14.8, service_speed=0)	fuel_efficient_dynamic_window_slack_v9r4
+2	AppendTaskOperator(tugboat_ids=[1, 8], transit_speeds_to=[0, 0], transit_speeds_from=[0, 0], task_id=30, start_time=16.45, service_speed=0)	fuel_efficient_dynamic_window_slack_v9r4
+3	AppendTaskOperator(tugboat_ids=[3, 7, 9], transit_speeds_to=[2, 2, 2], transit_speeds_from=[0, 0, 0], task_id=3, start_time=1.6, service_speed=0)	fuel_efficient_dynamic_window_slack_v9r4
+4	AppendTaskOperator(tugboat_ids=[2, 4, 5], transit_speeds_to=[0, 0, 0], transit_speeds_from=[0, 0, 0], task_id=22, start_time=12.05, service_speed=0)	fuel_efficient_dynamic_window_slack_v9r4
+5	AppendTaskOperator(tugboat_ids=[7, 9], transit_speeds_to=[2, 2], transit_speeds_from=[0, 0], task_id=6, start_time=3.4900181827974937, service_speed=0)	fuel_efficient_dynamic_window_slack_v9r4
+6	AppendTaskOperator(tugboat_ids=[4], transit_speeds_to=[1], transit_speeds_from=[0], task_id=25, start_time=14.22841351199041, service_speed=0)	fuel_efficient_dynamic_window_slack_v9r4
+7	AppendTaskOperator(tugboat_ids=[0], transit_speeds_to=[0], transit_speeds_from=[2], task_id=37, start_time=20.3, service_speed=0)	fuel_efficient_dynamic_window_slack_v9r4
+8	AppendTaskOperator(tugboat_ids=[6], transit_speeds_to=[0], transit_speeds_from=[0], task_id=33, start_time=18.1, service_speed=0)	fuel_efficient_dynamic_window_slack_v9r4
+9	AppendTaskOperator(tugboat_ids=[5], transit_speeds_to=[1], transit_speeds_from=[0], task_id=26, start_time=14.25, service_speed=0)	fuel_efficient_dynamic_window_slack_v9r4
+10	AppendTaskOperator(tugboat_ids=[3, 9], transit_speeds_to=[0, 0], transit_speeds_from=[2, 2], task_id=38, start_time=20.85, service_speed=0)	fuel_efficient_dynamic_window_slack_v9r4
+11	AppendTaskOperator(tugboat_ids=[2], transit_speeds_to=[0], transit_speeds_from=[0], task_id=29, start_time=15.9, service_speed=0)	fuel_efficient_dynamic_window_slack_v9r4
+12	AppendTaskOperator(tugboat_ids=[7], transit_speeds_to=[0], transit_speeds_from=[0], task_id=31, start_time=17.0, service_speed=0)	fuel_efficient_dynamic_window_slack_v9r4
+13	AppendTaskOperator(tugboat_ids=[5], transit_speeds_to=[1], transit_speeds_from=[0], task_id=34, start_time=18.65, service_speed=0)	fuel_efficient_dynamic_window_slack_v9r4
+14	AppendTaskOperator(tugboat_ids=[2], transit_speeds_to=[2], transit_speeds_from=[0], task_id=35, start_time=19.38625039248151, service_speed=0)	fuel_efficient_dynamic_window_slack_v9r4
+15	None	fuel_efficient_dynamic_window_slack_v9r4
+16	None	fuel_efficient_dynamic_window_slack_v9r4
+17	None	fuel_efficient_dynamic_window_slack_v9r4
+18	None	fuel_efficient_dynamic_window_slack_v9r4
+19	None	fuel_efficient_dynamic_window_slack_v9r4
+20	None	fuel_efficient_dynamic_window_slack_v9r4
+21	None	fuel_efficient_dynamic_window_slack_v9r4
+22	None	fuel_efficient_dynamic_window_slack_v9r4
+23	None	fuel_efficient_dynamic_window_slack_v9r4
+24	None	fuel_efficient_dynamic_window_slack_v9r4
+25	None	fuel_efficient_dynamic_window_slack_v9r4
+26	None	fuel_efficient_dynamic_window_slack_v9r4
+27	None	fuel_efficient_dynamic_window_slack_v9r4
+28	None	fuel_efficient_dynamic_window_slack_v9r4
+29	None	fuel_efficient_dynamic_window_slack_v9r4
+30	None	fuel_efficient_dynamic_window_slack_v9r4
+31	None	fuel_efficient_dynamic_window_slack_v9r4
+32	None	fuel_efficient_dynamic_window_slack_v9r4
+33	None	fuel_efficient_dynamic_window_slack_v9r4
+34	None	fuel_efficient_dynamic_window_slack_v9r4
+35	None	fuel_efficient_dynamic_window_slack_v9r4
+36	None	fuel_efficient_dynamic_window_slack_v9r4
+37	None	fuel_efficient_dynamic_window_slack_v9r4
+38	None	fuel_efficient_dynamic_window_slack_v9r4
+39	None	fuel_efficient_dynamic_window_slack_v9r4
+40	None	fuel_efficient_dynamic_window_slack_v9r4

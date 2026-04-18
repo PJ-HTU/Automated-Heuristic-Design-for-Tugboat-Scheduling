@@ -1,0 +1,42 @@
+-data: output\mtrsp\data\test_data\X_15_4_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task2 -> Task5 -> Task6 -> Task7 -> Task10 -> Task12 -> Depot
+  Tugboat 1: Depot -> Task2 -> Task5 -> Task6 -> Task9 -> Task12 -> Depot
+  Tugboat 2: Depot -> Task2 -> Task11 -> Task13 -> Depot
+  Tugboat 3: Depot -> Task2 -> Task11 -> Task13 -> Depot
+
+Task Assignments:
+  Task 2: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 1.98h [COLLABORATIVE]
+  Task 5: Served by [Tugboat0, Tugboat1] at 6.37h [COLLABORATIVE]
+  Task 6: Served by [Tugboat0, Tugboat1] at 8.66h [COLLABORATIVE]
+  Task 7: Served by [Tugboat0] at 10.46h
+  Task 9: Served by [Tugboat1] at 12.23h
+  Task 10: Served by [Tugboat0] at 14.21h
+  Task 11: Served by [Tugboat2, Tugboat3] at 15.17h [COLLABORATIVE]
+  Task 12: Served by [Tugboat0, Tugboat1] at 17.44h [COLLABORATIVE]
+  Task 13: Served by [Tugboat2, Tugboat3] at 18.42h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 95695.1386796
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0, 1, 2, 3], task_id=2, start_time=1.982)	adaptive_resource_matching_v3n8
+1	AppendTaskOperator(tugboat_ids=[0, 1], task_id=5, start_time=6.37)	adaptive_resource_matching_v3n8
+2	AppendTaskOperator(tugboat_ids=[0, 1], task_id=6, start_time=8.6645)	adaptive_resource_matching_v3n8
+3	AppendTaskOperator(tugboat_ids=[0], task_id=7, start_time=10.4626)	adaptive_resource_matching_v3n8
+4	AppendTaskOperator(tugboat_ids=[0], task_id=10, start_time=14.2077)	adaptive_resource_matching_v3n8
+5	AppendTaskOperator(tugboat_ids=[1], task_id=9, start_time=12.23)	adaptive_resource_matching_v3n8
+6	AppendTaskOperator(tugboat_ids=[0, 1], task_id=12, start_time=17.4415)	adaptive_resource_matching_v3n8
+7	AppendTaskOperator(tugboat_ids=[2, 3], task_id=11, start_time=15.17)	adaptive_resource_matching_v3n8
+8	AppendTaskOperator(tugboat_ids=[2, 3], task_id=13, start_time=18.418200000000002)	adaptive_resource_matching_v3n8
+9	None	adaptive_resource_matching_v3n8
+10	None	adaptive_resource_matching_v3n8
+11	None	adaptive_resource_matching_v3n8
+12	None	adaptive_resource_matching_v3n8
+13	None	adaptive_resource_matching_v3n8
+14	None	adaptive_resource_matching_v3n8
+15	None	adaptive_resource_matching_v3n8

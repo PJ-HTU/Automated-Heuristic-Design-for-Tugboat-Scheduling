@@ -1,0 +1,66 @@
+-data: src\problems\mtrsp_vs\instances_model2_vs\VS_X_40_10_v3.json
+-current_solution:
+MTRSP-VS Solution:
+================================================================================
+Tugboat Routes (with transit speeds):
+  Tugboat 0: Depot -[Slow]-> Task9 -[Slow]-> Task13 -[Medium]-> Depot
+  Tugboat 1: Not used
+  Tugboat 2: Not used
+  Tugboat 3: Not used
+  Tugboat 4: Not used
+  Tugboat 5: Not used
+  Tugboat 6: Not used
+  Tugboat 7: Not used
+  Tugboat 8: Not used
+  Tugboat 9: Not used
+
+Task Assignments (with service speeds and start times):
+  Task 9: [Tugboat0] at 4.90h, Service Speed: Slow
+  Task 13: [Tugboat0] at 7.17h, Service Speed: Slow
+================================================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 3801471.6206227355
+-trajectory:
+operation_id	operator	heuristic
+0	InsertTaskOperator(tugboat_ids=[0], positions=[0], transit_speeds_to=[0], transit_speeds_from=[1], task_id=9, start_time=4.9, service_speed=0)	slack_based_multi_tug_regret_insertion_b7a2
+1	InsertTaskOperator(tugboat_ids=[0], positions=[1], transit_speeds_to=[0], transit_speeds_from=[1], task_id=13, start_time=7.166962382119672, service_speed=0)	slack_based_multi_tug_regret_insertion_b7a2
+2	None	slack_based_multi_tug_regret_insertion_b7a2
+3	None	slack_based_multi_tug_regret_insertion_b7a2
+4	None	slack_based_multi_tug_regret_insertion_b7a2
+5	None	slack_based_multi_tug_regret_insertion_b7a2
+6	None	slack_based_multi_tug_regret_insertion_b7a2
+7	None	slack_based_multi_tug_regret_insertion_b7a2
+8	None	slack_based_multi_tug_regret_insertion_b7a2
+9	None	slack_based_multi_tug_regret_insertion_b7a2
+10	None	slack_based_multi_tug_regret_insertion_b7a2
+11	None	slack_based_multi_tug_regret_insertion_b7a2
+12	None	slack_based_multi_tug_regret_insertion_b7a2
+13	None	slack_based_multi_tug_regret_insertion_b7a2
+14	None	slack_based_multi_tug_regret_insertion_b7a2
+15	None	slack_based_multi_tug_regret_insertion_b7a2
+16	None	slack_based_multi_tug_regret_insertion_b7a2
+17	None	slack_based_multi_tug_regret_insertion_b7a2
+18	None	slack_based_multi_tug_regret_insertion_b7a2
+19	None	slack_based_multi_tug_regret_insertion_b7a2
+20	None	slack_based_multi_tug_regret_insertion_b7a2
+21	None	slack_based_multi_tug_regret_insertion_b7a2
+22	None	slack_based_multi_tug_regret_insertion_b7a2
+23	None	slack_based_multi_tug_regret_insertion_b7a2
+24	None	slack_based_multi_tug_regret_insertion_b7a2
+25	None	slack_based_multi_tug_regret_insertion_b7a2
+26	None	slack_based_multi_tug_regret_insertion_b7a2
+27	None	slack_based_multi_tug_regret_insertion_b7a2
+28	None	slack_based_multi_tug_regret_insertion_b7a2
+29	None	slack_based_multi_tug_regret_insertion_b7a2
+30	None	slack_based_multi_tug_regret_insertion_b7a2
+31	None	slack_based_multi_tug_regret_insertion_b7a2
+32	None	slack_based_multi_tug_regret_insertion_b7a2
+33	None	slack_based_multi_tug_regret_insertion_b7a2
+34	None	slack_based_multi_tug_regret_insertion_b7a2
+35	None	slack_based_multi_tug_regret_insertion_b7a2
+36	None	slack_based_multi_tug_regret_insertion_b7a2
+37	None	slack_based_multi_tug_regret_insertion_b7a2
+38	None	slack_based_multi_tug_regret_insertion_b7a2
+39	None	slack_based_multi_tug_regret_insertion_b7a2
+40	None	slack_based_multi_tug_regret_insertion_b7a2

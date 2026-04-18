@@ -1,0 +1,72 @@
+-data: src\problems\mtrsp_vs\instances_model2_vs\VS_X_40_10_v3.json
+-current_solution:
+MTRSP-VS Solution:
+================================================================================
+Tugboat Routes (with transit speeds):
+  Tugboat 0: Not used
+  Tugboat 1: Depot -[Fast]-> Task10 -[Fast]-> Depot
+  Tugboat 2: Depot -[Fast]-> Task32 -[Fast]-> Depot
+  Tugboat 3: Depot -[Fast]-> Task37 -[Fast]-> Depot
+  Tugboat 4: Depot -[Fast]-> Task33 -[Fast]-> Depot
+  Tugboat 5: Depot -[Fast]-> Task38 -[Fast]-> Depot
+  Tugboat 6: Depot -[Fast]-> Task11 -[Fast]-> Depot
+  Tugboat 7: Depot -[Fast]-> Task5 -[Fast]-> Depot
+  Tugboat 8: Depot -[Fast]-> Task38 -[Fast]-> Depot
+  Tugboat 9: Depot -[Fast]-> Task9 -[Fast]-> Depot
+
+Task Assignments (with service speeds and start times):
+  Task 5: [Tugboat7] at 2.70h, Service Speed: Fast
+  Task 9: [Tugboat9] at 4.90h, Service Speed: Fast
+  Task 10: [Tugboat1] at 5.45h, Service Speed: Fast
+  Task 11: [Tugboat6] at 6.00h, Service Speed: Fast
+  Task 32: [Tugboat2] at 17.55h, Service Speed: Fast
+  Task 33: [Tugboat4] at 18.10h, Service Speed: Fast
+  Task 37: [Tugboat3] at 20.30h, Service Speed: Fast
+  Task 38: [Tugboat5, Tugboat8] at 20.85h, Service Speed: Fast [COLLABORATIVE]
+================================================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 3242744.44062485
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[2], transit_speeds_to=[2], transit_speeds_from=[2], task_id=32, start_time=17.55, service_speed=2)	max_tasks_fast_greedy_e07d
+1	AppendTaskOperator(tugboat_ids=[4], transit_speeds_to=[2], transit_speeds_from=[2], task_id=33, start_time=18.1, service_speed=2)	max_tasks_fast_greedy_e07d
+2	AppendTaskOperator(tugboat_ids=[3], transit_speeds_to=[2], transit_speeds_from=[2], task_id=37, start_time=20.3, service_speed=2)	max_tasks_fast_greedy_e07d
+3	AppendTaskOperator(tugboat_ids=[5, 8], transit_speeds_to=[2, 2], transit_speeds_from=[2, 2], task_id=38, start_time=20.85, service_speed=2)	max_tasks_fast_greedy_e07d
+4	AppendTaskOperator(tugboat_ids=[7], transit_speeds_to=[2], transit_speeds_from=[2], task_id=5, start_time=2.7, service_speed=2)	max_tasks_fast_greedy_e07d
+5	AppendTaskOperator(tugboat_ids=[9], transit_speeds_to=[2], transit_speeds_from=[2], task_id=9, start_time=4.9, service_speed=2)	max_tasks_fast_greedy_e07d
+6	AppendTaskOperator(tugboat_ids=[1], transit_speeds_to=[2], transit_speeds_from=[2], task_id=10, start_time=5.45, service_speed=2)	max_tasks_fast_greedy_e07d
+7	AppendTaskOperator(tugboat_ids=[6], transit_speeds_to=[2], transit_speeds_from=[2], task_id=11, start_time=6.0, service_speed=2)	max_tasks_fast_greedy_e07d
+8	None	max_tasks_fast_greedy_e07d
+9	None	max_tasks_fast_greedy_e07d
+10	None	max_tasks_fast_greedy_e07d
+11	None	max_tasks_fast_greedy_e07d
+12	None	max_tasks_fast_greedy_e07d
+13	None	max_tasks_fast_greedy_e07d
+14	None	max_tasks_fast_greedy_e07d
+15	None	max_tasks_fast_greedy_e07d
+16	None	max_tasks_fast_greedy_e07d
+17	None	max_tasks_fast_greedy_e07d
+18	None	max_tasks_fast_greedy_e07d
+19	None	max_tasks_fast_greedy_e07d
+20	None	max_tasks_fast_greedy_e07d
+21	None	max_tasks_fast_greedy_e07d
+22	None	max_tasks_fast_greedy_e07d
+23	None	max_tasks_fast_greedy_e07d
+24	None	max_tasks_fast_greedy_e07d
+25	None	max_tasks_fast_greedy_e07d
+26	None	max_tasks_fast_greedy_e07d
+27	None	max_tasks_fast_greedy_e07d
+28	None	max_tasks_fast_greedy_e07d
+29	None	max_tasks_fast_greedy_e07d
+30	None	max_tasks_fast_greedy_e07d
+31	None	max_tasks_fast_greedy_e07d
+32	None	max_tasks_fast_greedy_e07d
+33	None	max_tasks_fast_greedy_e07d
+34	None	max_tasks_fast_greedy_e07d
+35	None	max_tasks_fast_greedy_e07d
+36	None	max_tasks_fast_greedy_e07d
+37	None	max_tasks_fast_greedy_e07d
+38	None	max_tasks_fast_greedy_e07d
+39	None	max_tasks_fast_greedy_e07d
+40	None	max_tasks_fast_greedy_e07d

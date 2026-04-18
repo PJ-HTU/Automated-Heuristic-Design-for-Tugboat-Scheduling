@@ -1,0 +1,36 @@
+-data: output\mtrsp\data\test_data\X_15_4_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task15 -> Depot
+  Tugboat 1: Depot -> Task11 -> Depot
+  Tugboat 2: Depot -> Task11 -> Task14 -> Depot
+  Tugboat 3: Not used
+
+Task Assignments:
+  Task 11: Served by [Tugboat1, Tugboat2] at 15.17h [COLLABORATIVE]
+  Task 14: Served by [Tugboat2] at 19.57h
+  Task 15: Served by [Tugboat0] at 21.03h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 126889.6833473
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[1, 2], task_id=11, start_time=15.17)	adaptive_regret_lookahead_r4h2
+1	AppendTaskOperator(tugboat_ids=[2], task_id=14, start_time=19.57)	adaptive_regret_lookahead_r4h2
+2	AppendTaskOperator(tugboat_ids=[0], task_id=15, start_time=21.03)	adaptive_regret_lookahead_r4h2
+3	None	adaptive_regret_lookahead_r4h2
+4	None	adaptive_regret_lookahead_r4h2
+5	None	adaptive_regret_lookahead_r4h2
+6	None	adaptive_regret_lookahead_r4h2
+7	None	adaptive_regret_lookahead_r4h2
+8	None	adaptive_regret_lookahead_r4h2
+9	None	adaptive_regret_lookahead_r4h2
+10	None	adaptive_regret_lookahead_r4h2
+11	None	adaptive_regret_lookahead_r4h2
+12	None	adaptive_regret_lookahead_r4h2
+13	None	adaptive_regret_lookahead_r4h2
+14	None	adaptive_regret_lookahead_r4h2
+15	None	adaptive_regret_lookahead_r4h2

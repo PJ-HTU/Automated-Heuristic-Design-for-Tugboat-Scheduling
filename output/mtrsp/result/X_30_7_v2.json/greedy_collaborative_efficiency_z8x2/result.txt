@@ -1,0 +1,57 @@
+-data: output\mtrsp\data\test_data\X_30_7_v2.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task4 -> Task8 -> Depot
+  Tugboat 1: Depot -> Task4 -> Task9 -> Depot
+  Tugboat 2: Depot -> Task2 -> Task9 -> Depot
+  Tugboat 3: Depot -> Task2 -> Task9 -> Depot
+  Tugboat 4: Depot -> Task2 -> Task10 -> Depot
+  Tugboat 5: Depot -> Task7 -> Depot
+  Tugboat 6: Depot -> Task10 -> Depot
+
+Task Assignments:
+  Task 2: Served by [Tugboat2, Tugboat3, Tugboat4] at 1.93h [COLLABORATIVE]
+  Task 4: Served by [Tugboat0, Tugboat1] at 2.70h [COLLABORATIVE]
+  Task 7: Served by [Tugboat5] at 4.90h
+  Task 8: Served by [Tugboat0] at 5.63h
+  Task 9: Served by [Tugboat1, Tugboat2, Tugboat3] at 6.37h [COLLABORATIVE]
+  Task 10: Served by [Tugboat4, Tugboat6] at 7.10h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 263077.7486951
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0, 1], task_id=4, start_time=2.7)	greedy_collaborative_efficiency_z8x2
+1	AppendTaskOperator(tugboat_ids=[2, 3, 4], task_id=2, start_time=1.9349)	greedy_collaborative_efficiency_z8x2
+2	AppendTaskOperator(tugboat_ids=[5], task_id=7, start_time=4.9)	greedy_collaborative_efficiency_z8x2
+3	AppendTaskOperator(tugboat_ids=[0], task_id=8, start_time=5.63)	greedy_collaborative_efficiency_z8x2
+4	AppendTaskOperator(tugboat_ids=[1, 2, 3], task_id=9, start_time=6.37)	greedy_collaborative_efficiency_z8x2
+5	AppendTaskOperator(tugboat_ids=[4, 6], task_id=10, start_time=7.1)	greedy_collaborative_efficiency_z8x2
+6	None	greedy_collaborative_efficiency_z8x2
+7	None	greedy_collaborative_efficiency_z8x2
+8	None	greedy_collaborative_efficiency_z8x2
+9	None	greedy_collaborative_efficiency_z8x2
+10	None	greedy_collaborative_efficiency_z8x2
+11	None	greedy_collaborative_efficiency_z8x2
+12	None	greedy_collaborative_efficiency_z8x2
+13	None	greedy_collaborative_efficiency_z8x2
+14	None	greedy_collaborative_efficiency_z8x2
+15	None	greedy_collaborative_efficiency_z8x2
+16	None	greedy_collaborative_efficiency_z8x2
+17	None	greedy_collaborative_efficiency_z8x2
+18	None	greedy_collaborative_efficiency_z8x2
+19	None	greedy_collaborative_efficiency_z8x2
+20	None	greedy_collaborative_efficiency_z8x2
+21	None	greedy_collaborative_efficiency_z8x2
+22	None	greedy_collaborative_efficiency_z8x2
+23	None	greedy_collaborative_efficiency_z8x2
+24	None	greedy_collaborative_efficiency_z8x2
+25	None	greedy_collaborative_efficiency_z8x2
+26	None	greedy_collaborative_efficiency_z8x2
+27	None	greedy_collaborative_efficiency_z8x2
+28	None	greedy_collaborative_efficiency_z8x2
+29	None	greedy_collaborative_efficiency_z8x2
+30	None	greedy_collaborative_efficiency_z8x2

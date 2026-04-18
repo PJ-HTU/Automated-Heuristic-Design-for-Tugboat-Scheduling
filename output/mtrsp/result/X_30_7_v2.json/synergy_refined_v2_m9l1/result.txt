@@ -1,0 +1,65 @@
+-data: output\mtrsp\data\test_data\X_30_7_v2.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task2 -> Task12 -> Task17 -> Task22 -> Task26 -> Depot
+  Tugboat 1: Depot -> Task2 -> Task12 -> Task17 -> Task20 -> Task25 -> Depot
+  Tugboat 2: Depot -> Task2 -> Task18 -> Task23 -> Depot
+  Tugboat 3: Depot -> Task7 -> Task18 -> Task24 -> Depot
+  Tugboat 4: Depot -> Task8 -> Task16 -> Task21 -> Depot
+  Tugboat 5: Depot -> Task12 -> Task22 -> Task26 -> Depot
+  Tugboat 6: Depot -> Task12 -> Task22 -> Task26 -> Depot
+
+Task Assignments:
+  Task 2: Served by [Tugboat0, Tugboat1, Tugboat2] at 1.93h [COLLABORATIVE]
+  Task 7: Served by [Tugboat3] at 4.90h
+  Task 8: Served by [Tugboat4] at 5.63h
+  Task 12: Served by [Tugboat0, Tugboat1, Tugboat5, Tugboat6] at 8.57h [COLLABORATIVE]
+  Task 16: Served by [Tugboat4] at 11.50h
+  Task 17: Served by [Tugboat0, Tugboat1] at 12.36h [COLLABORATIVE]
+  Task 18: Served by [Tugboat2, Tugboat3] at 12.97h [COLLABORATIVE]
+  Task 20: Served by [Tugboat1] at 14.43h
+  Task 21: Served by [Tugboat4] at 15.17h
+  Task 22: Served by [Tugboat0, Tugboat5, Tugboat6] at 15.90h [COLLABORATIVE]
+  Task 23: Served by [Tugboat2] at 16.63h
+  Task 24: Served by [Tugboat3] at 17.38h
+  Task 25: Served by [Tugboat1] at 18.33h
+  Task 26: Served by [Tugboat0, Tugboat5, Tugboat6] at 18.83h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 213404.62154179998
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0, 1, 2], task_id=2, start_time=1.9349)	synergy_refined_v2_m9l1
+1	AppendTaskOperator(tugboat_ids=[3], task_id=7, start_time=4.9)	synergy_refined_v2_m9l1
+2	AppendTaskOperator(tugboat_ids=[4], task_id=8, start_time=5.63)	synergy_refined_v2_m9l1
+3	AppendTaskOperator(tugboat_ids=[0, 1, 5, 6], task_id=12, start_time=8.57)	synergy_refined_v2_m9l1
+4	AppendTaskOperator(tugboat_ids=[2, 3], task_id=18, start_time=12.97)	synergy_refined_v2_m9l1
+5	AppendTaskOperator(tugboat_ids=[4], task_id=16, start_time=11.5)	synergy_refined_v2_m9l1
+6	AppendTaskOperator(tugboat_ids=[0, 1], task_id=17, start_time=12.3636)	synergy_refined_v2_m9l1
+7	AppendTaskOperator(tugboat_ids=[0, 5, 6], task_id=22, start_time=15.9)	synergy_refined_v2_m9l1
+8	AppendTaskOperator(tugboat_ids=[1], task_id=20, start_time=14.43)	synergy_refined_v2_m9l1
+9	AppendTaskOperator(tugboat_ids=[4], task_id=21, start_time=15.17)	synergy_refined_v2_m9l1
+10	AppendTaskOperator(tugboat_ids=[1], task_id=25, start_time=18.3298)	synergy_refined_v2_m9l1
+11	AppendTaskOperator(tugboat_ids=[2], task_id=23, start_time=16.63)	synergy_refined_v2_m9l1
+12	AppendTaskOperator(tugboat_ids=[3], task_id=24, start_time=17.384900000000002)	synergy_refined_v2_m9l1
+13	AppendTaskOperator(tugboat_ids=[0, 5, 6], task_id=26, start_time=18.83)	synergy_refined_v2_m9l1
+14	None	synergy_refined_v2_m9l1
+15	None	synergy_refined_v2_m9l1
+16	None	synergy_refined_v2_m9l1
+17	None	synergy_refined_v2_m9l1
+18	None	synergy_refined_v2_m9l1
+19	None	synergy_refined_v2_m9l1
+20	None	synergy_refined_v2_m9l1
+21	None	synergy_refined_v2_m9l1
+22	None	synergy_refined_v2_m9l1
+23	None	synergy_refined_v2_m9l1
+24	None	synergy_refined_v2_m9l1
+25	None	synergy_refined_v2_m9l1
+26	None	synergy_refined_v2_m9l1
+27	None	synergy_refined_v2_m9l1
+28	None	synergy_refined_v2_m9l1
+29	None	synergy_refined_v2_m9l1
+30	None	synergy_refined_v2_m9l1

@@ -1,0 +1,48 @@
+-data: output\mtrsp\data\test_data\X_20_5_v2.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task4 -> Task10 -> Task12 -> Task19 -> Depot
+  Tugboat 1: Depot -> Task2 -> Task5 -> Task10 -> Task17 -> Depot
+  Tugboat 2: Depot -> Task1 -> Task5 -> Task20 -> Depot
+  Tugboat 3: Depot -> Task1 -> Task5 -> Task20 -> Depot
+  Tugboat 4: Depot -> Task1 -> Task10 -> Task12 -> Task17 -> Depot
+
+Task Assignments:
+  Task 1: Served by [Tugboat2, Tugboat3, Tugboat4] at 1.99h [COLLABORATIVE]
+  Task 2: Served by [Tugboat1] at 1.96h
+  Task 4: Served by [Tugboat0] at 3.80h
+  Task 5: Served by [Tugboat1, Tugboat2, Tugboat3] at 6.04h [COLLABORATIVE]
+  Task 10: Served by [Tugboat0, Tugboat1, Tugboat4] at 10.40h [COLLABORATIVE]
+  Task 12: Served by [Tugboat0, Tugboat4] at 13.36h [COLLABORATIVE]
+  Task 17: Served by [Tugboat1, Tugboat4] at 18.10h [COLLABORATIVE]
+  Task 19: Served by [Tugboat0] at 20.30h
+  Task 20: Served by [Tugboat2, Tugboat3] at 20.64h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 153737.779401
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[2, 3, 4], task_id=1, start_time=1.9913)	robust_adaptive_sync_v9p2
+1	AppendTaskOperator(tugboat_ids=[1], task_id=2, start_time=1.964)	robust_adaptive_sync_v9p2
+2	AppendTaskOperator(tugboat_ids=[1, 2, 3], task_id=5, start_time=6.0367)	robust_adaptive_sync_v9p2
+3	AppendTaskOperator(tugboat_ids=[2, 3], task_id=20, start_time=20.64)	robust_adaptive_sync_v9p2
+4	AppendTaskOperator(tugboat_ids=[0], task_id=4, start_time=3.8)	robust_adaptive_sync_v9p2
+5	AppendTaskOperator(tugboat_ids=[0, 1, 4], task_id=10, start_time=10.4)	robust_adaptive_sync_v9p2
+6	AppendTaskOperator(tugboat_ids=[0, 4], task_id=12, start_time=13.355500000000001)	robust_adaptive_sync_v9p2
+7	AppendTaskOperator(tugboat_ids=[0], task_id=19, start_time=20.3)	robust_adaptive_sync_v9p2
+8	AppendTaskOperator(tugboat_ids=[1, 4], task_id=17, start_time=18.1)	robust_adaptive_sync_v9p2
+9	None	robust_adaptive_sync_v9p2
+10	None	robust_adaptive_sync_v9p2
+11	None	robust_adaptive_sync_v9p2
+12	None	robust_adaptive_sync_v9p2
+13	None	robust_adaptive_sync_v9p2
+14	None	robust_adaptive_sync_v9p2
+15	None	robust_adaptive_sync_v9p2
+16	None	robust_adaptive_sync_v9p2
+17	None	robust_adaptive_sync_v9p2
+18	None	robust_adaptive_sync_v9p2
+19	None	robust_adaptive_sync_v9p2
+20	None	robust_adaptive_sync_v9p2

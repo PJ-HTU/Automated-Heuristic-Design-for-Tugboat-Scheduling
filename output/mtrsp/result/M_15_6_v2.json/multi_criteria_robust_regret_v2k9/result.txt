@@ -1,0 +1,47 @@
+-data: src\problems\mtrsp\instances\M_15_6_v2.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task9 -> Depot
+  Tugboat 1: Depot -> Task1 -> Task8 -> Task10 -> Task12 -> Task15 -> Depot
+  Tugboat 2: Depot -> Task9 -> Task11 -> Depot
+  Tugboat 3: Depot -> Task5 -> Task13 -> Task14 -> Depot
+  Tugboat 4: Depot -> Task8 -> Depot
+  Tugboat 5: Depot -> Task5 -> Task6 -> Task7 -> Task11 -> Depot
+
+Task Assignments:
+  Task 1: Served by [Tugboat1] at 1.72h
+  Task 5: Served by [Tugboat3, Tugboat5] at 6.37h [COLLABORATIVE]
+  Task 6: Served by [Tugboat5] at 9.80h
+  Task 7: Served by [Tugboat5] at 11.50h
+  Task 8: Served by [Tugboat1, Tugboat4] at 10.77h [COLLABORATIVE]
+  Task 9: Served by [Tugboat0, Tugboat2] at 12.23h [COLLABORATIVE]
+  Task 10: Served by [Tugboat1] at 14.46h
+  Task 11: Served by [Tugboat2, Tugboat5] at 15.17h [COLLABORATIVE]
+  Task 12: Served by [Tugboat1] at 17.36h
+  Task 13: Served by [Tugboat3] at 18.10h
+  Task 14: Served by [Tugboat3] at 19.64h
+  Task 15: Served by [Tugboat1] at 21.03h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 55352.815386400005
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[1], task_id=1, start_time=1.7153)	multi_criteria_robust_regret_v2k9
+1	AppendTaskOperator(tugboat_ids=[1, 4], task_id=8, start_time=10.77)	multi_criteria_robust_regret_v2k9
+2	AppendTaskOperator(tugboat_ids=[1], task_id=10, start_time=14.456100000000001)	multi_criteria_robust_regret_v2k9
+3	AppendTaskOperator(tugboat_ids=[1], task_id=12, start_time=17.3578)	multi_criteria_robust_regret_v2k9
+4	AppendTaskOperator(tugboat_ids=[3, 5], task_id=5, start_time=6.37)	multi_criteria_robust_regret_v2k9
+5	AppendTaskOperator(tugboat_ids=[0, 2], task_id=9, start_time=12.23)	multi_criteria_robust_regret_v2k9
+6	AppendTaskOperator(tugboat_ids=[5], task_id=6, start_time=9.798300000000001)	multi_criteria_robust_regret_v2k9
+7	AppendTaskOperator(tugboat_ids=[5], task_id=7, start_time=11.501500000000002)	multi_criteria_robust_regret_v2k9
+8	AppendTaskOperator(tugboat_ids=[2, 5], task_id=11, start_time=15.17)	multi_criteria_robust_regret_v2k9
+9	AppendTaskOperator(tugboat_ids=[1], task_id=15, start_time=21.03)	multi_criteria_robust_regret_v2k9
+10	AppendTaskOperator(tugboat_ids=[3], task_id=13, start_time=18.1)	multi_criteria_robust_regret_v2k9
+11	AppendTaskOperator(tugboat_ids=[3], task_id=14, start_time=19.644600000000004)	multi_criteria_robust_regret_v2k9
+12	None	multi_criteria_robust_regret_v2k9
+13	None	multi_criteria_robust_regret_v2k9
+14	None	multi_criteria_robust_regret_v2k9
+15	None	multi_criteria_robust_regret_v2k9

@@ -1,0 +1,73 @@
+-data: output\mtrsp\data\test_data\M_30_7_v2.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task1 -> Task4 -> Task15 -> Task16 -> Task25 -> Task26 -> Depot
+  Tugboat 1: Depot -> Task1 -> Task4 -> Task15 -> Task20 -> Task28 -> Depot
+  Tugboat 2: Depot -> Task3 -> Task9 -> Task10 -> Task16 -> Task18 -> Task28 -> Depot
+  Tugboat 3: Depot -> Task5 -> Task10 -> Task16 -> Task21 -> Task30 -> Depot
+  Tugboat 4: Depot -> Task2 -> Task9 -> Task16 -> Task23 -> Task27 -> Depot
+  Tugboat 5: Depot -> Task4 -> Task11 -> Task17 -> Task28 -> Depot
+  Tugboat 6: Depot -> Task4 -> Task14 -> Task22 -> Task28 -> Depot
+
+Task Assignments:
+  Task 1: Served by [Tugboat0, Tugboat1] at 1.45h [COLLABORATIVE]
+  Task 2: Served by [Tugboat4] at 2.22h
+  Task 3: Served by [Tugboat2] at 1.97h
+  Task 4: Served by [Tugboat0, Tugboat1, Tugboat5, Tugboat6] at 4.81h [COLLABORATIVE]
+  Task 5: Served by [Tugboat3] at 3.43h
+  Task 9: Served by [Tugboat2, Tugboat4] at 7.11h [COLLABORATIVE]
+  Task 10: Served by [Tugboat2, Tugboat3] at 8.50h [COLLABORATIVE]
+  Task 11: Served by [Tugboat5] at 8.77h
+  Task 14: Served by [Tugboat6] at 10.03h
+  Task 15: Served by [Tugboat0, Tugboat1] at 10.77h [COLLABORATIVE]
+  Task 16: Served by [Tugboat0, Tugboat2, Tugboat3, Tugboat4] at 12.21h [COLLABORATIVE]
+  Task 17: Served by [Tugboat5] at 13.96h
+  Task 18: Served by [Tugboat2] at 14.46h
+  Task 20: Served by [Tugboat1] at 14.43h
+  Task 21: Served by [Tugboat3] at 15.25h
+  Task 22: Served by [Tugboat6] at 15.90h
+  Task 23: Served by [Tugboat4] at 16.63h
+  Task 25: Served by [Tugboat0] at 18.10h
+  Task 26: Served by [Tugboat0] at 20.78h
+  Task 27: Served by [Tugboat4] at 20.28h
+  Task 28: Served by [Tugboat1, Tugboat2, Tugboat5, Tugboat6] at 20.30h [COLLABORATIVE]
+  Task 30: Served by [Tugboat3] at 21.65h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 148049.5885951
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0, 1], task_id=1, start_time=1.4456)	cluster_forward_schedule_m4x9
+1	AppendTaskOperator(tugboat_ids=[2], task_id=3, start_time=1.97)	cluster_forward_schedule_m4x9
+2	AppendTaskOperator(tugboat_ids=[3], task_id=5, start_time=3.43)	cluster_forward_schedule_m4x9
+3	AppendTaskOperator(tugboat_ids=[4], task_id=2, start_time=2.2169)	cluster_forward_schedule_m4x9
+4	AppendTaskOperator(tugboat_ids=[0, 1, 5, 6], task_id=4, start_time=4.8118)	cluster_forward_schedule_m4x9
+5	AppendTaskOperator(tugboat_ids=[2, 4], task_id=9, start_time=7.1061)	cluster_forward_schedule_m4x9
+6	AppendTaskOperator(tugboat_ids=[2, 3], task_id=10, start_time=8.498)	cluster_forward_schedule_m4x9
+7	AppendTaskOperator(tugboat_ids=[0, 1], task_id=15, start_time=10.77)	cluster_forward_schedule_m4x9
+8	AppendTaskOperator(tugboat_ids=[5], task_id=11, start_time=8.7669)	cluster_forward_schedule_m4x9
+9	AppendTaskOperator(tugboat_ids=[6], task_id=14, start_time=10.03)	cluster_forward_schedule_m4x9
+10	AppendTaskOperator(tugboat_ids=[0, 2, 3, 4], task_id=16, start_time=12.2078)	cluster_forward_schedule_m4x9
+11	AppendTaskOperator(tugboat_ids=[1], task_id=20, start_time=14.43)	cluster_forward_schedule_m4x9
+12	AppendTaskOperator(tugboat_ids=[5], task_id=17, start_time=13.9613)	cluster_forward_schedule_m4x9
+13	AppendTaskOperator(tugboat_ids=[6], task_id=22, start_time=15.9)	cluster_forward_schedule_m4x9
+14	AppendTaskOperator(tugboat_ids=[0], task_id=25, start_time=18.1)	cluster_forward_schedule_m4x9
+15	AppendTaskOperator(tugboat_ids=[2], task_id=18, start_time=14.4563)	cluster_forward_schedule_m4x9
+16	AppendTaskOperator(tugboat_ids=[3], task_id=21, start_time=15.252)	cluster_forward_schedule_m4x9
+17	AppendTaskOperator(tugboat_ids=[4], task_id=23, start_time=16.63)	cluster_forward_schedule_m4x9
+18	AppendTaskOperator(tugboat_ids=[1, 2, 5, 6], task_id=28, start_time=20.3)	cluster_forward_schedule_m4x9
+19	AppendTaskOperator(tugboat_ids=[3], task_id=30, start_time=21.65)	cluster_forward_schedule_m4x9
+20	AppendTaskOperator(tugboat_ids=[0], task_id=26, start_time=20.7833)	cluster_forward_schedule_m4x9
+21	AppendTaskOperator(tugboat_ids=[4], task_id=27, start_time=20.277299999999997)	cluster_forward_schedule_m4x9
+22	None	cluster_forward_schedule_m4x9
+23	None	cluster_forward_schedule_m4x9
+24	None	cluster_forward_schedule_m4x9
+25	None	cluster_forward_schedule_m4x9
+26	None	cluster_forward_schedule_m4x9
+27	None	cluster_forward_schedule_m4x9
+28	None	cluster_forward_schedule_m4x9
+29	None	cluster_forward_schedule_m4x9
+30	None	cluster_forward_schedule_m4x9

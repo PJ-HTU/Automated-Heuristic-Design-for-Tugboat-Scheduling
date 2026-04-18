@@ -1,0 +1,189 @@
+-data: src\problems\mtrsp\instances\M_80_25_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task17 -> Task18 -> Task36 -> Task65 -> Task70 -> Depot
+  Tugboat 1: Depot -> Task12 -> Task49 -> Task66 -> Depot
+  Tugboat 2: Depot -> Task16 -> Task32 -> Task51 -> Task50 -> Task74 -> Depot
+  Tugboat 3: Depot -> Task11 -> Task24 -> Task53 -> Task58 -> Task61 -> Task79 -> Depot
+  Tugboat 4: Depot -> Task11 -> Task24 -> Task35 -> Task69 -> Depot
+  Tugboat 5: Depot -> Task11 -> Task24 -> Task34 -> Task41 -> Task68 -> Depot
+  Tugboat 6: Depot -> Task10 -> Task19 -> Task43 -> Task64 -> Depot
+  Tugboat 7: Depot -> Task43 -> Task64 -> Depot
+  Tugboat 8: Depot -> Task15 -> Task22 -> Task39 -> Task48 -> Task63 -> Depot
+  Tugboat 9: Depot -> Task39 -> Task71 -> Depot
+  Tugboat 10: Depot -> Task9 -> Task33 -> Task67 -> Depot
+  Tugboat 11: Depot -> Task14 -> Task33 -> Task67 -> Depot
+  Tugboat 12: Depot -> Task2 -> Task20 -> Task54 -> Task60 -> Depot
+  Tugboat 13: Depot -> Task13 -> Task30 -> Task47 -> Task61 -> Depot
+  Tugboat 14: Depot -> Task27 -> Task40 -> Task52 -> Depot
+  Tugboat 15: Depot -> Task27 -> Task40 -> Task55 -> Depot
+  Tugboat 16: Depot -> Task27 -> Task29 -> Task45 -> Task59 -> Depot
+  Tugboat 17: Depot -> Task6 -> Task23 -> Task45 -> Task60 -> Depot
+  Tugboat 18: Depot -> Task3 -> Task31 -> Task37 -> Task56 -> Depot
+  Tugboat 19: Depot -> Task23 -> Task28 -> Task46 -> Task62 -> Depot
+  Tugboat 20: Depot -> Task5 -> Task28 -> Task42 -> Task57 -> Depot
+  Tugboat 21: Depot -> Task8 -> Task21 -> Task38 -> Depot
+  Tugboat 22: Depot -> Task8 -> Task25 -> Depot
+  Tugboat 23: Depot -> Task8 -> Depot
+  Tugboat 24: Depot -> Task7 -> Task44 -> Depot
+
+Task Assignments:
+  Task 2: Served by [Tugboat12] at 1.29h
+  Task 3: Served by [Tugboat18] at 3.40h
+  Task 5: Served by [Tugboat20] at 1.97h
+  Task 6: Served by [Tugboat17] at 2.25h
+  Task 7: Served by [Tugboat24] at 4.24h
+  Task 8: Served by [Tugboat21, Tugboat22, Tugboat23] at 2.96h [COLLABORATIVE]
+  Task 9: Served by [Tugboat10] at 2.70h
+  Task 10: Served by [Tugboat6] at 2.98h
+  Task 11: Served by [Tugboat3, Tugboat4, Tugboat5] at 3.25h [COLLABORATIVE]
+  Task 12: Served by [Tugboat1] at 3.53h
+  Task 13: Served by [Tugboat13] at 3.80h
+  Task 14: Served by [Tugboat11] at 4.08h
+  Task 15: Served by [Tugboat8] at 4.35h
+  Task 16: Served by [Tugboat2] at 4.62h
+  Task 17: Served by [Tugboat0] at 4.90h
+  Task 18: Served by [Tugboat0] at 7.61h
+  Task 19: Served by [Tugboat6] at 5.45h
+  Task 20: Served by [Tugboat12] at 5.73h
+  Task 21: Served by [Tugboat21] at 6.16h
+  Task 22: Served by [Tugboat8] at 7.60h
+  Task 23: Served by [Tugboat17, Tugboat19] at 6.55h [COLLABORATIVE]
+  Task 24: Served by [Tugboat3, Tugboat4, Tugboat5] at 6.83h [COLLABORATIVE]
+  Task 25: Served by [Tugboat22] at 7.10h
+  Task 27: Served by [Tugboat14, Tugboat15, Tugboat16] at 7.65h [COLLABORATIVE]
+  Task 28: Served by [Tugboat19, Tugboat20] at 8.16h [COLLABORATIVE]
+  Task 29: Served by [Tugboat16] at 9.85h
+  Task 30: Served by [Tugboat13] at 8.48h
+  Task 31: Served by [Tugboat18] at 8.75h
+  Task 32: Served by [Tugboat2] at 9.03h
+  Task 33: Served by [Tugboat10, Tugboat11] at 9.30h [COLLABORATIVE]
+  Task 34: Served by [Tugboat5] at 10.50h
+  Task 35: Served by [Tugboat4] at 11.76h
+  Task 36: Served by [Tugboat0] at 10.12h
+  Task 37: Served by [Tugboat18] at 11.39h
+  Task 38: Served by [Tugboat21] at 10.68h
+  Task 39: Served by [Tugboat8, Tugboat9] at 10.95h [COLLABORATIVE]
+  Task 40: Served by [Tugboat14, Tugboat15] at 11.41h [COLLABORATIVE]
+  Task 41: Served by [Tugboat5] at 13.16h
+  Task 42: Served by [Tugboat20] at 12.70h
+  Task 43: Served by [Tugboat6, Tugboat7] at 12.05h [COLLABORATIVE]
+  Task 44: Served by [Tugboat24] at 12.33h
+  Task 45: Served by [Tugboat16, Tugboat17] at 12.60h [COLLABORATIVE]
+  Task 46: Served by [Tugboat19] at 12.88h
+  Task 47: Served by [Tugboat13] at 13.15h
+  Task 48: Served by [Tugboat8] at 15.35h
+  Task 49: Served by [Tugboat1] at 13.70h
+  Task 50: Served by [Tugboat2] at 16.47h
+  Task 51: Served by [Tugboat2] at 14.25h
+  Task 52: Served by [Tugboat14] at 14.53h
+  Task 53: Served by [Tugboat3] at 14.80h
+  Task 54: Served by [Tugboat12] at 15.08h
+  Task 55: Served by [Tugboat15] at 15.85h
+  Task 56: Served by [Tugboat18] at 15.63h
+  Task 57: Served by [Tugboat20] at 17.89h
+  Task 58: Served by [Tugboat3] at 16.93h
+  Task 59: Served by [Tugboat16] at 16.45h
+  Task 60: Served by [Tugboat12, Tugboat17] at 17.92h [COLLABORATIVE]
+  Task 61: Served by [Tugboat3, Tugboat13] at 18.65h [COLLABORATIVE]
+  Task 62: Served by [Tugboat19] at 17.33h
+  Task 63: Served by [Tugboat8] at 18.07h
+  Task 64: Served by [Tugboat6, Tugboat7] at 17.83h [COLLABORATIVE]
+  Task 65: Served by [Tugboat0] at 18.10h
+  Task 66: Served by [Tugboat1] at 19.12h
+  Task 67: Served by [Tugboat10, Tugboat11] at 18.65h [COLLABORATIVE]
+  Task 68: Served by [Tugboat5] at 18.93h
+  Task 69: Served by [Tugboat4] at 19.20h
+  Task 70: Served by [Tugboat0] at 20.55h
+  Task 71: Served by [Tugboat9] at 19.75h
+  Task 74: Served by [Tugboat2] at 20.58h
+  Task 79: Served by [Tugboat3] at 21.39h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 292853.4916716
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0], task_id=17, start_time=4.9)	bottleneck_aware_dual_opportunity_r7p2
+1	AppendTaskOperator(tugboat_ids=[0], task_id=18, start_time=7.6108)	bottleneck_aware_dual_opportunity_r7p2
+2	AppendTaskOperator(tugboat_ids=[0], task_id=36, start_time=10.12)	bottleneck_aware_dual_opportunity_r7p2
+3	AppendTaskOperator(tugboat_ids=[0], task_id=65, start_time=18.1)	bottleneck_aware_dual_opportunity_r7p2
+4	AppendTaskOperator(tugboat_ids=[1], task_id=12, start_time=3.53)	bottleneck_aware_dual_opportunity_r7p2
+5	AppendTaskOperator(tugboat_ids=[1], task_id=49, start_time=13.7)	bottleneck_aware_dual_opportunity_r7p2
+6	AppendTaskOperator(tugboat_ids=[1], task_id=66, start_time=19.12)	bottleneck_aware_dual_opportunity_r7p2
+7	AppendTaskOperator(tugboat_ids=[2], task_id=16, start_time=4.62)	bottleneck_aware_dual_opportunity_r7p2
+8	AppendTaskOperator(tugboat_ids=[2], task_id=32, start_time=9.03)	bottleneck_aware_dual_opportunity_r7p2
+9	AppendTaskOperator(tugboat_ids=[2], task_id=51, start_time=14.25)	bottleneck_aware_dual_opportunity_r7p2
+10	AppendTaskOperator(tugboat_ids=[3, 4, 5], task_id=11, start_time=3.25)	bottleneck_aware_dual_opportunity_r7p2
+11	AppendTaskOperator(tugboat_ids=[0], task_id=70, start_time=20.551400000000005)	bottleneck_aware_dual_opportunity_r7p2
+12	AppendTaskOperator(tugboat_ids=[2], task_id=50, start_time=16.4711)	bottleneck_aware_dual_opportunity_r7p2
+13	AppendTaskOperator(tugboat_ids=[3, 4, 5], task_id=24, start_time=6.83)	bottleneck_aware_dual_opportunity_r7p2
+14	AppendTaskOperator(tugboat_ids=[3], task_id=53, start_time=14.8)	bottleneck_aware_dual_opportunity_r7p2
+15	AppendTaskOperator(tugboat_ids=[4], task_id=35, start_time=11.756400000000001)	bottleneck_aware_dual_opportunity_r7p2
+16	AppendTaskOperator(tugboat_ids=[4], task_id=69, start_time=19.2)	bottleneck_aware_dual_opportunity_r7p2
+17	AppendTaskOperator(tugboat_ids=[6], task_id=10, start_time=2.98)	bottleneck_aware_dual_opportunity_r7p2
+18	AppendTaskOperator(tugboat_ids=[3], task_id=58, start_time=16.9316)	bottleneck_aware_dual_opportunity_r7p2
+19	AppendTaskOperator(tugboat_ids=[5], task_id=34, start_time=10.495800000000001)	bottleneck_aware_dual_opportunity_r7p2
+20	AppendTaskOperator(tugboat_ids=[6], task_id=19, start_time=5.45)	bottleneck_aware_dual_opportunity_r7p2
+21	AppendTaskOperator(tugboat_ids=[6, 7], task_id=43, start_time=12.05)	bottleneck_aware_dual_opportunity_r7p2
+22	AppendTaskOperator(tugboat_ids=[8], task_id=15, start_time=4.35)	bottleneck_aware_dual_opportunity_r7p2
+23	AppendTaskOperator(tugboat_ids=[6, 7], task_id=64, start_time=17.83)	bottleneck_aware_dual_opportunity_r7p2
+24	AppendTaskOperator(tugboat_ids=[5], task_id=41, start_time=13.1613)	bottleneck_aware_dual_opportunity_r7p2
+25	AppendTaskOperator(tugboat_ids=[5], task_id=68, start_time=18.93)	bottleneck_aware_dual_opportunity_r7p2
+26	AppendTaskOperator(tugboat_ids=[8], task_id=22, start_time=7.598)	bottleneck_aware_dual_opportunity_r7p2
+27	AppendTaskOperator(tugboat_ids=[8, 9], task_id=39, start_time=10.95)	bottleneck_aware_dual_opportunity_r7p2
+28	AppendTaskOperator(tugboat_ids=[2], task_id=74, start_time=20.58)	bottleneck_aware_dual_opportunity_r7p2
+29	AppendTaskOperator(tugboat_ids=[10], task_id=9, start_time=2.7)	bottleneck_aware_dual_opportunity_r7p2
+30	AppendTaskOperator(tugboat_ids=[8], task_id=48, start_time=15.351099999999999)	bottleneck_aware_dual_opportunity_r7p2
+31	AppendTaskOperator(tugboat_ids=[11], task_id=14, start_time=4.08)	bottleneck_aware_dual_opportunity_r7p2
+32	AppendTaskOperator(tugboat_ids=[10, 11], task_id=33, start_time=9.3)	bottleneck_aware_dual_opportunity_r7p2
+33	AppendTaskOperator(tugboat_ids=[9], task_id=71, start_time=19.75)	bottleneck_aware_dual_opportunity_r7p2
+34	AppendTaskOperator(tugboat_ids=[12], task_id=2, start_time=1.2904)	bottleneck_aware_dual_opportunity_r7p2
+35	AppendTaskOperator(tugboat_ids=[12], task_id=20, start_time=5.73)	bottleneck_aware_dual_opportunity_r7p2
+36	AppendTaskOperator(tugboat_ids=[12], task_id=54, start_time=15.08)	bottleneck_aware_dual_opportunity_r7p2
+37	AppendTaskOperator(tugboat_ids=[10, 11], task_id=67, start_time=18.65)	bottleneck_aware_dual_opportunity_r7p2
+38	AppendTaskOperator(tugboat_ids=[13], task_id=13, start_time=3.8)	bottleneck_aware_dual_opportunity_r7p2
+39	AppendTaskOperator(tugboat_ids=[13], task_id=30, start_time=8.48)	bottleneck_aware_dual_opportunity_r7p2
+40	AppendTaskOperator(tugboat_ids=[13], task_id=47, start_time=13.15)	bottleneck_aware_dual_opportunity_r7p2
+41	AppendTaskOperator(tugboat_ids=[3, 13], task_id=61, start_time=18.653399999999998)	bottleneck_aware_dual_opportunity_r7p2
+42	AppendTaskOperator(tugboat_ids=[14, 15, 16], task_id=27, start_time=7.65)	bottleneck_aware_dual_opportunity_r7p2
+43	AppendTaskOperator(tugboat_ids=[14, 15], task_id=40, start_time=11.4122)	bottleneck_aware_dual_opportunity_r7p2
+44	AppendTaskOperator(tugboat_ids=[8], task_id=63, start_time=18.066)	bottleneck_aware_dual_opportunity_r7p2
+45	AppendTaskOperator(tugboat_ids=[16], task_id=29, start_time=9.8508)	bottleneck_aware_dual_opportunity_r7p2
+46	AppendTaskOperator(tugboat_ids=[17], task_id=6, start_time=2.2521)	bottleneck_aware_dual_opportunity_r7p2
+47	AppendTaskOperator(tugboat_ids=[14], task_id=52, start_time=14.53)	bottleneck_aware_dual_opportunity_r7p2
+48	AppendTaskOperator(tugboat_ids=[18], task_id=3, start_time=3.4025)	bottleneck_aware_dual_opportunity_r7p2
+49	AppendTaskOperator(tugboat_ids=[3], task_id=79, start_time=21.390099999999997)	bottleneck_aware_dual_opportunity_r7p2
+50	AppendTaskOperator(tugboat_ids=[18], task_id=31, start_time=8.75)	bottleneck_aware_dual_opportunity_r7p2
+51	AppendTaskOperator(tugboat_ids=[15], task_id=55, start_time=15.8473)	bottleneck_aware_dual_opportunity_r7p2
+52	AppendTaskOperator(tugboat_ids=[18], task_id=37, start_time=11.3871)	bottleneck_aware_dual_opportunity_r7p2
+53	AppendTaskOperator(tugboat_ids=[17, 19], task_id=23, start_time=6.55)	bottleneck_aware_dual_opportunity_r7p2
+54	AppendTaskOperator(tugboat_ids=[16, 17], task_id=45, start_time=12.6)	bottleneck_aware_dual_opportunity_r7p2
+55	AppendTaskOperator(tugboat_ids=[16], task_id=59, start_time=16.45)	bottleneck_aware_dual_opportunity_r7p2
+56	AppendTaskOperator(tugboat_ids=[20], task_id=5, start_time=1.9658)	bottleneck_aware_dual_opportunity_r7p2
+57	AppendTaskOperator(tugboat_ids=[19, 20], task_id=28, start_time=8.1641)	bottleneck_aware_dual_opportunity_r7p2
+58	AppendTaskOperator(tugboat_ids=[19], task_id=46, start_time=12.88)	bottleneck_aware_dual_opportunity_r7p2
+59	AppendTaskOperator(tugboat_ids=[21, 22, 23], task_id=8, start_time=2.9564)	bottleneck_aware_dual_opportunity_r7p2
+60	AppendTaskOperator(tugboat_ids=[21], task_id=21, start_time=6.1556)	bottleneck_aware_dual_opportunity_r7p2
+61	AppendTaskOperator(tugboat_ids=[12, 17], task_id=60, start_time=17.92)	bottleneck_aware_dual_opportunity_r7p2
+62	AppendTaskOperator(tugboat_ids=[21], task_id=38, start_time=10.68)	bottleneck_aware_dual_opportunity_r7p2
+63	AppendTaskOperator(tugboat_ids=[18], task_id=56, start_time=15.63)	bottleneck_aware_dual_opportunity_r7p2
+64	AppendTaskOperator(tugboat_ids=[22], task_id=25, start_time=7.1)	bottleneck_aware_dual_opportunity_r7p2
+65	AppendTaskOperator(tugboat_ids=[24], task_id=7, start_time=4.2395)	bottleneck_aware_dual_opportunity_r7p2
+66	AppendTaskOperator(tugboat_ids=[19], task_id=62, start_time=17.3347)	bottleneck_aware_dual_opportunity_r7p2
+67	AppendTaskOperator(tugboat_ids=[20], task_id=42, start_time=12.7034)	bottleneck_aware_dual_opportunity_r7p2
+68	AppendTaskOperator(tugboat_ids=[20], task_id=57, start_time=17.8857)	bottleneck_aware_dual_opportunity_r7p2
+69	AppendTaskOperator(tugboat_ids=[24], task_id=44, start_time=12.33)	bottleneck_aware_dual_opportunity_r7p2
+70	None	bottleneck_aware_dual_opportunity_r7p2
+71	None	bottleneck_aware_dual_opportunity_r7p2
+72	None	bottleneck_aware_dual_opportunity_r7p2
+73	None	bottleneck_aware_dual_opportunity_r7p2
+74	None	bottleneck_aware_dual_opportunity_r7p2
+75	None	bottleneck_aware_dual_opportunity_r7p2
+76	None	bottleneck_aware_dual_opportunity_r7p2
+77	None	bottleneck_aware_dual_opportunity_r7p2
+78	None	bottleneck_aware_dual_opportunity_r7p2
+79	None	bottleneck_aware_dual_opportunity_r7p2
+80	None	bottleneck_aware_dual_opportunity_r7p2

@@ -1,0 +1,44 @@
+-data: output\mtrsp\data\test_data\X_20_5_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task9 -> Task19 -> Depot
+  Tugboat 1: Depot -> Task1 -> Task16 -> Task19 -> Depot
+  Tugboat 2: Depot -> Task20 -> Depot
+  Tugboat 3: Depot -> Task20 -> Depot
+  Tugboat 4: Depot -> Task1 -> Task16 -> Task19 -> Depot
+
+Task Assignments:
+  Task 1: Served by [Tugboat1, Tugboat4] at 1.62h [COLLABORATIVE]
+  Task 9: Served by [Tugboat0] at 9.30h
+  Task 16: Served by [Tugboat1, Tugboat4] at 17.00h [COLLABORATIVE]
+  Task 19: Served by [Tugboat0, Tugboat1, Tugboat4] at 21.79h [COLLABORATIVE]
+  Task 20: Served by [Tugboat2, Tugboat3] at 20.64h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 176113.6462922
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[1, 4], task_id=1, start_time=1.6192)	stable_regret_adaptive_m9k4
+1	AppendTaskOperator(tugboat_ids=[0], task_id=9, start_time=9.3)	stable_regret_adaptive_m9k4
+2	AppendTaskOperator(tugboat_ids=[2, 3], task_id=20, start_time=20.64)	stable_regret_adaptive_m9k4
+3	AppendTaskOperator(tugboat_ids=[1, 4], task_id=16, start_time=17.0)	stable_regret_adaptive_m9k4
+4	AppendTaskOperator(tugboat_ids=[0, 1, 4], task_id=19, start_time=21.7946)	stable_regret_adaptive_m9k4
+5	None	stable_regret_adaptive_m9k4
+6	None	stable_regret_adaptive_m9k4
+7	None	stable_regret_adaptive_m9k4
+8	None	stable_regret_adaptive_m9k4
+9	None	stable_regret_adaptive_m9k4
+10	None	stable_regret_adaptive_m9k4
+11	None	stable_regret_adaptive_m9k4
+12	None	stable_regret_adaptive_m9k4
+13	None	stable_regret_adaptive_m9k4
+14	None	stable_regret_adaptive_m9k4
+15	None	stable_regret_adaptive_m9k4
+16	None	stable_regret_adaptive_m9k4
+17	None	stable_regret_adaptive_m9k4
+18	None	stable_regret_adaptive_m9k4
+19	None	stable_regret_adaptive_m9k4
+20	None	stable_regret_adaptive_m9k4

@@ -1,0 +1,65 @@
+-data: src\problems\mtrsp_vs\instances_model2_vs\VS_X_40_10_v3.json
+-current_solution:
+MTRSP-VS Solution:
+================================================================================
+Tugboat Routes (with transit speeds):
+  Tugboat 0: Not used
+  Tugboat 1: Not used
+  Tugboat 2: Not used
+  Tugboat 3: Not used
+  Tugboat 4: Not used
+  Tugboat 5: Not used
+  Tugboat 6: Not used
+  Tugboat 7: Not used
+  Tugboat 8: Not used
+  Tugboat 9: Not used
+
+Task Assignments (with service speeds and start times):
+  No tasks executed
+================================================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 4000000.0
+-trajectory:
+operation_id	operator	heuristic
+0	<src.util.util.time_window_density_greedy_3a9f.<locals>.AppendTaskOperator object at 0x0000014EC8AD2050>	time_window_density_greedy_3a9f
+1	<src.util.util.time_window_density_greedy_3a9f.<locals>.AppendTaskOperator object at 0x0000014EC8AD3850>	time_window_density_greedy_3a9f
+2	<src.util.util.time_window_density_greedy_3a9f.<locals>.AppendTaskOperator object at 0x0000014EC8AD13D0>	time_window_density_greedy_3a9f
+3	<src.util.util.time_window_density_greedy_3a9f.<locals>.AppendTaskOperator object at 0x0000014EC8AD2550>	time_window_density_greedy_3a9f
+4	<src.util.util.time_window_density_greedy_3a9f.<locals>.AppendTaskOperator object at 0x0000014EC8AD28D0>	time_window_density_greedy_3a9f
+5	<src.util.util.time_window_density_greedy_3a9f.<locals>.AppendTaskOperator object at 0x0000014EC8AD0990>	time_window_density_greedy_3a9f
+6	<src.util.util.time_window_density_greedy_3a9f.<locals>.AppendTaskOperator object at 0x0000014EC8AD0E50>	time_window_density_greedy_3a9f
+7	<src.util.util.time_window_density_greedy_3a9f.<locals>.AppendTaskOperator object at 0x0000014EC8AD0B90>	time_window_density_greedy_3a9f
+8	<src.util.util.time_window_density_greedy_3a9f.<locals>.AppendTaskOperator object at 0x0000014EC8AD2B10>	time_window_density_greedy_3a9f
+9	<src.util.util.time_window_density_greedy_3a9f.<locals>.AppendTaskOperator object at 0x0000014EC8AD2BD0>	time_window_density_greedy_3a9f
+10	<src.util.util.time_window_density_greedy_3a9f.<locals>.AppendTaskOperator object at 0x0000014EC8AD3A90>	time_window_density_greedy_3a9f
+11	<src.util.util.time_window_density_greedy_3a9f.<locals>.AppendTaskOperator object at 0x0000014EC8AD3690>	time_window_density_greedy_3a9f
+12	<src.util.util.time_window_density_greedy_3a9f.<locals>.AppendTaskOperator object at 0x0000014EC8AD2450>	time_window_density_greedy_3a9f
+13	<src.util.util.time_window_density_greedy_3a9f.<locals>.AppendTaskOperator object at 0x0000014EC8AD2410>	time_window_density_greedy_3a9f
+14	<src.util.util.time_window_density_greedy_3a9f.<locals>.AppendTaskOperator object at 0x0000014EC8AD0950>	time_window_density_greedy_3a9f
+15	<src.util.util.time_window_density_greedy_3a9f.<locals>.AppendTaskOperator object at 0x0000014EC8AD1AD0>	time_window_density_greedy_3a9f
+16	<src.util.util.time_window_density_greedy_3a9f.<locals>.AppendTaskOperator object at 0x0000014EC8AD3C90>	time_window_density_greedy_3a9f
+17	<src.util.util.time_window_density_greedy_3a9f.<locals>.AppendTaskOperator object at 0x0000014EC8AD2B50>	time_window_density_greedy_3a9f
+18	<src.util.util.time_window_density_greedy_3a9f.<locals>.AppendTaskOperator object at 0x0000014EC8AD2C50>	time_window_density_greedy_3a9f
+19	<src.util.util.time_window_density_greedy_3a9f.<locals>.AppendTaskOperator object at 0x0000014EC8AD1990>	time_window_density_greedy_3a9f
+20	<src.util.util.time_window_density_greedy_3a9f.<locals>.AppendTaskOperator object at 0x0000014EC8AD0A10>	time_window_density_greedy_3a9f
+21	<src.util.util.time_window_density_greedy_3a9f.<locals>.AppendTaskOperator object at 0x0000014EC8AD0510>	time_window_density_greedy_3a9f
+22	<src.util.util.time_window_density_greedy_3a9f.<locals>.AppendTaskOperator object at 0x0000014EC8AD05D0>	time_window_density_greedy_3a9f
+23	<src.util.util.time_window_density_greedy_3a9f.<locals>.AppendTaskOperator object at 0x0000014EC786DED0>	time_window_density_greedy_3a9f
+24	<src.util.util.time_window_density_greedy_3a9f.<locals>.AppendTaskOperator object at 0x0000014EC786C350>	time_window_density_greedy_3a9f
+25	<src.util.util.time_window_density_greedy_3a9f.<locals>.AppendTaskOperator object at 0x0000014EC8AD68D0>	time_window_density_greedy_3a9f
+26	<src.util.util.time_window_density_greedy_3a9f.<locals>.AppendTaskOperator object at 0x0000014EC76227D0>	time_window_density_greedy_3a9f
+27	<src.util.util.time_window_density_greedy_3a9f.<locals>.AppendTaskOperator object at 0x0000014EC7621610>	time_window_density_greedy_3a9f
+28	<src.util.util.time_window_density_greedy_3a9f.<locals>.AppendTaskOperator object at 0x0000014EC7620210>	time_window_density_greedy_3a9f
+29	<src.util.util.time_window_density_greedy_3a9f.<locals>.AppendTaskOperator object at 0x0000014EC76232D0>	time_window_density_greedy_3a9f
+30	<src.util.util.time_window_density_greedy_3a9f.<locals>.AppendTaskOperator object at 0x0000014EC76231D0>	time_window_density_greedy_3a9f
+31	<src.util.util.time_window_density_greedy_3a9f.<locals>.AppendTaskOperator object at 0x0000014EC7622010>	time_window_density_greedy_3a9f
+32	<src.util.util.time_window_density_greedy_3a9f.<locals>.AppendTaskOperator object at 0x0000014EC8A66F90>	time_window_density_greedy_3a9f
+33	<src.util.util.time_window_density_greedy_3a9f.<locals>.AppendTaskOperator object at 0x0000014EC8A65450>	time_window_density_greedy_3a9f
+34	<src.util.util.time_window_density_greedy_3a9f.<locals>.AppendTaskOperator object at 0x0000014EC8A66790>	time_window_density_greedy_3a9f
+35	<src.util.util.time_window_density_greedy_3a9f.<locals>.AppendTaskOperator object at 0x0000014EC8A64B90>	time_window_density_greedy_3a9f
+36	<src.util.util.time_window_density_greedy_3a9f.<locals>.AppendTaskOperator object at 0x0000014EC8B73990>	time_window_density_greedy_3a9f
+37	<src.util.util.time_window_density_greedy_3a9f.<locals>.AppendTaskOperator object at 0x0000014EC8B727D0>	time_window_density_greedy_3a9f
+38	<src.util.util.time_window_density_greedy_3a9f.<locals>.AppendTaskOperator object at 0x0000014EC8B72410>	time_window_density_greedy_3a9f
+39	<src.util.util.time_window_density_greedy_3a9f.<locals>.AppendTaskOperator object at 0x0000014EC8B71F90>	time_window_density_greedy_3a9f
+40	<src.util.util.time_window_density_greedy_3a9f.<locals>.AppendTaskOperator object at 0x0000014EC8B72390>	time_window_density_greedy_3a9f

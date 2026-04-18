@@ -1,0 +1,41 @@
+-data: output\mtrsp\data\test_data\M_15_4_v2.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task15 -> Depot
+  Tugboat 1: Depot -> Task2 -> Task4 -> Task5 -> Task7 -> Task11 -> Task14 -> Depot
+  Tugboat 2: Depot -> Task4 -> Task11 -> Task12 -> Depot
+  Tugboat 3: Depot -> Task15 -> Depot
+
+Task Assignments:
+  Task 2: Served by [Tugboat1] at 1.97h
+  Task 4: Served by [Tugboat1, Tugboat2] at 5.00h [COLLABORATIVE]
+  Task 5: Served by [Tugboat1] at 6.72h
+  Task 7: Served by [Tugboat1] at 9.30h
+  Task 11: Served by [Tugboat1, Tugboat2] at 15.17h [COLLABORATIVE]
+  Task 12: Served by [Tugboat2] at 17.77h
+  Task 14: Served by [Tugboat1] at 19.57h
+  Task 15: Served by [Tugboat0, Tugboat3] at 21.03h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 90665.802257
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0, 3], task_id=15, start_time=21.03)	robust_global_priority_p8n2
+1	AppendTaskOperator(tugboat_ids=[1], task_id=2, start_time=1.97)	robust_global_priority_p8n2
+2	AppendTaskOperator(tugboat_ids=[1, 2], task_id=4, start_time=5.0024999999999995)	robust_global_priority_p8n2
+3	AppendTaskOperator(tugboat_ids=[1], task_id=5, start_time=6.7238)	robust_global_priority_p8n2
+4	AppendTaskOperator(tugboat_ids=[1], task_id=7, start_time=9.3)	robust_global_priority_p8n2
+5	AppendTaskOperator(tugboat_ids=[1, 2], task_id=11, start_time=15.17)	robust_global_priority_p8n2
+6	AppendTaskOperator(tugboat_ids=[1], task_id=14, start_time=19.57)	robust_global_priority_p8n2
+7	AppendTaskOperator(tugboat_ids=[2], task_id=12, start_time=17.7666)	robust_global_priority_p8n2
+8	None	robust_global_priority_p8n2
+9	None	robust_global_priority_p8n2
+10	None	robust_global_priority_p8n2
+11	None	robust_global_priority_p8n2
+12	None	robust_global_priority_p8n2
+13	None	robust_global_priority_p8n2
+14	None	robust_global_priority_p8n2
+15	None	robust_global_priority_p8n2

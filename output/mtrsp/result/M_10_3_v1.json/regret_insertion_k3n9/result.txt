@@ -1,0 +1,36 @@
+-data: output\mtrsp\data\test_data\M_10_3_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task1 -> Task4 -> Task5 -> Task7 -> Task8 -> Task10 -> Depot
+  Tugboat 1: Depot -> Task2 -> Task3 -> Task4 -> Task7 -> Task9 -> Task10 -> Depot
+  Tugboat 2: Depot -> Task2 -> Task5 -> Task7 -> Task10 -> Depot
+
+Task Assignments:
+  Task 1: Served by [Tugboat0] at 1.32h
+  Task 2: Served by [Tugboat1, Tugboat2] at 2.70h [COLLABORATIVE]
+  Task 3: Served by [Tugboat1] at 4.90h
+  Task 4: Served by [Tugboat0, Tugboat1] at 7.10h [COLLABORATIVE]
+  Task 5: Served by [Tugboat0, Tugboat2] at 9.88h [COLLABORATIVE]
+  Task 7: Served by [Tugboat0, Tugboat1, Tugboat2] at 14.05h [COLLABORATIVE]
+  Task 8: Served by [Tugboat0] at 16.00h
+  Task 9: Served by [Tugboat1] at 18.10h
+  Task 10: Served by [Tugboat0, Tugboat1, Tugboat2] at 20.93h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 35841.85407860001
+-trajectory:
+operation_id	operator	heuristic
+0	InsertTaskOperator(tugboat_ids=[0], positions=[0], task_id=1, start_time=1.3164)	regret_insertion_k3n9
+1	InsertTaskOperator(tugboat_ids=[1, 2], positions=[0, 0], task_id=2, start_time=2.7)	regret_insertion_k3n9
+2	InsertTaskOperator(tugboat_ids=[1], positions=[1], task_id=3, start_time=4.9)	regret_insertion_k3n9
+3	InsertTaskOperator(tugboat_ids=[0, 1], positions=[1, 2], task_id=4, start_time=7.1)	regret_insertion_k3n9
+4	InsertTaskOperator(tugboat_ids=[2, 0], positions=[1, 2], task_id=5, start_time=9.884699999999999)	regret_insertion_k3n9
+5	InsertTaskOperator(tugboat_ids=[1, 0, 2], positions=[3, 3, 2], task_id=7, start_time=14.049599999999998)	regret_insertion_k3n9
+6	InsertTaskOperator(tugboat_ids=[0], positions=[4], task_id=8, start_time=15.995999999999997)	regret_insertion_k3n9
+7	InsertTaskOperator(tugboat_ids=[1], positions=[4], task_id=9, start_time=18.1)	regret_insertion_k3n9
+8	InsertTaskOperator(tugboat_ids=[0, 2, 1], positions=[5, 3, 5], task_id=10, start_time=20.9338)	regret_insertion_k3n9
+9	None	regret_insertion_k3n9
+10	None	regret_insertion_k3n9

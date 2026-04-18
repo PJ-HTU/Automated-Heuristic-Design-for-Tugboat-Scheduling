@@ -1,0 +1,58 @@
+-data: output\mtrsp\data\test_data\M_30_7_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task9 -> Task12 -> Task16 -> Task30 -> Depot
+  Tugboat 1: Depot -> Task9 -> Task12 -> Task30 -> Depot
+  Tugboat 2: Depot -> Task25 -> Depot
+  Tugboat 3: Depot -> Task2 -> Depot
+  Tugboat 4: Depot -> Task9 -> Task12 -> Task16 -> Task30 -> Depot
+  Tugboat 5: Depot -> Task9 -> Task12 -> Task16 -> Task30 -> Depot
+  Tugboat 6: Depot -> Task26 -> Depot
+
+Task Assignments:
+  Task 2: Served by [Tugboat3] at 2.00h
+  Task 9: Served by [Tugboat0, Tugboat1, Tugboat4, Tugboat5] at 6.37h [COLLABORATIVE]
+  Task 12: Served by [Tugboat0, Tugboat1, Tugboat4, Tugboat5] at 8.57h [COLLABORATIVE]
+  Task 16: Served by [Tugboat0, Tugboat4, Tugboat5] at 11.50h [COLLABORATIVE]
+  Task 25: Served by [Tugboat2] at 18.10h
+  Task 26: Served by [Tugboat6] at 18.83h
+  Task 30: Served by [Tugboat0, Tugboat1, Tugboat4, Tugboat5] at 21.43h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 266164.5110666
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0, 1, 4, 5], task_id=9, start_time=6.37)	adaptive_collaborative_priority_k9m2
+1	AppendTaskOperator(tugboat_ids=[0, 1, 4, 5], task_id=12, start_time=8.57)	adaptive_collaborative_priority_k9m2
+2	AppendTaskOperator(tugboat_ids=[0, 4, 5], task_id=16, start_time=11.5)	adaptive_collaborative_priority_k9m2
+3	AppendTaskOperator(tugboat_ids=[0, 1, 4, 5], task_id=30, start_time=21.43)	adaptive_collaborative_priority_k9m2
+4	AppendTaskOperator(tugboat_ids=[2], task_id=25, start_time=18.1)	adaptive_collaborative_priority_k9m2
+5	AppendTaskOperator(tugboat_ids=[6], task_id=26, start_time=18.83)	adaptive_collaborative_priority_k9m2
+6	AppendTaskOperator(tugboat_ids=[3], task_id=2, start_time=2.0032)	adaptive_collaborative_priority_k9m2
+7	None	adaptive_collaborative_priority_k9m2
+8	None	adaptive_collaborative_priority_k9m2
+9	None	adaptive_collaborative_priority_k9m2
+10	None	adaptive_collaborative_priority_k9m2
+11	None	adaptive_collaborative_priority_k9m2
+12	None	adaptive_collaborative_priority_k9m2
+13	None	adaptive_collaborative_priority_k9m2
+14	None	adaptive_collaborative_priority_k9m2
+15	None	adaptive_collaborative_priority_k9m2
+16	None	adaptive_collaborative_priority_k9m2
+17	None	adaptive_collaborative_priority_k9m2
+18	None	adaptive_collaborative_priority_k9m2
+19	None	adaptive_collaborative_priority_k9m2
+20	None	adaptive_collaborative_priority_k9m2
+21	None	adaptive_collaborative_priority_k9m2
+22	None	adaptive_collaborative_priority_k9m2
+23	None	adaptive_collaborative_priority_k9m2
+24	None	adaptive_collaborative_priority_k9m2
+25	None	adaptive_collaborative_priority_k9m2
+26	None	adaptive_collaborative_priority_k9m2
+27	None	adaptive_collaborative_priority_k9m2
+28	None	adaptive_collaborative_priority_k9m2
+29	None	adaptive_collaborative_priority_k9m2
+30	None	adaptive_collaborative_priority_k9m2

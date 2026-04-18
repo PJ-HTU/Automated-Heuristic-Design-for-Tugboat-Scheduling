@@ -1,0 +1,65 @@
+-data: src\problems\mtrsp_vs\instances_model2_vs\VS_X_40_10_v3.json
+-current_solution:
+MTRSP-VS Solution:
+================================================================================
+Tugboat Routes (with transit speeds):
+  Tugboat 0: Not used
+  Tugboat 1: Not used
+  Tugboat 2: Not used
+  Tugboat 3: Not used
+  Tugboat 4: Not used
+  Tugboat 5: Not used
+  Tugboat 6: Not used
+  Tugboat 7: Not used
+  Tugboat 8: Not used
+  Tugboat 9: Not used
+
+Task Assignments (with service speeds and start times):
+  No tasks executed
+================================================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 4000000.0
+-trajectory:
+operation_id	operator	heuristic
+0	<src.util.util.AppendTaskOperator object at 0x000001C61B5C7990>	greedy_multi_tug_sync_insertion_z7a9
+1	<src.util.util.AppendTaskOperator object at 0x000001C61BEE8190>	greedy_multi_tug_sync_insertion_z7a9
+2	<src.util.util.AppendTaskOperator object at 0x000001C61A03B590>	greedy_multi_tug_sync_insertion_z7a9
+3	<src.util.util.AppendTaskOperator object at 0x000001C61A039050>	greedy_multi_tug_sync_insertion_z7a9
+4	<src.util.util.AppendTaskOperator object at 0x000001C61A03A6D0>	greedy_multi_tug_sync_insertion_z7a9
+5	<src.util.util.AppendTaskOperator object at 0x000001C61A038610>	greedy_multi_tug_sync_insertion_z7a9
+6	<src.util.util.AppendTaskOperator object at 0x000001C61A03B6D0>	greedy_multi_tug_sync_insertion_z7a9
+7	<src.util.util.AppendTaskOperator object at 0x000001C61A03A890>	greedy_multi_tug_sync_insertion_z7a9
+8	<src.util.util.AppendTaskOperator object at 0x000001C61A03B3D0>	greedy_multi_tug_sync_insertion_z7a9
+9	<src.util.util.AppendTaskOperator object at 0x000001C61A038ED0>	greedy_multi_tug_sync_insertion_z7a9
+10	<src.util.util.AppendTaskOperator object at 0x000001C61A03B210>	greedy_multi_tug_sync_insertion_z7a9
+11	<src.util.util.AppendTaskOperator object at 0x000001C61B39FFD0>	greedy_multi_tug_sync_insertion_z7a9
+12	<src.util.util.AppendTaskOperator object at 0x000001C61A039E10>	greedy_multi_tug_sync_insertion_z7a9
+13	<src.util.util.AppendTaskOperator object at 0x000001C61BC2C550>	greedy_multi_tug_sync_insertion_z7a9
+14	<src.util.util.AppendTaskOperator object at 0x000001C61BC2D8D0>	greedy_multi_tug_sync_insertion_z7a9
+15	<src.util.util.AppendTaskOperator object at 0x000001C61BC2EED0>	greedy_multi_tug_sync_insertion_z7a9
+16	<src.util.util.AppendTaskOperator object at 0x000001C61BC2F710>	greedy_multi_tug_sync_insertion_z7a9
+17	<src.util.util.AppendTaskOperator object at 0x000001C61BC2FDD0>	greedy_multi_tug_sync_insertion_z7a9
+18	<src.util.util.AppendTaskOperator object at 0x000001C61BC2DF90>	greedy_multi_tug_sync_insertion_z7a9
+19	<src.util.util.AppendTaskOperator object at 0x000001C61B506D90>	greedy_multi_tug_sync_insertion_z7a9
+20	<src.util.util.AppendTaskOperator object at 0x000001C61B504910>	greedy_multi_tug_sync_insertion_z7a9
+21	<src.util.util.AppendTaskOperator object at 0x000001C61A175E90>	greedy_multi_tug_sync_insertion_z7a9
+22	<src.util.util.AppendTaskOperator object at 0x000001C61B58B690>	greedy_multi_tug_sync_insertion_z7a9
+23	<src.util.util.AppendTaskOperator object at 0x000001C61BEB3C90>	greedy_multi_tug_sync_insertion_z7a9
+24	<src.util.util.AppendTaskOperator object at 0x000001C61B82C3D0>	greedy_multi_tug_sync_insertion_z7a9
+25	<src.util.util.AppendTaskOperator object at 0x000001C61B82EE50>	greedy_multi_tug_sync_insertion_z7a9
+26	<src.util.util.AppendTaskOperator object at 0x000001C61B82FA90>	greedy_multi_tug_sync_insertion_z7a9
+27	<src.util.util.AppendTaskOperator object at 0x000001C61B82FB90>	greedy_multi_tug_sync_insertion_z7a9
+28	<src.util.util.AppendTaskOperator object at 0x000001C61B82D3D0>	greedy_multi_tug_sync_insertion_z7a9
+29	<src.util.util.AppendTaskOperator object at 0x000001C61B82F450>	greedy_multi_tug_sync_insertion_z7a9
+30	<src.util.util.AppendTaskOperator object at 0x000001C61B82D5D0>	greedy_multi_tug_sync_insertion_z7a9
+31	<src.util.util.AppendTaskOperator object at 0x000001C61B82DD10>	greedy_multi_tug_sync_insertion_z7a9
+32	<src.util.util.AppendTaskOperator object at 0x000001C61B82DE90>	greedy_multi_tug_sync_insertion_z7a9
+33	<src.util.util.AppendTaskOperator object at 0x000001C61B82C890>	greedy_multi_tug_sync_insertion_z7a9
+34	<src.util.util.AppendTaskOperator object at 0x000001C61B82E850>	greedy_multi_tug_sync_insertion_z7a9
+35	<src.util.util.AppendTaskOperator object at 0x000001C61B82C210>	greedy_multi_tug_sync_insertion_z7a9
+36	<src.util.util.AppendTaskOperator object at 0x000001C61B82F250>	greedy_multi_tug_sync_insertion_z7a9
+37	<src.util.util.AppendTaskOperator object at 0x000001C61BD1E3D0>	greedy_multi_tug_sync_insertion_z7a9
+38	<src.util.util.AppendTaskOperator object at 0x000001C61BD1C750>	greedy_multi_tug_sync_insertion_z7a9
+39	<src.util.util.AppendTaskOperator object at 0x000001C61BD1D990>	greedy_multi_tug_sync_insertion_z7a9
+40	<src.util.util.AppendTaskOperator object at 0x000001C61BD1DB90>	greedy_multi_tug_sync_insertion_z7a9

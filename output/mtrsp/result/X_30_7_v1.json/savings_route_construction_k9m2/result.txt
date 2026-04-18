@@ -1,0 +1,1354 @@
+-data: output\mtrsp\data\test_data\X_30_7_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Not used
+  Tugboat 1: Not used
+  Tugboat 2: Not used
+  Tugboat 3: Not used
+  Tugboat 4: Not used
+  Tugboat 5: Not used
+  Tugboat 6: Not used
+
+Task Assignments:
+  No tasks executed
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 300000.0
+-trajectory:
+operation_id	operator	heuristic
+0	MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task13 -> Task30 -> Depot
+  Tugboat 1: Depot -> Task13 -> Task30 -> Depot
+  Tugboat 2: Depot -> Task15 -> Task20 -> Depot
+  Tugboat 3: Depot -> Task8 -> Task14 -> Task22 -> Depot
+  Tugboat 4: Not used
+  Tugboat 5: Not used
+  Tugboat 6: Not used
+
+Task Assignments:
+  Task 1: Served by [Tugboat0, Tugboat1, Tugboat2] at 2.12h [COLLABORATIVE]
+  Task 2: Served by [Tugboat0, Tugboat1, Tugboat2] at 1.23h [COLLABORATIVE]
+  Task 3: Served by [Tugboat2] at 1.97h
+  Task 4: Served by [Tugboat0, Tugboat1, Tugboat2] at 2.70h [COLLABORATIVE]
+  Task 5: Served by [Tugboat0, Tugboat1, Tugboat2] at 3.43h [COLLABORATIVE]
+  Task 6: Served by [Tugboat0, Tugboat1, Tugboat2] at 4.17h [COLLABORATIVE]
+  Task 7: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 4.90h [COLLABORATIVE]
+  Task 8: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 5.63h [COLLABORATIVE]
+  Task 9: Served by [Tugboat0, Tugboat2] at 6.37h [COLLABORATIVE]
+  Task 10: Served by [Tugboat0, Tugboat1, Tugboat2] at 7.10h [COLLABORATIVE]
+  Task 11: Served by [Tugboat0, Tugboat1, Tugboat2] at 7.83h [COLLABORATIVE]
+  Task 12: Served by [Tugboat2] at 8.57h
+  Task 13: Served by [Tugboat0, Tugboat1, Tugboat2] at 9.30h [COLLABORATIVE]
+  Task 14: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 10.03h [COLLABORATIVE]
+  Task 15: Served by [Tugboat2] at 10.77h
+  Task 16: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 11.50h [COLLABORATIVE]
+  Task 17: Served by [Tugboat0, Tugboat1, Tugboat2] at 12.23h [COLLABORATIVE]
+  Task 18: Served by [Tugboat0, Tugboat2] at 12.97h [COLLABORATIVE]
+  Task 19: Served by [Tugboat0, Tugboat1, Tugboat2] at 13.70h [COLLABORATIVE]
+  Task 20: Served by [Tugboat2] at 14.43h
+  Task 21: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 15.61h [COLLABORATIVE]
+  Task 22: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 15.90h [COLLABORATIVE]
+  Task 23: Served by [Tugboat0, Tugboat2] at 16.63h [COLLABORATIVE]
+  Task 24: Served by [Tugboat0, Tugboat1, Tugboat2] at 17.37h [COLLABORATIVE]
+  Task 25: Served by [Tugboat2] at 18.10h
+  Task 26: Served by [Tugboat0, Tugboat1, Tugboat2] at 18.83h [COLLABORATIVE]
+  Task 27: Served by [Tugboat0, Tugboat1, Tugboat2] at 19.57h [COLLABORATIVE]
+  Task 28: Served by [Tugboat0, Tugboat1, Tugboat2] at 20.30h [COLLABORATIVE]
+  Task 29: Served by [Tugboat2] at 20.89h
+  Task 30: Served by [Tugboat0, Tugboat1, Tugboat2] at 21.06h [COLLABORATIVE]
+============================================================	savings_route_construction_k9m2
+1	MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task13 -> Task30 -> Depot
+  Tugboat 1: Depot -> Task13 -> Task30 -> Depot
+  Tugboat 2: Depot -> Task15 -> Task20 -> Depot
+  Tugboat 3: Depot -> Task8 -> Task14 -> Task22 -> Depot
+  Tugboat 4: Not used
+  Tugboat 5: Not used
+  Tugboat 6: Not used
+
+Task Assignments:
+  Task 1: Served by [Tugboat0, Tugboat1, Tugboat2] at 2.12h [COLLABORATIVE]
+  Task 2: Served by [Tugboat0, Tugboat1, Tugboat2] at 1.23h [COLLABORATIVE]
+  Task 3: Served by [Tugboat2] at 1.97h
+  Task 4: Served by [Tugboat0, Tugboat1, Tugboat2] at 2.70h [COLLABORATIVE]
+  Task 5: Served by [Tugboat0, Tugboat1, Tugboat2] at 3.43h [COLLABORATIVE]
+  Task 6: Served by [Tugboat0, Tugboat1, Tugboat2] at 4.17h [COLLABORATIVE]
+  Task 7: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 4.90h [COLLABORATIVE]
+  Task 8: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 5.63h [COLLABORATIVE]
+  Task 9: Served by [Tugboat0, Tugboat2] at 6.37h [COLLABORATIVE]
+  Task 10: Served by [Tugboat0, Tugboat1, Tugboat2] at 7.10h [COLLABORATIVE]
+  Task 11: Served by [Tugboat0, Tugboat1, Tugboat2] at 7.83h [COLLABORATIVE]
+  Task 12: Served by [Tugboat2] at 8.57h
+  Task 13: Served by [Tugboat0, Tugboat1, Tugboat2] at 9.30h [COLLABORATIVE]
+  Task 14: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 10.03h [COLLABORATIVE]
+  Task 15: Served by [Tugboat2] at 10.77h
+  Task 16: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 11.50h [COLLABORATIVE]
+  Task 17: Served by [Tugboat0, Tugboat1, Tugboat2] at 12.23h [COLLABORATIVE]
+  Task 18: Served by [Tugboat0, Tugboat2] at 12.97h [COLLABORATIVE]
+  Task 19: Served by [Tugboat0, Tugboat1, Tugboat2] at 13.70h [COLLABORATIVE]
+  Task 20: Served by [Tugboat2] at 14.43h
+  Task 21: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 15.61h [COLLABORATIVE]
+  Task 22: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 15.90h [COLLABORATIVE]
+  Task 23: Served by [Tugboat0, Tugboat2] at 16.63h [COLLABORATIVE]
+  Task 24: Served by [Tugboat0, Tugboat1, Tugboat2] at 17.37h [COLLABORATIVE]
+  Task 25: Served by [Tugboat2] at 18.10h
+  Task 26: Served by [Tugboat0, Tugboat1, Tugboat2] at 18.83h [COLLABORATIVE]
+  Task 27: Served by [Tugboat0, Tugboat1, Tugboat2] at 19.57h [COLLABORATIVE]
+  Task 28: Served by [Tugboat0, Tugboat1, Tugboat2] at 20.30h [COLLABORATIVE]
+  Task 29: Served by [Tugboat2] at 20.89h
+  Task 30: Served by [Tugboat0, Tugboat1, Tugboat2] at 21.06h [COLLABORATIVE]
+============================================================	savings_route_construction_k9m2
+2	MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task13 -> Task30 -> Depot
+  Tugboat 1: Depot -> Task13 -> Task30 -> Depot
+  Tugboat 2: Depot -> Task15 -> Task20 -> Depot
+  Tugboat 3: Depot -> Task8 -> Task14 -> Task22 -> Depot
+  Tugboat 4: Not used
+  Tugboat 5: Not used
+  Tugboat 6: Not used
+
+Task Assignments:
+  Task 1: Served by [Tugboat0, Tugboat1, Tugboat2] at 2.12h [COLLABORATIVE]
+  Task 2: Served by [Tugboat0, Tugboat1, Tugboat2] at 1.23h [COLLABORATIVE]
+  Task 3: Served by [Tugboat2] at 1.97h
+  Task 4: Served by [Tugboat0, Tugboat1, Tugboat2] at 2.70h [COLLABORATIVE]
+  Task 5: Served by [Tugboat0, Tugboat1, Tugboat2] at 3.43h [COLLABORATIVE]
+  Task 6: Served by [Tugboat0, Tugboat1, Tugboat2] at 4.17h [COLLABORATIVE]
+  Task 7: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 4.90h [COLLABORATIVE]
+  Task 8: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 5.63h [COLLABORATIVE]
+  Task 9: Served by [Tugboat0, Tugboat2] at 6.37h [COLLABORATIVE]
+  Task 10: Served by [Tugboat0, Tugboat1, Tugboat2] at 7.10h [COLLABORATIVE]
+  Task 11: Served by [Tugboat0, Tugboat1, Tugboat2] at 7.83h [COLLABORATIVE]
+  Task 12: Served by [Tugboat2] at 8.57h
+  Task 13: Served by [Tugboat0, Tugboat1, Tugboat2] at 9.30h [COLLABORATIVE]
+  Task 14: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 10.03h [COLLABORATIVE]
+  Task 15: Served by [Tugboat2] at 10.77h
+  Task 16: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 11.50h [COLLABORATIVE]
+  Task 17: Served by [Tugboat0, Tugboat1, Tugboat2] at 12.23h [COLLABORATIVE]
+  Task 18: Served by [Tugboat0, Tugboat2] at 12.97h [COLLABORATIVE]
+  Task 19: Served by [Tugboat0, Tugboat1, Tugboat2] at 13.70h [COLLABORATIVE]
+  Task 20: Served by [Tugboat2] at 14.43h
+  Task 21: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 15.61h [COLLABORATIVE]
+  Task 22: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 15.90h [COLLABORATIVE]
+  Task 23: Served by [Tugboat0, Tugboat2] at 16.63h [COLLABORATIVE]
+  Task 24: Served by [Tugboat0, Tugboat1, Tugboat2] at 17.37h [COLLABORATIVE]
+  Task 25: Served by [Tugboat2] at 18.10h
+  Task 26: Served by [Tugboat0, Tugboat1, Tugboat2] at 18.83h [COLLABORATIVE]
+  Task 27: Served by [Tugboat0, Tugboat1, Tugboat2] at 19.57h [COLLABORATIVE]
+  Task 28: Served by [Tugboat0, Tugboat1, Tugboat2] at 20.30h [COLLABORATIVE]
+  Task 29: Served by [Tugboat2] at 20.89h
+  Task 30: Served by [Tugboat0, Tugboat1, Tugboat2] at 21.06h [COLLABORATIVE]
+============================================================	savings_route_construction_k9m2
+3	MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task13 -> Task30 -> Depot
+  Tugboat 1: Depot -> Task13 -> Task30 -> Depot
+  Tugboat 2: Depot -> Task15 -> Task20 -> Depot
+  Tugboat 3: Depot -> Task8 -> Task14 -> Task22 -> Depot
+  Tugboat 4: Not used
+  Tugboat 5: Not used
+  Tugboat 6: Not used
+
+Task Assignments:
+  Task 1: Served by [Tugboat0, Tugboat1, Tugboat2] at 2.12h [COLLABORATIVE]
+  Task 2: Served by [Tugboat0, Tugboat1, Tugboat2] at 1.23h [COLLABORATIVE]
+  Task 3: Served by [Tugboat2] at 1.97h
+  Task 4: Served by [Tugboat0, Tugboat1, Tugboat2] at 2.70h [COLLABORATIVE]
+  Task 5: Served by [Tugboat0, Tugboat1, Tugboat2] at 3.43h [COLLABORATIVE]
+  Task 6: Served by [Tugboat0, Tugboat1, Tugboat2] at 4.17h [COLLABORATIVE]
+  Task 7: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 4.90h [COLLABORATIVE]
+  Task 8: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 5.63h [COLLABORATIVE]
+  Task 9: Served by [Tugboat0, Tugboat2] at 6.37h [COLLABORATIVE]
+  Task 10: Served by [Tugboat0, Tugboat1, Tugboat2] at 7.10h [COLLABORATIVE]
+  Task 11: Served by [Tugboat0, Tugboat1, Tugboat2] at 7.83h [COLLABORATIVE]
+  Task 12: Served by [Tugboat2] at 8.57h
+  Task 13: Served by [Tugboat0, Tugboat1, Tugboat2] at 9.30h [COLLABORATIVE]
+  Task 14: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 10.03h [COLLABORATIVE]
+  Task 15: Served by [Tugboat2] at 10.77h
+  Task 16: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 11.50h [COLLABORATIVE]
+  Task 17: Served by [Tugboat0, Tugboat1, Tugboat2] at 12.23h [COLLABORATIVE]
+  Task 18: Served by [Tugboat0, Tugboat2] at 12.97h [COLLABORATIVE]
+  Task 19: Served by [Tugboat0, Tugboat1, Tugboat2] at 13.70h [COLLABORATIVE]
+  Task 20: Served by [Tugboat2] at 14.43h
+  Task 21: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 15.61h [COLLABORATIVE]
+  Task 22: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 15.90h [COLLABORATIVE]
+  Task 23: Served by [Tugboat0, Tugboat2] at 16.63h [COLLABORATIVE]
+  Task 24: Served by [Tugboat0, Tugboat1, Tugboat2] at 17.37h [COLLABORATIVE]
+  Task 25: Served by [Tugboat2] at 18.10h
+  Task 26: Served by [Tugboat0, Tugboat1, Tugboat2] at 18.83h [COLLABORATIVE]
+  Task 27: Served by [Tugboat0, Tugboat1, Tugboat2] at 19.57h [COLLABORATIVE]
+  Task 28: Served by [Tugboat0, Tugboat1, Tugboat2] at 20.30h [COLLABORATIVE]
+  Task 29: Served by [Tugboat2] at 20.89h
+  Task 30: Served by [Tugboat0, Tugboat1, Tugboat2] at 21.06h [COLLABORATIVE]
+============================================================	savings_route_construction_k9m2
+4	MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task13 -> Task30 -> Depot
+  Tugboat 1: Depot -> Task13 -> Task30 -> Depot
+  Tugboat 2: Depot -> Task15 -> Task20 -> Depot
+  Tugboat 3: Depot -> Task8 -> Task14 -> Task22 -> Depot
+  Tugboat 4: Not used
+  Tugboat 5: Not used
+  Tugboat 6: Not used
+
+Task Assignments:
+  Task 1: Served by [Tugboat0, Tugboat1, Tugboat2] at 2.12h [COLLABORATIVE]
+  Task 2: Served by [Tugboat0, Tugboat1, Tugboat2] at 1.23h [COLLABORATIVE]
+  Task 3: Served by [Tugboat2] at 1.97h
+  Task 4: Served by [Tugboat0, Tugboat1, Tugboat2] at 2.70h [COLLABORATIVE]
+  Task 5: Served by [Tugboat0, Tugboat1, Tugboat2] at 3.43h [COLLABORATIVE]
+  Task 6: Served by [Tugboat0, Tugboat1, Tugboat2] at 4.17h [COLLABORATIVE]
+  Task 7: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 4.90h [COLLABORATIVE]
+  Task 8: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 5.63h [COLLABORATIVE]
+  Task 9: Served by [Tugboat0, Tugboat2] at 6.37h [COLLABORATIVE]
+  Task 10: Served by [Tugboat0, Tugboat1, Tugboat2] at 7.10h [COLLABORATIVE]
+  Task 11: Served by [Tugboat0, Tugboat1, Tugboat2] at 7.83h [COLLABORATIVE]
+  Task 12: Served by [Tugboat2] at 8.57h
+  Task 13: Served by [Tugboat0, Tugboat1, Tugboat2] at 9.30h [COLLABORATIVE]
+  Task 14: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 10.03h [COLLABORATIVE]
+  Task 15: Served by [Tugboat2] at 10.77h
+  Task 16: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 11.50h [COLLABORATIVE]
+  Task 17: Served by [Tugboat0, Tugboat1, Tugboat2] at 12.23h [COLLABORATIVE]
+  Task 18: Served by [Tugboat0, Tugboat2] at 12.97h [COLLABORATIVE]
+  Task 19: Served by [Tugboat0, Tugboat1, Tugboat2] at 13.70h [COLLABORATIVE]
+  Task 20: Served by [Tugboat2] at 14.43h
+  Task 21: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 15.61h [COLLABORATIVE]
+  Task 22: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 15.90h [COLLABORATIVE]
+  Task 23: Served by [Tugboat0, Tugboat2] at 16.63h [COLLABORATIVE]
+  Task 24: Served by [Tugboat0, Tugboat1, Tugboat2] at 17.37h [COLLABORATIVE]
+  Task 25: Served by [Tugboat2] at 18.10h
+  Task 26: Served by [Tugboat0, Tugboat1, Tugboat2] at 18.83h [COLLABORATIVE]
+  Task 27: Served by [Tugboat0, Tugboat1, Tugboat2] at 19.57h [COLLABORATIVE]
+  Task 28: Served by [Tugboat0, Tugboat1, Tugboat2] at 20.30h [COLLABORATIVE]
+  Task 29: Served by [Tugboat2] at 20.89h
+  Task 30: Served by [Tugboat0, Tugboat1, Tugboat2] at 21.06h [COLLABORATIVE]
+============================================================	savings_route_construction_k9m2
+5	MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task13 -> Task30 -> Depot
+  Tugboat 1: Depot -> Task13 -> Task30 -> Depot
+  Tugboat 2: Depot -> Task15 -> Task20 -> Depot
+  Tugboat 3: Depot -> Task8 -> Task14 -> Task22 -> Depot
+  Tugboat 4: Not used
+  Tugboat 5: Not used
+  Tugboat 6: Not used
+
+Task Assignments:
+  Task 1: Served by [Tugboat0, Tugboat1, Tugboat2] at 2.12h [COLLABORATIVE]
+  Task 2: Served by [Tugboat0, Tugboat1, Tugboat2] at 1.23h [COLLABORATIVE]
+  Task 3: Served by [Tugboat2] at 1.97h
+  Task 4: Served by [Tugboat0, Tugboat1, Tugboat2] at 2.70h [COLLABORATIVE]
+  Task 5: Served by [Tugboat0, Tugboat1, Tugboat2] at 3.43h [COLLABORATIVE]
+  Task 6: Served by [Tugboat0, Tugboat1, Tugboat2] at 4.17h [COLLABORATIVE]
+  Task 7: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 4.90h [COLLABORATIVE]
+  Task 8: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 5.63h [COLLABORATIVE]
+  Task 9: Served by [Tugboat0, Tugboat2] at 6.37h [COLLABORATIVE]
+  Task 10: Served by [Tugboat0, Tugboat1, Tugboat2] at 7.10h [COLLABORATIVE]
+  Task 11: Served by [Tugboat0, Tugboat1, Tugboat2] at 7.83h [COLLABORATIVE]
+  Task 12: Served by [Tugboat2] at 8.57h
+  Task 13: Served by [Tugboat0, Tugboat1, Tugboat2] at 9.30h [COLLABORATIVE]
+  Task 14: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 10.03h [COLLABORATIVE]
+  Task 15: Served by [Tugboat2] at 10.77h
+  Task 16: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 11.50h [COLLABORATIVE]
+  Task 17: Served by [Tugboat0, Tugboat1, Tugboat2] at 12.23h [COLLABORATIVE]
+  Task 18: Served by [Tugboat0, Tugboat2] at 12.97h [COLLABORATIVE]
+  Task 19: Served by [Tugboat0, Tugboat1, Tugboat2] at 13.70h [COLLABORATIVE]
+  Task 20: Served by [Tugboat2] at 14.43h
+  Task 21: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 15.61h [COLLABORATIVE]
+  Task 22: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 15.90h [COLLABORATIVE]
+  Task 23: Served by [Tugboat0, Tugboat2] at 16.63h [COLLABORATIVE]
+  Task 24: Served by [Tugboat0, Tugboat1, Tugboat2] at 17.37h [COLLABORATIVE]
+  Task 25: Served by [Tugboat2] at 18.10h
+  Task 26: Served by [Tugboat0, Tugboat1, Tugboat2] at 18.83h [COLLABORATIVE]
+  Task 27: Served by [Tugboat0, Tugboat1, Tugboat2] at 19.57h [COLLABORATIVE]
+  Task 28: Served by [Tugboat0, Tugboat1, Tugboat2] at 20.30h [COLLABORATIVE]
+  Task 29: Served by [Tugboat2] at 20.89h
+  Task 30: Served by [Tugboat0, Tugboat1, Tugboat2] at 21.06h [COLLABORATIVE]
+============================================================	savings_route_construction_k9m2
+6	MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task13 -> Task30 -> Depot
+  Tugboat 1: Depot -> Task13 -> Task30 -> Depot
+  Tugboat 2: Depot -> Task15 -> Task20 -> Depot
+  Tugboat 3: Depot -> Task8 -> Task14 -> Task22 -> Depot
+  Tugboat 4: Not used
+  Tugboat 5: Not used
+  Tugboat 6: Not used
+
+Task Assignments:
+  Task 1: Served by [Tugboat0, Tugboat1, Tugboat2] at 2.12h [COLLABORATIVE]
+  Task 2: Served by [Tugboat0, Tugboat1, Tugboat2] at 1.23h [COLLABORATIVE]
+  Task 3: Served by [Tugboat2] at 1.97h
+  Task 4: Served by [Tugboat0, Tugboat1, Tugboat2] at 2.70h [COLLABORATIVE]
+  Task 5: Served by [Tugboat0, Tugboat1, Tugboat2] at 3.43h [COLLABORATIVE]
+  Task 6: Served by [Tugboat0, Tugboat1, Tugboat2] at 4.17h [COLLABORATIVE]
+  Task 7: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 4.90h [COLLABORATIVE]
+  Task 8: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 5.63h [COLLABORATIVE]
+  Task 9: Served by [Tugboat0, Tugboat2] at 6.37h [COLLABORATIVE]
+  Task 10: Served by [Tugboat0, Tugboat1, Tugboat2] at 7.10h [COLLABORATIVE]
+  Task 11: Served by [Tugboat0, Tugboat1, Tugboat2] at 7.83h [COLLABORATIVE]
+  Task 12: Served by [Tugboat2] at 8.57h
+  Task 13: Served by [Tugboat0, Tugboat1, Tugboat2] at 9.30h [COLLABORATIVE]
+  Task 14: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 10.03h [COLLABORATIVE]
+  Task 15: Served by [Tugboat2] at 10.77h
+  Task 16: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 11.50h [COLLABORATIVE]
+  Task 17: Served by [Tugboat0, Tugboat1, Tugboat2] at 12.23h [COLLABORATIVE]
+  Task 18: Served by [Tugboat0, Tugboat2] at 12.97h [COLLABORATIVE]
+  Task 19: Served by [Tugboat0, Tugboat1, Tugboat2] at 13.70h [COLLABORATIVE]
+  Task 20: Served by [Tugboat2] at 14.43h
+  Task 21: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 15.61h [COLLABORATIVE]
+  Task 22: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 15.90h [COLLABORATIVE]
+  Task 23: Served by [Tugboat0, Tugboat2] at 16.63h [COLLABORATIVE]
+  Task 24: Served by [Tugboat0, Tugboat1, Tugboat2] at 17.37h [COLLABORATIVE]
+  Task 25: Served by [Tugboat2] at 18.10h
+  Task 26: Served by [Tugboat0, Tugboat1, Tugboat2] at 18.83h [COLLABORATIVE]
+  Task 27: Served by [Tugboat0, Tugboat1, Tugboat2] at 19.57h [COLLABORATIVE]
+  Task 28: Served by [Tugboat0, Tugboat1, Tugboat2] at 20.30h [COLLABORATIVE]
+  Task 29: Served by [Tugboat2] at 20.89h
+  Task 30: Served by [Tugboat0, Tugboat1, Tugboat2] at 21.06h [COLLABORATIVE]
+============================================================	savings_route_construction_k9m2
+7	MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task13 -> Task30 -> Depot
+  Tugboat 1: Depot -> Task13 -> Task30 -> Depot
+  Tugboat 2: Depot -> Task15 -> Task20 -> Depot
+  Tugboat 3: Depot -> Task8 -> Task14 -> Task22 -> Depot
+  Tugboat 4: Not used
+  Tugboat 5: Not used
+  Tugboat 6: Not used
+
+Task Assignments:
+  Task 1: Served by [Tugboat0, Tugboat1, Tugboat2] at 2.12h [COLLABORATIVE]
+  Task 2: Served by [Tugboat0, Tugboat1, Tugboat2] at 1.23h [COLLABORATIVE]
+  Task 3: Served by [Tugboat2] at 1.97h
+  Task 4: Served by [Tugboat0, Tugboat1, Tugboat2] at 2.70h [COLLABORATIVE]
+  Task 5: Served by [Tugboat0, Tugboat1, Tugboat2] at 3.43h [COLLABORATIVE]
+  Task 6: Served by [Tugboat0, Tugboat1, Tugboat2] at 4.17h [COLLABORATIVE]
+  Task 7: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 4.90h [COLLABORATIVE]
+  Task 8: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 5.63h [COLLABORATIVE]
+  Task 9: Served by [Tugboat0, Tugboat2] at 6.37h [COLLABORATIVE]
+  Task 10: Served by [Tugboat0, Tugboat1, Tugboat2] at 7.10h [COLLABORATIVE]
+  Task 11: Served by [Tugboat0, Tugboat1, Tugboat2] at 7.83h [COLLABORATIVE]
+  Task 12: Served by [Tugboat2] at 8.57h
+  Task 13: Served by [Tugboat0, Tugboat1, Tugboat2] at 9.30h [COLLABORATIVE]
+  Task 14: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 10.03h [COLLABORATIVE]
+  Task 15: Served by [Tugboat2] at 10.77h
+  Task 16: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 11.50h [COLLABORATIVE]
+  Task 17: Served by [Tugboat0, Tugboat1, Tugboat2] at 12.23h [COLLABORATIVE]
+  Task 18: Served by [Tugboat0, Tugboat2] at 12.97h [COLLABORATIVE]
+  Task 19: Served by [Tugboat0, Tugboat1, Tugboat2] at 13.70h [COLLABORATIVE]
+  Task 20: Served by [Tugboat2] at 14.43h
+  Task 21: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 15.61h [COLLABORATIVE]
+  Task 22: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 15.90h [COLLABORATIVE]
+  Task 23: Served by [Tugboat0, Tugboat2] at 16.63h [COLLABORATIVE]
+  Task 24: Served by [Tugboat0, Tugboat1, Tugboat2] at 17.37h [COLLABORATIVE]
+  Task 25: Served by [Tugboat2] at 18.10h
+  Task 26: Served by [Tugboat0, Tugboat1, Tugboat2] at 18.83h [COLLABORATIVE]
+  Task 27: Served by [Tugboat0, Tugboat1, Tugboat2] at 19.57h [COLLABORATIVE]
+  Task 28: Served by [Tugboat0, Tugboat1, Tugboat2] at 20.30h [COLLABORATIVE]
+  Task 29: Served by [Tugboat2] at 20.89h
+  Task 30: Served by [Tugboat0, Tugboat1, Tugboat2] at 21.06h [COLLABORATIVE]
+============================================================	savings_route_construction_k9m2
+8	MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task13 -> Task30 -> Depot
+  Tugboat 1: Depot -> Task13 -> Task30 -> Depot
+  Tugboat 2: Depot -> Task15 -> Task20 -> Depot
+  Tugboat 3: Depot -> Task8 -> Task14 -> Task22 -> Depot
+  Tugboat 4: Not used
+  Tugboat 5: Not used
+  Tugboat 6: Not used
+
+Task Assignments:
+  Task 1: Served by [Tugboat0, Tugboat1, Tugboat2] at 2.12h [COLLABORATIVE]
+  Task 2: Served by [Tugboat0, Tugboat1, Tugboat2] at 1.23h [COLLABORATIVE]
+  Task 3: Served by [Tugboat2] at 1.97h
+  Task 4: Served by [Tugboat0, Tugboat1, Tugboat2] at 2.70h [COLLABORATIVE]
+  Task 5: Served by [Tugboat0, Tugboat1, Tugboat2] at 3.43h [COLLABORATIVE]
+  Task 6: Served by [Tugboat0, Tugboat1, Tugboat2] at 4.17h [COLLABORATIVE]
+  Task 7: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 4.90h [COLLABORATIVE]
+  Task 8: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 5.63h [COLLABORATIVE]
+  Task 9: Served by [Tugboat0, Tugboat2] at 6.37h [COLLABORATIVE]
+  Task 10: Served by [Tugboat0, Tugboat1, Tugboat2] at 7.10h [COLLABORATIVE]
+  Task 11: Served by [Tugboat0, Tugboat1, Tugboat2] at 7.83h [COLLABORATIVE]
+  Task 12: Served by [Tugboat2] at 8.57h
+  Task 13: Served by [Tugboat0, Tugboat1, Tugboat2] at 9.30h [COLLABORATIVE]
+  Task 14: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 10.03h [COLLABORATIVE]
+  Task 15: Served by [Tugboat2] at 10.77h
+  Task 16: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 11.50h [COLLABORATIVE]
+  Task 17: Served by [Tugboat0, Tugboat1, Tugboat2] at 12.23h [COLLABORATIVE]
+  Task 18: Served by [Tugboat0, Tugboat2] at 12.97h [COLLABORATIVE]
+  Task 19: Served by [Tugboat0, Tugboat1, Tugboat2] at 13.70h [COLLABORATIVE]
+  Task 20: Served by [Tugboat2] at 14.43h
+  Task 21: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 15.61h [COLLABORATIVE]
+  Task 22: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 15.90h [COLLABORATIVE]
+  Task 23: Served by [Tugboat0, Tugboat2] at 16.63h [COLLABORATIVE]
+  Task 24: Served by [Tugboat0, Tugboat1, Tugboat2] at 17.37h [COLLABORATIVE]
+  Task 25: Served by [Tugboat2] at 18.10h
+  Task 26: Served by [Tugboat0, Tugboat1, Tugboat2] at 18.83h [COLLABORATIVE]
+  Task 27: Served by [Tugboat0, Tugboat1, Tugboat2] at 19.57h [COLLABORATIVE]
+  Task 28: Served by [Tugboat0, Tugboat1, Tugboat2] at 20.30h [COLLABORATIVE]
+  Task 29: Served by [Tugboat2] at 20.89h
+  Task 30: Served by [Tugboat0, Tugboat1, Tugboat2] at 21.06h [COLLABORATIVE]
+============================================================	savings_route_construction_k9m2
+9	MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task13 -> Task30 -> Depot
+  Tugboat 1: Depot -> Task13 -> Task30 -> Depot
+  Tugboat 2: Depot -> Task15 -> Task20 -> Depot
+  Tugboat 3: Depot -> Task8 -> Task14 -> Task22 -> Depot
+  Tugboat 4: Not used
+  Tugboat 5: Not used
+  Tugboat 6: Not used
+
+Task Assignments:
+  Task 1: Served by [Tugboat0, Tugboat1, Tugboat2] at 2.12h [COLLABORATIVE]
+  Task 2: Served by [Tugboat0, Tugboat1, Tugboat2] at 1.23h [COLLABORATIVE]
+  Task 3: Served by [Tugboat2] at 1.97h
+  Task 4: Served by [Tugboat0, Tugboat1, Tugboat2] at 2.70h [COLLABORATIVE]
+  Task 5: Served by [Tugboat0, Tugboat1, Tugboat2] at 3.43h [COLLABORATIVE]
+  Task 6: Served by [Tugboat0, Tugboat1, Tugboat2] at 4.17h [COLLABORATIVE]
+  Task 7: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 4.90h [COLLABORATIVE]
+  Task 8: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 5.63h [COLLABORATIVE]
+  Task 9: Served by [Tugboat0, Tugboat2] at 6.37h [COLLABORATIVE]
+  Task 10: Served by [Tugboat0, Tugboat1, Tugboat2] at 7.10h [COLLABORATIVE]
+  Task 11: Served by [Tugboat0, Tugboat1, Tugboat2] at 7.83h [COLLABORATIVE]
+  Task 12: Served by [Tugboat2] at 8.57h
+  Task 13: Served by [Tugboat0, Tugboat1, Tugboat2] at 9.30h [COLLABORATIVE]
+  Task 14: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 10.03h [COLLABORATIVE]
+  Task 15: Served by [Tugboat2] at 10.77h
+  Task 16: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 11.50h [COLLABORATIVE]
+  Task 17: Served by [Tugboat0, Tugboat1, Tugboat2] at 12.23h [COLLABORATIVE]
+  Task 18: Served by [Tugboat0, Tugboat2] at 12.97h [COLLABORATIVE]
+  Task 19: Served by [Tugboat0, Tugboat1, Tugboat2] at 13.70h [COLLABORATIVE]
+  Task 20: Served by [Tugboat2] at 14.43h
+  Task 21: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 15.61h [COLLABORATIVE]
+  Task 22: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 15.90h [COLLABORATIVE]
+  Task 23: Served by [Tugboat0, Tugboat2] at 16.63h [COLLABORATIVE]
+  Task 24: Served by [Tugboat0, Tugboat1, Tugboat2] at 17.37h [COLLABORATIVE]
+  Task 25: Served by [Tugboat2] at 18.10h
+  Task 26: Served by [Tugboat0, Tugboat1, Tugboat2] at 18.83h [COLLABORATIVE]
+  Task 27: Served by [Tugboat0, Tugboat1, Tugboat2] at 19.57h [COLLABORATIVE]
+  Task 28: Served by [Tugboat0, Tugboat1, Tugboat2] at 20.30h [COLLABORATIVE]
+  Task 29: Served by [Tugboat2] at 20.89h
+  Task 30: Served by [Tugboat0, Tugboat1, Tugboat2] at 21.06h [COLLABORATIVE]
+============================================================	savings_route_construction_k9m2
+10	MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task13 -> Task30 -> Depot
+  Tugboat 1: Depot -> Task13 -> Task30 -> Depot
+  Tugboat 2: Depot -> Task15 -> Task20 -> Depot
+  Tugboat 3: Depot -> Task8 -> Task14 -> Task22 -> Depot
+  Tugboat 4: Not used
+  Tugboat 5: Not used
+  Tugboat 6: Not used
+
+Task Assignments:
+  Task 1: Served by [Tugboat0, Tugboat1, Tugboat2] at 2.12h [COLLABORATIVE]
+  Task 2: Served by [Tugboat0, Tugboat1, Tugboat2] at 1.23h [COLLABORATIVE]
+  Task 3: Served by [Tugboat2] at 1.97h
+  Task 4: Served by [Tugboat0, Tugboat1, Tugboat2] at 2.70h [COLLABORATIVE]
+  Task 5: Served by [Tugboat0, Tugboat1, Tugboat2] at 3.43h [COLLABORATIVE]
+  Task 6: Served by [Tugboat0, Tugboat1, Tugboat2] at 4.17h [COLLABORATIVE]
+  Task 7: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 4.90h [COLLABORATIVE]
+  Task 8: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 5.63h [COLLABORATIVE]
+  Task 9: Served by [Tugboat0, Tugboat2] at 6.37h [COLLABORATIVE]
+  Task 10: Served by [Tugboat0, Tugboat1, Tugboat2] at 7.10h [COLLABORATIVE]
+  Task 11: Served by [Tugboat0, Tugboat1, Tugboat2] at 7.83h [COLLABORATIVE]
+  Task 12: Served by [Tugboat2] at 8.57h
+  Task 13: Served by [Tugboat0, Tugboat1, Tugboat2] at 9.30h [COLLABORATIVE]
+  Task 14: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 10.03h [COLLABORATIVE]
+  Task 15: Served by [Tugboat2] at 10.77h
+  Task 16: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 11.50h [COLLABORATIVE]
+  Task 17: Served by [Tugboat0, Tugboat1, Tugboat2] at 12.23h [COLLABORATIVE]
+  Task 18: Served by [Tugboat0, Tugboat2] at 12.97h [COLLABORATIVE]
+  Task 19: Served by [Tugboat0, Tugboat1, Tugboat2] at 13.70h [COLLABORATIVE]
+  Task 20: Served by [Tugboat2] at 14.43h
+  Task 21: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 15.61h [COLLABORATIVE]
+  Task 22: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 15.90h [COLLABORATIVE]
+  Task 23: Served by [Tugboat0, Tugboat2] at 16.63h [COLLABORATIVE]
+  Task 24: Served by [Tugboat0, Tugboat1, Tugboat2] at 17.37h [COLLABORATIVE]
+  Task 25: Served by [Tugboat2] at 18.10h
+  Task 26: Served by [Tugboat0, Tugboat1, Tugboat2] at 18.83h [COLLABORATIVE]
+  Task 27: Served by [Tugboat0, Tugboat1, Tugboat2] at 19.57h [COLLABORATIVE]
+  Task 28: Served by [Tugboat0, Tugboat1, Tugboat2] at 20.30h [COLLABORATIVE]
+  Task 29: Served by [Tugboat2] at 20.89h
+  Task 30: Served by [Tugboat0, Tugboat1, Tugboat2] at 21.06h [COLLABORATIVE]
+============================================================	savings_route_construction_k9m2
+11	MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task13 -> Task30 -> Depot
+  Tugboat 1: Depot -> Task13 -> Task30 -> Depot
+  Tugboat 2: Depot -> Task15 -> Task20 -> Depot
+  Tugboat 3: Depot -> Task8 -> Task14 -> Task22 -> Depot
+  Tugboat 4: Not used
+  Tugboat 5: Not used
+  Tugboat 6: Not used
+
+Task Assignments:
+  Task 1: Served by [Tugboat0, Tugboat1, Tugboat2] at 2.12h [COLLABORATIVE]
+  Task 2: Served by [Tugboat0, Tugboat1, Tugboat2] at 1.23h [COLLABORATIVE]
+  Task 3: Served by [Tugboat2] at 1.97h
+  Task 4: Served by [Tugboat0, Tugboat1, Tugboat2] at 2.70h [COLLABORATIVE]
+  Task 5: Served by [Tugboat0, Tugboat1, Tugboat2] at 3.43h [COLLABORATIVE]
+  Task 6: Served by [Tugboat0, Tugboat1, Tugboat2] at 4.17h [COLLABORATIVE]
+  Task 7: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 4.90h [COLLABORATIVE]
+  Task 8: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 5.63h [COLLABORATIVE]
+  Task 9: Served by [Tugboat0, Tugboat2] at 6.37h [COLLABORATIVE]
+  Task 10: Served by [Tugboat0, Tugboat1, Tugboat2] at 7.10h [COLLABORATIVE]
+  Task 11: Served by [Tugboat0, Tugboat1, Tugboat2] at 7.83h [COLLABORATIVE]
+  Task 12: Served by [Tugboat2] at 8.57h
+  Task 13: Served by [Tugboat0, Tugboat1, Tugboat2] at 9.30h [COLLABORATIVE]
+  Task 14: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 10.03h [COLLABORATIVE]
+  Task 15: Served by [Tugboat2] at 10.77h
+  Task 16: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 11.50h [COLLABORATIVE]
+  Task 17: Served by [Tugboat0, Tugboat1, Tugboat2] at 12.23h [COLLABORATIVE]
+  Task 18: Served by [Tugboat0, Tugboat2] at 12.97h [COLLABORATIVE]
+  Task 19: Served by [Tugboat0, Tugboat1, Tugboat2] at 13.70h [COLLABORATIVE]
+  Task 20: Served by [Tugboat2] at 14.43h
+  Task 21: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 15.61h [COLLABORATIVE]
+  Task 22: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 15.90h [COLLABORATIVE]
+  Task 23: Served by [Tugboat0, Tugboat2] at 16.63h [COLLABORATIVE]
+  Task 24: Served by [Tugboat0, Tugboat1, Tugboat2] at 17.37h [COLLABORATIVE]
+  Task 25: Served by [Tugboat2] at 18.10h
+  Task 26: Served by [Tugboat0, Tugboat1, Tugboat2] at 18.83h [COLLABORATIVE]
+  Task 27: Served by [Tugboat0, Tugboat1, Tugboat2] at 19.57h [COLLABORATIVE]
+  Task 28: Served by [Tugboat0, Tugboat1, Tugboat2] at 20.30h [COLLABORATIVE]
+  Task 29: Served by [Tugboat2] at 20.89h
+  Task 30: Served by [Tugboat0, Tugboat1, Tugboat2] at 21.06h [COLLABORATIVE]
+============================================================	savings_route_construction_k9m2
+12	MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task13 -> Task30 -> Depot
+  Tugboat 1: Depot -> Task13 -> Task30 -> Depot
+  Tugboat 2: Depot -> Task15 -> Task20 -> Depot
+  Tugboat 3: Depot -> Task8 -> Task14 -> Task22 -> Depot
+  Tugboat 4: Not used
+  Tugboat 5: Not used
+  Tugboat 6: Not used
+
+Task Assignments:
+  Task 1: Served by [Tugboat0, Tugboat1, Tugboat2] at 2.12h [COLLABORATIVE]
+  Task 2: Served by [Tugboat0, Tugboat1, Tugboat2] at 1.23h [COLLABORATIVE]
+  Task 3: Served by [Tugboat2] at 1.97h
+  Task 4: Served by [Tugboat0, Tugboat1, Tugboat2] at 2.70h [COLLABORATIVE]
+  Task 5: Served by [Tugboat0, Tugboat1, Tugboat2] at 3.43h [COLLABORATIVE]
+  Task 6: Served by [Tugboat0, Tugboat1, Tugboat2] at 4.17h [COLLABORATIVE]
+  Task 7: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 4.90h [COLLABORATIVE]
+  Task 8: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 5.63h [COLLABORATIVE]
+  Task 9: Served by [Tugboat0, Tugboat2] at 6.37h [COLLABORATIVE]
+  Task 10: Served by [Tugboat0, Tugboat1, Tugboat2] at 7.10h [COLLABORATIVE]
+  Task 11: Served by [Tugboat0, Tugboat1, Tugboat2] at 7.83h [COLLABORATIVE]
+  Task 12: Served by [Tugboat2] at 8.57h
+  Task 13: Served by [Tugboat0, Tugboat1, Tugboat2] at 9.30h [COLLABORATIVE]
+  Task 14: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 10.03h [COLLABORATIVE]
+  Task 15: Served by [Tugboat2] at 10.77h
+  Task 16: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 11.50h [COLLABORATIVE]
+  Task 17: Served by [Tugboat0, Tugboat1, Tugboat2] at 12.23h [COLLABORATIVE]
+  Task 18: Served by [Tugboat0, Tugboat2] at 12.97h [COLLABORATIVE]
+  Task 19: Served by [Tugboat0, Tugboat1, Tugboat2] at 13.70h [COLLABORATIVE]
+  Task 20: Served by [Tugboat2] at 14.43h
+  Task 21: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 15.61h [COLLABORATIVE]
+  Task 22: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 15.90h [COLLABORATIVE]
+  Task 23: Served by [Tugboat0, Tugboat2] at 16.63h [COLLABORATIVE]
+  Task 24: Served by [Tugboat0, Tugboat1, Tugboat2] at 17.37h [COLLABORATIVE]
+  Task 25: Served by [Tugboat2] at 18.10h
+  Task 26: Served by [Tugboat0, Tugboat1, Tugboat2] at 18.83h [COLLABORATIVE]
+  Task 27: Served by [Tugboat0, Tugboat1, Tugboat2] at 19.57h [COLLABORATIVE]
+  Task 28: Served by [Tugboat0, Tugboat1, Tugboat2] at 20.30h [COLLABORATIVE]
+  Task 29: Served by [Tugboat2] at 20.89h
+  Task 30: Served by [Tugboat0, Tugboat1, Tugboat2] at 21.06h [COLLABORATIVE]
+============================================================	savings_route_construction_k9m2
+13	MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task13 -> Task30 -> Depot
+  Tugboat 1: Depot -> Task13 -> Task30 -> Depot
+  Tugboat 2: Depot -> Task15 -> Task20 -> Depot
+  Tugboat 3: Depot -> Task8 -> Task14 -> Task22 -> Depot
+  Tugboat 4: Not used
+  Tugboat 5: Not used
+  Tugboat 6: Not used
+
+Task Assignments:
+  Task 1: Served by [Tugboat0, Tugboat1, Tugboat2] at 2.12h [COLLABORATIVE]
+  Task 2: Served by [Tugboat0, Tugboat1, Tugboat2] at 1.23h [COLLABORATIVE]
+  Task 3: Served by [Tugboat2] at 1.97h
+  Task 4: Served by [Tugboat0, Tugboat1, Tugboat2] at 2.70h [COLLABORATIVE]
+  Task 5: Served by [Tugboat0, Tugboat1, Tugboat2] at 3.43h [COLLABORATIVE]
+  Task 6: Served by [Tugboat0, Tugboat1, Tugboat2] at 4.17h [COLLABORATIVE]
+  Task 7: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 4.90h [COLLABORATIVE]
+  Task 8: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 5.63h [COLLABORATIVE]
+  Task 9: Served by [Tugboat0, Tugboat2] at 6.37h [COLLABORATIVE]
+  Task 10: Served by [Tugboat0, Tugboat1, Tugboat2] at 7.10h [COLLABORATIVE]
+  Task 11: Served by [Tugboat0, Tugboat1, Tugboat2] at 7.83h [COLLABORATIVE]
+  Task 12: Served by [Tugboat2] at 8.57h
+  Task 13: Served by [Tugboat0, Tugboat1, Tugboat2] at 9.30h [COLLABORATIVE]
+  Task 14: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 10.03h [COLLABORATIVE]
+  Task 15: Served by [Tugboat2] at 10.77h
+  Task 16: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 11.50h [COLLABORATIVE]
+  Task 17: Served by [Tugboat0, Tugboat1, Tugboat2] at 12.23h [COLLABORATIVE]
+  Task 18: Served by [Tugboat0, Tugboat2] at 12.97h [COLLABORATIVE]
+  Task 19: Served by [Tugboat0, Tugboat1, Tugboat2] at 13.70h [COLLABORATIVE]
+  Task 20: Served by [Tugboat2] at 14.43h
+  Task 21: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 15.61h [COLLABORATIVE]
+  Task 22: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 15.90h [COLLABORATIVE]
+  Task 23: Served by [Tugboat0, Tugboat2] at 16.63h [COLLABORATIVE]
+  Task 24: Served by [Tugboat0, Tugboat1, Tugboat2] at 17.37h [COLLABORATIVE]
+  Task 25: Served by [Tugboat2] at 18.10h
+  Task 26: Served by [Tugboat0, Tugboat1, Tugboat2] at 18.83h [COLLABORATIVE]
+  Task 27: Served by [Tugboat0, Tugboat1, Tugboat2] at 19.57h [COLLABORATIVE]
+  Task 28: Served by [Tugboat0, Tugboat1, Tugboat2] at 20.30h [COLLABORATIVE]
+  Task 29: Served by [Tugboat2] at 20.89h
+  Task 30: Served by [Tugboat0, Tugboat1, Tugboat2] at 21.06h [COLLABORATIVE]
+============================================================	savings_route_construction_k9m2
+14	MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task13 -> Task30 -> Depot
+  Tugboat 1: Depot -> Task13 -> Task30 -> Depot
+  Tugboat 2: Depot -> Task15 -> Task20 -> Depot
+  Tugboat 3: Depot -> Task8 -> Task14 -> Task22 -> Depot
+  Tugboat 4: Not used
+  Tugboat 5: Not used
+  Tugboat 6: Not used
+
+Task Assignments:
+  Task 1: Served by [Tugboat0, Tugboat1, Tugboat2] at 2.12h [COLLABORATIVE]
+  Task 2: Served by [Tugboat0, Tugboat1, Tugboat2] at 1.23h [COLLABORATIVE]
+  Task 3: Served by [Tugboat2] at 1.97h
+  Task 4: Served by [Tugboat0, Tugboat1, Tugboat2] at 2.70h [COLLABORATIVE]
+  Task 5: Served by [Tugboat0, Tugboat1, Tugboat2] at 3.43h [COLLABORATIVE]
+  Task 6: Served by [Tugboat0, Tugboat1, Tugboat2] at 4.17h [COLLABORATIVE]
+  Task 7: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 4.90h [COLLABORATIVE]
+  Task 8: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 5.63h [COLLABORATIVE]
+  Task 9: Served by [Tugboat0, Tugboat2] at 6.37h [COLLABORATIVE]
+  Task 10: Served by [Tugboat0, Tugboat1, Tugboat2] at 7.10h [COLLABORATIVE]
+  Task 11: Served by [Tugboat0, Tugboat1, Tugboat2] at 7.83h [COLLABORATIVE]
+  Task 12: Served by [Tugboat2] at 8.57h
+  Task 13: Served by [Tugboat0, Tugboat1, Tugboat2] at 9.30h [COLLABORATIVE]
+  Task 14: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 10.03h [COLLABORATIVE]
+  Task 15: Served by [Tugboat2] at 10.77h
+  Task 16: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 11.50h [COLLABORATIVE]
+  Task 17: Served by [Tugboat0, Tugboat1, Tugboat2] at 12.23h [COLLABORATIVE]
+  Task 18: Served by [Tugboat0, Tugboat2] at 12.97h [COLLABORATIVE]
+  Task 19: Served by [Tugboat0, Tugboat1, Tugboat2] at 13.70h [COLLABORATIVE]
+  Task 20: Served by [Tugboat2] at 14.43h
+  Task 21: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 15.61h [COLLABORATIVE]
+  Task 22: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 15.90h [COLLABORATIVE]
+  Task 23: Served by [Tugboat0, Tugboat2] at 16.63h [COLLABORATIVE]
+  Task 24: Served by [Tugboat0, Tugboat1, Tugboat2] at 17.37h [COLLABORATIVE]
+  Task 25: Served by [Tugboat2] at 18.10h
+  Task 26: Served by [Tugboat0, Tugboat1, Tugboat2] at 18.83h [COLLABORATIVE]
+  Task 27: Served by [Tugboat0, Tugboat1, Tugboat2] at 19.57h [COLLABORATIVE]
+  Task 28: Served by [Tugboat0, Tugboat1, Tugboat2] at 20.30h [COLLABORATIVE]
+  Task 29: Served by [Tugboat2] at 20.89h
+  Task 30: Served by [Tugboat0, Tugboat1, Tugboat2] at 21.06h [COLLABORATIVE]
+============================================================	savings_route_construction_k9m2
+15	MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task13 -> Task30 -> Depot
+  Tugboat 1: Depot -> Task13 -> Task30 -> Depot
+  Tugboat 2: Depot -> Task15 -> Task20 -> Depot
+  Tugboat 3: Depot -> Task8 -> Task14 -> Task22 -> Depot
+  Tugboat 4: Not used
+  Tugboat 5: Not used
+  Tugboat 6: Not used
+
+Task Assignments:
+  Task 1: Served by [Tugboat0, Tugboat1, Tugboat2] at 2.12h [COLLABORATIVE]
+  Task 2: Served by [Tugboat0, Tugboat1, Tugboat2] at 1.23h [COLLABORATIVE]
+  Task 3: Served by [Tugboat2] at 1.97h
+  Task 4: Served by [Tugboat0, Tugboat1, Tugboat2] at 2.70h [COLLABORATIVE]
+  Task 5: Served by [Tugboat0, Tugboat1, Tugboat2] at 3.43h [COLLABORATIVE]
+  Task 6: Served by [Tugboat0, Tugboat1, Tugboat2] at 4.17h [COLLABORATIVE]
+  Task 7: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 4.90h [COLLABORATIVE]
+  Task 8: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 5.63h [COLLABORATIVE]
+  Task 9: Served by [Tugboat0, Tugboat2] at 6.37h [COLLABORATIVE]
+  Task 10: Served by [Tugboat0, Tugboat1, Tugboat2] at 7.10h [COLLABORATIVE]
+  Task 11: Served by [Tugboat0, Tugboat1, Tugboat2] at 7.83h [COLLABORATIVE]
+  Task 12: Served by [Tugboat2] at 8.57h
+  Task 13: Served by [Tugboat0, Tugboat1, Tugboat2] at 9.30h [COLLABORATIVE]
+  Task 14: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 10.03h [COLLABORATIVE]
+  Task 15: Served by [Tugboat2] at 10.77h
+  Task 16: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 11.50h [COLLABORATIVE]
+  Task 17: Served by [Tugboat0, Tugboat1, Tugboat2] at 12.23h [COLLABORATIVE]
+  Task 18: Served by [Tugboat0, Tugboat2] at 12.97h [COLLABORATIVE]
+  Task 19: Served by [Tugboat0, Tugboat1, Tugboat2] at 13.70h [COLLABORATIVE]
+  Task 20: Served by [Tugboat2] at 14.43h
+  Task 21: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 15.61h [COLLABORATIVE]
+  Task 22: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 15.90h [COLLABORATIVE]
+  Task 23: Served by [Tugboat0, Tugboat2] at 16.63h [COLLABORATIVE]
+  Task 24: Served by [Tugboat0, Tugboat1, Tugboat2] at 17.37h [COLLABORATIVE]
+  Task 25: Served by [Tugboat2] at 18.10h
+  Task 26: Served by [Tugboat0, Tugboat1, Tugboat2] at 18.83h [COLLABORATIVE]
+  Task 27: Served by [Tugboat0, Tugboat1, Tugboat2] at 19.57h [COLLABORATIVE]
+  Task 28: Served by [Tugboat0, Tugboat1, Tugboat2] at 20.30h [COLLABORATIVE]
+  Task 29: Served by [Tugboat2] at 20.89h
+  Task 30: Served by [Tugboat0, Tugboat1, Tugboat2] at 21.06h [COLLABORATIVE]
+============================================================	savings_route_construction_k9m2
+16	MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task13 -> Task30 -> Depot
+  Tugboat 1: Depot -> Task13 -> Task30 -> Depot
+  Tugboat 2: Depot -> Task15 -> Task20 -> Depot
+  Tugboat 3: Depot -> Task8 -> Task14 -> Task22 -> Depot
+  Tugboat 4: Not used
+  Tugboat 5: Not used
+  Tugboat 6: Not used
+
+Task Assignments:
+  Task 1: Served by [Tugboat0, Tugboat1, Tugboat2] at 2.12h [COLLABORATIVE]
+  Task 2: Served by [Tugboat0, Tugboat1, Tugboat2] at 1.23h [COLLABORATIVE]
+  Task 3: Served by [Tugboat2] at 1.97h
+  Task 4: Served by [Tugboat0, Tugboat1, Tugboat2] at 2.70h [COLLABORATIVE]
+  Task 5: Served by [Tugboat0, Tugboat1, Tugboat2] at 3.43h [COLLABORATIVE]
+  Task 6: Served by [Tugboat0, Tugboat1, Tugboat2] at 4.17h [COLLABORATIVE]
+  Task 7: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 4.90h [COLLABORATIVE]
+  Task 8: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 5.63h [COLLABORATIVE]
+  Task 9: Served by [Tugboat0, Tugboat2] at 6.37h [COLLABORATIVE]
+  Task 10: Served by [Tugboat0, Tugboat1, Tugboat2] at 7.10h [COLLABORATIVE]
+  Task 11: Served by [Tugboat0, Tugboat1, Tugboat2] at 7.83h [COLLABORATIVE]
+  Task 12: Served by [Tugboat2] at 8.57h
+  Task 13: Served by [Tugboat0, Tugboat1, Tugboat2] at 9.30h [COLLABORATIVE]
+  Task 14: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 10.03h [COLLABORATIVE]
+  Task 15: Served by [Tugboat2] at 10.77h
+  Task 16: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 11.50h [COLLABORATIVE]
+  Task 17: Served by [Tugboat0, Tugboat1, Tugboat2] at 12.23h [COLLABORATIVE]
+  Task 18: Served by [Tugboat0, Tugboat2] at 12.97h [COLLABORATIVE]
+  Task 19: Served by [Tugboat0, Tugboat1, Tugboat2] at 13.70h [COLLABORATIVE]
+  Task 20: Served by [Tugboat2] at 14.43h
+  Task 21: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 15.61h [COLLABORATIVE]
+  Task 22: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 15.90h [COLLABORATIVE]
+  Task 23: Served by [Tugboat0, Tugboat2] at 16.63h [COLLABORATIVE]
+  Task 24: Served by [Tugboat0, Tugboat1, Tugboat2] at 17.37h [COLLABORATIVE]
+  Task 25: Served by [Tugboat2] at 18.10h
+  Task 26: Served by [Tugboat0, Tugboat1, Tugboat2] at 18.83h [COLLABORATIVE]
+  Task 27: Served by [Tugboat0, Tugboat1, Tugboat2] at 19.57h [COLLABORATIVE]
+  Task 28: Served by [Tugboat0, Tugboat1, Tugboat2] at 20.30h [COLLABORATIVE]
+  Task 29: Served by [Tugboat2] at 20.89h
+  Task 30: Served by [Tugboat0, Tugboat1, Tugboat2] at 21.06h [COLLABORATIVE]
+============================================================	savings_route_construction_k9m2
+17	MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task13 -> Task30 -> Depot
+  Tugboat 1: Depot -> Task13 -> Task30 -> Depot
+  Tugboat 2: Depot -> Task15 -> Task20 -> Depot
+  Tugboat 3: Depot -> Task8 -> Task14 -> Task22 -> Depot
+  Tugboat 4: Not used
+  Tugboat 5: Not used
+  Tugboat 6: Not used
+
+Task Assignments:
+  Task 1: Served by [Tugboat0, Tugboat1, Tugboat2] at 2.12h [COLLABORATIVE]
+  Task 2: Served by [Tugboat0, Tugboat1, Tugboat2] at 1.23h [COLLABORATIVE]
+  Task 3: Served by [Tugboat2] at 1.97h
+  Task 4: Served by [Tugboat0, Tugboat1, Tugboat2] at 2.70h [COLLABORATIVE]
+  Task 5: Served by [Tugboat0, Tugboat1, Tugboat2] at 3.43h [COLLABORATIVE]
+  Task 6: Served by [Tugboat0, Tugboat1, Tugboat2] at 4.17h [COLLABORATIVE]
+  Task 7: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 4.90h [COLLABORATIVE]
+  Task 8: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 5.63h [COLLABORATIVE]
+  Task 9: Served by [Tugboat0, Tugboat2] at 6.37h [COLLABORATIVE]
+  Task 10: Served by [Tugboat0, Tugboat1, Tugboat2] at 7.10h [COLLABORATIVE]
+  Task 11: Served by [Tugboat0, Tugboat1, Tugboat2] at 7.83h [COLLABORATIVE]
+  Task 12: Served by [Tugboat2] at 8.57h
+  Task 13: Served by [Tugboat0, Tugboat1, Tugboat2] at 9.30h [COLLABORATIVE]
+  Task 14: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 10.03h [COLLABORATIVE]
+  Task 15: Served by [Tugboat2] at 10.77h
+  Task 16: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 11.50h [COLLABORATIVE]
+  Task 17: Served by [Tugboat0, Tugboat1, Tugboat2] at 12.23h [COLLABORATIVE]
+  Task 18: Served by [Tugboat0, Tugboat2] at 12.97h [COLLABORATIVE]
+  Task 19: Served by [Tugboat0, Tugboat1, Tugboat2] at 13.70h [COLLABORATIVE]
+  Task 20: Served by [Tugboat2] at 14.43h
+  Task 21: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 15.61h [COLLABORATIVE]
+  Task 22: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 15.90h [COLLABORATIVE]
+  Task 23: Served by [Tugboat0, Tugboat2] at 16.63h [COLLABORATIVE]
+  Task 24: Served by [Tugboat0, Tugboat1, Tugboat2] at 17.37h [COLLABORATIVE]
+  Task 25: Served by [Tugboat2] at 18.10h
+  Task 26: Served by [Tugboat0, Tugboat1, Tugboat2] at 18.83h [COLLABORATIVE]
+  Task 27: Served by [Tugboat0, Tugboat1, Tugboat2] at 19.57h [COLLABORATIVE]
+  Task 28: Served by [Tugboat0, Tugboat1, Tugboat2] at 20.30h [COLLABORATIVE]
+  Task 29: Served by [Tugboat2] at 20.89h
+  Task 30: Served by [Tugboat0, Tugboat1, Tugboat2] at 21.06h [COLLABORATIVE]
+============================================================	savings_route_construction_k9m2
+18	MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task13 -> Task30 -> Depot
+  Tugboat 1: Depot -> Task13 -> Task30 -> Depot
+  Tugboat 2: Depot -> Task15 -> Task20 -> Depot
+  Tugboat 3: Depot -> Task8 -> Task14 -> Task22 -> Depot
+  Tugboat 4: Not used
+  Tugboat 5: Not used
+  Tugboat 6: Not used
+
+Task Assignments:
+  Task 1: Served by [Tugboat0, Tugboat1, Tugboat2] at 2.12h [COLLABORATIVE]
+  Task 2: Served by [Tugboat0, Tugboat1, Tugboat2] at 1.23h [COLLABORATIVE]
+  Task 3: Served by [Tugboat2] at 1.97h
+  Task 4: Served by [Tugboat0, Tugboat1, Tugboat2] at 2.70h [COLLABORATIVE]
+  Task 5: Served by [Tugboat0, Tugboat1, Tugboat2] at 3.43h [COLLABORATIVE]
+  Task 6: Served by [Tugboat0, Tugboat1, Tugboat2] at 4.17h [COLLABORATIVE]
+  Task 7: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 4.90h [COLLABORATIVE]
+  Task 8: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 5.63h [COLLABORATIVE]
+  Task 9: Served by [Tugboat0, Tugboat2] at 6.37h [COLLABORATIVE]
+  Task 10: Served by [Tugboat0, Tugboat1, Tugboat2] at 7.10h [COLLABORATIVE]
+  Task 11: Served by [Tugboat0, Tugboat1, Tugboat2] at 7.83h [COLLABORATIVE]
+  Task 12: Served by [Tugboat2] at 8.57h
+  Task 13: Served by [Tugboat0, Tugboat1, Tugboat2] at 9.30h [COLLABORATIVE]
+  Task 14: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 10.03h [COLLABORATIVE]
+  Task 15: Served by [Tugboat2] at 10.77h
+  Task 16: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 11.50h [COLLABORATIVE]
+  Task 17: Served by [Tugboat0, Tugboat1, Tugboat2] at 12.23h [COLLABORATIVE]
+  Task 18: Served by [Tugboat0, Tugboat2] at 12.97h [COLLABORATIVE]
+  Task 19: Served by [Tugboat0, Tugboat1, Tugboat2] at 13.70h [COLLABORATIVE]
+  Task 20: Served by [Tugboat2] at 14.43h
+  Task 21: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 15.61h [COLLABORATIVE]
+  Task 22: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 15.90h [COLLABORATIVE]
+  Task 23: Served by [Tugboat0, Tugboat2] at 16.63h [COLLABORATIVE]
+  Task 24: Served by [Tugboat0, Tugboat1, Tugboat2] at 17.37h [COLLABORATIVE]
+  Task 25: Served by [Tugboat2] at 18.10h
+  Task 26: Served by [Tugboat0, Tugboat1, Tugboat2] at 18.83h [COLLABORATIVE]
+  Task 27: Served by [Tugboat0, Tugboat1, Tugboat2] at 19.57h [COLLABORATIVE]
+  Task 28: Served by [Tugboat0, Tugboat1, Tugboat2] at 20.30h [COLLABORATIVE]
+  Task 29: Served by [Tugboat2] at 20.89h
+  Task 30: Served by [Tugboat0, Tugboat1, Tugboat2] at 21.06h [COLLABORATIVE]
+============================================================	savings_route_construction_k9m2
+19	MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task13 -> Task30 -> Depot
+  Tugboat 1: Depot -> Task13 -> Task30 -> Depot
+  Tugboat 2: Depot -> Task15 -> Task20 -> Depot
+  Tugboat 3: Depot -> Task8 -> Task14 -> Task22 -> Depot
+  Tugboat 4: Not used
+  Tugboat 5: Not used
+  Tugboat 6: Not used
+
+Task Assignments:
+  Task 1: Served by [Tugboat0, Tugboat1, Tugboat2] at 2.12h [COLLABORATIVE]
+  Task 2: Served by [Tugboat0, Tugboat1, Tugboat2] at 1.23h [COLLABORATIVE]
+  Task 3: Served by [Tugboat2] at 1.97h
+  Task 4: Served by [Tugboat0, Tugboat1, Tugboat2] at 2.70h [COLLABORATIVE]
+  Task 5: Served by [Tugboat0, Tugboat1, Tugboat2] at 3.43h [COLLABORATIVE]
+  Task 6: Served by [Tugboat0, Tugboat1, Tugboat2] at 4.17h [COLLABORATIVE]
+  Task 7: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 4.90h [COLLABORATIVE]
+  Task 8: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 5.63h [COLLABORATIVE]
+  Task 9: Served by [Tugboat0, Tugboat2] at 6.37h [COLLABORATIVE]
+  Task 10: Served by [Tugboat0, Tugboat1, Tugboat2] at 7.10h [COLLABORATIVE]
+  Task 11: Served by [Tugboat0, Tugboat1, Tugboat2] at 7.83h [COLLABORATIVE]
+  Task 12: Served by [Tugboat2] at 8.57h
+  Task 13: Served by [Tugboat0, Tugboat1, Tugboat2] at 9.30h [COLLABORATIVE]
+  Task 14: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 10.03h [COLLABORATIVE]
+  Task 15: Served by [Tugboat2] at 10.77h
+  Task 16: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 11.50h [COLLABORATIVE]
+  Task 17: Served by [Tugboat0, Tugboat1, Tugboat2] at 12.23h [COLLABORATIVE]
+  Task 18: Served by [Tugboat0, Tugboat2] at 12.97h [COLLABORATIVE]
+  Task 19: Served by [Tugboat0, Tugboat1, Tugboat2] at 13.70h [COLLABORATIVE]
+  Task 20: Served by [Tugboat2] at 14.43h
+  Task 21: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 15.61h [COLLABORATIVE]
+  Task 22: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 15.90h [COLLABORATIVE]
+  Task 23: Served by [Tugboat0, Tugboat2] at 16.63h [COLLABORATIVE]
+  Task 24: Served by [Tugboat0, Tugboat1, Tugboat2] at 17.37h [COLLABORATIVE]
+  Task 25: Served by [Tugboat2] at 18.10h
+  Task 26: Served by [Tugboat0, Tugboat1, Tugboat2] at 18.83h [COLLABORATIVE]
+  Task 27: Served by [Tugboat0, Tugboat1, Tugboat2] at 19.57h [COLLABORATIVE]
+  Task 28: Served by [Tugboat0, Tugboat1, Tugboat2] at 20.30h [COLLABORATIVE]
+  Task 29: Served by [Tugboat2] at 20.89h
+  Task 30: Served by [Tugboat0, Tugboat1, Tugboat2] at 21.06h [COLLABORATIVE]
+============================================================	savings_route_construction_k9m2
+20	MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task13 -> Task30 -> Depot
+  Tugboat 1: Depot -> Task13 -> Task30 -> Depot
+  Tugboat 2: Depot -> Task15 -> Task20 -> Depot
+  Tugboat 3: Depot -> Task8 -> Task14 -> Task22 -> Depot
+  Tugboat 4: Not used
+  Tugboat 5: Not used
+  Tugboat 6: Not used
+
+Task Assignments:
+  Task 1: Served by [Tugboat0, Tugboat1, Tugboat2] at 2.12h [COLLABORATIVE]
+  Task 2: Served by [Tugboat0, Tugboat1, Tugboat2] at 1.23h [COLLABORATIVE]
+  Task 3: Served by [Tugboat2] at 1.97h
+  Task 4: Served by [Tugboat0, Tugboat1, Tugboat2] at 2.70h [COLLABORATIVE]
+  Task 5: Served by [Tugboat0, Tugboat1, Tugboat2] at 3.43h [COLLABORATIVE]
+  Task 6: Served by [Tugboat0, Tugboat1, Tugboat2] at 4.17h [COLLABORATIVE]
+  Task 7: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 4.90h [COLLABORATIVE]
+  Task 8: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 5.63h [COLLABORATIVE]
+  Task 9: Served by [Tugboat0, Tugboat2] at 6.37h [COLLABORATIVE]
+  Task 10: Served by [Tugboat0, Tugboat1, Tugboat2] at 7.10h [COLLABORATIVE]
+  Task 11: Served by [Tugboat0, Tugboat1, Tugboat2] at 7.83h [COLLABORATIVE]
+  Task 12: Served by [Tugboat2] at 8.57h
+  Task 13: Served by [Tugboat0, Tugboat1, Tugboat2] at 9.30h [COLLABORATIVE]
+  Task 14: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 10.03h [COLLABORATIVE]
+  Task 15: Served by [Tugboat2] at 10.77h
+  Task 16: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 11.50h [COLLABORATIVE]
+  Task 17: Served by [Tugboat0, Tugboat1, Tugboat2] at 12.23h [COLLABORATIVE]
+  Task 18: Served by [Tugboat0, Tugboat2] at 12.97h [COLLABORATIVE]
+  Task 19: Served by [Tugboat0, Tugboat1, Tugboat2] at 13.70h [COLLABORATIVE]
+  Task 20: Served by [Tugboat2] at 14.43h
+  Task 21: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 15.61h [COLLABORATIVE]
+  Task 22: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 15.90h [COLLABORATIVE]
+  Task 23: Served by [Tugboat0, Tugboat2] at 16.63h [COLLABORATIVE]
+  Task 24: Served by [Tugboat0, Tugboat1, Tugboat2] at 17.37h [COLLABORATIVE]
+  Task 25: Served by [Tugboat2] at 18.10h
+  Task 26: Served by [Tugboat0, Tugboat1, Tugboat2] at 18.83h [COLLABORATIVE]
+  Task 27: Served by [Tugboat0, Tugboat1, Tugboat2] at 19.57h [COLLABORATIVE]
+  Task 28: Served by [Tugboat0, Tugboat1, Tugboat2] at 20.30h [COLLABORATIVE]
+  Task 29: Served by [Tugboat2] at 20.89h
+  Task 30: Served by [Tugboat0, Tugboat1, Tugboat2] at 21.06h [COLLABORATIVE]
+============================================================	savings_route_construction_k9m2
+21	MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task13 -> Task30 -> Depot
+  Tugboat 1: Depot -> Task13 -> Task30 -> Depot
+  Tugboat 2: Depot -> Task15 -> Task20 -> Depot
+  Tugboat 3: Depot -> Task8 -> Task14 -> Task22 -> Depot
+  Tugboat 4: Not used
+  Tugboat 5: Not used
+  Tugboat 6: Not used
+
+Task Assignments:
+  Task 1: Served by [Tugboat0, Tugboat1, Tugboat2] at 2.12h [COLLABORATIVE]
+  Task 2: Served by [Tugboat0, Tugboat1, Tugboat2] at 1.23h [COLLABORATIVE]
+  Task 3: Served by [Tugboat2] at 1.97h
+  Task 4: Served by [Tugboat0, Tugboat1, Tugboat2] at 2.70h [COLLABORATIVE]
+  Task 5: Served by [Tugboat0, Tugboat1, Tugboat2] at 3.43h [COLLABORATIVE]
+  Task 6: Served by [Tugboat0, Tugboat1, Tugboat2] at 4.17h [COLLABORATIVE]
+  Task 7: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 4.90h [COLLABORATIVE]
+  Task 8: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 5.63h [COLLABORATIVE]
+  Task 9: Served by [Tugboat0, Tugboat2] at 6.37h [COLLABORATIVE]
+  Task 10: Served by [Tugboat0, Tugboat1, Tugboat2] at 7.10h [COLLABORATIVE]
+  Task 11: Served by [Tugboat0, Tugboat1, Tugboat2] at 7.83h [COLLABORATIVE]
+  Task 12: Served by [Tugboat2] at 8.57h
+  Task 13: Served by [Tugboat0, Tugboat1, Tugboat2] at 9.30h [COLLABORATIVE]
+  Task 14: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 10.03h [COLLABORATIVE]
+  Task 15: Served by [Tugboat2] at 10.77h
+  Task 16: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 11.50h [COLLABORATIVE]
+  Task 17: Served by [Tugboat0, Tugboat1, Tugboat2] at 12.23h [COLLABORATIVE]
+  Task 18: Served by [Tugboat0, Tugboat2] at 12.97h [COLLABORATIVE]
+  Task 19: Served by [Tugboat0, Tugboat1, Tugboat2] at 13.70h [COLLABORATIVE]
+  Task 20: Served by [Tugboat2] at 14.43h
+  Task 21: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 15.61h [COLLABORATIVE]
+  Task 22: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 15.90h [COLLABORATIVE]
+  Task 23: Served by [Tugboat0, Tugboat2] at 16.63h [COLLABORATIVE]
+  Task 24: Served by [Tugboat0, Tugboat1, Tugboat2] at 17.37h [COLLABORATIVE]
+  Task 25: Served by [Tugboat2] at 18.10h
+  Task 26: Served by [Tugboat0, Tugboat1, Tugboat2] at 18.83h [COLLABORATIVE]
+  Task 27: Served by [Tugboat0, Tugboat1, Tugboat2] at 19.57h [COLLABORATIVE]
+  Task 28: Served by [Tugboat0, Tugboat1, Tugboat2] at 20.30h [COLLABORATIVE]
+  Task 29: Served by [Tugboat2] at 20.89h
+  Task 30: Served by [Tugboat0, Tugboat1, Tugboat2] at 21.06h [COLLABORATIVE]
+============================================================	savings_route_construction_k9m2
+22	MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task13 -> Task30 -> Depot
+  Tugboat 1: Depot -> Task13 -> Task30 -> Depot
+  Tugboat 2: Depot -> Task15 -> Task20 -> Depot
+  Tugboat 3: Depot -> Task8 -> Task14 -> Task22 -> Depot
+  Tugboat 4: Not used
+  Tugboat 5: Not used
+  Tugboat 6: Not used
+
+Task Assignments:
+  Task 1: Served by [Tugboat0, Tugboat1, Tugboat2] at 2.12h [COLLABORATIVE]
+  Task 2: Served by [Tugboat0, Tugboat1, Tugboat2] at 1.23h [COLLABORATIVE]
+  Task 3: Served by [Tugboat2] at 1.97h
+  Task 4: Served by [Tugboat0, Tugboat1, Tugboat2] at 2.70h [COLLABORATIVE]
+  Task 5: Served by [Tugboat0, Tugboat1, Tugboat2] at 3.43h [COLLABORATIVE]
+  Task 6: Served by [Tugboat0, Tugboat1, Tugboat2] at 4.17h [COLLABORATIVE]
+  Task 7: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 4.90h [COLLABORATIVE]
+  Task 8: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 5.63h [COLLABORATIVE]
+  Task 9: Served by [Tugboat0, Tugboat2] at 6.37h [COLLABORATIVE]
+  Task 10: Served by [Tugboat0, Tugboat1, Tugboat2] at 7.10h [COLLABORATIVE]
+  Task 11: Served by [Tugboat0, Tugboat1, Tugboat2] at 7.83h [COLLABORATIVE]
+  Task 12: Served by [Tugboat2] at 8.57h
+  Task 13: Served by [Tugboat0, Tugboat1, Tugboat2] at 9.30h [COLLABORATIVE]
+  Task 14: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 10.03h [COLLABORATIVE]
+  Task 15: Served by [Tugboat2] at 10.77h
+  Task 16: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 11.50h [COLLABORATIVE]
+  Task 17: Served by [Tugboat0, Tugboat1, Tugboat2] at 12.23h [COLLABORATIVE]
+  Task 18: Served by [Tugboat0, Tugboat2] at 12.97h [COLLABORATIVE]
+  Task 19: Served by [Tugboat0, Tugboat1, Tugboat2] at 13.70h [COLLABORATIVE]
+  Task 20: Served by [Tugboat2] at 14.43h
+  Task 21: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 15.61h [COLLABORATIVE]
+  Task 22: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 15.90h [COLLABORATIVE]
+  Task 23: Served by [Tugboat0, Tugboat2] at 16.63h [COLLABORATIVE]
+  Task 24: Served by [Tugboat0, Tugboat1, Tugboat2] at 17.37h [COLLABORATIVE]
+  Task 25: Served by [Tugboat2] at 18.10h
+  Task 26: Served by [Tugboat0, Tugboat1, Tugboat2] at 18.83h [COLLABORATIVE]
+  Task 27: Served by [Tugboat0, Tugboat1, Tugboat2] at 19.57h [COLLABORATIVE]
+  Task 28: Served by [Tugboat0, Tugboat1, Tugboat2] at 20.30h [COLLABORATIVE]
+  Task 29: Served by [Tugboat2] at 20.89h
+  Task 30: Served by [Tugboat0, Tugboat1, Tugboat2] at 21.06h [COLLABORATIVE]
+============================================================	savings_route_construction_k9m2
+23	MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task13 -> Task30 -> Depot
+  Tugboat 1: Depot -> Task13 -> Task30 -> Depot
+  Tugboat 2: Depot -> Task15 -> Task20 -> Depot
+  Tugboat 3: Depot -> Task8 -> Task14 -> Task22 -> Depot
+  Tugboat 4: Not used
+  Tugboat 5: Not used
+  Tugboat 6: Not used
+
+Task Assignments:
+  Task 1: Served by [Tugboat0, Tugboat1, Tugboat2] at 2.12h [COLLABORATIVE]
+  Task 2: Served by [Tugboat0, Tugboat1, Tugboat2] at 1.23h [COLLABORATIVE]
+  Task 3: Served by [Tugboat2] at 1.97h
+  Task 4: Served by [Tugboat0, Tugboat1, Tugboat2] at 2.70h [COLLABORATIVE]
+  Task 5: Served by [Tugboat0, Tugboat1, Tugboat2] at 3.43h [COLLABORATIVE]
+  Task 6: Served by [Tugboat0, Tugboat1, Tugboat2] at 4.17h [COLLABORATIVE]
+  Task 7: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 4.90h [COLLABORATIVE]
+  Task 8: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 5.63h [COLLABORATIVE]
+  Task 9: Served by [Tugboat0, Tugboat2] at 6.37h [COLLABORATIVE]
+  Task 10: Served by [Tugboat0, Tugboat1, Tugboat2] at 7.10h [COLLABORATIVE]
+  Task 11: Served by [Tugboat0, Tugboat1, Tugboat2] at 7.83h [COLLABORATIVE]
+  Task 12: Served by [Tugboat2] at 8.57h
+  Task 13: Served by [Tugboat0, Tugboat1, Tugboat2] at 9.30h [COLLABORATIVE]
+  Task 14: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 10.03h [COLLABORATIVE]
+  Task 15: Served by [Tugboat2] at 10.77h
+  Task 16: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 11.50h [COLLABORATIVE]
+  Task 17: Served by [Tugboat0, Tugboat1, Tugboat2] at 12.23h [COLLABORATIVE]
+  Task 18: Served by [Tugboat0, Tugboat2] at 12.97h [COLLABORATIVE]
+  Task 19: Served by [Tugboat0, Tugboat1, Tugboat2] at 13.70h [COLLABORATIVE]
+  Task 20: Served by [Tugboat2] at 14.43h
+  Task 21: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 15.61h [COLLABORATIVE]
+  Task 22: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 15.90h [COLLABORATIVE]
+  Task 23: Served by [Tugboat0, Tugboat2] at 16.63h [COLLABORATIVE]
+  Task 24: Served by [Tugboat0, Tugboat1, Tugboat2] at 17.37h [COLLABORATIVE]
+  Task 25: Served by [Tugboat2] at 18.10h
+  Task 26: Served by [Tugboat0, Tugboat1, Tugboat2] at 18.83h [COLLABORATIVE]
+  Task 27: Served by [Tugboat0, Tugboat1, Tugboat2] at 19.57h [COLLABORATIVE]
+  Task 28: Served by [Tugboat0, Tugboat1, Tugboat2] at 20.30h [COLLABORATIVE]
+  Task 29: Served by [Tugboat2] at 20.89h
+  Task 30: Served by [Tugboat0, Tugboat1, Tugboat2] at 21.06h [COLLABORATIVE]
+============================================================	savings_route_construction_k9m2
+24	MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task13 -> Task30 -> Depot
+  Tugboat 1: Depot -> Task13 -> Task30 -> Depot
+  Tugboat 2: Depot -> Task15 -> Task20 -> Depot
+  Tugboat 3: Depot -> Task8 -> Task14 -> Task22 -> Depot
+  Tugboat 4: Not used
+  Tugboat 5: Not used
+  Tugboat 6: Not used
+
+Task Assignments:
+  Task 1: Served by [Tugboat0, Tugboat1, Tugboat2] at 2.12h [COLLABORATIVE]
+  Task 2: Served by [Tugboat0, Tugboat1, Tugboat2] at 1.23h [COLLABORATIVE]
+  Task 3: Served by [Tugboat2] at 1.97h
+  Task 4: Served by [Tugboat0, Tugboat1, Tugboat2] at 2.70h [COLLABORATIVE]
+  Task 5: Served by [Tugboat0, Tugboat1, Tugboat2] at 3.43h [COLLABORATIVE]
+  Task 6: Served by [Tugboat0, Tugboat1, Tugboat2] at 4.17h [COLLABORATIVE]
+  Task 7: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 4.90h [COLLABORATIVE]
+  Task 8: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 5.63h [COLLABORATIVE]
+  Task 9: Served by [Tugboat0, Tugboat2] at 6.37h [COLLABORATIVE]
+  Task 10: Served by [Tugboat0, Tugboat1, Tugboat2] at 7.10h [COLLABORATIVE]
+  Task 11: Served by [Tugboat0, Tugboat1, Tugboat2] at 7.83h [COLLABORATIVE]
+  Task 12: Served by [Tugboat2] at 8.57h
+  Task 13: Served by [Tugboat0, Tugboat1, Tugboat2] at 9.30h [COLLABORATIVE]
+  Task 14: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 10.03h [COLLABORATIVE]
+  Task 15: Served by [Tugboat2] at 10.77h
+  Task 16: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 11.50h [COLLABORATIVE]
+  Task 17: Served by [Tugboat0, Tugboat1, Tugboat2] at 12.23h [COLLABORATIVE]
+  Task 18: Served by [Tugboat0, Tugboat2] at 12.97h [COLLABORATIVE]
+  Task 19: Served by [Tugboat0, Tugboat1, Tugboat2] at 13.70h [COLLABORATIVE]
+  Task 20: Served by [Tugboat2] at 14.43h
+  Task 21: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 15.61h [COLLABORATIVE]
+  Task 22: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 15.90h [COLLABORATIVE]
+  Task 23: Served by [Tugboat0, Tugboat2] at 16.63h [COLLABORATIVE]
+  Task 24: Served by [Tugboat0, Tugboat1, Tugboat2] at 17.37h [COLLABORATIVE]
+  Task 25: Served by [Tugboat2] at 18.10h
+  Task 26: Served by [Tugboat0, Tugboat1, Tugboat2] at 18.83h [COLLABORATIVE]
+  Task 27: Served by [Tugboat0, Tugboat1, Tugboat2] at 19.57h [COLLABORATIVE]
+  Task 28: Served by [Tugboat0, Tugboat1, Tugboat2] at 20.30h [COLLABORATIVE]
+  Task 29: Served by [Tugboat2] at 20.89h
+  Task 30: Served by [Tugboat0, Tugboat1, Tugboat2] at 21.06h [COLLABORATIVE]
+============================================================	savings_route_construction_k9m2
+25	MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task13 -> Task30 -> Depot
+  Tugboat 1: Depot -> Task13 -> Task30 -> Depot
+  Tugboat 2: Depot -> Task15 -> Task20 -> Depot
+  Tugboat 3: Depot -> Task8 -> Task14 -> Task22 -> Depot
+  Tugboat 4: Not used
+  Tugboat 5: Not used
+  Tugboat 6: Not used
+
+Task Assignments:
+  Task 1: Served by [Tugboat0, Tugboat1, Tugboat2] at 2.12h [COLLABORATIVE]
+  Task 2: Served by [Tugboat0, Tugboat1, Tugboat2] at 1.23h [COLLABORATIVE]
+  Task 3: Served by [Tugboat2] at 1.97h
+  Task 4: Served by [Tugboat0, Tugboat1, Tugboat2] at 2.70h [COLLABORATIVE]
+  Task 5: Served by [Tugboat0, Tugboat1, Tugboat2] at 3.43h [COLLABORATIVE]
+  Task 6: Served by [Tugboat0, Tugboat1, Tugboat2] at 4.17h [COLLABORATIVE]
+  Task 7: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 4.90h [COLLABORATIVE]
+  Task 8: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 5.63h [COLLABORATIVE]
+  Task 9: Served by [Tugboat0, Tugboat2] at 6.37h [COLLABORATIVE]
+  Task 10: Served by [Tugboat0, Tugboat1, Tugboat2] at 7.10h [COLLABORATIVE]
+  Task 11: Served by [Tugboat0, Tugboat1, Tugboat2] at 7.83h [COLLABORATIVE]
+  Task 12: Served by [Tugboat2] at 8.57h
+  Task 13: Served by [Tugboat0, Tugboat1, Tugboat2] at 9.30h [COLLABORATIVE]
+  Task 14: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 10.03h [COLLABORATIVE]
+  Task 15: Served by [Tugboat2] at 10.77h
+  Task 16: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 11.50h [COLLABORATIVE]
+  Task 17: Served by [Tugboat0, Tugboat1, Tugboat2] at 12.23h [COLLABORATIVE]
+  Task 18: Served by [Tugboat0, Tugboat2] at 12.97h [COLLABORATIVE]
+  Task 19: Served by [Tugboat0, Tugboat1, Tugboat2] at 13.70h [COLLABORATIVE]
+  Task 20: Served by [Tugboat2] at 14.43h
+  Task 21: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 15.61h [COLLABORATIVE]
+  Task 22: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 15.90h [COLLABORATIVE]
+  Task 23: Served by [Tugboat0, Tugboat2] at 16.63h [COLLABORATIVE]
+  Task 24: Served by [Tugboat0, Tugboat1, Tugboat2] at 17.37h [COLLABORATIVE]
+  Task 25: Served by [Tugboat2] at 18.10h
+  Task 26: Served by [Tugboat0, Tugboat1, Tugboat2] at 18.83h [COLLABORATIVE]
+  Task 27: Served by [Tugboat0, Tugboat1, Tugboat2] at 19.57h [COLLABORATIVE]
+  Task 28: Served by [Tugboat0, Tugboat1, Tugboat2] at 20.30h [COLLABORATIVE]
+  Task 29: Served by [Tugboat2] at 20.89h
+  Task 30: Served by [Tugboat0, Tugboat1, Tugboat2] at 21.06h [COLLABORATIVE]
+============================================================	savings_route_construction_k9m2
+26	MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task13 -> Task30 -> Depot
+  Tugboat 1: Depot -> Task13 -> Task30 -> Depot
+  Tugboat 2: Depot -> Task15 -> Task20 -> Depot
+  Tugboat 3: Depot -> Task8 -> Task14 -> Task22 -> Depot
+  Tugboat 4: Not used
+  Tugboat 5: Not used
+  Tugboat 6: Not used
+
+Task Assignments:
+  Task 1: Served by [Tugboat0, Tugboat1, Tugboat2] at 2.12h [COLLABORATIVE]
+  Task 2: Served by [Tugboat0, Tugboat1, Tugboat2] at 1.23h [COLLABORATIVE]
+  Task 3: Served by [Tugboat2] at 1.97h
+  Task 4: Served by [Tugboat0, Tugboat1, Tugboat2] at 2.70h [COLLABORATIVE]
+  Task 5: Served by [Tugboat0, Tugboat1, Tugboat2] at 3.43h [COLLABORATIVE]
+  Task 6: Served by [Tugboat0, Tugboat1, Tugboat2] at 4.17h [COLLABORATIVE]
+  Task 7: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 4.90h [COLLABORATIVE]
+  Task 8: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 5.63h [COLLABORATIVE]
+  Task 9: Served by [Tugboat0, Tugboat2] at 6.37h [COLLABORATIVE]
+  Task 10: Served by [Tugboat0, Tugboat1, Tugboat2] at 7.10h [COLLABORATIVE]
+  Task 11: Served by [Tugboat0, Tugboat1, Tugboat2] at 7.83h [COLLABORATIVE]
+  Task 12: Served by [Tugboat2] at 8.57h
+  Task 13: Served by [Tugboat0, Tugboat1, Tugboat2] at 9.30h [COLLABORATIVE]
+  Task 14: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 10.03h [COLLABORATIVE]
+  Task 15: Served by [Tugboat2] at 10.77h
+  Task 16: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 11.50h [COLLABORATIVE]
+  Task 17: Served by [Tugboat0, Tugboat1, Tugboat2] at 12.23h [COLLABORATIVE]
+  Task 18: Served by [Tugboat0, Tugboat2] at 12.97h [COLLABORATIVE]
+  Task 19: Served by [Tugboat0, Tugboat1, Tugboat2] at 13.70h [COLLABORATIVE]
+  Task 20: Served by [Tugboat2] at 14.43h
+  Task 21: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 15.61h [COLLABORATIVE]
+  Task 22: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 15.90h [COLLABORATIVE]
+  Task 23: Served by [Tugboat0, Tugboat2] at 16.63h [COLLABORATIVE]
+  Task 24: Served by [Tugboat0, Tugboat1, Tugboat2] at 17.37h [COLLABORATIVE]
+  Task 25: Served by [Tugboat2] at 18.10h
+  Task 26: Served by [Tugboat0, Tugboat1, Tugboat2] at 18.83h [COLLABORATIVE]
+  Task 27: Served by [Tugboat0, Tugboat1, Tugboat2] at 19.57h [COLLABORATIVE]
+  Task 28: Served by [Tugboat0, Tugboat1, Tugboat2] at 20.30h [COLLABORATIVE]
+  Task 29: Served by [Tugboat2] at 20.89h
+  Task 30: Served by [Tugboat0, Tugboat1, Tugboat2] at 21.06h [COLLABORATIVE]
+============================================================	savings_route_construction_k9m2
+27	MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task13 -> Task30 -> Depot
+  Tugboat 1: Depot -> Task13 -> Task30 -> Depot
+  Tugboat 2: Depot -> Task15 -> Task20 -> Depot
+  Tugboat 3: Depot -> Task8 -> Task14 -> Task22 -> Depot
+  Tugboat 4: Not used
+  Tugboat 5: Not used
+  Tugboat 6: Not used
+
+Task Assignments:
+  Task 1: Served by [Tugboat0, Tugboat1, Tugboat2] at 2.12h [COLLABORATIVE]
+  Task 2: Served by [Tugboat0, Tugboat1, Tugboat2] at 1.23h [COLLABORATIVE]
+  Task 3: Served by [Tugboat2] at 1.97h
+  Task 4: Served by [Tugboat0, Tugboat1, Tugboat2] at 2.70h [COLLABORATIVE]
+  Task 5: Served by [Tugboat0, Tugboat1, Tugboat2] at 3.43h [COLLABORATIVE]
+  Task 6: Served by [Tugboat0, Tugboat1, Tugboat2] at 4.17h [COLLABORATIVE]
+  Task 7: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 4.90h [COLLABORATIVE]
+  Task 8: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 5.63h [COLLABORATIVE]
+  Task 9: Served by [Tugboat0, Tugboat2] at 6.37h [COLLABORATIVE]
+  Task 10: Served by [Tugboat0, Tugboat1, Tugboat2] at 7.10h [COLLABORATIVE]
+  Task 11: Served by [Tugboat0, Tugboat1, Tugboat2] at 7.83h [COLLABORATIVE]
+  Task 12: Served by [Tugboat2] at 8.57h
+  Task 13: Served by [Tugboat0, Tugboat1, Tugboat2] at 9.30h [COLLABORATIVE]
+  Task 14: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 10.03h [COLLABORATIVE]
+  Task 15: Served by [Tugboat2] at 10.77h
+  Task 16: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 11.50h [COLLABORATIVE]
+  Task 17: Served by [Tugboat0, Tugboat1, Tugboat2] at 12.23h [COLLABORATIVE]
+  Task 18: Served by [Tugboat0, Tugboat2] at 12.97h [COLLABORATIVE]
+  Task 19: Served by [Tugboat0, Tugboat1, Tugboat2] at 13.70h [COLLABORATIVE]
+  Task 20: Served by [Tugboat2] at 14.43h
+  Task 21: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 15.61h [COLLABORATIVE]
+  Task 22: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 15.90h [COLLABORATIVE]
+  Task 23: Served by [Tugboat0, Tugboat2] at 16.63h [COLLABORATIVE]
+  Task 24: Served by [Tugboat0, Tugboat1, Tugboat2] at 17.37h [COLLABORATIVE]
+  Task 25: Served by [Tugboat2] at 18.10h
+  Task 26: Served by [Tugboat0, Tugboat1, Tugboat2] at 18.83h [COLLABORATIVE]
+  Task 27: Served by [Tugboat0, Tugboat1, Tugboat2] at 19.57h [COLLABORATIVE]
+  Task 28: Served by [Tugboat0, Tugboat1, Tugboat2] at 20.30h [COLLABORATIVE]
+  Task 29: Served by [Tugboat2] at 20.89h
+  Task 30: Served by [Tugboat0, Tugboat1, Tugboat2] at 21.06h [COLLABORATIVE]
+============================================================	savings_route_construction_k9m2
+28	MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task13 -> Task30 -> Depot
+  Tugboat 1: Depot -> Task13 -> Task30 -> Depot
+  Tugboat 2: Depot -> Task15 -> Task20 -> Depot
+  Tugboat 3: Depot -> Task8 -> Task14 -> Task22 -> Depot
+  Tugboat 4: Not used
+  Tugboat 5: Not used
+  Tugboat 6: Not used
+
+Task Assignments:
+  Task 1: Served by [Tugboat0, Tugboat1, Tugboat2] at 2.12h [COLLABORATIVE]
+  Task 2: Served by [Tugboat0, Tugboat1, Tugboat2] at 1.23h [COLLABORATIVE]
+  Task 3: Served by [Tugboat2] at 1.97h
+  Task 4: Served by [Tugboat0, Tugboat1, Tugboat2] at 2.70h [COLLABORATIVE]
+  Task 5: Served by [Tugboat0, Tugboat1, Tugboat2] at 3.43h [COLLABORATIVE]
+  Task 6: Served by [Tugboat0, Tugboat1, Tugboat2] at 4.17h [COLLABORATIVE]
+  Task 7: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 4.90h [COLLABORATIVE]
+  Task 8: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 5.63h [COLLABORATIVE]
+  Task 9: Served by [Tugboat0, Tugboat2] at 6.37h [COLLABORATIVE]
+  Task 10: Served by [Tugboat0, Tugboat1, Tugboat2] at 7.10h [COLLABORATIVE]
+  Task 11: Served by [Tugboat0, Tugboat1, Tugboat2] at 7.83h [COLLABORATIVE]
+  Task 12: Served by [Tugboat2] at 8.57h
+  Task 13: Served by [Tugboat0, Tugboat1, Tugboat2] at 9.30h [COLLABORATIVE]
+  Task 14: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 10.03h [COLLABORATIVE]
+  Task 15: Served by [Tugboat2] at 10.77h
+  Task 16: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 11.50h [COLLABORATIVE]
+  Task 17: Served by [Tugboat0, Tugboat1, Tugboat2] at 12.23h [COLLABORATIVE]
+  Task 18: Served by [Tugboat0, Tugboat2] at 12.97h [COLLABORATIVE]
+  Task 19: Served by [Tugboat0, Tugboat1, Tugboat2] at 13.70h [COLLABORATIVE]
+  Task 20: Served by [Tugboat2] at 14.43h
+  Task 21: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 15.61h [COLLABORATIVE]
+  Task 22: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 15.90h [COLLABORATIVE]
+  Task 23: Served by [Tugboat0, Tugboat2] at 16.63h [COLLABORATIVE]
+  Task 24: Served by [Tugboat0, Tugboat1, Tugboat2] at 17.37h [COLLABORATIVE]
+  Task 25: Served by [Tugboat2] at 18.10h
+  Task 26: Served by [Tugboat0, Tugboat1, Tugboat2] at 18.83h [COLLABORATIVE]
+  Task 27: Served by [Tugboat0, Tugboat1, Tugboat2] at 19.57h [COLLABORATIVE]
+  Task 28: Served by [Tugboat0, Tugboat1, Tugboat2] at 20.30h [COLLABORATIVE]
+  Task 29: Served by [Tugboat2] at 20.89h
+  Task 30: Served by [Tugboat0, Tugboat1, Tugboat2] at 21.06h [COLLABORATIVE]
+============================================================	savings_route_construction_k9m2
+29	MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task13 -> Task30 -> Depot
+  Tugboat 1: Depot -> Task13 -> Task30 -> Depot
+  Tugboat 2: Depot -> Task15 -> Task20 -> Depot
+  Tugboat 3: Depot -> Task8 -> Task14 -> Task22 -> Depot
+  Tugboat 4: Not used
+  Tugboat 5: Not used
+  Tugboat 6: Not used
+
+Task Assignments:
+  Task 1: Served by [Tugboat0, Tugboat1, Tugboat2] at 2.12h [COLLABORATIVE]
+  Task 2: Served by [Tugboat0, Tugboat1, Tugboat2] at 1.23h [COLLABORATIVE]
+  Task 3: Served by [Tugboat2] at 1.97h
+  Task 4: Served by [Tugboat0, Tugboat1, Tugboat2] at 2.70h [COLLABORATIVE]
+  Task 5: Served by [Tugboat0, Tugboat1, Tugboat2] at 3.43h [COLLABORATIVE]
+  Task 6: Served by [Tugboat0, Tugboat1, Tugboat2] at 4.17h [COLLABORATIVE]
+  Task 7: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 4.90h [COLLABORATIVE]
+  Task 8: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 5.63h [COLLABORATIVE]
+  Task 9: Served by [Tugboat0, Tugboat2] at 6.37h [COLLABORATIVE]
+  Task 10: Served by [Tugboat0, Tugboat1, Tugboat2] at 7.10h [COLLABORATIVE]
+  Task 11: Served by [Tugboat0, Tugboat1, Tugboat2] at 7.83h [COLLABORATIVE]
+  Task 12: Served by [Tugboat2] at 8.57h
+  Task 13: Served by [Tugboat0, Tugboat1, Tugboat2] at 9.30h [COLLABORATIVE]
+  Task 14: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 10.03h [COLLABORATIVE]
+  Task 15: Served by [Tugboat2] at 10.77h
+  Task 16: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 11.50h [COLLABORATIVE]
+  Task 17: Served by [Tugboat0, Tugboat1, Tugboat2] at 12.23h [COLLABORATIVE]
+  Task 18: Served by [Tugboat0, Tugboat2] at 12.97h [COLLABORATIVE]
+  Task 19: Served by [Tugboat0, Tugboat1, Tugboat2] at 13.70h [COLLABORATIVE]
+  Task 20: Served by [Tugboat2] at 14.43h
+  Task 21: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 15.61h [COLLABORATIVE]
+  Task 22: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 15.90h [COLLABORATIVE]
+  Task 23: Served by [Tugboat0, Tugboat2] at 16.63h [COLLABORATIVE]
+  Task 24: Served by [Tugboat0, Tugboat1, Tugboat2] at 17.37h [COLLABORATIVE]
+  Task 25: Served by [Tugboat2] at 18.10h
+  Task 26: Served by [Tugboat0, Tugboat1, Tugboat2] at 18.83h [COLLABORATIVE]
+  Task 27: Served by [Tugboat0, Tugboat1, Tugboat2] at 19.57h [COLLABORATIVE]
+  Task 28: Served by [Tugboat0, Tugboat1, Tugboat2] at 20.30h [COLLABORATIVE]
+  Task 29: Served by [Tugboat2] at 20.89h
+  Task 30: Served by [Tugboat0, Tugboat1, Tugboat2] at 21.06h [COLLABORATIVE]
+============================================================	savings_route_construction_k9m2
+30	MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task13 -> Task30 -> Depot
+  Tugboat 1: Depot -> Task13 -> Task30 -> Depot
+  Tugboat 2: Depot -> Task15 -> Task20 -> Depot
+  Tugboat 3: Depot -> Task8 -> Task14 -> Task22 -> Depot
+  Tugboat 4: Not used
+  Tugboat 5: Not used
+  Tugboat 6: Not used
+
+Task Assignments:
+  Task 1: Served by [Tugboat0, Tugboat1, Tugboat2] at 2.12h [COLLABORATIVE]
+  Task 2: Served by [Tugboat0, Tugboat1, Tugboat2] at 1.23h [COLLABORATIVE]
+  Task 3: Served by [Tugboat2] at 1.97h
+  Task 4: Served by [Tugboat0, Tugboat1, Tugboat2] at 2.70h [COLLABORATIVE]
+  Task 5: Served by [Tugboat0, Tugboat1, Tugboat2] at 3.43h [COLLABORATIVE]
+  Task 6: Served by [Tugboat0, Tugboat1, Tugboat2] at 4.17h [COLLABORATIVE]
+  Task 7: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 4.90h [COLLABORATIVE]
+  Task 8: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 5.63h [COLLABORATIVE]
+  Task 9: Served by [Tugboat0, Tugboat2] at 6.37h [COLLABORATIVE]
+  Task 10: Served by [Tugboat0, Tugboat1, Tugboat2] at 7.10h [COLLABORATIVE]
+  Task 11: Served by [Tugboat0, Tugboat1, Tugboat2] at 7.83h [COLLABORATIVE]
+  Task 12: Served by [Tugboat2] at 8.57h
+  Task 13: Served by [Tugboat0, Tugboat1, Tugboat2] at 9.30h [COLLABORATIVE]
+  Task 14: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 10.03h [COLLABORATIVE]
+  Task 15: Served by [Tugboat2] at 10.77h
+  Task 16: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 11.50h [COLLABORATIVE]
+  Task 17: Served by [Tugboat0, Tugboat1, Tugboat2] at 12.23h [COLLABORATIVE]
+  Task 18: Served by [Tugboat0, Tugboat2] at 12.97h [COLLABORATIVE]
+  Task 19: Served by [Tugboat0, Tugboat1, Tugboat2] at 13.70h [COLLABORATIVE]
+  Task 20: Served by [Tugboat2] at 14.43h
+  Task 21: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 15.61h [COLLABORATIVE]
+  Task 22: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 15.90h [COLLABORATIVE]
+  Task 23: Served by [Tugboat0, Tugboat2] at 16.63h [COLLABORATIVE]
+  Task 24: Served by [Tugboat0, Tugboat1, Tugboat2] at 17.37h [COLLABORATIVE]
+  Task 25: Served by [Tugboat2] at 18.10h
+  Task 26: Served by [Tugboat0, Tugboat1, Tugboat2] at 18.83h [COLLABORATIVE]
+  Task 27: Served by [Tugboat0, Tugboat1, Tugboat2] at 19.57h [COLLABORATIVE]
+  Task 28: Served by [Tugboat0, Tugboat1, Tugboat2] at 20.30h [COLLABORATIVE]
+  Task 29: Served by [Tugboat2] at 20.89h
+  Task 30: Served by [Tugboat0, Tugboat1, Tugboat2] at 21.06h [COLLABORATIVE]
+============================================================	savings_route_construction_k9m2

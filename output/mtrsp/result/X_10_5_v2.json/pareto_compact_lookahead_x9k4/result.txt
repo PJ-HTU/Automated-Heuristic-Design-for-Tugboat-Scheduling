@@ -1,0 +1,37 @@
+-data: src\problems\mtrsp\instances\X_10_5_v2.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task3 -> Task4 -> Task6 -> Task9 -> Task10 -> Depot
+  Tugboat 1: Depot -> Task7 -> Task9 -> Task10 -> Depot
+  Tugboat 2: Depot -> Task7 -> Depot
+  Tugboat 3: Depot -> Task5 -> Task6 -> Task8 -> Depot
+  Tugboat 4: Depot -> Task5 -> Task8 -> Depot
+
+Task Assignments:
+  Task 3: Served by [Tugboat0] at 4.90h
+  Task 4: Served by [Tugboat0] at 8.60h
+  Task 5: Served by [Tugboat3, Tugboat4] at 9.30h [COLLABORATIVE]
+  Task 6: Served by [Tugboat0, Tugboat3] at 12.83h [COLLABORATIVE]
+  Task 7: Served by [Tugboat1, Tugboat2] at 13.70h [COLLABORATIVE]
+  Task 8: Served by [Tugboat3, Tugboat4] at 17.05h [COLLABORATIVE]
+  Task 9: Served by [Tugboat0, Tugboat1] at 18.10h [COLLABORATIVE]
+  Task 10: Served by [Tugboat0, Tugboat1] at 21.56h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 48819.02926
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[3, 4], task_id=5, start_time=9.3)	pareto_compact_lookahead_x9k4
+1	AppendTaskOperator(tugboat_ids=[1, 2], task_id=7, start_time=13.7)	pareto_compact_lookahead_x9k4
+2	AppendTaskOperator(tugboat_ids=[0], task_id=3, start_time=4.9)	pareto_compact_lookahead_x9k4
+3	AppendTaskOperator(tugboat_ids=[0], task_id=4, start_time=8.595)	pareto_compact_lookahead_x9k4
+4	AppendTaskOperator(tugboat_ids=[0, 3], task_id=6, start_time=12.828600000000002)	pareto_compact_lookahead_x9k4
+5	AppendTaskOperator(tugboat_ids=[0, 1], task_id=9, start_time=18.1)	pareto_compact_lookahead_x9k4
+6	AppendTaskOperator(tugboat_ids=[0, 1], task_id=10, start_time=21.558300000000003)	pareto_compact_lookahead_x9k4
+7	AppendTaskOperator(tugboat_ids=[3, 4], task_id=8, start_time=17.0526)	pareto_compact_lookahead_x9k4
+8	None	pareto_compact_lookahead_x9k4
+9	None	pareto_compact_lookahead_x9k4
+10	None	pareto_compact_lookahead_x9k4

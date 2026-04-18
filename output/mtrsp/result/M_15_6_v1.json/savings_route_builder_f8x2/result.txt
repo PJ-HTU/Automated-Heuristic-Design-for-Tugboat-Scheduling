@@ -1,0 +1,41 @@
+-data: src\problems\mtrsp\instances\M_15_6_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task6 -> Depot
+  Tugboat 1: Depot -> Task4 -> Depot
+  Tugboat 2: Depot -> Task1 -> Depot
+  Tugboat 3: Depot -> Task5 -> Depot
+  Tugboat 4: Depot -> Task2 -> Depot
+  Tugboat 5: Depot -> Task9 -> Depot
+
+Task Assignments:
+  Task 1: Served by [Tugboat2] at 1.66h
+  Task 2: Served by [Tugboat4] at 1.97h
+  Task 4: Served by [Tugboat1] at 4.90h
+  Task 5: Served by [Tugboat3] at 6.37h
+  Task 6: Served by [Tugboat0] at 7.83h
+  Task 9: Served by [Tugboat5] at 12.23h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 105008.60667770001
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[2], task_id=1, start_time=1.6605)	savings_route_builder_f8x2
+1	AppendTaskOperator(tugboat_ids=[4], task_id=2, start_time=1.97)	savings_route_builder_f8x2
+2	AppendTaskOperator(tugboat_ids=[0], task_id=6, start_time=7.83)	savings_route_builder_f8x2
+3	AppendTaskOperator(tugboat_ids=[1], task_id=4, start_time=4.9)	savings_route_builder_f8x2
+4	AppendTaskOperator(tugboat_ids=[5], task_id=9, start_time=12.23)	savings_route_builder_f8x2
+5	AppendTaskOperator(tugboat_ids=[3], task_id=5, start_time=6.37)	savings_route_builder_f8x2
+6	None	savings_route_builder_f8x2
+7	None	savings_route_builder_f8x2
+8	None	savings_route_builder_f8x2
+9	None	savings_route_builder_f8x2
+10	None	savings_route_builder_f8x2
+11	None	savings_route_builder_f8x2
+12	None	savings_route_builder_f8x2
+13	None	savings_route_builder_f8x2
+14	None	savings_route_builder_f8x2
+15	None	savings_route_builder_f8x2

@@ -1,0 +1,32 @@
+-data: output\mtrsp\data\test_data\X_10_3_v2.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task1 -> Task3 -> Task5 -> Task7 -> Depot
+  Tugboat 1: Depot -> Task8 -> Depot
+  Tugboat 2: Depot -> Task1 -> Task3 -> Task5 -> Depot
+
+Task Assignments:
+  Task 1: Served by [Tugboat0, Tugboat2] at 1.39h [COLLABORATIVE]
+  Task 3: Served by [Tugboat0, Tugboat2] at 5.03h [COLLABORATIVE]
+  Task 5: Served by [Tugboat0, Tugboat2] at 9.30h [COLLABORATIVE]
+  Task 7: Served by [Tugboat0] at 13.70h
+  Task 8: Served by [Tugboat1] at 15.90h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 66476.7879776
+-trajectory:
+operation_id	operator	heuristic
+0	InsertTaskOperator(tugboat_ids=[0], positions=[0], task_id=7, start_time=13.7)	fuel_tight_feasible_m3k9
+1	InsertTaskOperator(tugboat_ids=[1], positions=[0], task_id=8, start_time=15.9)	fuel_tight_feasible_m3k9
+2	InsertTaskOperator(tugboat_ids=[0, 2], positions=[0, 0], task_id=1, start_time=1.3865)	fuel_tight_feasible_m3k9
+3	InsertTaskOperator(tugboat_ids=[0, 2], positions=[1, 1], task_id=3, start_time=5.032500000000001)	fuel_tight_feasible_m3k9
+4	InsertTaskOperator(tugboat_ids=[0, 2], positions=[2, 2], task_id=5, start_time=9.3)	fuel_tight_feasible_m3k9
+5	None	fuel_tight_feasible_m3k9
+6	None	fuel_tight_feasible_m3k9
+7	None	fuel_tight_feasible_m3k9
+8	None	fuel_tight_feasible_m3k9
+9	None	fuel_tight_feasible_m3k9
+10	None	fuel_tight_feasible_m3k9

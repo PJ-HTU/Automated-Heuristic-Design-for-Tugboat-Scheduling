@@ -1,0 +1,38 @@
+-data: output\mtrsp\data\test_data\M_15_4_v2.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task8 -> Task13 -> Depot
+  Tugboat 1: Depot -> Task8 -> Task11 -> Task14 -> Depot
+  Tugboat 2: Depot -> Task8 -> Task11 -> Task12 -> Depot
+  Tugboat 3: Depot -> Task8 -> Task13 -> Depot
+
+Task Assignments:
+  Task 8: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 10.77h [COLLABORATIVE]
+  Task 11: Served by [Tugboat1, Tugboat2] at 15.72h [COLLABORATIVE]
+  Task 12: Served by [Tugboat2] at 18.32h
+  Task 13: Served by [Tugboat0, Tugboat3] at 18.10h [COLLABORATIVE]
+  Task 14: Served by [Tugboat1] at 20.04h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 122618.6641348
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0, 1, 2, 3], task_id=8, start_time=10.77)	spatiotemporal_opportunity_regret_k9L2
+1	AppendTaskOperator(tugboat_ids=[0, 3], task_id=13, start_time=18.1)	spatiotemporal_opportunity_regret_k9L2
+2	AppendTaskOperator(tugboat_ids=[1, 2], task_id=11, start_time=15.7249)	spatiotemporal_opportunity_regret_k9L2
+3	AppendTaskOperator(tugboat_ids=[2], task_id=12, start_time=18.3215)	spatiotemporal_opportunity_regret_k9L2
+4	AppendTaskOperator(tugboat_ids=[1], task_id=14, start_time=20.0366)	spatiotemporal_opportunity_regret_k9L2
+5	None	spatiotemporal_opportunity_regret_k9L2
+6	None	spatiotemporal_opportunity_regret_k9L2
+7	None	spatiotemporal_opportunity_regret_k9L2
+8	None	spatiotemporal_opportunity_regret_k9L2
+9	None	spatiotemporal_opportunity_regret_k9L2
+10	None	spatiotemporal_opportunity_regret_k9L2
+11	None	spatiotemporal_opportunity_regret_k9L2
+12	None	spatiotemporal_opportunity_regret_k9L2
+13	None	spatiotemporal_opportunity_regret_k9L2
+14	None	spatiotemporal_opportunity_regret_k9L2
+15	None	spatiotemporal_opportunity_regret_k9L2

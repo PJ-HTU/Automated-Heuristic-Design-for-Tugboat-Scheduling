@@ -1,0 +1,65 @@
+-data: src\problems\mtrsp_vs\instances_model2_vs\VS_X_40_10_v3.json
+-current_solution:
+MTRSP-VS Solution:
+================================================================================
+Tugboat Routes (with transit speeds):
+  Tugboat 0: Not used
+  Tugboat 1: Not used
+  Tugboat 2: Not used
+  Tugboat 3: Not used
+  Tugboat 4: Not used
+  Tugboat 5: Not used
+  Tugboat 6: Not used
+  Tugboat 7: Not used
+  Tugboat 8: Not used
+  Tugboat 9: Not used
+
+Task Assignments (with service speeds and start times):
+  No tasks executed
+================================================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 4000000.0
+-trajectory:
+operation_id	operator	heuristic
+0	<src.util.util.cluster_sweep_savings_k8n2.<locals>.InsertTaskOperator object at 0x000002AA1C029050>	cluster_sweep_savings_k8n2
+1	<src.util.util.cluster_sweep_savings_k8n2.<locals>.InsertTaskOperator object at 0x000002AA1AB92C50>	cluster_sweep_savings_k8n2
+2	<src.util.util.cluster_sweep_savings_k8n2.<locals>.InsertTaskOperator object at 0x000002AA1AB91890>	cluster_sweep_savings_k8n2
+3	<src.util.util.cluster_sweep_savings_k8n2.<locals>.InsertTaskOperator object at 0x000002AA1AB91290>	cluster_sweep_savings_k8n2
+4	<src.util.util.cluster_sweep_savings_k8n2.<locals>.InsertTaskOperator object at 0x000002AA1AB93D90>	cluster_sweep_savings_k8n2
+5	<src.util.util.cluster_sweep_savings_k8n2.<locals>.InsertTaskOperator object at 0x000002AA1AB93610>	cluster_sweep_savings_k8n2
+6	<src.util.util.cluster_sweep_savings_k8n2.<locals>.InsertTaskOperator object at 0x000002AA1C0483D0>	cluster_sweep_savings_k8n2
+7	<src.util.util.cluster_sweep_savings_k8n2.<locals>.InsertTaskOperator object at 0x000002AA1C04A6D0>	cluster_sweep_savings_k8n2
+8	<src.util.util.cluster_sweep_savings_k8n2.<locals>.InsertTaskOperator object at 0x000002AA1C04B290>	cluster_sweep_savings_k8n2
+9	<src.util.util.cluster_sweep_savings_k8n2.<locals>.InsertTaskOperator object at 0x000002AA1AB90350>	cluster_sweep_savings_k8n2
+10	<src.util.util.cluster_sweep_savings_k8n2.<locals>.InsertTaskOperator object at 0x000002AA1C04AC50>	cluster_sweep_savings_k8n2
+11	<src.util.util.cluster_sweep_savings_k8n2.<locals>.InsertTaskOperator object at 0x000002AA1C04BE90>	cluster_sweep_savings_k8n2
+12	<src.util.util.cluster_sweep_savings_k8n2.<locals>.InsertTaskOperator object at 0x000002AA1C04A4D0>	cluster_sweep_savings_k8n2
+13	<src.util.util.cluster_sweep_savings_k8n2.<locals>.InsertTaskOperator object at 0x000002AA1C04B710>	cluster_sweep_savings_k8n2
+14	<src.util.util.cluster_sweep_savings_k8n2.<locals>.InsertTaskOperator object at 0x000002AA1C04BA90>	cluster_sweep_savings_k8n2
+15	<src.util.util.cluster_sweep_savings_k8n2.<locals>.InsertTaskOperator object at 0x000002AA1C04B090>	cluster_sweep_savings_k8n2
+16	<src.util.util.cluster_sweep_savings_k8n2.<locals>.InsertTaskOperator object at 0x000002AA1C04B4D0>	cluster_sweep_savings_k8n2
+17	<src.util.util.cluster_sweep_savings_k8n2.<locals>.InsertTaskOperator object at 0x000002AA1C049F90>	cluster_sweep_savings_k8n2
+18	<src.util.util.cluster_sweep_savings_k8n2.<locals>.InsertTaskOperator object at 0x000002AA1C04AED0>	cluster_sweep_savings_k8n2
+19	<src.util.util.cluster_sweep_savings_k8n2.<locals>.InsertTaskOperator object at 0x000002AA1C049A10>	cluster_sweep_savings_k8n2
+20	<src.util.util.cluster_sweep_savings_k8n2.<locals>.InsertTaskOperator object at 0x000002AA1C049210>	cluster_sweep_savings_k8n2
+21	<src.util.util.cluster_sweep_savings_k8n2.<locals>.InsertTaskOperator object at 0x000002AA1C048C90>	cluster_sweep_savings_k8n2
+22	<src.util.util.cluster_sweep_savings_k8n2.<locals>.InsertTaskOperator object at 0x000002AA1C04B7D0>	cluster_sweep_savings_k8n2
+23	<src.util.util.cluster_sweep_savings_k8n2.<locals>.InsertTaskOperator object at 0x000002AA1C04BED0>	cluster_sweep_savings_k8n2
+24	<src.util.util.cluster_sweep_savings_k8n2.<locals>.InsertTaskOperator object at 0x000002AA1C04BAD0>	cluster_sweep_savings_k8n2
+25	<src.util.util.cluster_sweep_savings_k8n2.<locals>.InsertTaskOperator object at 0x000002AA1AEA7B50>	cluster_sweep_savings_k8n2
+26	<src.util.util.cluster_sweep_savings_k8n2.<locals>.InsertTaskOperator object at 0x000002AA1AEA4190>	cluster_sweep_savings_k8n2
+27	<src.util.util.cluster_sweep_savings_k8n2.<locals>.InsertTaskOperator object at 0x000002AA1AEA5ED0>	cluster_sweep_savings_k8n2
+28	<src.util.util.cluster_sweep_savings_k8n2.<locals>.InsertTaskOperator object at 0x000002AA1AEA5510>	cluster_sweep_savings_k8n2
+29	<src.util.util.cluster_sweep_savings_k8n2.<locals>.InsertTaskOperator object at 0x000002AA1AEA49D0>	cluster_sweep_savings_k8n2
+30	<src.util.util.cluster_sweep_savings_k8n2.<locals>.InsertTaskOperator object at 0x000002AA1AEA4FD0>	cluster_sweep_savings_k8n2
+31	<src.util.util.cluster_sweep_savings_k8n2.<locals>.InsertTaskOperator object at 0x000002AA1AEA65D0>	cluster_sweep_savings_k8n2
+32	<src.util.util.cluster_sweep_savings_k8n2.<locals>.InsertTaskOperator object at 0x000002AA1AEA4890>	cluster_sweep_savings_k8n2
+33	<src.util.util.cluster_sweep_savings_k8n2.<locals>.InsertTaskOperator object at 0x000002AA1C247BD0>	cluster_sweep_savings_k8n2
+34	<src.util.util.cluster_sweep_savings_k8n2.<locals>.InsertTaskOperator object at 0x000002AA1C247650>	cluster_sweep_savings_k8n2
+35	<src.util.util.cluster_sweep_savings_k8n2.<locals>.InsertTaskOperator object at 0x000002AA1C246290>	cluster_sweep_savings_k8n2
+36	<src.util.util.cluster_sweep_savings_k8n2.<locals>.InsertTaskOperator object at 0x000002AA1C2458D0>	cluster_sweep_savings_k8n2
+37	<src.util.util.cluster_sweep_savings_k8n2.<locals>.InsertTaskOperator object at 0x000002AA1C247D50>	cluster_sweep_savings_k8n2
+38	<src.util.util.cluster_sweep_savings_k8n2.<locals>.InsertTaskOperator object at 0x000002AA1C246590>	cluster_sweep_savings_k8n2
+39	<src.util.util.cluster_sweep_savings_k8n2.<locals>.InsertTaskOperator object at 0x000002AA1C246190>	cluster_sweep_savings_k8n2
+40	<src.util.util.cluster_sweep_savings_k8n2.<locals>.InsertTaskOperator object at 0x000002AA1C247090>	cluster_sweep_savings_k8n2

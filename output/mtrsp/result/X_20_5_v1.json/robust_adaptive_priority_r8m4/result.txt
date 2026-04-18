@@ -1,0 +1,44 @@
+-data: output\mtrsp\data\test_data\X_20_5_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task7 -> Task18 -> Depot
+  Tugboat 1: Depot -> Task7 -> Task9 -> Depot
+  Tugboat 2: Depot -> Task1 -> Task18 -> Depot
+  Tugboat 3: Depot -> Task1 -> Task20 -> Depot
+  Tugboat 4: Depot -> Task20 -> Depot
+
+Task Assignments:
+  Task 1: Served by [Tugboat2, Tugboat3] at 1.62h [COLLABORATIVE]
+  Task 7: Served by [Tugboat0, Tugboat1] at 7.10h [COLLABORATIVE]
+  Task 9: Served by [Tugboat1] at 10.41h
+  Task 18: Served by [Tugboat0, Tugboat2] at 19.20h [COLLABORATIVE]
+  Task 20: Served by [Tugboat3, Tugboat4] at 20.64h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 174666.3575218
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[2, 3], task_id=1, start_time=1.6192)	robust_adaptive_priority_r8m4
+1	AppendTaskOperator(tugboat_ids=[0, 1], task_id=7, start_time=7.1)	robust_adaptive_priority_r8m4
+2	AppendTaskOperator(tugboat_ids=[3, 4], task_id=20, start_time=20.64)	robust_adaptive_priority_r8m4
+3	AppendTaskOperator(tugboat_ids=[0, 2], task_id=18, start_time=19.2)	robust_adaptive_priority_r8m4
+4	AppendTaskOperator(tugboat_ids=[1], task_id=9, start_time=10.4147)	robust_adaptive_priority_r8m4
+5	None	robust_adaptive_priority_r8m4
+6	None	robust_adaptive_priority_r8m4
+7	None	robust_adaptive_priority_r8m4
+8	None	robust_adaptive_priority_r8m4
+9	None	robust_adaptive_priority_r8m4
+10	None	robust_adaptive_priority_r8m4
+11	None	robust_adaptive_priority_r8m4
+12	None	robust_adaptive_priority_r8m4
+13	None	robust_adaptive_priority_r8m4
+14	None	robust_adaptive_priority_r8m4
+15	None	robust_adaptive_priority_r8m4
+16	None	robust_adaptive_priority_r8m4
+17	None	robust_adaptive_priority_r8m4
+18	None	robust_adaptive_priority_r8m4
+19	None	robust_adaptive_priority_r8m4
+20	None	robust_adaptive_priority_r8m4

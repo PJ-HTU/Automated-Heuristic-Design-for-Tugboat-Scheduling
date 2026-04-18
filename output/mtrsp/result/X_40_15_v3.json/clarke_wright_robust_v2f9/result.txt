@@ -1,0 +1,94 @@
+-data: src\problems\mtrsp\instances\X_40_15_v3.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task1 -> Task33 -> Depot
+  Tugboat 1: Depot -> Task9 -> Task35 -> Depot
+  Tugboat 2: Depot -> Task17 -> Task18 -> Task27 -> Depot
+  Tugboat 3: Depot -> Task37 -> Depot
+  Tugboat 4: Depot -> Task31 -> Depot
+  Tugboat 5: Depot -> Task29 -> Depot
+  Tugboat 6: Depot -> Task28 -> Depot
+  Tugboat 7: Depot -> Task20 -> Task40 -> Depot
+  Tugboat 8: Depot -> Task11 -> Task34 -> Depot
+  Tugboat 9: Depot -> Task23 -> Task38 -> Depot
+  Tugboat 10: Depot -> Task14 -> Task32 -> Depot
+  Tugboat 11: Depot -> Task14 -> Task26 -> Task38 -> Depot
+  Tugboat 12: Depot -> Task14 -> Task27 -> Depot
+  Tugboat 13: Depot -> Task25 -> Task36 -> Depot
+  Tugboat 14: Depot -> Task10 -> Task19 -> Task39 -> Depot
+
+Task Assignments:
+  Task 1: Served by [Tugboat0] at 1.82h
+  Task 9: Served by [Tugboat1] at 4.90h
+  Task 10: Served by [Tugboat14] at 5.45h
+  Task 11: Served by [Tugboat8] at 6.00h
+  Task 14: Served by [Tugboat10, Tugboat11, Tugboat12] at 7.65h [COLLABORATIVE]
+  Task 17: Served by [Tugboat2] at 9.30h
+  Task 18: Served by [Tugboat2] at 11.10h
+  Task 19: Served by [Tugboat14] at 10.40h
+  Task 20: Served by [Tugboat7] at 10.95h
+  Task 23: Served by [Tugboat9] at 12.60h
+  Task 25: Served by [Tugboat13] at 13.70h
+  Task 26: Served by [Tugboat11] at 14.25h
+  Task 27: Served by [Tugboat2, Tugboat12] at 14.80h [COLLABORATIVE]
+  Task 28: Served by [Tugboat6] at 15.35h
+  Task 29: Served by [Tugboat5] at 15.90h
+  Task 31: Served by [Tugboat4] at 17.00h
+  Task 32: Served by [Tugboat10] at 17.55h
+  Task 33: Served by [Tugboat0] at 18.10h
+  Task 34: Served by [Tugboat8] at 18.65h
+  Task 35: Served by [Tugboat1] at 19.20h
+  Task 36: Served by [Tugboat13] at 19.75h
+  Task 37: Served by [Tugboat3] at 20.30h
+  Task 38: Served by [Tugboat9, Tugboat11] at 20.85h [COLLABORATIVE]
+  Task 39: Served by [Tugboat14] at 20.90h
+  Task 40: Served by [Tugboat7] at 21.27h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 227213.57715070003
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0], task_id=1, start_time=1.8197)	clarke_wright_robust_v2f9
+1	AppendTaskOperator(tugboat_ids=[1], task_id=9, start_time=4.9)	clarke_wright_robust_v2f9
+2	AppendTaskOperator(tugboat_ids=[2], task_id=17, start_time=9.3)	clarke_wright_robust_v2f9
+3	AppendTaskOperator(tugboat_ids=[3], task_id=37, start_time=20.3)	clarke_wright_robust_v2f9
+4	AppendTaskOperator(tugboat_ids=[4], task_id=31, start_time=17.0)	clarke_wright_robust_v2f9
+5	AppendTaskOperator(tugboat_ids=[5], task_id=29, start_time=15.9)	clarke_wright_robust_v2f9
+6	AppendTaskOperator(tugboat_ids=[6], task_id=28, start_time=15.35)	clarke_wright_robust_v2f9
+7	AppendTaskOperator(tugboat_ids=[7], task_id=20, start_time=10.95)	clarke_wright_robust_v2f9
+8	AppendTaskOperator(tugboat_ids=[8], task_id=11, start_time=6.0)	clarke_wright_robust_v2f9
+9	AppendTaskOperator(tugboat_ids=[9], task_id=23, start_time=12.6)	clarke_wright_robust_v2f9
+10	AppendTaskOperator(tugboat_ids=[10, 11, 12], task_id=14, start_time=7.65)	clarke_wright_robust_v2f9
+11	AppendTaskOperator(tugboat_ids=[13], task_id=25, start_time=13.7)	clarke_wright_robust_v2f9
+12	AppendTaskOperator(tugboat_ids=[14], task_id=10, start_time=5.45)	clarke_wright_robust_v2f9
+13	AppendTaskOperator(tugboat_ids=[0], task_id=33, start_time=18.1)	clarke_wright_robust_v2f9
+14	AppendTaskOperator(tugboat_ids=[1], task_id=35, start_time=19.2)	clarke_wright_robust_v2f9
+15	AppendTaskOperator(tugboat_ids=[14], task_id=19, start_time=10.4)	clarke_wright_robust_v2f9
+16	AppendTaskOperator(tugboat_ids=[8], task_id=34, start_time=18.65)	clarke_wright_robust_v2f9
+17	AppendTaskOperator(tugboat_ids=[2], task_id=18, start_time=11.1035)	clarke_wright_robust_v2f9
+18	AppendTaskOperator(tugboat_ids=[10], task_id=32, start_time=17.55)	clarke_wright_robust_v2f9
+19	AppendTaskOperator(tugboat_ids=[11], task_id=26, start_time=14.25)	clarke_wright_robust_v2f9
+20	AppendTaskOperator(tugboat_ids=[2, 12], task_id=27, start_time=14.8)	clarke_wright_robust_v2f9
+21	AppendTaskOperator(tugboat_ids=[14], task_id=39, start_time=20.9)	clarke_wright_robust_v2f9
+22	AppendTaskOperator(tugboat_ids=[7], task_id=40, start_time=21.27)	clarke_wright_robust_v2f9
+23	AppendTaskOperator(tugboat_ids=[9, 11], task_id=38, start_time=20.85)	clarke_wright_robust_v2f9
+24	AppendTaskOperator(tugboat_ids=[13], task_id=36, start_time=19.75)	clarke_wright_robust_v2f9
+25	None	clarke_wright_robust_v2f9
+26	None	clarke_wright_robust_v2f9
+27	None	clarke_wright_robust_v2f9
+28	None	clarke_wright_robust_v2f9
+29	None	clarke_wright_robust_v2f9
+30	None	clarke_wright_robust_v2f9
+31	None	clarke_wright_robust_v2f9
+32	None	clarke_wright_robust_v2f9
+33	None	clarke_wright_robust_v2f9
+34	None	clarke_wright_robust_v2f9
+35	None	clarke_wright_robust_v2f9
+36	None	clarke_wright_robust_v2f9
+37	None	clarke_wright_robust_v2f9
+38	None	clarke_wright_robust_v2f9
+39	None	clarke_wright_robust_v2f9
+40	None	clarke_wright_robust_v2f9

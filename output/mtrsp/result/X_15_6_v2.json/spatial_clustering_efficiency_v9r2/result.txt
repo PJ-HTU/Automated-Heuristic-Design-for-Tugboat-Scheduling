@@ -1,0 +1,43 @@
+-data: src\problems\mtrsp\instances\X_15_6_v2.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task1 -> Task6 -> Task10 -> Depot
+  Tugboat 1: Depot -> Task15 -> Depot
+  Tugboat 2: Depot -> Task9 -> Task12 -> Depot
+  Tugboat 3: Depot -> Task14 -> Depot
+  Tugboat 4: Depot -> Task9 -> Task13 -> Depot
+  Tugboat 5: Depot -> Task15 -> Depot
+
+Task Assignments:
+  Task 1: Served by [Tugboat0] at 0.92h
+  Task 6: Served by [Tugboat0] at 7.83h
+  Task 9: Served by [Tugboat2, Tugboat4] at 12.23h [COLLABORATIVE]
+  Task 10: Served by [Tugboat0] at 13.70h
+  Task 12: Served by [Tugboat2] at 16.63h
+  Task 13: Served by [Tugboat4] at 18.10h
+  Task 14: Served by [Tugboat3] at 19.57h
+  Task 15: Served by [Tugboat1, Tugboat5] at 20.64h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 90862.71475690001
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[1, 5], task_id=15, start_time=20.64)	spatial_clustering_efficiency_v9r2
+1	AppendTaskOperator(tugboat_ids=[3], task_id=14, start_time=19.57)	spatial_clustering_efficiency_v9r2
+2	AppendTaskOperator(tugboat_ids=[0], task_id=1, start_time=0.9216)	spatial_clustering_efficiency_v9r2
+3	AppendTaskOperator(tugboat_ids=[2, 4], task_id=9, start_time=12.23)	spatial_clustering_efficiency_v9r2
+4	AppendTaskOperator(tugboat_ids=[0], task_id=6, start_time=7.83)	spatial_clustering_efficiency_v9r2
+5	AppendTaskOperator(tugboat_ids=[0], task_id=10, start_time=13.7)	spatial_clustering_efficiency_v9r2
+6	AppendTaskOperator(tugboat_ids=[2], task_id=12, start_time=16.63)	spatial_clustering_efficiency_v9r2
+7	AppendTaskOperator(tugboat_ids=[4], task_id=13, start_time=18.1)	spatial_clustering_efficiency_v9r2
+8	None	spatial_clustering_efficiency_v9r2
+9	None	spatial_clustering_efficiency_v9r2
+10	None	spatial_clustering_efficiency_v9r2
+11	None	spatial_clustering_efficiency_v9r2
+12	None	spatial_clustering_efficiency_v9r2
+13	None	spatial_clustering_efficiency_v9r2
+14	None	spatial_clustering_efficiency_v9r2
+15	None	spatial_clustering_efficiency_v9r2

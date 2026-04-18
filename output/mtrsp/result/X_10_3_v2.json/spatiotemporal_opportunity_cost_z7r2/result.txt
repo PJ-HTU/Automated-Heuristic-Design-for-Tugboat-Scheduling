@@ -1,0 +1,31 @@
+-data: output\mtrsp\data\test_data\X_10_3_v2.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task1 -> Task10 -> Depot
+  Tugboat 1: Depot -> Task1 -> Task7 -> Task8 -> Depot
+  Tugboat 2: Depot -> Task10 -> Depot
+
+Task Assignments:
+  Task 1: Served by [Tugboat0, Tugboat1] at 1.39h [COLLABORATIVE]
+  Task 7: Served by [Tugboat1] at 13.70h
+  Task 8: Served by [Tugboat1] at 15.90h
+  Task 10: Served by [Tugboat0, Tugboat2] at 20.30h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 70118.4674582
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0, 1], task_id=1, start_time=1.3865)	spatiotemporal_opportunity_cost_z7r2
+1	AppendTaskOperator(tugboat_ids=[0, 2], task_id=10, start_time=20.3)	spatiotemporal_opportunity_cost_z7r2
+2	AppendTaskOperator(tugboat_ids=[1], task_id=7, start_time=13.7)	spatiotemporal_opportunity_cost_z7r2
+3	AppendTaskOperator(tugboat_ids=[1], task_id=8, start_time=15.9)	spatiotemporal_opportunity_cost_z7r2
+4	None	spatiotemporal_opportunity_cost_z7r2
+5	None	spatiotemporal_opportunity_cost_z7r2
+6	None	spatiotemporal_opportunity_cost_z7r2
+7	None	spatiotemporal_opportunity_cost_z7r2
+8	None	spatiotemporal_opportunity_cost_z7r2
+9	None	spatiotemporal_opportunity_cost_z7r2
+10	None	spatiotemporal_opportunity_cost_z7r2

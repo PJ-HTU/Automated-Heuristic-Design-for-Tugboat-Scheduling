@@ -1,0 +1,33 @@
+-data: src\problems\mtrsp\instances_dense\X_10_2_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task1 -> Task4 -> Task6 -> Task7 -> Depot
+  Tugboat 1: Depot -> Task1 -> Task3 -> Task5 -> Task8 -> Depot
+
+Task Assignments:
+  Task 1: Served by [Tugboat0, Tugboat1] at 1.48h [COLLABORATIVE]
+  Task 3: Served by [Tugboat1] at 6.03h
+  Task 4: Served by [Tugboat0] at 7.10h
+  Task 5: Served by [Tugboat1] at 10.16h
+  Task 6: Served by [Tugboat0] at 11.50h
+  Task 7: Served by [Tugboat0] at 14.01h
+  Task 8: Served by [Tugboat1] at 15.90h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 46878.0290193
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0, 1], task_id=1, start_time=1.4758)	balanced_synergy_explorer_h4m9
+1	AppendTaskOperator(tugboat_ids=[1], task_id=3, start_time=6.0317)	balanced_synergy_explorer_h4m9
+2	AppendTaskOperator(tugboat_ids=[0], task_id=4, start_time=7.1)	balanced_synergy_explorer_h4m9
+3	AppendTaskOperator(tugboat_ids=[1], task_id=5, start_time=10.1578)	balanced_synergy_explorer_h4m9
+4	AppendTaskOperator(tugboat_ids=[0], task_id=6, start_time=11.5)	balanced_synergy_explorer_h4m9
+5	AppendTaskOperator(tugboat_ids=[0], task_id=7, start_time=14.0079)	balanced_synergy_explorer_h4m9
+6	AppendTaskOperator(tugboat_ids=[1], task_id=8, start_time=15.9)	balanced_synergy_explorer_h4m9
+7	None	balanced_synergy_explorer_h4m9
+8	None	balanced_synergy_explorer_h4m9
+9	None	balanced_synergy_explorer_h4m9
+10	None	balanced_synergy_explorer_h4m9

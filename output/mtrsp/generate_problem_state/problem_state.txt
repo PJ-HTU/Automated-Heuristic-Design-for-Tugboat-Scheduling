@@ -1,0 +1,50 @@
+problem_state (dict): A dictionary containing the problem state information, organized into five categories of keys:
+1. Input Data:
+    - num_tasks (int): The total number of tasks in the problem.
+    - num_tugboats (int): The total number of tugboats available.
+    - task_max_tugs (list[int]): Maximum number of tugboats that can be assigned to each task.
+    - task_min_horsepower (list[float]): Minimum total horsepower required for each task (kW).
+    - task_time_window_lower (list[float]): Earliest allowable service start time for each task (hours).
+    - task_time_window_upper (list[float]): Latest allowable service start time for each task (hours).
+    - task_service_time (list[float]): Fixed service duration of each task (hours).
+    - tugboat_horsepower (list[float]): Horsepower of each tugboat (kW).
+    - tugboat_fuel_capacity (list[float]): Maximum fuel capacity of each tugboat (kg).
+    - tugboat_alpha (list[float]): Fuel consumption rate during service for each tugboat (kg per kW per hour).
+    - tugboat_beta (list[float]): Fuel consumption rate during travel for each tugboat (kg per kW per hour).
+    - time_matrix (dict[str, float]): Travel time matrix stored as sparse dictionary with string keys in format 'i_j' representing travel time from node i to node j (hours).
+        Key format:
+        - '0_j': depot → task j entrance (j = 1, 2, ..., num_tasks)
+        - 'i_j': task i exit → task j entrance (i, j = 1, 2, ..., num_tasks, i ≠ j)
+        - 'i_{num_tasks+1}': task i exit → depot (i = 1, 2, ..., num_tasks)
+        Note: Node 0 is the start depot, nodes 1 to num_tasks are task nodes, and node num_tasks+1 is the end depot. Each task has distinct start (entrance) and end (exit) locations, so completing a task changes the tugboat's position. All routing, timing, and fuel calculations must use this time_matrix.
+    - big_M (float): Large constant used in mathematical model constraints.
+    - planning_horizon (float): Total available time for all operations (hours).
+    - penalty_weight (float): Large penalty applied to each unexecuted task in the objective.
+2. Current Solution:
+    - current_solution (Solution): Current solution instance.
+    - total_cost (float): The total cost of the current solution, including fuel consumption and penalty for unexecuted tasks.
+3. Helper Functions (these Functions may help you to generation the following heuristic):
+    - get_problem_state (callable): def get_problem_state(solution: Solution) -> dict: The function to get the complete problem state for given solution without modifying it. Returns a dictionary containing state information.
+    - validation_solution (callable): def validation_solution(solution: Solution = None) -> bool: The function to check whether the solution is valid according to all mathematical model constraints. If solution is None, checks current solution. Returns True if valid, False otherwise.
+4. Instance Statistics (these Instance Statistics may help you to generation the following heuristic):
+    - num_tasks (int): The total number of tasks in the problem.
+    - num_tugboats (int): The total number of tugboats available.
+    - avg_tugs_per_task (float): Average maximum number of tugboats per task.
+    - total_available_horsepower (float): Sum of horsepower across all tugboats.
+    - avg_time_window_width (float): Average width of time windows for tasks.
+    - avg_service_duration (float): Average service duration for tasks.
+    - max_travel_time (float): Maximum travel time between any two nodes.
+    - total_min_horsepower_req (float): Sum of minimum horsepower requirements for all tasks.
+    - avg_fuel_capacity (float): Average fuel capacity across all tugboats.
+    - horsepower_variability (float): Standard deviation of tugboat horsepower values.
+5. Current Solution Statistics (these Solution Statistics may help you to generation the following heuristic):
+    - num_assigned_tasks (int): Number of tasks that have been assigned and scheduled.
+    - utilization_rate (float): Ratio of total tugboat assignments to required tugboat slots for assigned tasks.
+    - total_fuel_consumed (float): Total fuel consumed so far for service and transit in the partial solution.
+    - avg_route_length (float): Average number of tasks per active tugboat route.
+    - remaining_feasible_tasks (int): Number of unassigned tasks that are still feasible given the current time.
+    - fuel_remaining_ratio (float): Average remaining fuel capacity ratio across all tugboats.
+    - time_progress (float): Progress through the planning horizon based on the latest task completion time.
+    - horsepower_coverage (float): Ratio of total assigned horsepower to minimum required for assigned tasks.
+    - num_open_routes (int): Number of active (non-empty) tugboat routes, approximating open routes in partial solutions.
+    - estimated_penalty (float): Estimated penalty cost for unassigned tasks.

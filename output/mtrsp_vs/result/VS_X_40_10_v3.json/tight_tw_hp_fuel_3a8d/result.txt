@@ -1,0 +1,74 @@
+-data: src\problems\mtrsp_vs\instances_model2_vs\VS_X_40_10_v3.json
+-current_solution:
+MTRSP-VS Solution:
+================================================================================
+Tugboat Routes (with transit speeds):
+  Tugboat 0: Depot -[Slow]-> Task12 -[Slow]-> Depot
+  Tugboat 1: Depot -[Slow]-> Task26 -[Slow]-> Depot
+  Tugboat 2: Depot -[Slow]-> Task15 -[Slow]-> Depot
+  Tugboat 3: Depot -[Slow]-> Task10 -[Slow]-> Depot
+  Tugboat 4: Depot -[Slow]-> Task8 -[Slow]-> Depot
+  Tugboat 5: Depot -[Slow]-> Task33 -[Slow]-> Depot
+  Tugboat 6: Depot -[Slow]-> Task23 -[Slow]-> Depot
+  Tugboat 7: Depot -[Slow]-> Task16 -[Slow]-> Depot
+  Tugboat 8: Depot -[Slow]-> Task29 -[Slow]-> Depot
+  Tugboat 9: Depot -[Slow]-> Task32 -[Slow]-> Depot
+
+Task Assignments (with service speeds and start times):
+  Task 8: [Tugboat4] at 4.35h, Service Speed: Slow
+  Task 10: [Tugboat3] at 5.45h, Service Speed: Slow
+  Task 12: [Tugboat0] at 6.55h, Service Speed: Slow
+  Task 15: [Tugboat2] at 8.20h, Service Speed: Slow
+  Task 16: [Tugboat7] at 8.75h, Service Speed: Slow
+  Task 23: [Tugboat6] at 12.60h, Service Speed: Slow
+  Task 26: [Tugboat1] at 14.25h, Service Speed: Slow
+  Task 29: [Tugboat8] at 15.90h, Service Speed: Slow
+  Task 32: [Tugboat9] at 17.55h, Service Speed: Slow
+  Task 33: [Tugboat5] at 18.10h, Service Speed: Slow
+================================================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 3006232.630495979
+-trajectory:
+operation_id	operator	heuristic
+0	InsertTaskOperator(tugboat_ids=[0], positions=[0], transit_speeds_to=[0], transit_speeds_from=[0], task_id=12, start_time=6.55, service_speed=0)	tight_tw_hp_fuel_3a8d
+1	InsertTaskOperator(tugboat_ids=[1], positions=[0], transit_speeds_to=[0], transit_speeds_from=[0], task_id=26, start_time=14.25, service_speed=0)	tight_tw_hp_fuel_3a8d
+2	InsertTaskOperator(tugboat_ids=[2], positions=[0], transit_speeds_to=[0], transit_speeds_from=[0], task_id=15, start_time=8.2, service_speed=0)	tight_tw_hp_fuel_3a8d
+3	InsertTaskOperator(tugboat_ids=[3], positions=[0], transit_speeds_to=[0], transit_speeds_from=[0], task_id=10, start_time=5.45, service_speed=0)	tight_tw_hp_fuel_3a8d
+4	InsertTaskOperator(tugboat_ids=[4], positions=[0], transit_speeds_to=[0], transit_speeds_from=[0], task_id=8, start_time=4.35, service_speed=0)	tight_tw_hp_fuel_3a8d
+5	InsertTaskOperator(tugboat_ids=[5], positions=[0], transit_speeds_to=[0], transit_speeds_from=[0], task_id=33, start_time=18.1, service_speed=0)	tight_tw_hp_fuel_3a8d
+6	InsertTaskOperator(tugboat_ids=[6], positions=[0], transit_speeds_to=[0], transit_speeds_from=[0], task_id=23, start_time=12.6, service_speed=0)	tight_tw_hp_fuel_3a8d
+7	InsertTaskOperator(tugboat_ids=[7], positions=[0], transit_speeds_to=[0], transit_speeds_from=[0], task_id=16, start_time=8.75, service_speed=0)	tight_tw_hp_fuel_3a8d
+8	InsertTaskOperator(tugboat_ids=[8], positions=[0], transit_speeds_to=[0], transit_speeds_from=[0], task_id=29, start_time=15.9, service_speed=0)	tight_tw_hp_fuel_3a8d
+9	InsertTaskOperator(tugboat_ids=[9], positions=[0], transit_speeds_to=[0], transit_speeds_from=[0], task_id=32, start_time=17.55, service_speed=0)	tight_tw_hp_fuel_3a8d
+10	None	tight_tw_hp_fuel_3a8d
+11	None	tight_tw_hp_fuel_3a8d
+12	None	tight_tw_hp_fuel_3a8d
+13	None	tight_tw_hp_fuel_3a8d
+14	None	tight_tw_hp_fuel_3a8d
+15	None	tight_tw_hp_fuel_3a8d
+16	None	tight_tw_hp_fuel_3a8d
+17	None	tight_tw_hp_fuel_3a8d
+18	None	tight_tw_hp_fuel_3a8d
+19	None	tight_tw_hp_fuel_3a8d
+20	None	tight_tw_hp_fuel_3a8d
+21	None	tight_tw_hp_fuel_3a8d
+22	None	tight_tw_hp_fuel_3a8d
+23	None	tight_tw_hp_fuel_3a8d
+24	None	tight_tw_hp_fuel_3a8d
+25	None	tight_tw_hp_fuel_3a8d
+26	None	tight_tw_hp_fuel_3a8d
+27	None	tight_tw_hp_fuel_3a8d
+28	None	tight_tw_hp_fuel_3a8d
+29	None	tight_tw_hp_fuel_3a8d
+30	None	tight_tw_hp_fuel_3a8d
+31	None	tight_tw_hp_fuel_3a8d
+32	None	tight_tw_hp_fuel_3a8d
+33	None	tight_tw_hp_fuel_3a8d
+34	None	tight_tw_hp_fuel_3a8d
+35	None	tight_tw_hp_fuel_3a8d
+36	None	tight_tw_hp_fuel_3a8d
+37	None	tight_tw_hp_fuel_3a8d
+38	None	tight_tw_hp_fuel_3a8d
+39	None	tight_tw_hp_fuel_3a8d
+40	None	tight_tw_hp_fuel_3a8d

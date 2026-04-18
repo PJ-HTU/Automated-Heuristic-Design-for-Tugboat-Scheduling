@@ -1,0 +1,48 @@
+-data: src\problems\mtrsp\instances\X_15_6_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task1 -> Task3 -> Task11 -> Task14 -> Depot
+  Tugboat 1: Depot -> Task1 -> Task3 -> Task11 -> Depot
+  Tugboat 2: Depot -> Task2 -> Task6 -> Task9 -> Depot
+  Tugboat 3: Depot -> Task2 -> Task6 -> Task9 -> Depot
+  Tugboat 4: Depot -> Task2 -> Task8 -> Task13 -> Task15 -> Depot
+  Tugboat 5: Depot -> Task5 -> Task7 -> Task12 -> Depot
+
+Task Assignments:
+  Task 1: Served by [Tugboat0, Tugboat1] at 1.89h [COLLABORATIVE]
+  Task 2: Served by [Tugboat2, Tugboat3, Tugboat4] at 1.98h [COLLABORATIVE]
+  Task 3: Served by [Tugboat0, Tugboat1] at 4.18h [COLLABORATIVE]
+  Task 5: Served by [Tugboat5] at 6.37h
+  Task 6: Served by [Tugboat2, Tugboat3] at 7.83h [COLLABORATIVE]
+  Task 7: Served by [Tugboat5] at 9.30h
+  Task 8: Served by [Tugboat4] at 10.77h
+  Task 9: Served by [Tugboat2, Tugboat3] at 12.23h [COLLABORATIVE]
+  Task 11: Served by [Tugboat0, Tugboat1] at 15.17h [COLLABORATIVE]
+  Task 12: Served by [Tugboat5] at 16.63h
+  Task 13: Served by [Tugboat4] at 18.10h
+  Task 14: Served by [Tugboat0] at 19.57h
+  Task 15: Served by [Tugboat4] at 21.03h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 63652.5278869
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0, 1], task_id=1, start_time=1.8907)	predictive_fusion_route_m8x4
+1	AppendTaskOperator(tugboat_ids=[2, 3, 4], task_id=2, start_time=1.982)	predictive_fusion_route_m8x4
+2	AppendTaskOperator(tugboat_ids=[0, 1], task_id=3, start_time=4.1791)	predictive_fusion_route_m8x4
+3	AppendTaskOperator(tugboat_ids=[5], task_id=5, start_time=6.37)	predictive_fusion_route_m8x4
+4	AppendTaskOperator(tugboat_ids=[2, 3], task_id=6, start_time=7.83)	predictive_fusion_route_m8x4
+5	AppendTaskOperator(tugboat_ids=[5], task_id=7, start_time=9.3)	predictive_fusion_route_m8x4
+6	AppendTaskOperator(tugboat_ids=[4], task_id=8, start_time=10.77)	predictive_fusion_route_m8x4
+7	AppendTaskOperator(tugboat_ids=[2, 3], task_id=9, start_time=12.23)	predictive_fusion_route_m8x4
+8	AppendTaskOperator(tugboat_ids=[0, 1], task_id=11, start_time=15.17)	predictive_fusion_route_m8x4
+9	AppendTaskOperator(tugboat_ids=[5], task_id=12, start_time=16.63)	predictive_fusion_route_m8x4
+10	AppendTaskOperator(tugboat_ids=[4], task_id=13, start_time=18.1)	predictive_fusion_route_m8x4
+11	AppendTaskOperator(tugboat_ids=[4], task_id=15, start_time=21.03)	predictive_fusion_route_m8x4
+12	AppendTaskOperator(tugboat_ids=[0], task_id=14, start_time=19.57)	predictive_fusion_route_m8x4
+13	None	predictive_fusion_route_m8x4
+14	None	predictive_fusion_route_m8x4
+15	None	predictive_fusion_route_m8x4

@@ -1,0 +1,45 @@
+-data: output\mtrsp\data\test_data\X_20_5_v2.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task9 -> Task16 -> Depot
+  Tugboat 1: Depot -> Task19 -> Depot
+  Tugboat 2: Depot -> Task8 -> Depot
+  Tugboat 3: Depot -> Task2 -> Depot
+  Tugboat 4: Depot -> Task4 -> Depot
+
+Task Assignments:
+  Task 2: Served by [Tugboat3] at 1.96h
+  Task 4: Served by [Tugboat4] at 3.80h
+  Task 8: Served by [Tugboat2] at 8.20h
+  Task 9: Served by [Tugboat0] at 9.30h
+  Task 16: Served by [Tugboat0] at 17.00h
+  Task 19: Served by [Tugboat1] at 20.30h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 157450.1251181
+-trajectory:
+operation_id	operator	heuristic
+0	InsertTaskOperator(tugboat_ids=[1], positions=[0], task_id=19, start_time=20.3)	regret_based_insertion_v8n2
+1	InsertTaskOperator(tugboat_ids=[0], positions=[0], task_id=9, start_time=9.3)	regret_based_insertion_v8n2
+2	InsertTaskOperator(tugboat_ids=[0], positions=[1], task_id=16, start_time=17.0)	regret_based_insertion_v8n2
+3	InsertTaskOperator(tugboat_ids=[2], positions=[0], task_id=8, start_time=8.2)	regret_based_insertion_v8n2
+4	InsertTaskOperator(tugboat_ids=[4], positions=[0], task_id=4, start_time=3.8)	regret_based_insertion_v8n2
+5	InsertTaskOperator(tugboat_ids=[3], positions=[0], task_id=2, start_time=1.964)	regret_based_insertion_v8n2
+6	None	regret_based_insertion_v8n2
+7	None	regret_based_insertion_v8n2
+8	None	regret_based_insertion_v8n2
+9	None	regret_based_insertion_v8n2
+10	None	regret_based_insertion_v8n2
+11	None	regret_based_insertion_v8n2
+12	None	regret_based_insertion_v8n2
+13	None	regret_based_insertion_v8n2
+14	None	regret_based_insertion_v8n2
+15	None	regret_based_insertion_v8n2
+16	None	regret_based_insertion_v8n2
+17	None	regret_based_insertion_v8n2
+18	None	regret_based_insertion_v8n2
+19	None	regret_based_insertion_v8n2
+20	None	regret_based_insertion_v8n2

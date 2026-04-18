@@ -1,0 +1,47 @@
+-data: output\mtrsp\data\test_data\M_20_5_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task12 -> Task18 -> Depot
+  Tugboat 1: Depot -> Task11 -> Task12 -> Task16 -> Task19 -> Depot
+  Tugboat 2: Depot -> Task14 -> Task16 -> Task19 -> Depot
+  Tugboat 3: Depot -> Task20 -> Depot
+  Tugboat 4: Depot -> Task12 -> Task15 -> Task18 -> Depot
+
+Task Assignments:
+  Task 11: Served by [Tugboat1] at 11.50h
+  Task 12: Served by [Tugboat0, Tugboat1, Tugboat4] at 14.75h [COLLABORATIVE]
+  Task 14: Served by [Tugboat2] at 14.80h
+  Task 15: Served by [Tugboat4] at 18.10h
+  Task 16: Served by [Tugboat1, Tugboat2] at 17.08h [COLLABORATIVE]
+  Task 18: Served by [Tugboat0, Tugboat4] at 21.58h [COLLABORATIVE]
+  Task 19: Served by [Tugboat1, Tugboat2] at 20.64h [COLLABORATIVE]
+  Task 20: Served by [Tugboat3] at 21.40h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 145358.6423291
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[1], task_id=11, start_time=11.5)	stabilized_regret_smooth_a8x3
+1	AppendTaskOperator(tugboat_ids=[3], task_id=20, start_time=21.4)	stabilized_regret_smooth_a8x3
+2	AppendTaskOperator(tugboat_ids=[2], task_id=14, start_time=14.8)	stabilized_regret_smooth_a8x3
+3	AppendTaskOperator(tugboat_ids=[0, 1, 4], task_id=12, start_time=14.7525)	stabilized_regret_smooth_a8x3
+4	AppendTaskOperator(tugboat_ids=[4], task_id=15, start_time=18.0986)	stabilized_regret_smooth_a8x3
+5	AppendTaskOperator(tugboat_ids=[0, 4], task_id=18, start_time=21.580000000000002)	stabilized_regret_smooth_a8x3
+6	AppendTaskOperator(tugboat_ids=[1, 2], task_id=16, start_time=17.0847)	stabilized_regret_smooth_a8x3
+7	AppendTaskOperator(tugboat_ids=[1, 2], task_id=19, start_time=20.6368)	stabilized_regret_smooth_a8x3
+8	None	stabilized_regret_smooth_a8x3
+9	None	stabilized_regret_smooth_a8x3
+10	None	stabilized_regret_smooth_a8x3
+11	None	stabilized_regret_smooth_a8x3
+12	None	stabilized_regret_smooth_a8x3
+13	None	stabilized_regret_smooth_a8x3
+14	None	stabilized_regret_smooth_a8x3
+15	None	stabilized_regret_smooth_a8x3
+16	None	stabilized_regret_smooth_a8x3
+17	None	stabilized_regret_smooth_a8x3
+18	None	stabilized_regret_smooth_a8x3
+19	None	stabilized_regret_smooth_a8x3
+20	None	stabilized_regret_smooth_a8x3

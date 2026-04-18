@@ -1,0 +1,68 @@
+-data: output\mtrsp\data\test_data\M_30_7_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task9 -> Task12 -> Task16 -> Task21 -> Task23 -> Depot
+  Tugboat 1: Depot -> Task9 -> Task12 -> Task17 -> Task26 -> Depot
+  Tugboat 2: Depot -> Task5 -> Task15 -> Task18 -> Task24 -> Depot
+  Tugboat 3: Depot -> Task5 -> Task7 -> Task13 -> Task19 -> Depot
+  Tugboat 4: Depot -> Task9 -> Task12 -> Task16 -> Task21 -> Task25 -> Depot
+  Tugboat 5: Depot -> Task9 -> Task12 -> Task16 -> Task21 -> Task27 -> Depot
+  Tugboat 6: Depot -> Task5 -> Task15 -> Task22 -> Depot
+
+Task Assignments:
+  Task 5: Served by [Tugboat2, Tugboat3, Tugboat6] at 3.43h [COLLABORATIVE]
+  Task 7: Served by [Tugboat3] at 7.22h
+  Task 9: Served by [Tugboat0, Tugboat1, Tugboat4, Tugboat5] at 6.37h [COLLABORATIVE]
+  Task 12: Served by [Tugboat0, Tugboat1, Tugboat4, Tugboat5] at 8.57h [COLLABORATIVE]
+  Task 13: Served by [Tugboat3] at 11.78h
+  Task 15: Served by [Tugboat2, Tugboat6] at 10.77h [COLLABORATIVE]
+  Task 16: Served by [Tugboat0, Tugboat4, Tugboat5] at 11.50h [COLLABORATIVE]
+  Task 17: Served by [Tugboat1] at 12.88h
+  Task 18: Served by [Tugboat2] at 13.99h
+  Task 19: Served by [Tugboat3] at 15.88h
+  Task 21: Served by [Tugboat0, Tugboat4, Tugboat5] at 15.71h [COLLABORATIVE]
+  Task 22: Served by [Tugboat6] at 15.90h
+  Task 23: Served by [Tugboat0] at 19.07h
+  Task 24: Served by [Tugboat2] at 19.65h
+  Task 25: Served by [Tugboat4] at 18.10h
+  Task 26: Served by [Tugboat1] at 18.83h
+  Task 27: Served by [Tugboat5] at 19.88h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 187224.4376625
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0, 1, 4, 5], task_id=9, start_time=6.37)	robust_collaborative_packing_v2w9
+1	AppendTaskOperator(tugboat_ids=[0, 1, 4, 5], task_id=12, start_time=8.57)	robust_collaborative_packing_v2w9
+2	AppendTaskOperator(tugboat_ids=[0, 4, 5], task_id=16, start_time=11.5)	robust_collaborative_packing_v2w9
+3	AppendTaskOperator(tugboat_ids=[2, 3, 6], task_id=5, start_time=3.43)	robust_collaborative_packing_v2w9
+4	AppendTaskOperator(tugboat_ids=[0, 4, 5], task_id=21, start_time=15.7107)	robust_collaborative_packing_v2w9
+5	AppendTaskOperator(tugboat_ids=[2, 6], task_id=15, start_time=10.77)	robust_collaborative_packing_v2w9
+6	AppendTaskOperator(tugboat_ids=[3], task_id=7, start_time=7.217600000000001)	robust_collaborative_packing_v2w9
+7	AppendTaskOperator(tugboat_ids=[3], task_id=13, start_time=11.777700000000001)	robust_collaborative_packing_v2w9
+8	AppendTaskOperator(tugboat_ids=[1], task_id=17, start_time=12.8801)	robust_collaborative_packing_v2w9
+9	AppendTaskOperator(tugboat_ids=[4], task_id=25, start_time=18.1)	robust_collaborative_packing_v2w9
+10	AppendTaskOperator(tugboat_ids=[1], task_id=26, start_time=18.83)	robust_collaborative_packing_v2w9
+11	AppendTaskOperator(tugboat_ids=[2], task_id=18, start_time=13.9866)	robust_collaborative_packing_v2w9
+12	AppendTaskOperator(tugboat_ids=[5], task_id=27, start_time=19.880599999999998)	robust_collaborative_packing_v2w9
+13	AppendTaskOperator(tugboat_ids=[6], task_id=22, start_time=15.9)	robust_collaborative_packing_v2w9
+14	AppendTaskOperator(tugboat_ids=[3], task_id=19, start_time=15.8849)	robust_collaborative_packing_v2w9
+15	AppendTaskOperator(tugboat_ids=[0], task_id=23, start_time=19.0692)	robust_collaborative_packing_v2w9
+16	AppendTaskOperator(tugboat_ids=[2], task_id=24, start_time=19.6452)	robust_collaborative_packing_v2w9
+17	None	robust_collaborative_packing_v2w9
+18	None	robust_collaborative_packing_v2w9
+19	None	robust_collaborative_packing_v2w9
+20	None	robust_collaborative_packing_v2w9
+21	None	robust_collaborative_packing_v2w9
+22	None	robust_collaborative_packing_v2w9
+23	None	robust_collaborative_packing_v2w9
+24	None	robust_collaborative_packing_v2w9
+25	None	robust_collaborative_packing_v2w9
+26	None	robust_collaborative_packing_v2w9
+27	None	robust_collaborative_packing_v2w9
+28	None	robust_collaborative_packing_v2w9
+29	None	robust_collaborative_packing_v2w9
+30	None	robust_collaborative_packing_v2w9

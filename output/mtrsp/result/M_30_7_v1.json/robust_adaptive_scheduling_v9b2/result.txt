@@ -1,0 +1,64 @@
+-data: output\mtrsp\data\test_data\M_30_7_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task6 -> Task10 -> Task30 -> Depot
+  Tugboat 1: Depot -> Task9 -> Task12 -> Task16 -> Task21 -> Task28 -> Depot
+  Tugboat 2: Depot -> Task9 -> Task12 -> Task16 -> Task21 -> Task28 -> Depot
+  Tugboat 3: Depot -> Task2 -> Task9 -> Task12 -> Task17 -> Task22 -> Task25 -> Depot
+  Tugboat 4: Depot -> Task6 -> Task10 -> Task30 -> Depot
+  Tugboat 5: Depot -> Task6 -> Task10 -> Task30 -> Depot
+  Tugboat 6: Depot -> Task9 -> Task12 -> Task16 -> Task21 -> Task23 -> Task28 -> Depot
+
+Task Assignments:
+  Task 2: Served by [Tugboat3] at 2.00h
+  Task 6: Served by [Tugboat0, Tugboat4, Tugboat5] at 4.17h [COLLABORATIVE]
+  Task 9: Served by [Tugboat1, Tugboat2, Tugboat3, Tugboat6] at 6.37h [COLLABORATIVE]
+  Task 10: Served by [Tugboat0, Tugboat4, Tugboat5] at 8.75h [COLLABORATIVE]
+  Task 12: Served by [Tugboat1, Tugboat2, Tugboat3, Tugboat6] at 8.57h [COLLABORATIVE]
+  Task 16: Served by [Tugboat1, Tugboat2, Tugboat6] at 11.50h [COLLABORATIVE]
+  Task 17: Served by [Tugboat3] at 12.88h
+  Task 21: Served by [Tugboat1, Tugboat2, Tugboat6] at 15.71h [COLLABORATIVE]
+  Task 22: Served by [Tugboat3] at 18.23h
+  Task 23: Served by [Tugboat6] at 19.07h
+  Task 25: Served by [Tugboat3] at 20.08h
+  Task 28: Served by [Tugboat1, Tugboat2, Tugboat6] at 21.63h [COLLABORATIVE]
+  Task 30: Served by [Tugboat0, Tugboat4, Tugboat5] at 21.43h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 237624.11194600002
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[3], task_id=2, start_time=2.0032)	robust_adaptive_scheduling_v9b2
+1	AppendTaskOperator(tugboat_ids=[0, 4, 5], task_id=6, start_time=4.17)	robust_adaptive_scheduling_v9b2
+2	AppendTaskOperator(tugboat_ids=[1, 2, 3, 6], task_id=9, start_time=6.37)	robust_adaptive_scheduling_v9b2
+3	AppendTaskOperator(tugboat_ids=[0, 4, 5], task_id=10, start_time=8.7467)	robust_adaptive_scheduling_v9b2
+4	AppendTaskOperator(tugboat_ids=[1, 2, 3, 6], task_id=12, start_time=8.57)	robust_adaptive_scheduling_v9b2
+5	AppendTaskOperator(tugboat_ids=[1, 2, 6], task_id=16, start_time=11.5)	robust_adaptive_scheduling_v9b2
+6	AppendTaskOperator(tugboat_ids=[3], task_id=17, start_time=12.8801)	robust_adaptive_scheduling_v9b2
+7	AppendTaskOperator(tugboat_ids=[0, 4, 5], task_id=30, start_time=21.43)	robust_adaptive_scheduling_v9b2
+8	AppendTaskOperator(tugboat_ids=[1, 2, 6], task_id=21, start_time=15.7107)	robust_adaptive_scheduling_v9b2
+9	AppendTaskOperator(tugboat_ids=[3], task_id=22, start_time=18.230600000000003)	robust_adaptive_scheduling_v9b2
+10	AppendTaskOperator(tugboat_ids=[6], task_id=23, start_time=19.0692)	robust_adaptive_scheduling_v9b2
+11	AppendTaskOperator(tugboat_ids=[3], task_id=25, start_time=20.077700000000004)	robust_adaptive_scheduling_v9b2
+12	AppendTaskOperator(tugboat_ids=[1, 2, 6], task_id=28, start_time=21.626)	robust_adaptive_scheduling_v9b2
+13	None	robust_adaptive_scheduling_v9b2
+14	None	robust_adaptive_scheduling_v9b2
+15	None	robust_adaptive_scheduling_v9b2
+16	None	robust_adaptive_scheduling_v9b2
+17	None	robust_adaptive_scheduling_v9b2
+18	None	robust_adaptive_scheduling_v9b2
+19	None	robust_adaptive_scheduling_v9b2
+20	None	robust_adaptive_scheduling_v9b2
+21	None	robust_adaptive_scheduling_v9b2
+22	None	robust_adaptive_scheduling_v9b2
+23	None	robust_adaptive_scheduling_v9b2
+24	None	robust_adaptive_scheduling_v9b2
+25	None	robust_adaptive_scheduling_v9b2
+26	None	robust_adaptive_scheduling_v9b2
+27	None	robust_adaptive_scheduling_v9b2
+28	None	robust_adaptive_scheduling_v9b2
+29	None	robust_adaptive_scheduling_v9b2
+30	None	robust_adaptive_scheduling_v9b2

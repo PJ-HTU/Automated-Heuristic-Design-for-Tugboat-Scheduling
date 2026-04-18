@@ -1,0 +1,1208 @@
+user
+I am working on Hyper-heuristics for Combinatorial Operation (CO) problem.
+
+Currently, I am working on mtrsp_mb problem:
+# Multi-Base Tugboat Routing and Scheduling Problem with Origin Return (MTRSP-MB)
+
+## Problem Description
+
+The Multi-Base Tugboat Routing and Scheduling Problem with Origin Return (MTRSP-MB) is a vehicle routing problem with time windows where multiple tugboats operating from different bases must be optimally scheduled to serve a set of tasks (berthing and unberthing operations) in a port. Each tugboat belongs to a specific base and must depart from and return to its home base. Each task may require multiple tugboats working together and has specific time windows, horsepower requirements, and service durations. The goal is to maximize the number of completed tasks while minimizing total fuel consumption, subject to tugboat fuel capacity, base capacity, and operational constraints.
+
+---
+
+## Mathematical Model
+
+### Sets and Indices
+
+| Notation | Description |
+|----------|-------------|
+| $S$ | Set of tasks to be served, $s \in S = \{1, 2, \ldots, n\}$ |
+| $K$ | Set of available tugboats, $k \in K = \{1, 2, \ldots, m\}$ |
+| $B$ | Set of bases, $b \in B = \{-1, -2, \ldots, -p\}$ (represented by negative integers) |
+| $K_b$ | Set of tugboats belonging to base $b$, $K_b \subseteq K$ |
+| $B_o$ | Set of base origin nodes, $B_o = B = \{-1, -2, \ldots, -p\}$ |
+| $B_d$ | Set of base destination nodes, $B_d = \{n-b : b \in B\} = \{n+1, n+2, \ldots, n+p\}$ |
+| $V$ | Set of all nodes, $V = B \cup S \cup B_d$ |
+
+**Node Encoding Rules**:
+- **Task nodes**: $1, 2, 3, \ldots, n$ (positive integers)
+- **Base origin nodes**: $-1, -2, -3, \ldots, -p$ (negative integers, representing departure points)
+- **Base destination nodes**: $n+1, n+2, n+3, \ldots, n+p$ (positive integers, representing return points)
+- **Mapping**: Base $b \in B$ has origin node $b$ (negative) and destination node $n - b$ (positive)
+
+**Example** (with $n=10$ tasks and $p=3$ bases):
+- Task nodes: $1, 2, 3, \ldots, 10$
+- Base $-1$: origin $= -1$, destination $= 11$ (since $n - (-1) = 10 + 1 = 11$)
+- Base $-2$: origin $= -2$, destination $= 12$ (since $n - (-2) = 10 + 2 = 12$)
+- Base $-3$: origin $= -3$, destination $= 13$ (since $n - (-3) = 10 + 3 = 13$)
+
+**Key Property**:
+$$
+K = \bigcup_{b \in B} K_b, \quad K_b \cap K_{b'} = \emptyset \text{ for } b \neq b', \quad b, b' \in B
+$$
+Each tugboat belongs to exactly one base.
+
+---
+
+### Parameters
+
+#### Task Parameters
+
+| Parameter | Description | Unit |
+|-----------|-------------|------|
+| $\Gamma_s$ | Number of tugboats at most required for task $s$ | vessels |
+| $H_s^{\min}$ | Minimum total horsepower required for task $s$ | kW |
+| $a_s$ | Earliest service start time for task $s$ | hours |
+| $b_s$ | Latest service start time for task $s$ | hours |
+| $T_s$ | Service duration of task $s$ (fixed constant) | hours |
+| $\text{loc}_s^{\text{start}}$ | Entrance location of task $s$ | $(x_s^{\text{start}}, y_s^{\text{start}})$ |
+| $\text{loc}_s^{\text{end}}$ | Exit location of task $s$ | $(x_s^{\text{end}}, y_s^{\text{end}})$ |
+
+#### Tugboat Parameters
+
+| Parameter | Description | Unit |
+|-----------|-------------|------|
+| $HP_k$ | Horsepower of tugboat $k$ | kW |
+| $F_k^{\max}$ | Fuel capacity of tugboat $k$ | kg |
+| $\alpha_k$ | Fuel consumption rate during service for tugboat $k$ | kg/(kW·h) |
+| $\beta_k$ | Fuel consumption rate during travel for tugboat $k$ | kg/(kW·h) |
+
+#### Base Parameters
+
+| Parameter | Description | Unit |
+|-----------|-------------|------|
+| $\text{loc}_b$ | Location coordinates of base $b$ | $(x_b, y_b)$ |
+| $\delta_b$ | Capacity of base $b$ (maximum number of tugboats that can depart/return) | vessels |
+
+**Physical Meaning**:
+- $\delta_b$: Maximum number of tugboats that base $b$ can dispatch and receive
+- In this model, the number of departures equals the number of arrivals for each base
+
+#### Distance and Time Parameters
+
+**Distance** (Euclidean distance representing the edge structure):
+
+$$
+\begin{align}
+d_{b,s} &= |\text{loc}_b - \text{loc}_s^{\text{start}}|, \quad \forall b \in B, s \in S \\
+d_{i,j} &= |\text{loc}_i^{\text{end}} - \text{loc}_j^{\text{start}}|, \quad \forall i,j \in S \\
+d_{s,n-b} &= |\text{loc}_s^{\text{end}} - \text{loc}_b|, \quad \forall s \in S, b \in B
+\end{align}
+$$
+
+**Travel time** (fixed speed $v = 10$ knots):
+
+$$
+t_{b,s} = \frac{d_{b,s}}{v}, \quad t_{i,j} = \frac{d_{i,j}}{v}, \quad t_{s,n-b} = \frac{d_{s,n-b}}{v}
+$$
+
+#### Other Parameters
+
+| Parameter | Description | Typical Value |
+|-----------|-------------|---------------|
+| $M$ | Sufficiently large constant | 1000 |
+| $T^{\max}$ | Planning horizon end time | 24 hours |
+| $W$ | Penalty weight for uncompleted tasks | 10000 |
+
+---
+
+### Decision Variables
+
+| Variable | Type | Description |
+|----------|------|-------------|
+| $x_{ij}^k$ | Binary | = 1 if tugboat $k$ travels directly from node $i$ to node $j$ (where $i,j \in V$); 0 otherwise |
+| $\tau_s$ | Continuous | Service start time of task $s$ (hours) |
+| $y_{sk}$ | Binary | = 1 if tugboat $k$ serves task $s$; 0 otherwise |
+| $z_s$ | Binary | = 1 if task $s$ is selected for execution; 0 otherwise |
+
+**Arc Variable Specifications**:
+- $x_{b,s}^k$: Tugboat $k$ departs from base $b$ to task $s$ (only if $k \in K_b$)
+- $x_{i,j}^k$: Tugboat $k$ travels from task $i$ to task $j$ (where $i,j \in S, i \neq j$)
+- $x_{s,n-b}^k$: Tugboat $k$ returns from task $s$ to base $b$'s destination node (only if $k \in K_b$)
+
+---
+
+## Objective Function
+
+$$
+\min Z = Z_{\text{fuel}} + W \times Z_{\text{penalty}}
+$$
+
+### Fuel Consumption Component
+
+$$
+Z_{\text{fuel}} = Z_{\text{service}} + Z_{\text{transit}}
+$$
+
+**Service fuel consumption**:
+
+$$
+Z_{\text{service}} = \sum_{s \in S} \sum_{k \in K} y_{sk} \cdot \alpha_k \cdot HP_k \cdot T_s
+$$
+
+**Transit fuel consumption**:
+
+$$
+Z_{\text{transit}} = Z_{\text{out}} + Z_{\text{mid}} + Z_{\text{in}}
+$$
+
+where:
+
+**From base departure**:
+$$
+Z_{\text{out}} = \sum_{b \in B} \sum_{k \in K_b} \sum_{s \in S} x_{b,s}^k \cdot \beta_k \cdot HP_k \cdot t_{b,s}
+$$
+
+**Between tasks**:
+$$
+Z_{\text{mid}} = \sum_{i \in S} \sum_{j \in S} \sum_{k \in K} x_{i,j}^k \cdot \beta_k \cdot HP_k \cdot t_{i,j}
+$$
+
+**Return to base**:
+$$
+Z_{\text{in}} = \sum_{b \in B} \sum_{k \in K_b} \sum_{s \in S} x_{s,n-b}^k \cdot \beta_k \cdot HP_k \cdot t_{s,n-b}
+$$
+
+**Note**: Tugboat $k \in K_b$ can only depart from base $b$ and return to base $b$'s destination node $n-b$.
+
+### Uncompleted Task Penalty
+
+$$
+Z_{\text{penalty}} = \sum_{s \in S} (1 - z_s)
+$$
+
+**Penalty weight interpretation**:
+- $W = 10000$: Indicates that completing one additional task is worth consuming 10000 kg more fuel
+- This ensures priority: number of completed tasks >> fuel consumption
+
+---
+
+## Constraints
+
+### Task Service Constraints
+
+**(C1) Tugboat quantity constraint**
+
+$$
+\sum_{k \in K} y_{sk} \leq \Gamma_s \cdot z_s, \quad \forall s \in S
+$$
+
+**(C2) Horsepower requirement constraint**
+
+$$
+\sum_{k \in K} y_{sk} \cdot HP_k \geq H_s^{\min} \cdot z_s, \quad \forall s \in S
+$$
+
+### Tugboat Routing Constraints
+
+**(C3) Each tugboat departs from its home base at most once**
+
+$$
+\sum_{s \in S} x_{b,s}^k \leq 1, \quad \forall b \in B, k \in K_b
+$$
+
+**Meaning**: Tugboat $k$ can only depart from its home base $b$.
+
+**(C4) Each tugboat returns to its home base at most once** (Key Constraint)
+
+$$
+\sum_{s \in S} x_{s,n-b}^k \leq 1, \quad \forall b \in B, k \in K_b
+$$
+
+**Meaning**: Tugboat $k$ can only return to its home base $b$'s destination node $n-b$ (cannot return to other bases).
+
+**(C5) Flow conservation constraint**
+
+$$
+\sum_{i \in \{b\} \cup S} x_{i,j}^k = \sum_{i \in S \cup \{n-b\}} x_{j,i}^k, \quad \forall j \in S, \forall b \in B, k \in K_b
+$$
+
+**Meaning**: For tugboat $k$ belonging to base $b$, the number of incoming arcs to task $j$ equals the number of outgoing arcs from task $j$.
+
+**(C6) Linkage between service indicator and arc variables**
+
+$$
+y_{sk} = \sum_{i \in \{b\} \cup S} x_{i,s}^k, \quad \forall s \in S, \forall b \in B, k \in K_b
+$$
+
+### Base Capacity Constraints
+
+**(C7) Base departure capacity limit**
+
+$$
+\sum_{k \in K_b} \sum_{s \in S} x_{b,s}^k \leq \delta_b, \quad \forall b \in B
+$$
+
+**Meaning**: Base $b$ can dispatch at most $\delta_b$ tugboats.
+
+**(C8) Base arrival capacity limit**
+
+$$
+\sum_{k \in K_b} \sum_{s \in S} x_{s,n-b}^k \leq \delta_b, \quad \forall b \in B
+$$
+
+**Meaning**: Base $b$ can receive at most $\delta_b$ tugboats (in this model, only tugboats from base $b$ return to it).
+
+**(C9) Prohibit tugboats from using non-home bases** (Key Constraint)
+
+$$
+x_{b,s}^k = 0, \quad \forall b \in B, k \notin K_b, s \in S
+$$
+$$
+x_{s,n-b}^k = 0, \quad \forall b \in B, k \notin K_b, s \in S
+$$
+
+**Meaning**: Tugboat $k$ cannot depart from or return to non-home bases.
+
+### Time Window Constraints
+
+**(C10) Service time must be within time window**
+
+$$
+a_s \cdot z_s \leq \tau_s \leq b_s + M(1 - z_s), \quad \forall s \in S
+$$
+
+**(C11) Service must be completed within planning horizon**
+
+$$
+\tau_s + T_s \leq T^{\max} + M(1 - z_s), \quad \forall s \in S
+$$
+
+### Time Propagation Constraints
+
+**(C12) Time constraint for departure from base**
+
+$$
+\tau_j \geq t_{b,j} - M(1 - x_{b,j}^k), \quad \forall j \in S, \forall b \in B, k \in K_b
+$$
+
+**(C13) Time propagation constraint between tasks**
+
+$$
+\tau_j \geq \tau_i + T_i + t_{i,j} - M(1 - x_{i,j}^k), \quad \forall i,j \in S, \forall k \in K
+$$
+
+### Fuel Capacity Constraint
+
+**(C14) Total fuel consumption of each tugboat must not exceed fuel capacity**
+
+$$
+\begin{align}
+&\sum_{s \in S} y_{sk} \cdot \alpha_k \cdot HP_k \cdot T_s \\
+&+ \sum_{s \in S} x_{b,s}^k \cdot \beta_k \cdot HP_k \cdot t_{b,s} \\
+&+ \sum_{i,j \in S} x_{i,j}^k \cdot \beta_k \cdot HP_k \cdot t_{i,j} \\
+&+ \sum_{s \in S} x_{s,n-b}^k \cdot \beta_k \cdot HP_k \cdot t_{s,n-b} \\
+&\leq F_k^{\max}, \quad \forall b \in B, k \in K_b
+\end{align}
+$$
+
+### Variable Domains
+
+$$
+\begin{align}
+x_{ij}^k &\in \{0,1\}, \quad \forall i,j \in V, i \neq j, k \in K \\
+y_{sk} &\in \{0,1\}, \quad \forall s \in S, k \in K \\
+z_s &\in \{0,1\}, \quad \forall s \in S \\
+\tau_s &\geq 0, \quad \forall s \in S
+\end{align}
+$$
+
+---
+
+## Node Encoding and Correspondence
+
+### Node Numbering System
+
+| Node Type | Numbering Range | Description |
+|-----------|-----------------|-------------|
+| Task nodes | $1, 2, \ldots, n$ | Actual tasks (positive integers) |
+| Base origins | $-1, -2, \ldots, -p$ | Base departure points (negative integers) |
+| Base destinations | $n+1, n+2, \ldots, n+p$ | Base return points (positive integers) |
+
+### Node Correspondence for Bases
+
+- Base $b = -1$: origin $= -1$, destination $= n - (-1) = n + 1$
+- Base $b = -2$: origin $= -2$, destination $= n - (-2) = n + 2$
+- Base $b = -p$: origin $= -p$, destination $= n - (-p) = n + p$
+
+**General formula**: Base $b \in B$ has origin node $b$ (negative) and destination node $n - b$ (positive).
+
+---
+
+## Input Data Structure
+
+The model requires the following input data:
+
+### Instance Data
+
+| Input Data Field | Model Parameter | Description | Type | Unit |
+|------------------|-----------------|-------------|------|------|
+| `num_tasks` | $\|S\| = n$ | The total number of tasks in the problem | int | - |
+| `num_tugboats` | $\|K\| = m$ | The total number of tugboats available | int | - |
+| `num_bases` | $\|B\| = p$ | The total number of bases in the problem | int | - |
+| `task_max_tugs` | $\Gamma_s$ | Maximum number of tugboats that can be assigned to each task | list[int] | vessels |
+| `task_min_horsepower` | $H_s^{\min}$ | Minimum total horsepower required for each task | list[float] | kW |
+| `task_time_window_lower` | $a_s$ | Earliest allowable service start time for each task | list[float] | hours |
+| `task_time_window_upper` | $b_s$ | Latest allowable service start time for each task | list[float] | hours |
+| `task_service_time` | $T_s$ | Fixed service duration of each task | list[float] | hours |
+| `tugboat_horsepower` | $HP_k$ | Horsepower of each tugboat | list[float] | kW |
+| `tugboat_fuel_capacity` | $F_k^{\max}$ | Maximum fuel capacity of each tugboat | list[float] | kg |
+| `tugboat_alpha` | $\alpha_k$ | Fuel consumption rate during service for each tugboat | list[float] | kg/(kW·h) |
+| `tugboat_beta` | $\beta_k$ | Fuel consumption rate during travel for each tugboat | list[float] | kg/(kW·h) |
+| `tugboat_base_assignment` | $K_b$ | Base assignment for each tugboat | list[int] | - |
+| `base_capacity` | $\delta_b$ | Maximum number of tugboats that can depart from/return to each base | list[int] | vessels |
+| `time_matrix` | $t_{ij}$ | Travel time matrix stored as sparse dictionary | dict[str, float] | hours |
+| `big_M` | $M$ | Large constant used in mathematical model constraints | float | - |
+| `planning_horizon` | $T^{\max}$ | Total available time for all operations | float | hours |
+| `penalty_weight` | $W$ | Large penalty applied to each unexecuted task in the objective | float | - |
+
+### Tugboat Base Assignment Format
+
+The `tugboat_base_assignment` is a list where `tugboat_base_assignment[k]` indicates which base tugboat $k$ belongs to.
+
+**Format**:
+- Length: `num_tugboats`
+- Values: Negative integers from $\{-1, -2, \ldots, -p\}$
+- `tugboat_base_assignment[k]` = base ID (negative) that tugboat $k$ belongs to
+
+**Example**:
+```python
+# 5 tugboats, 3 bases
+tugboat_base_assignment = [-1, -1, -2, -2, -3]
+# Tugboats 0 and 1 belong to base -1
+# Tugboats 2 and 3 belong to base -2
+# Tugboat 4 belongs to base -3
+```
+
+### Base Capacity Format
+
+The `base_capacity` is a list of capacity values for each base.
+
+**Format**:
+- Length: `num_bases`
+- Index mapping: `base_capacity[i]` corresponds to base $-(i+1)$
+  - `base_capacity[0]` is the capacity of base $-1$
+  - `base_capacity[1]` is the capacity of base $-2$
+  - `base_capacity[i]` is the capacity of base $-(i+1)$
+
+**Example**:
+```python
+# 3 bases with different capacities
+base_capacity = [5, 4, 3]
+# Base -1 can handle 5 tugboats
+# Base -2 can handle 4 tugboats
+# Base -3 can handle 3 tugboats
+```
+
+### Time Matrix Format
+
+The `time_matrix` is stored as a sparse dictionary with string keys in format `'i_j'` representing travel time $t_{ij}$ from node $i$ to node $j$ (in hours).
+
+**Key format specifications**:
+- `'b_j'`: Travel time from base $b$ (origin) to task $j$ entrance
+  - $b \in \{-1, -2, \ldots, -p\}$ (negative integers)
+  - $j \in \{1, 2, \ldots, n\}$ (task IDs)
+  - Corresponds to $t_{b,s}$ in the mathematical model
+  
+- `'i_j'`: Travel time from task $i$ exit to task $j$ entrance
+  - $i, j \in \{1, 2, \ldots, n\}$ (task IDs)
+  - $i \neq j$
+  - Corresponds to $t_{i,j}$ in the mathematical model
+  
+- `'i_{n+k}'`: Travel time from task $i$ exit to base $-k$'s destination node
+  - $i \in \{1, 2, \ldots, n\}$ (task IDs)
+  - $k \in \{1, 2, \ldots, p\}$ (base indices)
+  - Destination node for base $-k$ is $n+k$
+  - Corresponds to $t_{s,n-b}$ in the mathematical model
+
+**Important notes**:
+- Base origins use negative numbers: $-1, -2, -3, \ldots, -p$
+- Base destinations use positive numbers: $n+1, n+2, n+3, \ldots, n+p$
+- Task nodes use positive numbers: $1, 2, 3, \ldots, n$
+- Base $-k$ has origin $-k$ and destination $n+k$
+- Each task has distinct start (entrance) and end (exit) locations
+- Completing a task changes the tugboat's position from the task's entrance to its exit
+- All routing, timing, and fuel calculations must strictly use this time matrix
+
+**Example** (with $n=10$ tasks and $p=3$ bases):
+```python
+time_matrix = {
+    # From bases to tasks
+    '-1_5': 1.30,    # Base -1 → Task 5 entrance
+    '-2_3': 1.41,    # Base -2 → Task 3 entrance
+    '-3_7': 0.92,    # Base -3 → Task 7 entrance
+    
+    # Between tasks
+    '1_2': 0.59,     # Task 1 exit → Task 2 entrance
+    '3_7': 0.71,     # Task 3 exit → Task 7 entrance
+    
+    # From tasks to base destinations
+    '5_11': 1.23,    # Task 5 exit → Base -1 destination (11 = 10-(-1))
+    '8_12': 1.57,    # Task 8 exit → Base -2 destination (12 = 10-(-2))
+    '9_13': 1.89,    # Task 9 exit → Base -3 destination (13 = 10-(-3))
+}
+```
+
+### Data Indexing Convention
+
+- **Tasks**: Indexed from 1 to `num_tasks` in the mathematical model, but stored as 0-indexed lists in the input data
+  - `task_max_tugs[0]` corresponds to $\Gamma_1$ (task 1)
+  - `task_max_tugs[s-1]` corresponds to $\Gamma_s$ (task $s$)
+  
+- **Tugboats**: Indexed from 1 to `num_tugboats` in the mathematical model, but stored as 0-indexed lists in the input data
+  - `tugboat_horsepower[0]` corresponds to $HP_1$ (tugboat 1)
+  - `tugboat_horsepower[k-1]` corresponds to $HP_k$ (tugboat $k$)
+  
+- **Bases**: Indexed using negative integers $-1, -2, \ldots, -p$ in the mathematical model
+  - `base_capacity[0]` corresponds to capacity $\delta_{-1}$ (base $-1$)
+  - `base_capacity[b-1]` corresponds to capacity $\delta_{-b}$ (base $-b$) where $b \in \{1, 2, \ldots, p\}$
+
+---
+
+## Model Features
+
+### Core Characteristics
+
+- **Multi-base operations**: Tugboats operate from different bases distributed across the port area
+- **Origin return constraint**: Each tugboat must depart from and return to its home base
+- **Base capacity constraints**: Each base has limits on the number of tugboats it can dispatch and receive
+- **Fixed service speed**: Service duration $T_s$ is a fixed constant for each task
+- **Collaborative service**: Multiple tugboats can serve the same task simultaneously
+- **Time windows**: Each task has a specific time window during which service must start
+- **Fuel constraints**: Each tugboat has limited fuel capacity for the entire operation
+
+### Model Type
+
+- **Mixed Integer Linear Programming (MILP)**
+- Complexity is higher than single-base models due to increased number of nodes ($|B|$ origins + $|B|$ destinations)
+
+### Decision Hierarchy
+
+1. **Task selection**: Which tasks to execute ($z_s$)
+2. **Tugboat assignment**: Which tugboats to assign to each task ($y_{sk}$)
+3. **Route planning**: The service sequence for each tugboat ($x_{ij}^k$)
+4. **Time scheduling**: The start time for each task ($\tau_s$)
+
+---
+
+
+Please consider is mtrsp_mb a combinatorial operation problem and can be solved by heuristics?
+If you think this problem is not a combinatorial operation problem or the solution, operator, data are incorrect, response ***is_cop:no*** to me, or response ***is_cop:yes***.
+
+The response format is very important. For better communication, please respond to me in this format:
+***is_cop:yes/no***
+Ensure there is no other content inside the ***, and analysis outside *** is welcome.
+If you have no information to provide, simply respond with ***None***.
+------------------------------------------------------------------------------------
+
+assistant
+The problem described is a **Multi-Base Tugboat Routing and Scheduling Problem (MTRSP-MB)**, which is a specialized variant of the **Vehicle Routing Problem with Time Windows (VRPTW)**.
+
+### Analysis:
+1.  **Combinatorial Nature**: The problem involves discrete decision-making, specifically the selection of tasks, the assignment of specific tugboats to those tasks, and the sequencing (permutation) of tasks for each tugboat. The search space grows factorially with the number of tasks and tugboats, making it a classic NP-hard combinatorial optimization problem.
+2.  **Suitability for Heuristics**: Given the complexity of the constraints (multi-base, collaborative service where multiple tugboats must synchronize at a single task, time windows, and fuel limits), exact MILP solvers will struggle with large-scale instances. Heuristics and Hyper-heuristics are the standard approach for solving such problems in practical operational contexts.
+3.  **Model Consistency**: The provided mathematical model is well-defined. It uses standard flow-based formulations for routing, includes synchronization for multi-tugboat tasks, and correctly maps the multi-base origin-return logic through node encoding.
+
+***is_cop:yes***
+------------------------------------------------------------------------------------
+
+user
+We aim to collaboratively create the functions to generate some problem states(statistics data), which captures the high-level features of problem instance for the mtrsp_mb. 
+
+These functions will be underpinned by rigorous statistical analysis and domain-specific knowledge, ensuring they are both accurate and relevant.
+
+
+In determining the optimal problem states to represent instance, we must adhere to the following criteria:
+1. The data representation should be succinct to minimize computational load while retaining sufficient granularity to recognize the feature of the problem and solution.
+2. It must incorporate unique attributes that aid in the clear distinction between different instances.
+3. The most important, these data only focus on instance and has nothing to do with solution.
+
+Now, please tell me which statistical data are best serve as instance problem state.
+
+The response format is very important. For better communication, please respond to me in this format:
+***instance_problem_state:
+problem_state_name;how_to_calculate;reason
+problem_state_name;how_to_calculate;reason
+....
+***
+Ensure there is no other content inside the ***, and analysis outside *** is welcome.
+If you have no information to provide, simply respond with ***None***.
+------------------------------------------------------------------------------------
+
+assistant
+To capture the high-level features of the **MTRSP-MB** instance without involving solution data, we must focus on the spatial distribution, temporal constraints, and the relationship between supply (tugboat capabilities) and demand (task requirements).
+
+The following features provide a comprehensive snapshot of the instance's difficulty, resource scarcity, and geographic complexity:
+
+***instance_problem_state:
+Task-Tugboat Power Ratio;Average(H_s_min) / Average(HP_k);Measures the average demand-to-supply intensity. High values indicate a need for more collaborative service (multiple tugboats per task).
+Time Window Tightness;Average((b_s - a_s) / T_max);Indicates the flexibility of task scheduling. Lower values suggest a highly constrained temporal problem where scheduling is brittle.
+Task Geographic Dispersion;Standard deviation of all (x_s, y_s) coordinates;Represents how spread out the tasks are. High dispersion usually increases transit fuel consumption and reduces tugboat efficiency.
+Base-to-Task Accessibility;Average(min(d_bs) for all s);Calculates the average distance from the nearest base to each task. This distinguishes between "compact" ports and "sprawling" port layouts.
+Resource Slack Index; (Sum(HP_k * T_max)) / (Sum(H_s_min * T_s));A global measure of capacity. It compares total available horsepower-hours to the total required horsepower-hours to complete all tasks.
+Task Overlap Density;Average number of tasks with overlapping [a_s, b_s + T_s] intervals;Measures potential peak-demand periods. High density indicates time segments where many tugboats will be required simultaneously.
+Base Imbalance Factor;Standard deviation of (Base_Capacity_delta_b);Determines if the tugboat supply is concentrated in one area or evenly distributed across the port.
+Fuel Constraint Severity;Average(Total_Required_Transit_and_Service_Fuel_Estimate / F_k_max);Estimates how restrictive the fuel limits are by comparing average task requirements to average tank capacity.
+***
+
+### Analysis of Selection
+1. **Succinctness**: These 8 metrics reduce thousands of parameters (time matrices, coordinates, and lists) into single scalar values that a Hyper-heuristic can use to select appropriate low-level heuristics.
+2. **Uniqueness**: By combining spatial (Dispersion/Accessibility), temporal (Tightness/Density), and physical (Power Ratio/Slack) features, we can distinguish between an instance that is "hard because of fuel" versus one that is "hard because of tight scheduling."
+3. **Independence**: All calculations rely solely on the input parameters ($\Gamma_s, H_s, a_s, b_s, HP_k, F_k, \text{loc}, \delta_b$) and are independent of any specific routing or scheduling decisions made during the solution process.
+------------------------------------------------------------------------------------
+
+user
+Try to implement the get_instance_problem_state function in python:
+def get_instance_problem_state(instance_data: dict) -> dict:
+
+The input is instance_data
+- num_tasks (int): The total number of tasks in the problem.
+    - num_tugboats (int): The total number of tugboats available.
+    - num_bases (int): The total number of bases in the problem.
+    - task_max_tugs (list[int]): Maximum number of tugboats that can be assigned to each task.
+    - task_min_horsepower (list[float]): Minimum total horsepower required for each task (kW).
+    - task_time_window_lower (list[float]): Earliest allowable service start time for each task (hours).
+    - task_time_window_upper (list[float]): Latest allowable service start time for each task (hours).
+    - task_service_time (list[float]): Fixed service duration of each task (hours).
+    - tugboat_horsepower (list[float]): Horsepower of each tugboat (kW).
+    - tugboat_fuel_capacity (list[float]): Maximum fuel capacity of each tugboat (kg).
+    - tugboat_alpha (list[float]): Fuel consumption rate during service for each tugboat (kg per kW per hour).
+    - tugboat_beta (list[float]): Fuel consumption rate during travel for each tugboat (kg per kW per hour).
+    - tugboat_base_assignment (list[int]): Base assignment for each tugboat where tugboat_base_assignment[k] indicates which base tugboat k belongs to (base indices: -1, -2, ..., -num_bases).
+    - base_capacity (list[int]): Maximum number of tugboats that can depart from/return to each base.
+    - time_matrix (dict[str, float]): Travel time matrix stored as sparse dictionary with string keys in format 'i_j' representing travel time from node i to node j (hours).
+        Key format:
+        - 'b_j': base b → task j entrance (b = -1, -2, ..., -num_bases; j = 1, 2, ..., num_tasks)
+        - 'i_j': task i exit → task j entrance (i, j = 1, 2, ..., num_tasks, i ≠ j)
+        - 'i_{num_tasks+k}': task i exit → base -k end node (i = 1, 2, ..., num_tasks; k = 1, 2, ..., num_bases)
+        Note: Base -k has start node -k and end node num_tasks+k. Nodes 1 to num_tasks are task nodes. Each task has distinct start (entrance) and end (exit) locations, so completing a task changes the tugboat's position. All routing, timing, and fuel calculations must use this time_matrix.
+    - big_M (float): Large constant used in mathematical model constraints.
+    - planning_horizon (float): Total available time for all operations (hours).
+    - penalty_weight (float): Large penalty applied to each unexecuted task in the objective.
+
+The output is algo a dict, which contains the following problem states as keys: Task-Tugboat Power Ratio,Time Window Tightness,Task Geographic Dispersion,Base-to-Task Accessibility,Resource Slack Index,Task Overlap Density,Base Imbalance Factor,Fuel Constraint Severity.
+
+Please note:
+1. Never modify the instance_data.
+2. The name of function must be get_instance_problem_state.
+3. No any omissions or placeholders, I'm just going to use the code.
+4. Comments in the code are very important.
+
+
+The response format is very important. For better communication, please respond to me in this format:
+***python_code:
+import library (if necessary)
+def get_instance_problem_state(instance_data: dict) -> dict:
+    """Extract instance problem state from instance data.
+
+    Args:
+        instance_data (dict): The dictionary contains the instance data.
+
+    Returns:
+        dict: The dictionary contains the instance problem state with:
+            - problem_state_name (type): description
+            - problem_state_name (type): description
+            ...
+    """
+    ...
+***
+Ensure there is no other content inside the ***, and analysis outside *** is welcome.
+If you have no information to provide, simply respond with ***None***.
+------------------------------------------------------------------------------------
+
+assistant
+To capture the high-level features of the MTRSP-MB problem, we calculate statistics that represent the difficulty of the scheduling (temporal), the difficulty of the routing (spatial), and the tension between resource supply and demand. 
+
+Since coordinates are not provided directly but rather a `time_matrix` (which is proportional to distance), we use the travel times to derive geographic dispersion and accessibility metrics.
+
+***python_code:
+import statistics
+
+def get_instance_problem_state(instance_data: dict) -> dict:
+    """Extract instance problem state from instance data.
+
+    Args:
+        instance_data (dict): The dictionary contains the instance data.
+
+    Returns:
+        dict: The dictionary contains the instance problem state with:
+            - Task-Tugboat Power Ratio (float): Average task horsepower demand vs average tugboat supply.
+            - Time Window Tightness (float): Average normalized flexibility of task start times.
+            - Task Geographic Dispersion (float): Variance of travel times between tasks as a proxy for spread.
+            - Base-to-Task Accessibility (float): Average travel time from the closest base to tasks.
+            - Resource Slack Index (float): Ratio of total available horsepower-hours to required horsepower-hours.
+            - Task Overlap Density (float): Average number of tasks competing for the same time slots.
+            - Base Imbalance Factor (float): Standard deviation of tugboat capacities across bases.
+            - Fuel Constraint Severity (float): Estimated fuel consumption vs available capacity.
+    """
+    
+    # 1. Task-Tugboat Power Ratio
+    avg_task_hp = statistics.mean(instance_data['task_min_horsepower'])
+    avg_tug_hp = statistics.mean(instance_data['tugboat_horsepower'])
+    power_ratio = avg_task_hp / avg_tug_hp if avg_tug_hp > 0 else 0
+
+    # 2. Time Window Tightness
+    # (Upper - Lower) / Planning Horizon. Lower value means tighter constraints.
+    tightness_list = [
+        (instance_data['task_time_window_upper'][i] - instance_data['task_time_window_lower'][i]) / instance_data['planning_horizon']
+        for i in range(instance_data['num_tasks'])
+    ]
+    avg_tightness = statistics.mean(tightness_list)
+
+    # 3. Task Geographic Dispersion
+    # Proxy: Standard deviation of all task-to-task travel times.
+    task_to_task_times = []
+    for i in range(1, instance_data['num_tasks'] + 1):
+        for j in range(1, instance_data['num_tasks'] + 1):
+            if i != j:
+                key = f"{i}_{j}"
+                if key in instance_data['time_matrix']:
+                    task_to_task_times.append(instance_data['time_matrix'][key])
+    
+    geo_dispersion = statistics.stdev(task_to_task_times) if len(task_to_task_times) > 1 else 0
+
+    # 4. Base-to-Task Accessibility
+    # Average of the minimum travel time from any base origin to each task.
+    accessibility_list = []
+    for j in range(1, instance_data['num_tasks'] + 1):
+        min_dist = float('inf')
+        for b in range(1, instance_data['num_bases'] + 1):
+            key = f"-{b}_{j}"
+            if key in instance_data['time_matrix']:
+                min_dist = min(min_dist, instance_data['time_matrix'][key])
+        if min_dist != float('inf'):
+            accessibility_list.append(min_dist)
+    
+    avg_accessibility = statistics.mean(accessibility_list) if accessibility_list else 0
+
+    # 5. Resource Slack Index
+    # Total supply (HP * hours) / Total demand (HP * service hours)
+    total_supply = sum(hp * instance_data['planning_horizon'] for hp in instance_data['tugboat_horsepower'])
+    total_demand = sum(instance_data['task_min_horsepower'][i] * instance_data['task_service_time'][i] 
+                       for i in range(instance_data['num_tasks']))
+    slack_index = total_supply / total_demand if total_demand > 0 else 0
+
+    # 6. Task Overlap Density
+    # Average number of other tasks that overlap with a task's feasible window [lower, upper + service]
+    overlap_counts = []
+    for i in range(instance_data['num_tasks']):
+        count = 0
+        start_i = instance_data['task_time_window_lower'][i]
+        end_i = instance_data['task_time_window_upper'][i] + instance_data['task_service_time'][i]
+        for j in range(instance_data['num_tasks']):
+            if i == j: continue
+            start_j = instance_data['task_time_window_lower'][j]
+            end_j = instance_data['task_time_window_upper'][j] + instance_data['task_service_time'][j]
+            # Check if intervals [start_i, end_i] and [start_j, end_j] overlap
+            if max(start_i, start_j) <= min(end_i, end_j):
+                count += 1
+        overlap_counts.append(count)
+    avg_overlap_density = statistics.mean(overlap_counts) if overlap_counts else 0
+
+    # 7. Base Imbalance Factor
+    # Standard deviation of base capacities. High value means resources are concentrated.
+    if len(instance_data['base_capacity']) > 1:
+        base_imbalance = statistics.stdev(instance_data['base_capacity'])
+    else:
+        base_imbalance = 0.0
+
+    # 8. Fuel Constraint Severity
+    # Estimate: (Avg Service Fuel + Avg Transit Fuel to/from base) / Avg Fuel Capacity
+    avg_service_fuel = statistics.mean([
+        instance_data['task_min_horsepower'][i] * instance_data['task_service_time'][i] * statistics.mean(instance_data['tugboat_alpha'])
+        for i in range(instance_data['num_tasks'])
+    ])
+    # Transit estimate using accessibility (base to task and back)
+    avg_transit_fuel = avg_accessibility * 2 * avg_tug_hp * statistics.mean(instance_data['tugboat_beta'])
+    avg_fuel_cap = statistics.mean(instance_data['tugboat_fuel_capacity'])
+    fuel_severity = (avg_service_fuel + avg_transit_fuel) / avg_fuel_cap if avg_fuel_cap > 0 else 0
+
+    return {
+        "Task-Tugboat Power Ratio": power_ratio,
+        "Time Window Tightness": avg_tightness,
+        "Task Geographic Dispersion": geo_dispersion,
+        "Base-to-Task Accessibility": avg_accessibility,
+        "Resource Slack Index": slack_index,
+        "Task Overlap Density": avg_overlap_density,
+        "Base Imbalance Factor": base_imbalance,
+        "Fuel Constraint Severity": fuel_severity
+    }
+***
+------------------------------------------------------------------------------------
+
+user
+Now, we aim to collaboratively create the functions to generate some problem states(statistics data), which captures the high-level features of current (partial) solution for the mtrsp_mb.
+
+These functions will be underpinned by rigorous statistical analysis and domain-specific knowledge, ensuring they are both accurate and relevant.
+
+
+In determining the optimal problem states to represent instance, we must adhere to the following criteria:
+1. The data representation should be succinct to minimize computational load while retaining sufficient granularity to recognize the solution feature.
+2. It must incorporate unique attributes that aid in the clear distinction between different solution stage.
+3. We need to evaluate the current status from multiple dimensions, including the current progress of the solution, the quality of the solution, the status of the remaining data, etc.
+4. The most important, these data relates to both instance and current solution, and will update during the problem solving process.
+
+Now, please tell me which statistical data are best serve as solution problem state.
+
+The response format is very important. For better communication, please respond to me in this format:
+***solution_problem_state:
+problem_state_name;how_to_calculate;reason
+problem_state_name;how_to_calculate;reason
+....
+***
+Ensure there is no other content inside the ***, and analysis outside *** is welcome.
+If you have no information to provide, simply respond with ***None***.
+------------------------------------------------------------------------------------
+
+assistant
+To capture the dynamics of the solving process for the **MTRSP-MB**, we need features that describe how much of the demand has been met, the current efficiency of the resource usage, and the remaining "pressure" on the system. These states help the hyper-heuristic decide whether to focus on intensification (improving existing routes) or diversification (trying to fit in uncompleted tasks).
+
+***solution_problem_state:
+Task Completion Rate;count(z_s = 1) / num_tasks;Measures the overall progress of the solution. High values indicate the focus should shift to fuel optimization.
+Average Tugboat Utilization;Average(sum(y_sk * T_s) for all k) / planning_horizon;Indicates how busy the tugboats are. High utilization suggests a "tight" schedule where adding tasks is difficult.
+Current Fuel Efficiency;Z_fuel / count(z_s = 1);Calculates the average fuel cost per completed task. This helps evaluate if the current routing is efficient or wasteful.
+Remaining Horsepower Demand Ratio;sum(H_s_min for all uncompleted s) / sum(HP_k for all k);Represents the remaining workload relative to total capacity. High ratios suggest that the most "difficult" tasks might still be unassigned.
+Mean Tugboat Idle Time;Average(Time gaps between consecutive tasks for each tugboat);Measures the fragmentation of the schedule. Large idle times suggest opportunities for inserting uncompleted tasks.
+Spatial Bottleneck Factor;Standard deviation of (count of tasks assigned to each base);Identifies if specific bases are over-burdened compared to others, indicating a need for better task-base balancing.
+Temporal Slack Consumption;Average((b_s - tau_s) for all completed s);Measures how close the tasks are being scheduled to their deadlines. Low slack indicates a high risk of schedule disruption.
+Average Uncompleted Window Overlap;Average overlap density among tasks where z_s = 0;Measures the complexity of the remaining sub-problem. High overlap in uncompleted tasks indicates severe scheduling conflicts ahead.
+***
+
+### Analysis of Selection
+1.  **Solution Quality**: "Current Fuel Efficiency" and "Task Completion Rate" directly track the objective function components.
+2.  **Resource Status**: "Average Tugboat Utilization" and "Mean Tugboat Idle Time" provide insight into the "gaps" available in the current schedule.
+3.  **Remaining Difficulty**: "Remaining Horsepower Demand Ratio" and "Average Uncompleted Window Overlap" describe how hard the remaining tasks are to schedule compared to those already finished.
+4.  **Operational Balance**: "Spatial Bottleneck Factor" detects if the multi-base nature of the problem is being exploited effectively or if one base is doing all the work.
+------------------------------------------------------------------------------------
+
+user
+Try to implement the get_solution_problem_state function in python:
+def get_solution_problem_state(instance_data: dict, solution: Solution) -> dict:
+
+The input is instance_data:
+- num_tasks (int): The total number of tasks in the problem.
+    - num_tugboats (int): The total number of tugboats available.
+    - num_bases (int): The total number of bases in the problem.
+    - task_max_tugs (list[int]): Maximum number of tugboats that can be assigned to each task.
+    - task_min_horsepower (list[float]): Minimum total horsepower required for each task (kW).
+    - task_time_window_lower (list[float]): Earliest allowable service start time for each task (hours).
+    - task_time_window_upper (list[float]): Latest allowable service start time for each task (hours).
+    - task_service_time (list[float]): Fixed service duration of each task (hours).
+    - tugboat_horsepower (list[float]): Horsepower of each tugboat (kW).
+    - tugboat_fuel_capacity (list[float]): Maximum fuel capacity of each tugboat (kg).
+    - tugboat_alpha (list[float]): Fuel consumption rate during service for each tugboat (kg per kW per hour).
+    - tugboat_beta (list[float]): Fuel consumption rate during travel for each tugboat (kg per kW per hour).
+    - tugboat_base_assignment (list[int]): Base assignment for each tugboat where tugboat_base_assignment[k] indicates which base tugboat k belongs to (base indices: -1, -2, ..., -num_bases).
+    - base_capacity (list[int]): Maximum number of tugboats that can depart from/return to each base.
+    - time_matrix (dict[str, float]): Travel time matrix stored as sparse dictionary with string keys in format 'i_j' representing travel time from node i to node j (hours).
+        Key format:
+        - 'b_j': base b → task j entrance (b = -1, -2, ..., -num_bases; j = 1, 2, ..., num_tasks)
+        - 'i_j': task i exit → task j entrance (i, j = 1, 2, ..., num_tasks, i ≠ j)
+        - 'i_{num_tasks+k}': task i exit → base -k end node (i = 1, 2, ..., num_tasks; k = 1, 2, ..., num_bases)
+        Note: Base -k has start node -k and end node num_tasks+k. Nodes 1 to num_tasks are task nodes. Each task has distinct start (entrance) and end (exit) locations, so completing a task changes the tugboat's position. All routing, timing, and fuel calculations must use this time_matrix.
+    - big_M (float): Large constant used in mathematical model constraints.
+    - planning_horizon (float): Total available time for all operations (hours).
+    - penalty_weight (float): Large penalty applied to each unexecuted task in the objective.
+The format of solution is already defined as:
+class Solution:
+    """Solution representation for MTRSP-MB (Multi-Base).
+
+The solution explicitly stores four key decision variables:
+1. routes: The routing structure (x_ij^k variables)
+2. task_tugboats: Which tugboats serve each task (y_sk variables)
+3. task_start_times: The start time of each task (tau_s variables)
+4. tugboat_base_assignment: Home base for each tugboat
+
+From these, we can derive:
+- z_s: Whether task s is executed (len(task_tugboats[s]) > 0)
+
+Attributes:
+    routes (list[list[int]]): Routes for all tugboats
+        - Each route is a list of task IDs (1-indexed) in visiting order
+        - Empty list [] means the tugboat is not used
+        - Example: [[1, 3, 5], [2, 4], []] for 3 tugboats
+        - Route implicitly starts from tugboat's home base and returns to it
+        
+    task_tugboats (dict[int, list[int]]): Which tugboats serve each task
+        - Key: task_id (1-indexed)
+        - Value: list of tugboat IDs (0-indexed) serving this task
+        - Only contains entries for executed tasks (z_s = 1)
+        - Example: {1: [0, 2], 2: [1], 3: [0], 4: [1], 5: [0]}
+        - Empty list [] means task is not executed
+        - For single-tugboat tasks: list has one element [k]
+        - For collaborative tasks: list has multiple elements [k1, k2, ...]
+        
+    task_start_times (dict[int, float]): Start time for each executed task
+        - Key: task_id (1-indexed)
+        - Value: start time tau_s in hours
+        - Only contains entries for executed tasks (z_s = 1)
+        - Example: {1: 2.5, 2: 1.0, 3: 5.2, 4: 3.5, 5: 8.0}
+        - For multi-tugboat tasks, all tugboats start serving at the same time
+        
+    tugboat_base_assignment (list[int]): Home base for each tugboat
+        - Index: tugboat_id (0-indexed)
+        - Value: base_id (negative: -1, -2, -3, ...)
+        - Example: [-1, -1, -2, -2, -3] means tugboats 0,1 at base -1, 2,3 at base -2, 4 at base -3
+        - Each tugboat must depart from and return to its home base
+        
+    num_tasks (int): Total number of tasks in the problem instance
+    
+    num_bases (int): Total number of bases in the problem instance
+        
+Consistency Guarantee:
+    The solution maintains consistency between routes and task_tugboats:
+    - If task s appears in routes[k], then k must be in task_tugboats[s]
+    - If k is in task_tugboats[s], then task s must appear in routes[k]
+    - This consistency is guaranteed by proper operator implementation
+    - All operators MUST update both routes and task_tugboats simultaneously
+    
+Node Encoding:
+    - Tasks: 1, 2, 3, ..., n (positive integers)
+    - Base origins: -1, -2, -3, ..., -p (negative integers)
+    - Base destinations: n+1, n+2, n+3, ..., n+p (positive integers)
+    - Mapping: base -b has origin -b and destination n+b
+    
+Example - Multi-base with single tugboat tasks:
+    tugboat_base_assignment = [-1, -1, -2, -2]  # 4 tugboats, 2 bases
+    routes = [
+        [1, 3, 5],  # Tugboat 0 (base -1) serves tasks 1, 3, 5
+        [2, 4],     # Tugboat 1 (base -1) serves tasks 2, 4
+        [6, 7],     # Tugboat 2 (base -2) serves tasks 6, 7
+        []          # Tugboat 3 (base -2) is not used
+    ]
+    task_tugboats = {
+        1: [0],     # Task 1 served by tugboat 0 (from base -1)
+        2: [1],     # Task 2 served by tugboat 1 (from base -1)
+        3: [0],     # Task 3 served by tugboat 0
+        4: [1],     # Task 4 served by tugboat 1
+        5: [0],     # Task 5 served by tugboat 0
+        6: [2],     # Task 6 served by tugboat 2 (from base -2)
+        7: [2]      # Task 7 served by tugboat 2
+    }
+    task_start_times = {1: 2.5, 2: 1.0, 3: 5.8, 4: 3.2, 5: 9.5, 6: 1.5, 7: 4.0}
+    
+Example - Multi-base with collaborative tasks:
+    tugboat_base_assignment = [-1, -1, -2]
+    routes = [
+        [1, 3],     # Tugboat 0 (base -1) serves tasks 1, 3
+        [1, 2],     # Tugboat 1 (base -1) serves tasks 1, 2 (task 1 is collaborative)
+        [4]         # Tugboat 2 (base -2) serves task 4
+    ]
+    task_tugboats = {
+        1: [0, 1],  # Task 1 is collaborative (tugboats 0, 1 both from base -1)
+        2: [1],     # Task 2 is single tugboat
+        3: [0],     # Task 3 is single tugboat
+        4: [2]      # Task 4 is single tugboat (from base -2)
+    }
+    task_start_times = {1: 2.5, 2: 5.0, 3: 6.0, 4: 1.0}
+    
+Notes:
+    - A task can appear in multiple tugboat routes (collaborative service)
+    - For collaborative tasks, all assigned tugboats must start at the same time
+    - Collaborative tasks are typically served by tugboats from the same base
+    - Start times must respect time windows: a_s <= tau_s <= b_s
+    - Start times must respect time propagation constraints
+    - Each tugboat's route implicitly starts from and returns to its home base"""
+    def __init__(self, routes: List[List[int]], task_tugboats: Dict[int, List[int]], task_start_times: Dict[int, float], tugboat_base_assignment: List[int], num_tasks: int, num_bases: int):
+        """
+            Initialize MTRSP-MB solution.
+            
+            Args:
+                routes: List of routes for each tugboat, where each route is a list of task IDs
+                task_tugboats: Dictionary mapping task_id to list of tugboat IDs serving it
+                task_start_times: Dictionary mapping task_id to its start time (only for executed tasks)
+                tugboat_base_assignment: List mapping tugboat_id to its home base (negative integers)
+                num_tasks: Total number of tasks in the problem
+                num_bases: Total number of bases in the problem
+                
+            Note:
+                The caller is responsible for ensuring consistency between routes and task_tugboats.
+                All operators in this module guarantee this consistency.
+            """
+        self.routes = routes
+        self.task_tugboats = task_tugboats
+        self.task_start_times = task_start_times
+        self.tugboat_base_assignment = tugboat_base_assignment
+        self.num_tasks = num_tasks
+        self.num_bases = num_bases
+
+The output is algo a dict, which contains the following problem states as keys: Task Completion Rate,Average Tugboat Utilization,Current Fuel Efficiency,Remaining Horsepower Demand Ratio,Mean Tugboat Idle Time,Spatial Bottleneck Factor,Temporal Slack Consumption,Average Uncompleted Window Overlap.
+
+Please note:
+1. Never modify the instance_data and solution.
+2. The name of function must be get_solution_problem_state.
+3. No any omissions or placeholders, I'm just going to use the code.
+4. Comments in the code are very important.
+5. The solution is already defined, do not implement it again.
+
+The response format is very important. For better communication, please respond to me in this format:
+***python_code:
+import library (if necessary)
+def get_solution_problem_state(instance_data: dict, solution: Solution) -> dict:
+    """Extract instance problem state from instance data.
+
+    Args:
+        instance_data (dict): The dictionary contains the instance data.
+        solution (Solution): The target solution instance.
+    Returns:
+        dict: The dictionary contains the instance problem state with:
+            - problem_state_name (type): description
+            - problem_state_name (type): description
+            ...
+    """
+    ...
+***
+Ensure there is no other content inside the ***, and analysis outside *** is welcome.
+If you have no information to provide, simply respond with ***None***.
+------------------------------------------------------------------------------------
+
+assistant
+***python_code:
+import statistics
+
+def get_solution_problem_state(instance_data: dict, solution) -> dict:
+    """Extract solution problem state from instance data and current solution.
+
+    Args:
+        instance_data (dict): The dictionary contains the instance data.
+        solution (Solution): The target solution instance.
+
+    Returns:
+        dict: The dictionary contains the solution problem state with:
+            - Task Completion Rate (float): Ratio of completed tasks to total tasks.
+            - Average Tugboat Utilization (float): Average ratio of time spent serving tasks vs planning horizon.
+            - Current Fuel Efficiency (float): Total fuel consumption divided by number of completed tasks.
+            - Remaining Horsepower Demand Ratio (float): Unmet horsepower demand vs total available horsepower.
+            - Mean Tugboat Idle Time (float): Average idle time between tasks across all tugboats.
+            - Spatial Bottleneck Factor (float): Variation in task assignment counts across different bases.
+            - Temporal Slack Consumption (float): Average remaining time before the latest allowable start time.
+            - Average Uncompleted Window Overlap (float): Average overlap density among uncompleted tasks.
+    """
+    num_tasks = instance_data['num_tasks']
+    num_tugboats = instance_data['num_tugboats']
+    num_bases = instance_data['num_bases']
+    planning_horizon = instance_data['planning_horizon']
+    
+    # Identify completed and uncompleted tasks
+    completed_tasks = [s for s in range(1, num_tasks + 1) if s in solution.task_tugboats and len(solution.task_tugboats[s]) > 0]
+    uncompleted_tasks = [s for s in range(1, num_tasks + 1) if s not in completed_tasks]
+    num_completed = len(completed_tasks)
+
+    # 1. Task Completion Rate
+    completion_rate = num_completed / num_tasks if num_tasks > 0 else 0
+
+    # 2. Average Tugboat Utilization
+    # Sum of service durations for each tugboat / (num_tugboats * horizon)
+    total_service_time = 0
+    for k in range(num_tugboats):
+        for task_id in solution.routes[k]:
+            total_service_time += instance_data['task_service_time'][task_id - 1]
+    avg_utilization = total_service_time / (num_tugboats * planning_horizon) if num_tugboats > 0 else 0
+
+    # 3. Current Fuel Efficiency
+    # Calculate Total Fuel = Service Fuel + Transit Fuel
+    total_fuel = 0
+    # Service Fuel
+    for s_id in completed_tasks:
+        for k_id in solution.task_tugboats[s_id]:
+            hp = instance_data['tugboat_horsepower'][k_id]
+            alpha = instance_data['tugboat_alpha'][k_id]
+            duration = instance_data['task_service_time'][s_id - 1]
+            total_fuel += hp * alpha * duration
+    
+    # Transit Fuel
+    for k in range(num_tugboats):
+        route = solution.routes[k]
+        if not route: continue
+        
+        home_base = solution.tugboat_base_assignment[k] # e.g., -1
+        hp = instance_data['tugboat_horsepower'][k]
+        beta = instance_data['tugboat_beta'][k]
+        
+        # Base to first task
+        first_task = route[0]
+        key_start = f"{home_base}_{first_task}"
+        total_fuel += hp * beta * instance_data['time_matrix'].get(key_start, 0)
+        
+        # Between tasks
+        for i in range(len(route) - 1):
+            key_mid = f"{route[i]}_{route[i+1]}"
+            total_fuel += hp * beta * instance_data['time_matrix'].get(key_mid, 0)
+            
+        # Last task to base destination
+        last_task = route[-1]
+        dest_node = num_tasks + abs(home_base)
+        key_end = f"{last_task}_{dest_node}"
+        total_fuel += hp * beta * instance_data['time_matrix'].get(key_end, 0)
+        
+    fuel_efficiency = total_fuel / num_completed if num_completed > 0 else 0
+
+    # 4. Remaining Horsepower Demand Ratio
+    remaining_hp_demand = sum(instance_data['task_min_horsepower'][s-1] for s in uncompleted_tasks)
+    total_hp_supply = sum(instance_data['tugboat_horsepower'])
+    remaining_hp_ratio = remaining_hp_demand / total_hp_supply if total_hp_supply > 0 else 0
+
+    # 5. Mean Tugboat Idle Time
+    # Idle time = (Start of task j) - (End of task i)
+    idle_times = []
+    for k in range(num_tugboats):
+        route = solution.routes[k]
+        for i in range(len(route) - 1):
+            task_i = route[i]
+            task_j = route[i+1]
+            finish_i = solution.task_start_times[task_i] + instance_data['task_service_time'][task_i - 1]
+            start_j = solution.task_start_times[task_j]
+            idle_times.append(max(0, start_j - finish_i))
+    avg_idle_time = statistics.mean(idle_times) if idle_times else 0
+
+    # 6. Spatial Bottleneck Factor
+    # Tasks served per base
+    base_task_counts = {b: 0 for b in range(-1, -num_bases - 1, -1)}
+    for s_id in completed_tasks:
+        # We attribute a task to the base of the first tugboat assigned to it
+        if solution.task_tugboats[s_id]:
+            first_tug = solution.task_tugboats[s_id][0]
+            base_id = solution.tugboat_base_assignment[first_tug]
+            base_task_counts[base_id] += 1
+    
+    if num_bases > 1:
+        spatial_bottleneck = statistics.stdev(base_task_counts.values())
+    else:
+        spatial_bottleneck = 0.0
+
+    # 7. Temporal Slack Consumption
+    # (Latest Start Time - Actual Start Time)
+    slacks = [instance_data['task_time_window_upper'][s-1] - solution.task_start_times[s] for s in completed_tasks]
+    avg_slack = statistics.mean(slacks) if slacks else 0
+
+    # 8. Average Uncompleted Window Overlap
+    uncompleted_overlaps = []
+    for i in uncompleted_tasks:
+        count = 0
+        start_i = instance_data['task_time_window_lower'][i-1]
+        end_i = instance_data['task_time_window_upper'][i-1] + instance_data['task_service_time'][i-1]
+        for j in uncompleted_tasks:
+            if i == j: continue
+            start_j = instance_data['task_time_window_lower'][j-1]
+            end_j = instance_data['task_time_window_upper'][j-1] + instance_data['task_service_time'][j-1]
+            if max(start_i, start_j) <= min(end_i, end_j):
+                count += 1
+        uncompleted_overlaps.append(count)
+    avg_uncompleted_overlap = statistics.mean(uncompleted_overlaps) if uncompleted_overlaps else 0
+
+    return {
+        "Task Completion Rate": completion_rate,
+        "Average Tugboat Utilization": avg_utilization,
+        "Current Fuel Efficiency": fuel_efficiency,
+        "Remaining Horsepower Demand Ratio": remaining_hp_ratio,
+        "Mean Tugboat Idle Time": avg_idle_time,
+        "Spatial Bottleneck Factor": spatial_bottleneck,
+        "Temporal Slack Consumption": avg_slack,
+        "Average Uncompleted Window Overlap": avg_uncompleted_overlap
+    }
+***
+------------------------------------------------------------------------------------
+
+user
+Then, we need to filter some core problem state in solution problem state to record the changes of solution, please select some problem state in solution problem state.
+
+
+In determining the optimal problem states to represent instance, we must adhere to the following criteria:
+1. Must select from solution problem state, not instance problem state
+
+
+The response format is very important. For better communication, please respond to me in this format:
+***observation_problem_state:
+problem_state_name;
+problem_state_name;
+....
+***
+Ensure there is no other content inside the ***, and analysis outside *** is welcome.
+If you have no information to provide, simply respond with ***None***.
+------------------------------------------------------------------------------------
+
+assistant
+To effectively monitor the evolution of the solution and guide the hyper-heuristic in balancing task completion with operational efficiency, the following core states are selected:
+
+***observation_problem_state:
+Task Completion Rate;
+Current Fuel Efficiency;
+Average Tugboat Utilization;
+Mean Tugboat Idle Time;
+Temporal Slack Consumption;
+Remaining Horsepower Demand Ratio;
+***
+
+### Analysis of Selection:
+- **Task Completion Rate** and **Current Fuel Efficiency** are the primary indicators of the objective function's progress, showing the trade-off between the penalty for uncompleted tasks and fuel costs.
+- **Average Tugboat Utilization** and **Mean Tugboat Idle Time** describe the "density" of the current schedule, helping the algorithm identify if there is room to insert more tasks or if routes need to be compacted.
+- **Temporal Slack Consumption** acts as a risk indicator; as slack decreases, the schedule becomes more brittle and harder to optimize.
+- **Remaining Horsepower Demand Ratio** provides a forward-looking view of the difficulty remaining in the unscheduled portion of the problem.
+------------------------------------------------------------------------------------
+
+user
+Try to implement the get_observation_problem_state function in python:
+def get_observation_problem_state(solution_problem_state: dict) -> dict:
+
+The input is solution_problem_state.
+
+The output is algo a dict, which contains the following problem states as keys: Task Completion Rate,Current Fuel Efficiency,Average Tugboat Utilization,Mean Tugboat Idle Time,Temporal Slack Consumption,Remaining Horsepower Demand Ratio.
+
+Please note:
+1. Just take it from solution_problem_state without modify it.
+2. The name of function must be get_observation_problem_state.
+3. No any omissions or placeholders, I'm just going to use the code.
+4. Comments in the code are very important.
+
+
+The response format is very important. For better communication, please respond to me in this format:
+***python_code:
+import library (if necessary)
+
+def get_observation_problem_state(solution_problem_state: dict) -> dict:
+    """Extract core problem state as observation.
+
+    Args:
+        solution_problem_state (dict): The dictionary contains the solution problem state.
+
+    Returns:
+        dict: The dictionary contains the core problem state.
+    """
+    return {
+        "xxx": problem_state_name["xxx"],
+        "xxx": problem_state_name["xxx"],
+    }
+***
+Ensure there is no other content inside the ***, and analysis outside *** is welcome.
+If you have no information to provide, simply respond with ***None***.
+------------------------------------------------------------------------------------
+
+assistant
+***python_code:
+def get_observation_problem_state(solution_problem_state: dict) -> dict:
+    """Extract core problem state as observation for the hyper-heuristic.
+
+    Args:
+        solution_problem_state (dict): The dictionary contains the full set of solution problem states.
+
+    Returns:
+        dict: The dictionary contains the core problem states selected for observation:
+            - Task Completion Rate (float)
+            - Current Fuel Efficiency (float)
+            - Average Tugboat Utilization (float)
+            - Mean Tugboat Idle Time (float)
+            - Temporal Slack Consumption (float)
+            - Remaining Horsepower Demand Ratio (float)
+    """
+    # Extract the requested core metrics directly from the solution_problem_state dictionary
+    return {
+        "Task Completion Rate": solution_problem_state["Task Completion Rate"],
+        "Current Fuel Efficiency": solution_problem_state["Current Fuel Efficiency"],
+        "Average Tugboat Utilization": solution_problem_state["Average Tugboat Utilization"],
+        "Mean Tugboat Idle Time": solution_problem_state["Mean Tugboat Idle Time"],
+        "Temporal Slack Consumption": solution_problem_state["Temporal Slack Consumption"],
+        "Remaining Horsepower Demand Ratio": solution_problem_state["Remaining Horsepower Demand Ratio"]
+    }
+***
+------------------------------------------------------------------------------------
+

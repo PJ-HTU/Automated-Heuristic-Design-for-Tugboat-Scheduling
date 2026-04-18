@@ -1,0 +1,45 @@
+-data: output\mtrsp\data\test_data\M_20_5_v2.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task20 -> Depot
+  Tugboat 1: Depot -> Task9 -> Task15 -> Task16 -> Task18 -> Depot
+  Tugboat 2: Depot -> Task17 -> Depot
+  Tugboat 3: Depot -> Task17 -> Depot
+  Tugboat 4: Depot -> Task17 -> Depot
+
+Task Assignments:
+  Task 9: Served by [Tugboat1] at 9.30h
+  Task 15: Served by [Tugboat1] at 15.90h
+  Task 16: Served by [Tugboat1] at 17.36h
+  Task 17: Served by [Tugboat2, Tugboat3, Tugboat4] at 18.10h [COLLABORATIVE]
+  Task 18: Served by [Tugboat1] at 19.75h
+  Task 20: Served by [Tugboat0] at 21.39h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 157730.6878136
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[2, 3, 4], task_id=17, start_time=18.1)	fuel_collab_fixed_m8k2
+1	AppendTaskOperator(tugboat_ids=[0], task_id=20, start_time=21.39)	fuel_collab_fixed_m8k2
+2	AppendTaskOperator(tugboat_ids=[1], task_id=9, start_time=9.3)	fuel_collab_fixed_m8k2
+3	AppendTaskOperator(tugboat_ids=[1], task_id=15, start_time=15.9)	fuel_collab_fixed_m8k2
+4	AppendTaskOperator(tugboat_ids=[1], task_id=16, start_time=17.3555)	fuel_collab_fixed_m8k2
+5	AppendTaskOperator(tugboat_ids=[1], task_id=18, start_time=19.747999999999998)	fuel_collab_fixed_m8k2
+6	None	fuel_collab_fixed_m8k2
+7	None	fuel_collab_fixed_m8k2
+8	None	fuel_collab_fixed_m8k2
+9	None	fuel_collab_fixed_m8k2
+10	None	fuel_collab_fixed_m8k2
+11	None	fuel_collab_fixed_m8k2
+12	None	fuel_collab_fixed_m8k2
+13	None	fuel_collab_fixed_m8k2
+14	None	fuel_collab_fixed_m8k2
+15	None	fuel_collab_fixed_m8k2
+16	None	fuel_collab_fixed_m8k2
+17	None	fuel_collab_fixed_m8k2
+18	None	fuel_collab_fixed_m8k2
+19	None	fuel_collab_fixed_m8k2
+20	None	fuel_collab_fixed_m8k2

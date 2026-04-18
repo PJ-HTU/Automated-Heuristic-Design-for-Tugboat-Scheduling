@@ -1,0 +1,49 @@
+-data: output\mtrsp\data\test_data\M_20_5_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task3 -> Task4 -> Task6 -> Task9 -> Task14 -> Task16 -> Depot
+  Tugboat 1: Depot -> Task20 -> Depot
+  Tugboat 2: Depot -> Task19 -> Depot
+  Tugboat 3: Depot -> Task1 -> Task19 -> Depot
+  Tugboat 4: Depot -> Task15 -> Task16 -> Depot
+
+Task Assignments:
+  Task 1: Served by [Tugboat3] at 1.58h
+  Task 3: Served by [Tugboat0] at 2.70h
+  Task 4: Served by [Tugboat0] at 4.22h
+  Task 6: Served by [Tugboat0] at 7.72h
+  Task 9: Served by [Tugboat0] at 11.56h
+  Task 14: Served by [Tugboat0] at 15.06h
+  Task 15: Served by [Tugboat4] at 15.90h
+  Task 16: Served by [Tugboat0, Tugboat4] at 18.33h [COLLABORATIVE]
+  Task 19: Served by [Tugboat2, Tugboat3] at 20.30h [COLLABORATIVE]
+  Task 20: Served by [Tugboat1] at 21.40h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 124077.5879235
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[1], task_id=20, start_time=21.4)	spatio_temporal_slack_matching_w9r2
+1	AppendTaskOperator(tugboat_ids=[3], task_id=1, start_time=1.5769)	spatio_temporal_slack_matching_w9r2
+2	AppendTaskOperator(tugboat_ids=[2, 3], task_id=19, start_time=20.3)	spatio_temporal_slack_matching_w9r2
+3	AppendTaskOperator(tugboat_ids=[4], task_id=15, start_time=15.9)	spatio_temporal_slack_matching_w9r2
+4	AppendTaskOperator(tugboat_ids=[0], task_id=3, start_time=2.7)	spatio_temporal_slack_matching_w9r2
+5	AppendTaskOperator(tugboat_ids=[0], task_id=4, start_time=4.2174000000000005)	spatio_temporal_slack_matching_w9r2
+6	AppendTaskOperator(tugboat_ids=[0], task_id=6, start_time=7.724600000000001)	spatio_temporal_slack_matching_w9r2
+7	AppendTaskOperator(tugboat_ids=[0], task_id=9, start_time=11.5564)	spatio_temporal_slack_matching_w9r2
+8	AppendTaskOperator(tugboat_ids=[0], task_id=14, start_time=15.056)	spatio_temporal_slack_matching_w9r2
+9	AppendTaskOperator(tugboat_ids=[0, 4], task_id=16, start_time=18.3324)	spatio_temporal_slack_matching_w9r2
+10	None	spatio_temporal_slack_matching_w9r2
+11	None	spatio_temporal_slack_matching_w9r2
+12	None	spatio_temporal_slack_matching_w9r2
+13	None	spatio_temporal_slack_matching_w9r2
+14	None	spatio_temporal_slack_matching_w9r2
+15	None	spatio_temporal_slack_matching_w9r2
+16	None	spatio_temporal_slack_matching_w9r2
+17	None	spatio_temporal_slack_matching_w9r2
+18	None	spatio_temporal_slack_matching_w9r2
+19	None	spatio_temporal_slack_matching_w9r2
+20	None	spatio_temporal_slack_matching_w9r2

@@ -1,0 +1,44 @@
+-data: output\mtrsp\data\test_data\X_20_5_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task13 -> Task16 -> Depot
+  Tugboat 1: Depot -> Task7 -> Task13 -> Task16 -> Depot
+  Tugboat 2: Depot -> Task13 -> Task20 -> Depot
+  Tugboat 3: Depot -> Task13 -> Task15 -> Depot
+  Tugboat 4: Depot -> Task7 -> Task20 -> Depot
+
+Task Assignments:
+  Task 7: Served by [Tugboat1, Tugboat4] at 7.10h [COLLABORATIVE]
+  Task 13: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 13.70h [COLLABORATIVE]
+  Task 15: Served by [Tugboat3] at 16.89h
+  Task 16: Served by [Tugboat0, Tugboat1] at 18.07h [COLLABORATIVE]
+  Task 20: Served by [Tugboat2, Tugboat4] at 20.64h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 177870.6507528
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[1, 4], task_id=7, start_time=7.1)	stable_regret_adaptive_r8m4
+1	AppendTaskOperator(tugboat_ids=[0, 1, 2, 3], task_id=13, start_time=13.7)	stable_regret_adaptive_r8m4
+2	AppendTaskOperator(tugboat_ids=[3], task_id=15, start_time=16.8882)	stable_regret_adaptive_r8m4
+3	AppendTaskOperator(tugboat_ids=[2, 4], task_id=20, start_time=20.64)	stable_regret_adaptive_r8m4
+4	AppendTaskOperator(tugboat_ids=[0, 1], task_id=16, start_time=18.0664)	stable_regret_adaptive_r8m4
+5	None	stable_regret_adaptive_r8m4
+6	None	stable_regret_adaptive_r8m4
+7	None	stable_regret_adaptive_r8m4
+8	None	stable_regret_adaptive_r8m4
+9	None	stable_regret_adaptive_r8m4
+10	None	stable_regret_adaptive_r8m4
+11	None	stable_regret_adaptive_r8m4
+12	None	stable_regret_adaptive_r8m4
+13	None	stable_regret_adaptive_r8m4
+14	None	stable_regret_adaptive_r8m4
+15	None	stable_regret_adaptive_r8m4
+16	None	stable_regret_adaptive_r8m4
+17	None	stable_regret_adaptive_r8m4
+18	None	stable_regret_adaptive_r8m4
+19	None	stable_regret_adaptive_r8m4
+20	None	stable_regret_adaptive_r8m4

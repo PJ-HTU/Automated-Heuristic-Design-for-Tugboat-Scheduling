@@ -1,0 +1,68 @@
+-data: output\mtrsp\data\test_data\X_30_7_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task3 -> Task6 -> Task13 -> Task23 -> Task27 -> Depot
+  Tugboat 1: Depot -> Task13 -> Task23 -> Task27 -> Depot
+  Tugboat 2: Depot -> Task4 -> Task9 -> Task19 -> Task24 -> Depot
+  Tugboat 3: Depot -> Task4 -> Task9 -> Task19 -> Task24 -> Depot
+  Tugboat 4: Depot -> Task4 -> Task19 -> Task25 -> Task30 -> Depot
+  Tugboat 5: Depot -> Task2 -> Task15 -> Task20 -> Task30 -> Depot
+  Tugboat 6: Depot -> Task7 -> Task12 -> Task18 -> Task30 -> Depot
+
+Task Assignments:
+  Task 2: Served by [Tugboat5] at 1.23h
+  Task 3: Served by [Tugboat0] at 1.97h
+  Task 4: Served by [Tugboat2, Tugboat3, Tugboat4] at 2.70h [COLLABORATIVE]
+  Task 6: Served by [Tugboat0] at 5.18h
+  Task 7: Served by [Tugboat6] at 4.90h
+  Task 9: Served by [Tugboat2, Tugboat3] at 6.37h [COLLABORATIVE]
+  Task 12: Served by [Tugboat6] at 9.24h
+  Task 13: Served by [Tugboat0, Tugboat1] at 9.30h [COLLABORATIVE]
+  Task 15: Served by [Tugboat5] at 10.77h
+  Task 18: Served by [Tugboat6] at 13.21h
+  Task 19: Served by [Tugboat2, Tugboat3, Tugboat4] at 13.70h [COLLABORATIVE]
+  Task 20: Served by [Tugboat5] at 14.43h
+  Task 23: Served by [Tugboat0, Tugboat1] at 16.63h [COLLABORATIVE]
+  Task 24: Served by [Tugboat2, Tugboat3] at 18.66h [COLLABORATIVE]
+  Task 25: Served by [Tugboat4] at 18.10h
+  Task 27: Served by [Tugboat0, Tugboat1] at 20.08h [COLLABORATIVE]
+  Task 30: Served by [Tugboat4, Tugboat5, Tugboat6] at 21.61h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 188750.1015621
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0], task_id=3, start_time=1.97)	bottleneck_aware_dual_opportunity_r7p2
+1	AppendTaskOperator(tugboat_ids=[0], task_id=6, start_time=5.1827000000000005)	bottleneck_aware_dual_opportunity_r7p2
+2	AppendTaskOperator(tugboat_ids=[0, 1], task_id=13, start_time=9.3)	bottleneck_aware_dual_opportunity_r7p2
+3	AppendTaskOperator(tugboat_ids=[0, 1], task_id=23, start_time=16.63)	bottleneck_aware_dual_opportunity_r7p2
+4	AppendTaskOperator(tugboat_ids=[0, 1], task_id=27, start_time=20.08)	bottleneck_aware_dual_opportunity_r7p2
+5	AppendTaskOperator(tugboat_ids=[2, 3, 4], task_id=4, start_time=2.7)	bottleneck_aware_dual_opportunity_r7p2
+6	AppendTaskOperator(tugboat_ids=[2, 3], task_id=9, start_time=6.37)	bottleneck_aware_dual_opportunity_r7p2
+7	AppendTaskOperator(tugboat_ids=[2, 3, 4], task_id=19, start_time=13.7)	bottleneck_aware_dual_opportunity_r7p2
+8	AppendTaskOperator(tugboat_ids=[2, 3], task_id=24, start_time=18.662599999999998)	bottleneck_aware_dual_opportunity_r7p2
+9	AppendTaskOperator(tugboat_ids=[5], task_id=2, start_time=1.23)	bottleneck_aware_dual_opportunity_r7p2
+10	AppendTaskOperator(tugboat_ids=[5], task_id=15, start_time=10.77)	bottleneck_aware_dual_opportunity_r7p2
+11	AppendTaskOperator(tugboat_ids=[5], task_id=20, start_time=14.43)	bottleneck_aware_dual_opportunity_r7p2
+12	AppendTaskOperator(tugboat_ids=[6], task_id=7, start_time=4.9)	bottleneck_aware_dual_opportunity_r7p2
+13	AppendTaskOperator(tugboat_ids=[6], task_id=12, start_time=9.2387)	bottleneck_aware_dual_opportunity_r7p2
+14	AppendTaskOperator(tugboat_ids=[6], task_id=18, start_time=13.2118)	bottleneck_aware_dual_opportunity_r7p2
+15	AppendTaskOperator(tugboat_ids=[4], task_id=25, start_time=18.1)	bottleneck_aware_dual_opportunity_r7p2
+16	AppendTaskOperator(tugboat_ids=[4, 5, 6], task_id=30, start_time=21.6078)	bottleneck_aware_dual_opportunity_r7p2
+17	None	bottleneck_aware_dual_opportunity_r7p2
+18	None	bottleneck_aware_dual_opportunity_r7p2
+19	None	bottleneck_aware_dual_opportunity_r7p2
+20	None	bottleneck_aware_dual_opportunity_r7p2
+21	None	bottleneck_aware_dual_opportunity_r7p2
+22	None	bottleneck_aware_dual_opportunity_r7p2
+23	None	bottleneck_aware_dual_opportunity_r7p2
+24	None	bottleneck_aware_dual_opportunity_r7p2
+25	None	bottleneck_aware_dual_opportunity_r7p2
+26	None	bottleneck_aware_dual_opportunity_r7p2
+27	None	bottleneck_aware_dual_opportunity_r7p2
+28	None	bottleneck_aware_dual_opportunity_r7p2
+29	None	bottleneck_aware_dual_opportunity_r7p2
+30	None	bottleneck_aware_dual_opportunity_r7p2

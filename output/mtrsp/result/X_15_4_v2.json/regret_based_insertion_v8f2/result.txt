@@ -1,0 +1,40 @@
+-data: output\mtrsp\data\test_data\X_15_4_v2.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task3 -> Task5 -> Task8 -> Task10 -> Task12 -> Task15 -> Depot
+  Tugboat 1: Depot -> Task14 -> Depot
+  Tugboat 2: Depot -> Task14 -> Depot
+  Tugboat 3: Depot -> Task3 -> Task5 -> Task8 -> Task10 -> Depot
+
+Task Assignments:
+  Task 3: Served by [Tugboat0, Tugboat3] at 3.43h [COLLABORATIVE]
+  Task 5: Served by [Tugboat0, Tugboat3] at 6.91h [COLLABORATIVE]
+  Task 8: Served by [Tugboat0, Tugboat3] at 10.77h [COLLABORATIVE]
+  Task 10: Served by [Tugboat0, Tugboat3] at 14.76h [COLLABORATIVE]
+  Task 12: Served by [Tugboat0] at 16.90h
+  Task 14: Served by [Tugboat1, Tugboat2] at 19.57h [COLLABORATIVE]
+  Task 15: Served by [Tugboat0] at 21.09h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 105893.05428040001
+-trajectory:
+operation_id	operator	heuristic
+0	InsertTaskOperator(tugboat_ids=[1, 2], positions=[0, 0], task_id=14, start_time=19.57)	regret_based_insertion_v8f2
+1	InsertTaskOperator(tugboat_ids=[0, 3], positions=[0, 0], task_id=3, start_time=3.43)	regret_based_insertion_v8f2
+2	InsertTaskOperator(tugboat_ids=[0, 3], positions=[1, 1], task_id=5, start_time=6.9086)	regret_based_insertion_v8f2
+3	InsertTaskOperator(tugboat_ids=[0, 3], positions=[2, 2], task_id=8, start_time=10.77)	regret_based_insertion_v8f2
+4	InsertTaskOperator(tugboat_ids=[0, 3], positions=[3, 3], task_id=10, start_time=14.7609)	regret_based_insertion_v8f2
+5	InsertTaskOperator(tugboat_ids=[0], positions=[4], task_id=12, start_time=16.9011)	regret_based_insertion_v8f2
+6	InsertTaskOperator(tugboat_ids=[0], positions=[5], task_id=15, start_time=21.092)	regret_based_insertion_v8f2
+7	None	regret_based_insertion_v8f2
+8	None	regret_based_insertion_v8f2
+9	None	regret_based_insertion_v8f2
+10	None	regret_based_insertion_v8f2
+11	None	regret_based_insertion_v8f2
+12	None	regret_based_insertion_v8f2
+13	None	regret_based_insertion_v8f2
+14	None	regret_based_insertion_v8f2
+15	None	regret_based_insertion_v8f2

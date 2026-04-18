@@ -1,0 +1,50 @@
+-data: output\mtrsp\data\test_data\M_20_5_v2.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task10 -> Task14 -> Task19 -> Depot
+  Tugboat 1: Depot -> Task1 -> Task10 -> Task14 -> Task19 -> Depot
+  Tugboat 2: Depot -> Task1 -> Task10 -> Task14 -> Task19 -> Depot
+  Tugboat 3: Depot -> Task2 -> Task5 -> Task9 -> Task12 -> Task15 -> Task16 -> Task18 -> Depot
+  Tugboat 4: Depot -> Task1 -> Task10 -> Task14 -> Task19 -> Depot
+
+Task Assignments:
+  Task 1: Served by [Tugboat1, Tugboat2, Tugboat4] at 0.50h [COLLABORATIVE]
+  Task 2: Served by [Tugboat3] at 2.53h
+  Task 5: Served by [Tugboat3] at 7.38h
+  Task 9: Served by [Tugboat3] at 10.30h
+  Task 10: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat4] at 10.40h [COLLABORATIVE]
+  Task 12: Served by [Tugboat3] at 13.78h
+  Task 14: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat4] at 14.80h [COLLABORATIVE]
+  Task 15: Served by [Tugboat3] at 16.22h
+  Task 16: Served by [Tugboat3] at 17.68h
+  Task 18: Served by [Tugboat3] at 20.07h
+  Task 19: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat4] at 20.30h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 130561.6743536
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[1, 2, 4], task_id=1, start_time=0.5)	greedy_slack_collaborative_v4x44
+1	AppendTaskOperator(tugboat_ids=[0, 1, 2, 4], task_id=10, start_time=10.4)	greedy_slack_collaborative_v4x44
+2	AppendTaskOperator(tugboat_ids=[0, 1, 2, 4], task_id=14, start_time=14.8)	greedy_slack_collaborative_v4x44
+3	AppendTaskOperator(tugboat_ids=[3], task_id=2, start_time=2.5331)	greedy_slack_collaborative_v4x44
+4	AppendTaskOperator(tugboat_ids=[0, 1, 2, 4], task_id=19, start_time=20.3)	greedy_slack_collaborative_v4x44
+5	AppendTaskOperator(tugboat_ids=[3], task_id=5, start_time=7.379200000000001)	greedy_slack_collaborative_v4x44
+6	AppendTaskOperator(tugboat_ids=[3], task_id=9, start_time=10.302200000000001)	greedy_slack_collaborative_v4x44
+7	AppendTaskOperator(tugboat_ids=[3], task_id=12, start_time=13.7835)	greedy_slack_collaborative_v4x44
+8	AppendTaskOperator(tugboat_ids=[3], task_id=15, start_time=16.222)	greedy_slack_collaborative_v4x44
+9	AppendTaskOperator(tugboat_ids=[3], task_id=16, start_time=17.677500000000002)	greedy_slack_collaborative_v4x44
+10	AppendTaskOperator(tugboat_ids=[3], task_id=18, start_time=20.07)	greedy_slack_collaborative_v4x44
+11	None	greedy_slack_collaborative_v4x44
+12	None	greedy_slack_collaborative_v4x44
+13	None	greedy_slack_collaborative_v4x44
+14	None	greedy_slack_collaborative_v4x44
+15	None	greedy_slack_collaborative_v4x44
+16	None	greedy_slack_collaborative_v4x44
+17	None	greedy_slack_collaborative_v4x44
+18	None	greedy_slack_collaborative_v4x44
+19	None	greedy_slack_collaborative_v4x44
+20	None	greedy_slack_collaborative_v4x44

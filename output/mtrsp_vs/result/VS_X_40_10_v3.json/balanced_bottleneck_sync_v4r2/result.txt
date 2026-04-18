@@ -1,0 +1,45 @@
+-data: src\problems\mtrsp_vs\instances_model2_vs\VS_X_40_10_v3.json
+-current_solution:
+MTRSP-VS Solution:
+================================================================================
+Tugboat Routes (with transit speeds):
+  Tugboat 0: Depot -[Fast]-> Task2 -[Slow]-> Task22 -[Medium]-> Task26 -[Slow]-> Depot
+  Tugboat 1: Depot -[Slow]-> Task14 -[Slow]-> Task27 -[Slow]-> Task32 -[Slow]-> Depot
+  Tugboat 2: Depot -[Fast]-> Task3 -[Slow]-> Task30 -[Slow]-> Depot
+  Tugboat 3: Depot -[Slow]-> Task14 -[Slow]-> Task25 -[Slow]-> Depot
+  Tugboat 4: Depot -[Fast]-> Task3 -[Slow]-> Task30 -[Slow]-> Depot
+  Tugboat 5: Depot -[Slow]-> Task6 -[Slow]-> Task38 -[Medium]-> Depot
+  Tugboat 6: Depot -[Slow]-> Task6 -[Slow]-> Task38 -[Medium]-> Depot
+  Tugboat 7: Depot -[Slow]-> Task14 -[Slow]-> Task27 -[Slow]-> Depot
+  Tugboat 8: Depot -[Fast]-> Task2 -[Slow]-> Task22 -[Slow]-> Depot
+  Tugboat 9: Depot -[Slow]-> Task22 -[Slow]-> Depot
+
+Task Assignments (with service speeds and start times):
+  Task 2: [Tugboat0, Tugboat8] at 1.35h, Service Speed: Slow [COLLABORATIVE]
+  Task 3: [Tugboat2, Tugboat4] at 1.60h, Service Speed: Slow [COLLABORATIVE]
+  Task 6: [Tugboat5, Tugboat6] at 3.25h, Service Speed: Slow [COLLABORATIVE]
+  Task 14: [Tugboat1, Tugboat3, Tugboat7] at 7.65h, Service Speed: Slow [COLLABORATIVE]
+  Task 22: [Tugboat0, Tugboat8, Tugboat9] at 12.05h, Service Speed: Slow [COLLABORATIVE]
+  Task 25: [Tugboat3] at 13.70h, Service Speed: Slow
+  Task 26: [Tugboat0] at 14.25h, Service Speed: Slow
+  Task 27: [Tugboat1, Tugboat7] at 14.80h, Service Speed: Slow [COLLABORATIVE]
+  Task 30: [Tugboat2, Tugboat4] at 16.45h, Service Speed: Slow [COLLABORATIVE]
+  Task 32: [Tugboat1] at 17.94h, Service Speed: Slow
+  Task 38: [Tugboat5, Tugboat6] at 20.85h, Service Speed: Fast [COLLABORATIVE]
+================================================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 2922879.7898736205
+-trajectory:
+operation_id	operator	heuristic
+0	InsertTaskOperator(tugboat_ids=[7, 3, 1], positions=[0, 0, 0], transit_speeds_to=[0, 0, 0], transit_speeds_from=[0, 0, 0], task_id=14, start_time=7.65, service_speed=0)	balanced_bottleneck_sync_v4r2
+1	InsertTaskOperator(tugboat_ids=[9, 8, 0], positions=[0, 0, 0], transit_speeds_to=[0, 0, 0], transit_speeds_from=[0, 0, 0], task_id=22, start_time=12.05, service_speed=0)	balanced_bottleneck_sync_v4r2
+2	InsertTaskOperator(tugboat_ids=[2, 4], positions=[0, 0], transit_speeds_to=[2, 2], transit_speeds_from=[0, 0], task_id=3, start_time=1.6, service_speed=0)	balanced_bottleneck_sync_v4r2
+3	InsertTaskOperator(tugboat_ids=[5, 6], positions=[0, 0], transit_speeds_to=[0, 0], transit_speeds_from=[0, 0], task_id=6, start_time=3.25, service_speed=0)	balanced_bottleneck_sync_v4r2
+4	InsertTaskOperator(tugboat_ids=[4, 2], positions=[1, 1], transit_speeds_to=[0, 0], transit_speeds_from=[0, 0], task_id=30, start_time=16.45, service_speed=0)	balanced_bottleneck_sync_v4r2
+5	InsertTaskOperator(tugboat_ids=[5, 6], positions=[1, 1], transit_speeds_to=[0, 0], transit_speeds_from=[1, 1], task_id=38, start_time=20.85, service_speed=2)	balanced_bottleneck_sync_v4r2
+6	InsertTaskOperator(tugboat_ids=[1, 7], positions=[1, 1], transit_speeds_to=[0, 0], transit_speeds_from=[0, 0], task_id=27, start_time=14.8, service_speed=0)	balanced_bottleneck_sync_v4r2
+7	InsertTaskOperator(tugboat_ids=[0, 8], positions=[0, 0], transit_speeds_to=[2, 2], transit_speeds_from=[0, 0], task_id=2, start_time=1.3506783024861226, service_speed=0)	balanced_bottleneck_sync_v4r2
+8	InsertTaskOperator(tugboat_ids=[1], positions=[2], transit_speeds_to=[0], transit_speeds_from=[0], task_id=32, start_time=17.944584736851986, service_speed=0)	balanced_bottleneck_sync_v4r2
+9	InsertTaskOperator(tugboat_ids=[3], positions=[1], transit_speeds_to=[0], transit_speeds_from=[0], task_id=25, start_time=13.7, service_speed=0)	balanced_bottleneck_sync_v4r2
+10	InsertTaskOperator(tugboat_ids=[0], positions=[2], transit_speeds_to=[1], transit_speeds_from=[0], task_id=26, start_time=14.25, service_speed=0)	balanced_bottleneck_sync_v4r2

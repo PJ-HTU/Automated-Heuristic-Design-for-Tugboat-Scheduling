@@ -1,0 +1,31 @@
+-data: output\mtrsp\data\test_data\M_10_3_v2.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task10 -> Depot
+  Tugboat 1: Depot -> Task10 -> Depot
+  Tugboat 2: Depot -> Task5 -> Task7 -> Task8 -> Depot
+
+Task Assignments:
+  Task 5: Served by [Tugboat2] at 9.30h
+  Task 7: Served by [Tugboat2] at 13.70h
+  Task 8: Served by [Tugboat2] at 15.90h
+  Task 10: Served by [Tugboat0, Tugboat1] at 20.30h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 67302.923323
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[2], task_id=5, start_time=9.3)	stable_regret_adapt_p8w3
+1	AppendTaskOperator(tugboat_ids=[0, 1], task_id=10, start_time=20.3)	stable_regret_adapt_p8w3
+2	AppendTaskOperator(tugboat_ids=[2], task_id=7, start_time=13.7)	stable_regret_adapt_p8w3
+3	AppendTaskOperator(tugboat_ids=[2], task_id=8, start_time=15.9)	stable_regret_adapt_p8w3
+4	None	stable_regret_adapt_p8w3
+5	None	stable_regret_adapt_p8w3
+6	None	stable_regret_adapt_p8w3
+7	None	stable_regret_adapt_p8w3
+8	None	stable_regret_adapt_p8w3
+9	None	stable_regret_adapt_p8w3
+10	None	stable_regret_adapt_p8w3

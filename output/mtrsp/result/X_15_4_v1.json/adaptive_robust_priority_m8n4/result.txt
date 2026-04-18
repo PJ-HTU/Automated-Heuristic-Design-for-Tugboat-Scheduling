@@ -1,0 +1,38 @@
+-data: output\mtrsp\data\test_data\X_15_4_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task11 -> Task13 -> Depot
+  Tugboat 1: Depot -> Task11 -> Task13 -> Depot
+  Tugboat 2: Depot -> Task14 -> Depot
+  Tugboat 3: Depot -> Task10 -> Task15 -> Depot
+
+Task Assignments:
+  Task 10: Served by [Tugboat3] at 13.70h
+  Task 11: Served by [Tugboat0, Tugboat1] at 15.17h [COLLABORATIVE]
+  Task 13: Served by [Tugboat0, Tugboat1] at 18.42h [COLLABORATIVE]
+  Task 14: Served by [Tugboat2] at 19.57h
+  Task 15: Served by [Tugboat3] at 21.03h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 114387.317141
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0, 1], task_id=11, start_time=15.17)	adaptive_robust_priority_m8n4
+1	AppendTaskOperator(tugboat_ids=[2], task_id=14, start_time=19.57)	adaptive_robust_priority_m8n4
+2	AppendTaskOperator(tugboat_ids=[3], task_id=10, start_time=13.7)	adaptive_robust_priority_m8n4
+3	AppendTaskOperator(tugboat_ids=[3], task_id=15, start_time=21.03)	adaptive_robust_priority_m8n4
+4	AppendTaskOperator(tugboat_ids=[0, 1], task_id=13, start_time=18.418200000000002)	adaptive_robust_priority_m8n4
+5	None	adaptive_robust_priority_m8n4
+6	None	adaptive_robust_priority_m8n4
+7	None	adaptive_robust_priority_m8n4
+8	None	adaptive_robust_priority_m8n4
+9	None	adaptive_robust_priority_m8n4
+10	None	adaptive_robust_priority_m8n4
+11	None	adaptive_robust_priority_m8n4
+12	None	adaptive_robust_priority_m8n4
+13	None	adaptive_robust_priority_m8n4
+14	None	adaptive_robust_priority_m8n4
+15	None	adaptive_robust_priority_m8n4

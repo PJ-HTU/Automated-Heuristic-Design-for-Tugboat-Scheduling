@@ -1,0 +1,43 @@
+-data: output\mtrsp\data\test_data\X_20_5_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task4 -> Task13 -> Task19 -> Depot
+  Tugboat 1: Depot -> Task4 -> Task19 -> Depot
+  Tugboat 2: Depot -> Task4 -> Task13 -> Task19 -> Depot
+  Tugboat 3: Depot -> Task4 -> Task13 -> Task20 -> Depot
+  Tugboat 4: Depot -> Task13 -> Task20 -> Depot
+
+Task Assignments:
+  Task 4: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 3.80h [COLLABORATIVE]
+  Task 13: Served by [Tugboat0, Tugboat2, Tugboat3, Tugboat4] at 13.70h [COLLABORATIVE]
+  Task 19: Served by [Tugboat0, Tugboat1, Tugboat2] at 20.30h [COLLABORATIVE]
+  Task 20: Served by [Tugboat3, Tugboat4] at 20.64h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 191311.5942388
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0, 1, 2, 3], task_id=4, start_time=3.8)	robust_collaborative_pressure_v9k2
+1	AppendTaskOperator(tugboat_ids=[0, 2, 3, 4], task_id=13, start_time=13.7)	robust_collaborative_pressure_v9k2
+2	AppendTaskOperator(tugboat_ids=[0, 1, 2], task_id=19, start_time=20.3)	robust_collaborative_pressure_v9k2
+3	AppendTaskOperator(tugboat_ids=[3, 4], task_id=20, start_time=20.64)	robust_collaborative_pressure_v9k2
+4	None	robust_collaborative_pressure_v9k2
+5	None	robust_collaborative_pressure_v9k2
+6	None	robust_collaborative_pressure_v9k2
+7	None	robust_collaborative_pressure_v9k2
+8	None	robust_collaborative_pressure_v9k2
+9	None	robust_collaborative_pressure_v9k2
+10	None	robust_collaborative_pressure_v9k2
+11	None	robust_collaborative_pressure_v9k2
+12	None	robust_collaborative_pressure_v9k2
+13	None	robust_collaborative_pressure_v9k2
+14	None	robust_collaborative_pressure_v9k2
+15	None	robust_collaborative_pressure_v9k2
+16	None	robust_collaborative_pressure_v9k2
+17	None	robust_collaborative_pressure_v9k2
+18	None	robust_collaborative_pressure_v9k2
+19	None	robust_collaborative_pressure_v9k2
+20	None	robust_collaborative_pressure_v9k2

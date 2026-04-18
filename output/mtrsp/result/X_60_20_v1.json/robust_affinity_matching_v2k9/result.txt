@@ -1,0 +1,133 @@
+-data: src\problems\mtrsp\instances\X_60_20_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task20 -> Task49 -> Depot
+  Tugboat 1: Depot -> Task11 -> Task16 -> Task39 -> Task51 -> Depot
+  Tugboat 2: Depot -> Task24 -> Task34 -> Task41 -> Task45 -> Depot
+  Tugboat 3: Depot -> Task15 -> Task36 -> Task46 -> Depot
+  Tugboat 4: Depot -> Task23 -> Task34 -> Task50 -> Depot
+  Tugboat 5: Depot -> Task52 -> Depot
+  Tugboat 6: Depot -> Task11 -> Task16 -> Task39 -> Task53 -> Depot
+  Tugboat 7: Depot -> Task9 -> Task14 -> Task38 -> Depot
+  Tugboat 8: Depot -> Task18 -> Task21 -> Task32 -> Task37 -> Task47 -> Depot
+  Tugboat 9: Depot -> Task6 -> Task13 -> Task17 -> Task26 -> Task35 -> Depot
+  Tugboat 10: Depot -> Task48 -> Depot
+  Tugboat 11: Depot -> Task12 -> Task33 -> Depot
+  Tugboat 12: Depot -> Task15 -> Task29 -> Task43 -> Depot
+  Tugboat 13: Depot -> Task24 -> Task44 -> Depot
+  Tugboat 14: Depot -> Task52 -> Task59 -> Depot
+  Tugboat 15: Depot -> Task22 -> Task39 -> Depot
+  Tugboat 16: Depot -> Task12 -> Task33 -> Depot
+  Tugboat 17: Depot -> Task9 -> Task14 -> Task38 -> Depot
+  Tugboat 18: Depot -> Task18 -> Task21 -> Task32 -> Task37 -> Task40 -> Depot
+  Tugboat 19: Depot -> Task20 -> Task49 -> Depot
+
+Task Assignments:
+  Task 6: Served by [Tugboat9] at 2.33h
+  Task 9: Served by [Tugboat7, Tugboat17] at 3.43h [COLLABORATIVE]
+  Task 11: Served by [Tugboat1, Tugboat6] at 4.17h [COLLABORATIVE]
+  Task 12: Served by [Tugboat11, Tugboat16] at 4.53h [COLLABORATIVE]
+  Task 13: Served by [Tugboat9] at 5.87h
+  Task 14: Served by [Tugboat7, Tugboat17] at 5.27h [COLLABORATIVE]
+  Task 15: Served by [Tugboat3, Tugboat12] at 5.63h [COLLABORATIVE]
+  Task 16: Served by [Tugboat1, Tugboat6] at 6.96h [COLLABORATIVE]
+  Task 17: Served by [Tugboat9] at 7.55h
+  Task 18: Served by [Tugboat8, Tugboat18] at 6.73h [COLLABORATIVE]
+  Task 20: Served by [Tugboat0, Tugboat19] at 7.47h [COLLABORATIVE]
+  Task 21: Served by [Tugboat8, Tugboat18] at 9.09h [COLLABORATIVE]
+  Task 22: Served by [Tugboat15] at 8.20h
+  Task 23: Served by [Tugboat4] at 8.57h
+  Task 24: Served by [Tugboat2, Tugboat13] at 8.93h [COLLABORATIVE]
+  Task 26: Served by [Tugboat9] at 11.16h
+  Task 29: Served by [Tugboat12] at 10.77h
+  Task 32: Served by [Tugboat8, Tugboat18] at 11.87h [COLLABORATIVE]
+  Task 33: Served by [Tugboat11, Tugboat16] at 12.23h [COLLABORATIVE]
+  Task 34: Served by [Tugboat2, Tugboat4] at 12.95h [COLLABORATIVE]
+  Task 35: Served by [Tugboat9] at 13.90h
+  Task 36: Served by [Tugboat3] at 13.33h
+  Task 37: Served by [Tugboat8, Tugboat18] at 13.77h [COLLABORATIVE]
+  Task 38: Served by [Tugboat7, Tugboat17] at 14.07h [COLLABORATIVE]
+  Task 39: Served by [Tugboat1, Tugboat6, Tugboat15] at 14.43h [COLLABORATIVE]
+  Task 40: Served by [Tugboat18] at 15.40h
+  Task 41: Served by [Tugboat2] at 15.55h
+  Task 43: Served by [Tugboat12] at 15.90h
+  Task 44: Served by [Tugboat13] at 16.27h
+  Task 45: Served by [Tugboat2] at 18.03h
+  Task 46: Served by [Tugboat3] at 17.10h
+  Task 47: Served by [Tugboat8] at 17.43h
+  Task 48: Served by [Tugboat10] at 17.73h
+  Task 49: Served by [Tugboat0, Tugboat19] at 18.10h [COLLABORATIVE]
+  Task 50: Served by [Tugboat4] at 18.47h
+  Task 51: Served by [Tugboat1] at 18.83h
+  Task 52: Served by [Tugboat5, Tugboat14] at 19.20h [COLLABORATIVE]
+  Task 53: Served by [Tugboat6] at 19.57h
+  Task 59: Served by [Tugboat14] at 21.09h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 332366.1964106
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[8, 18], task_id=18, start_time=6.73)	robust_affinity_matching_v2k9
+1	AppendTaskOperator(tugboat_ids=[0, 19], task_id=20, start_time=7.47)	robust_affinity_matching_v2k9
+2	AppendTaskOperator(tugboat_ids=[0, 19], task_id=49, start_time=18.1)	robust_affinity_matching_v2k9
+3	AppendTaskOperator(tugboat_ids=[8, 18], task_id=21, start_time=9.0904)	robust_affinity_matching_v2k9
+4	AppendTaskOperator(tugboat_ids=[8, 18], task_id=32, start_time=11.87)	robust_affinity_matching_v2k9
+5	AppendTaskOperator(tugboat_ids=[7, 17], task_id=9, start_time=3.43)	robust_affinity_matching_v2k9
+6	AppendTaskOperator(tugboat_ids=[7, 17], task_id=14, start_time=5.27)	robust_affinity_matching_v2k9
+7	AppendTaskOperator(tugboat_ids=[7, 17], task_id=38, start_time=14.07)	robust_affinity_matching_v2k9
+8	AppendTaskOperator(tugboat_ids=[5, 14], task_id=52, start_time=19.2)	robust_affinity_matching_v2k9
+9	AppendTaskOperator(tugboat_ids=[8, 18], task_id=37, start_time=13.769899999999998)	robust_affinity_matching_v2k9
+10	AppendTaskOperator(tugboat_ids=[3, 12], task_id=15, start_time=5.63)	robust_affinity_matching_v2k9
+11	AppendTaskOperator(tugboat_ids=[11, 16], task_id=12, start_time=4.53)	robust_affinity_matching_v2k9
+12	AppendTaskOperator(tugboat_ids=[1, 6], task_id=11, start_time=4.17)	robust_affinity_matching_v2k9
+13	AppendTaskOperator(tugboat_ids=[1, 6], task_id=16, start_time=6.963699999999999)	robust_affinity_matching_v2k9
+14	AppendTaskOperator(tugboat_ids=[14], task_id=59, start_time=21.0873)	robust_affinity_matching_v2k9
+15	AppendTaskOperator(tugboat_ids=[11, 16], task_id=33, start_time=12.23)	robust_affinity_matching_v2k9
+16	AppendTaskOperator(tugboat_ids=[2, 13], task_id=24, start_time=8.93)	robust_affinity_matching_v2k9
+17	AppendTaskOperator(tugboat_ids=[8], task_id=47, start_time=17.4336)	robust_affinity_matching_v2k9
+18	AppendTaskOperator(tugboat_ids=[13], task_id=44, start_time=16.27)	robust_affinity_matching_v2k9
+19	AppendTaskOperator(tugboat_ids=[15], task_id=22, start_time=8.2)	robust_affinity_matching_v2k9
+20	AppendTaskOperator(tugboat_ids=[12], task_id=29, start_time=10.77)	robust_affinity_matching_v2k9
+21	AppendTaskOperator(tugboat_ids=[3], task_id=36, start_time=13.33)	robust_affinity_matching_v2k9
+22	AppendTaskOperator(tugboat_ids=[4], task_id=23, start_time=8.57)	robust_affinity_matching_v2k9
+23	AppendTaskOperator(tugboat_ids=[2, 4], task_id=34, start_time=12.9506)	robust_affinity_matching_v2k9
+24	AppendTaskOperator(tugboat_ids=[18], task_id=40, start_time=15.395399999999999)	robust_affinity_matching_v2k9
+25	AppendTaskOperator(tugboat_ids=[9], task_id=6, start_time=2.33)	robust_affinity_matching_v2k9
+26	AppendTaskOperator(tugboat_ids=[12], task_id=43, start_time=15.9)	robust_affinity_matching_v2k9
+27	AppendTaskOperator(tugboat_ids=[1, 6, 15], task_id=39, start_time=14.43)	robust_affinity_matching_v2k9
+28	AppendTaskOperator(tugboat_ids=[10], task_id=48, start_time=17.73)	robust_affinity_matching_v2k9
+29	AppendTaskOperator(tugboat_ids=[9], task_id=13, start_time=5.8658)	robust_affinity_matching_v2k9
+30	AppendTaskOperator(tugboat_ids=[9], task_id=17, start_time=7.5514)	robust_affinity_matching_v2k9
+31	AppendTaskOperator(tugboat_ids=[9], task_id=26, start_time=11.1642)	robust_affinity_matching_v2k9
+32	AppendTaskOperator(tugboat_ids=[9], task_id=35, start_time=13.895399999999999)	robust_affinity_matching_v2k9
+33	AppendTaskOperator(tugboat_ids=[2], task_id=41, start_time=15.545599999999999)	robust_affinity_matching_v2k9
+34	AppendTaskOperator(tugboat_ids=[2], task_id=45, start_time=18.027499999999996)	robust_affinity_matching_v2k9
+35	AppendTaskOperator(tugboat_ids=[3], task_id=46, start_time=17.0993)	robust_affinity_matching_v2k9
+36	AppendTaskOperator(tugboat_ids=[4], task_id=50, start_time=18.47)	robust_affinity_matching_v2k9
+37	AppendTaskOperator(tugboat_ids=[1], task_id=51, start_time=18.83)	robust_affinity_matching_v2k9
+38	AppendTaskOperator(tugboat_ids=[6], task_id=53, start_time=19.57)	robust_affinity_matching_v2k9
+39	None	robust_affinity_matching_v2k9
+40	None	robust_affinity_matching_v2k9
+41	None	robust_affinity_matching_v2k9
+42	None	robust_affinity_matching_v2k9
+43	None	robust_affinity_matching_v2k9
+44	None	robust_affinity_matching_v2k9
+45	None	robust_affinity_matching_v2k9
+46	None	robust_affinity_matching_v2k9
+47	None	robust_affinity_matching_v2k9
+48	None	robust_affinity_matching_v2k9
+49	None	robust_affinity_matching_v2k9
+50	None	robust_affinity_matching_v2k9
+51	None	robust_affinity_matching_v2k9
+52	None	robust_affinity_matching_v2k9
+53	None	robust_affinity_matching_v2k9
+54	None	robust_affinity_matching_v2k9
+55	None	robust_affinity_matching_v2k9
+56	None	robust_affinity_matching_v2k9
+57	None	robust_affinity_matching_v2k9
+58	None	robust_affinity_matching_v2k9
+59	None	robust_affinity_matching_v2k9
+60	None	robust_affinity_matching_v2k9

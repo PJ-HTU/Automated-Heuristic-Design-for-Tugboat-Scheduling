@@ -1,0 +1,39 @@
+-data: output\mtrsp\data\test_data\M_15_4_v2.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task1 -> Task5 -> Task7 -> Task12 -> Task14 -> Depot
+  Tugboat 1: Depot -> Task13 -> Depot
+  Tugboat 2: Depot -> Task13 -> Depot
+  Tugboat 3: Depot -> Task13 -> Depot
+
+Task Assignments:
+  Task 1: Served by [Tugboat0] at 1.72h
+  Task 5: Served by [Tugboat0] at 6.37h
+  Task 7: Served by [Tugboat0] at 9.30h
+  Task 12: Served by [Tugboat0] at 16.63h
+  Task 13: Served by [Tugboat1, Tugboat2, Tugboat3] at 18.10h [COLLABORATIVE]
+  Task 14: Served by [Tugboat0] at 20.30h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 105996.5397279
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0], task_id=1, start_time=1.7153)	clarke_wright_robust_v2f9
+1	AppendTaskOperator(tugboat_ids=[1, 2, 3], task_id=13, start_time=18.1)	clarke_wright_robust_v2f9
+2	AppendTaskOperator(tugboat_ids=[0], task_id=5, start_time=6.37)	clarke_wright_robust_v2f9
+3	AppendTaskOperator(tugboat_ids=[0], task_id=7, start_time=9.3)	clarke_wright_robust_v2f9
+4	AppendTaskOperator(tugboat_ids=[0], task_id=12, start_time=16.63)	clarke_wright_robust_v2f9
+5	AppendTaskOperator(tugboat_ids=[0], task_id=14, start_time=20.300800000000002)	clarke_wright_robust_v2f9
+6	None	clarke_wright_robust_v2f9
+7	None	clarke_wright_robust_v2f9
+8	None	clarke_wright_robust_v2f9
+9	None	clarke_wright_robust_v2f9
+10	None	clarke_wright_robust_v2f9
+11	None	clarke_wright_robust_v2f9
+12	None	clarke_wright_robust_v2f9
+13	None	clarke_wright_robust_v2f9
+14	None	clarke_wright_robust_v2f9
+15	None	clarke_wright_robust_v2f9

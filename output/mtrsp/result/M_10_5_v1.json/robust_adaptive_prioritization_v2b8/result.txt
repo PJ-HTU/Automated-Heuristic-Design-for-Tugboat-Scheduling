@@ -1,0 +1,33 @@
+-data: src\problems\mtrsp\instances\M_10_5_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task1 -> Depot
+  Tugboat 1: Depot -> Task7 -> Task10 -> Depot
+  Tugboat 2: Not used
+  Tugboat 3: Not used
+  Tugboat 4: Depot -> Task3 -> Depot
+
+Task Assignments:
+  Task 1: Served by [Tugboat0] at 1.32h
+  Task 3: Served by [Tugboat4] at 4.90h
+  Task 7: Served by [Tugboat1] at 13.70h
+  Task 10: Served by [Tugboat1] at 20.30h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 67786.684293
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[1], task_id=7, start_time=13.7)	robust_adaptive_prioritization_v2b8
+1	AppendTaskOperator(tugboat_ids=[4], task_id=3, start_time=4.9)	robust_adaptive_prioritization_v2b8
+2	AppendTaskOperator(tugboat_ids=[0], task_id=1, start_time=1.3164)	robust_adaptive_prioritization_v2b8
+3	AppendTaskOperator(tugboat_ids=[1], task_id=10, start_time=20.3)	robust_adaptive_prioritization_v2b8
+4	None	robust_adaptive_prioritization_v2b8
+5	None	robust_adaptive_prioritization_v2b8
+6	None	robust_adaptive_prioritization_v2b8
+7	None	robust_adaptive_prioritization_v2b8
+8	None	robust_adaptive_prioritization_v2b8
+9	None	robust_adaptive_prioritization_v2b8
+10	None	robust_adaptive_prioritization_v2b8

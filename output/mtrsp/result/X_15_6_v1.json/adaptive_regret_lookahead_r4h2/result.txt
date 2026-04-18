@@ -1,0 +1,44 @@
+-data: src\problems\mtrsp\instances\X_15_6_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task11 -> Task15 -> Depot
+  Tugboat 1: Depot -> Task5 -> Task7 -> Task10 -> Depot
+  Tugboat 2: Depot -> Task8 -> Depot
+  Tugboat 3: Depot -> Task11 -> Task12 -> Task14 -> Depot
+  Tugboat 4: Depot -> Task13 -> Depot
+  Tugboat 5: Depot -> Task10 -> Depot
+
+Task Assignments:
+  Task 5: Served by [Tugboat1] at 6.37h
+  Task 7: Served by [Tugboat1] at 9.30h
+  Task 8: Served by [Tugboat2] at 10.77h
+  Task 10: Served by [Tugboat1, Tugboat5] at 13.70h [COLLABORATIVE]
+  Task 11: Served by [Tugboat0, Tugboat3] at 15.17h [COLLABORATIVE]
+  Task 12: Served by [Tugboat3] at 17.43h
+  Task 13: Served by [Tugboat4] at 18.10h
+  Task 14: Served by [Tugboat3] at 20.74h
+  Task 15: Served by [Tugboat0] at 21.03h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 83323.78536940001
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0, 3], task_id=11, start_time=15.17)	adaptive_regret_lookahead_r4h2
+1	AppendTaskOperator(tugboat_ids=[0], task_id=15, start_time=21.03)	adaptive_regret_lookahead_r4h2
+2	AppendTaskOperator(tugboat_ids=[1], task_id=5, start_time=6.37)	adaptive_regret_lookahead_r4h2
+3	AppendTaskOperator(tugboat_ids=[1], task_id=7, start_time=9.3)	adaptive_regret_lookahead_r4h2
+4	AppendTaskOperator(tugboat_ids=[2], task_id=8, start_time=10.77)	adaptive_regret_lookahead_r4h2
+5	AppendTaskOperator(tugboat_ids=[3], task_id=12, start_time=17.427500000000002)	adaptive_regret_lookahead_r4h2
+6	AppendTaskOperator(tugboat_ids=[4], task_id=13, start_time=18.1)	adaptive_regret_lookahead_r4h2
+7	AppendTaskOperator(tugboat_ids=[3], task_id=14, start_time=20.7447)	adaptive_regret_lookahead_r4h2
+8	AppendTaskOperator(tugboat_ids=[1, 5], task_id=10, start_time=13.7)	adaptive_regret_lookahead_r4h2
+9	None	adaptive_regret_lookahead_r4h2
+10	None	adaptive_regret_lookahead_r4h2
+11	None	adaptive_regret_lookahead_r4h2
+12	None	adaptive_regret_lookahead_r4h2
+13	None	adaptive_regret_lookahead_r4h2
+14	None	adaptive_regret_lookahead_r4h2
+15	None	adaptive_regret_lookahead_r4h2

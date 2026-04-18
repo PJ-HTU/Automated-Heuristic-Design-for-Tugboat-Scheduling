@@ -1,0 +1,45 @@
+-data: output\mtrsp\data\test_data\X_20_5_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task1 -> Task7 -> Task12 -> Task16 -> Depot
+  Tugboat 1: Depot -> Task1 -> Task7 -> Task12 -> Task19 -> Depot
+  Tugboat 2: Depot -> Task11 -> Task12 -> Task19 -> Depot
+  Tugboat 3: Depot -> Task11 -> Task12 -> Task19 -> Depot
+  Tugboat 4: Depot -> Task11 -> Task16 -> Depot
+
+Task Assignments:
+  Task 1: Served by [Tugboat0, Tugboat1] at 1.62h [COLLABORATIVE]
+  Task 7: Served by [Tugboat0, Tugboat1] at 7.10h [COLLABORATIVE]
+  Task 11: Served by [Tugboat2, Tugboat3, Tugboat4] at 11.50h [COLLABORATIVE]
+  Task 12: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 13.84h [COLLABORATIVE]
+  Task 16: Served by [Tugboat0, Tugboat4] at 17.72h [COLLABORATIVE]
+  Task 19: Served by [Tugboat1, Tugboat2, Tugboat3] at 20.30h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 174597.3212572
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0, 1], task_id=1, start_time=1.6192)	spatiotemporal_opportunity_cost_q2p7
+1	AppendTaskOperator(tugboat_ids=[2, 3, 4], task_id=11, start_time=11.5)	spatiotemporal_opportunity_cost_q2p7
+2	AppendTaskOperator(tugboat_ids=[0, 1], task_id=7, start_time=7.1)	spatiotemporal_opportunity_cost_q2p7
+3	AppendTaskOperator(tugboat_ids=[0, 1, 2, 3], task_id=12, start_time=13.839599999999999)	spatiotemporal_opportunity_cost_q2p7
+4	AppendTaskOperator(tugboat_ids=[0, 4], task_id=16, start_time=17.7193)	spatiotemporal_opportunity_cost_q2p7
+5	AppendTaskOperator(tugboat_ids=[1, 2, 3], task_id=19, start_time=20.3)	spatiotemporal_opportunity_cost_q2p7
+6	None	spatiotemporal_opportunity_cost_q2p7
+7	None	spatiotemporal_opportunity_cost_q2p7
+8	None	spatiotemporal_opportunity_cost_q2p7
+9	None	spatiotemporal_opportunity_cost_q2p7
+10	None	spatiotemporal_opportunity_cost_q2p7
+11	None	spatiotemporal_opportunity_cost_q2p7
+12	None	spatiotemporal_opportunity_cost_q2p7
+13	None	spatiotemporal_opportunity_cost_q2p7
+14	None	spatiotemporal_opportunity_cost_q2p7
+15	None	spatiotemporal_opportunity_cost_q2p7
+16	None	spatiotemporal_opportunity_cost_q2p7
+17	None	spatiotemporal_opportunity_cost_q2p7
+18	None	spatiotemporal_opportunity_cost_q2p7
+19	None	spatiotemporal_opportunity_cost_q2p7
+20	None	spatiotemporal_opportunity_cost_q2p7

@@ -1,0 +1,47 @@
+-data: output\mtrsp\data\test_data\X_20_5_v2.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task20 -> Depot
+  Tugboat 1: Depot -> Task20 -> Depot
+  Tugboat 2: Depot -> Task1 -> Task19 -> Depot
+  Tugboat 3: Depot -> Task1 -> Task9 -> Task14 -> Task17 -> Depot
+  Tugboat 4: Depot -> Task1 -> Task4 -> Task8 -> Task14 -> Task17 -> Depot
+
+Task Assignments:
+  Task 1: Served by [Tugboat2, Tugboat3, Tugboat4] at 1.99h [COLLABORATIVE]
+  Task 4: Served by [Tugboat4] at 4.09h
+  Task 8: Served by [Tugboat4] at 8.79h
+  Task 9: Served by [Tugboat3] at 9.30h
+  Task 14: Served by [Tugboat3, Tugboat4] at 14.80h [COLLABORATIVE]
+  Task 17: Served by [Tugboat3, Tugboat4] at 18.10h [COLLABORATIVE]
+  Task 19: Served by [Tugboat2] at 20.30h
+  Task 20: Served by [Tugboat0, Tugboat1] at 20.64h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 152544.8189038
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0, 1], task_id=20, start_time=20.64)	time_fuel_greedy_w8p3
+1	AppendTaskOperator(tugboat_ids=[2, 3, 4], task_id=1, start_time=1.9913)	time_fuel_greedy_w8p3
+2	AppendTaskOperator(tugboat_ids=[2], task_id=19, start_time=20.3)	time_fuel_greedy_w8p3
+3	AppendTaskOperator(tugboat_ids=[4], task_id=4, start_time=4.0937)	time_fuel_greedy_w8p3
+4	AppendTaskOperator(tugboat_ids=[4], task_id=8, start_time=8.7876)	time_fuel_greedy_w8p3
+5	AppendTaskOperator(tugboat_ids=[3], task_id=9, start_time=9.3)	time_fuel_greedy_w8p3
+6	AppendTaskOperator(tugboat_ids=[3, 4], task_id=14, start_time=14.8)	time_fuel_greedy_w8p3
+7	AppendTaskOperator(tugboat_ids=[3, 4], task_id=17, start_time=18.1)	time_fuel_greedy_w8p3
+8	None	time_fuel_greedy_w8p3
+9	None	time_fuel_greedy_w8p3
+10	None	time_fuel_greedy_w8p3
+11	None	time_fuel_greedy_w8p3
+12	None	time_fuel_greedy_w8p3
+13	None	time_fuel_greedy_w8p3
+14	None	time_fuel_greedy_w8p3
+15	None	time_fuel_greedy_w8p3
+16	None	time_fuel_greedy_w8p3
+17	None	time_fuel_greedy_w8p3
+18	None	time_fuel_greedy_w8p3
+19	None	time_fuel_greedy_w8p3
+20	None	time_fuel_greedy_w8p3

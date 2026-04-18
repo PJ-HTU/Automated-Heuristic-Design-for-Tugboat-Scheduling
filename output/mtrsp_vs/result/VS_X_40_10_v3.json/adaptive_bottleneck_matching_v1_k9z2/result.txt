@@ -1,0 +1,82 @@
+-data: src\problems\mtrsp_vs\instances_model2_vs\VS_X_40_10_v3.json
+-current_solution:
+MTRSP-VS Solution:
+================================================================================
+Tugboat Routes (with transit speeds):
+  Tugboat 0: Depot -[Slow]-> Task14 -[Slow]-> Task22 -[Slow]-> Task30 -[Medium]-> Depot
+  Tugboat 1: Depot -[Slow]-> Task14 -[Slow]-> Task22 -[Slow]-> Task30 -[Medium]-> Depot
+  Tugboat 2: Depot -[Slow]-> Task27 -[Slow]-> Task32 -[Medium]-> Task35 -[Medium]-> Depot
+  Tugboat 3: Depot -[Slow]-> Task27 -[Slow]-> Task37 -[Medium]-> Depot
+  Tugboat 4: Depot -[Fast]-> Task3 -[Slow]-> Task38 -[Slow]-> Task40 -[Medium]-> Depot
+  Tugboat 5: Depot -[Fast]-> Task3 -[Slow]-> Task38 -[Medium]-> Depot
+  Tugboat 6: Depot -[Slow]-> Task14 -[Slow]-> Task22 -[Medium]-> Task25 -[Medium]-> Depot
+  Tugboat 7: Depot -[Slow]-> Task6 -[Slow]-> Task26 -[Slow]-> Task36 -[Medium]-> Depot
+  Tugboat 8: Depot -[Slow]-> Task6 -[Slow]-> Task20 -[Slow]-> Task23 -[Slow]-> Task33 -[Medium]-> Depot
+  Tugboat 9: Depot -[Fast]-> Task3 -[Slow]-> Task31 -[Medium]-> Depot
+
+Task Assignments (with service speeds and start times):
+  Task 3: [Tugboat4, Tugboat5, Tugboat9] at 1.60h, Service Speed: Medium [COLLABORATIVE]
+  Task 6: [Tugboat7, Tugboat8] at 3.25h, Service Speed: Medium [COLLABORATIVE]
+  Task 14: [Tugboat0, Tugboat1, Tugboat6] at 7.65h, Service Speed: Medium [COLLABORATIVE]
+  Task 20: [Tugboat8] at 10.95h, Service Speed: Medium
+  Task 22: [Tugboat0, Tugboat1, Tugboat6] at 12.05h, Service Speed: Medium [COLLABORATIVE]
+  Task 23: [Tugboat8] at 12.60h, Service Speed: Medium
+  Task 25: [Tugboat6] at 13.88h, Service Speed: Medium
+  Task 26: [Tugboat7] at 14.25h, Service Speed: Medium
+  Task 27: [Tugboat2, Tugboat3] at 14.80h, Service Speed: Medium [COLLABORATIVE]
+  Task 30: [Tugboat0, Tugboat1] at 16.47h, Service Speed: Medium [COLLABORATIVE]
+  Task 31: [Tugboat9] at 17.00h, Service Speed: Medium
+  Task 32: [Tugboat2] at 17.55h, Service Speed: Medium
+  Task 33: [Tugboat8] at 18.10h, Service Speed: Medium
+  Task 35: [Tugboat2] at 19.66h, Service Speed: Medium
+  Task 36: [Tugboat7] at 19.75h, Service Speed: Medium
+  Task 37: [Tugboat3] at 20.30h, Service Speed: Medium
+  Task 38: [Tugboat4, Tugboat5] at 20.85h, Service Speed: Medium [COLLABORATIVE]
+  Task 40: [Tugboat4] at 22.04h, Service Speed: Medium
+================================================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 2239244.882756804
+-trajectory:
+operation_id	operator	heuristic
+0	InsertTaskOperator(tugboat_ids=[0, 1, 6], positions=[0, 0, 0], transit_speeds_to=[0, 0, 0], transit_speeds_from=[1, 1, 1], task_id=14, start_time=7.65, service_speed=1)	adaptive_bottleneck_matching_v1_k9z2
+1	InsertTaskOperator(tugboat_ids=[0, 1, 6], positions=[1, 1, 1], transit_speeds_to=[0, 0, 0], transit_speeds_from=[1, 1, 1], task_id=22, start_time=12.05, service_speed=1)	adaptive_bottleneck_matching_v1_k9z2
+2	InsertTaskOperator(tugboat_ids=[5, 4, 9], positions=[0, 0, 0], transit_speeds_to=[2, 2, 2], transit_speeds_from=[1, 1, 1], task_id=3, start_time=1.6, service_speed=1)	adaptive_bottleneck_matching_v1_k9z2
+3	InsertTaskOperator(tugboat_ids=[7, 8], positions=[0, 0], transit_speeds_to=[0, 0], transit_speeds_from=[1, 1], task_id=6, start_time=3.25, service_speed=1)	adaptive_bottleneck_matching_v1_k9z2
+4	InsertTaskOperator(tugboat_ids=[0, 1], positions=[2, 2], transit_speeds_to=[0, 0], transit_speeds_from=[1, 1], task_id=30, start_time=16.465763237417413, service_speed=1)	adaptive_bottleneck_matching_v1_k9z2
+5	InsertTaskOperator(tugboat_ids=[5, 4], positions=[1, 1], transit_speeds_to=[0, 0], transit_speeds_from=[1, 1], task_id=38, start_time=20.85, service_speed=1)	adaptive_bottleneck_matching_v1_k9z2
+6	InsertTaskOperator(tugboat_ids=[2, 3], positions=[0, 0], transit_speeds_to=[0, 0], transit_speeds_from=[1, 1], task_id=27, start_time=14.8, service_speed=1)	adaptive_bottleneck_matching_v1_k9z2
+7	InsertTaskOperator(tugboat_ids=[2], positions=[1], transit_speeds_to=[0], transit_speeds_from=[1], task_id=32, start_time=17.55, service_speed=1)	adaptive_bottleneck_matching_v1_k9z2
+8	InsertTaskOperator(tugboat_ids=[6], positions=[2], transit_speeds_to=[1], transit_speeds_from=[1], task_id=25, start_time=13.87641351199041, service_speed=1)	adaptive_bottleneck_matching_v1_k9z2
+9	InsertTaskOperator(tugboat_ids=[7], positions=[1], transit_speeds_to=[0], transit_speeds_from=[1], task_id=26, start_time=14.25, service_speed=1)	adaptive_bottleneck_matching_v1_k9z2
+10	InsertTaskOperator(tugboat_ids=[8], positions=[1], transit_speeds_to=[0], transit_speeds_from=[1], task_id=20, start_time=10.95, service_speed=1)	adaptive_bottleneck_matching_v1_k9z2
+11	InsertTaskOperator(tugboat_ids=[8], positions=[2], transit_speeds_to=[0], transit_speeds_from=[1], task_id=23, start_time=12.6, service_speed=1)	adaptive_bottleneck_matching_v1_k9z2
+12	InsertTaskOperator(tugboat_ids=[3], positions=[1], transit_speeds_to=[0], transit_speeds_from=[1], task_id=37, start_time=20.3, service_speed=1)	adaptive_bottleneck_matching_v1_k9z2
+13	InsertTaskOperator(tugboat_ids=[4], positions=[2], transit_speeds_to=[0], transit_speeds_from=[1], task_id=40, start_time=22.035267130215942, service_speed=1)	adaptive_bottleneck_matching_v1_k9z2
+14	InsertTaskOperator(tugboat_ids=[8], positions=[3], transit_speeds_to=[0], transit_speeds_from=[1], task_id=33, start_time=18.1, service_speed=1)	adaptive_bottleneck_matching_v1_k9z2
+15	InsertTaskOperator(tugboat_ids=[9], positions=[1], transit_speeds_to=[0], transit_speeds_from=[1], task_id=31, start_time=17.0, service_speed=1)	adaptive_bottleneck_matching_v1_k9z2
+16	InsertTaskOperator(tugboat_ids=[7], positions=[2], transit_speeds_to=[0], transit_speeds_from=[1], task_id=36, start_time=19.75, service_speed=1)	adaptive_bottleneck_matching_v1_k9z2
+17	InsertTaskOperator(tugboat_ids=[2], positions=[2], transit_speeds_to=[1], transit_speeds_from=[1], task_id=35, start_time=19.65676319391892, service_speed=1)	adaptive_bottleneck_matching_v1_k9z2
+18	None	adaptive_bottleneck_matching_v1_k9z2
+19	None	adaptive_bottleneck_matching_v1_k9z2
+20	None	adaptive_bottleneck_matching_v1_k9z2
+21	None	adaptive_bottleneck_matching_v1_k9z2
+22	None	adaptive_bottleneck_matching_v1_k9z2
+23	None	adaptive_bottleneck_matching_v1_k9z2
+24	None	adaptive_bottleneck_matching_v1_k9z2
+25	None	adaptive_bottleneck_matching_v1_k9z2
+26	None	adaptive_bottleneck_matching_v1_k9z2
+27	None	adaptive_bottleneck_matching_v1_k9z2
+28	None	adaptive_bottleneck_matching_v1_k9z2
+29	None	adaptive_bottleneck_matching_v1_k9z2
+30	None	adaptive_bottleneck_matching_v1_k9z2
+31	None	adaptive_bottleneck_matching_v1_k9z2
+32	None	adaptive_bottleneck_matching_v1_k9z2
+33	None	adaptive_bottleneck_matching_v1_k9z2
+34	None	adaptive_bottleneck_matching_v1_k9z2
+35	None	adaptive_bottleneck_matching_v1_k9z2
+36	None	adaptive_bottleneck_matching_v1_k9z2
+37	None	adaptive_bottleneck_matching_v1_k9z2
+38	None	adaptive_bottleneck_matching_v1_k9z2
+39	None	adaptive_bottleneck_matching_v1_k9z2
+40	None	adaptive_bottleneck_matching_v1_k9z2

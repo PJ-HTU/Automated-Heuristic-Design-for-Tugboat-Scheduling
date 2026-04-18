@@ -1,0 +1,65 @@
+-data: src\problems\mtrsp_vs\instances_model2_vs\VS_X_40_10_v3.json
+-current_solution:
+MTRSP-VS Solution:
+================================================================================
+Tugboat Routes (with transit speeds):
+  Tugboat 0: Not used
+  Tugboat 1: Not used
+  Tugboat 2: Not used
+  Tugboat 3: Not used
+  Tugboat 4: Not used
+  Tugboat 5: Not used
+  Tugboat 6: Not used
+  Tugboat 7: Not used
+  Tugboat 8: Not used
+  Tugboat 9: Not used
+
+Task Assignments (with service speeds and start times):
+  No tasks executed
+================================================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 4000000.0
+-trajectory:
+operation_id	operator	heuristic
+0	<src.util.util.AppendTaskOperator object at 0x000002AA1AD0F450>	balanced_hp_load_sharing_f7g2
+1	<src.util.util.AppendTaskOperator object at 0x000002AA1AD0E9D0>	balanced_hp_load_sharing_f7g2
+2	<src.util.util.AppendTaskOperator object at 0x000002AA1C4F6990>	balanced_hp_load_sharing_f7g2
+3	<src.util.util.AppendTaskOperator object at 0x000002AA1C4F6850>	balanced_hp_load_sharing_f7g2
+4	<src.util.util.AppendTaskOperator object at 0x000002AA1C4F56D0>	balanced_hp_load_sharing_f7g2
+5	<src.util.util.AppendTaskOperator object at 0x000002AA1C4F47D0>	balanced_hp_load_sharing_f7g2
+6	<src.util.util.AppendTaskOperator object at 0x000002AA1C4F6410>	balanced_hp_load_sharing_f7g2
+7	<src.util.util.AppendTaskOperator object at 0x000002AA1C4F5550>	balanced_hp_load_sharing_f7g2
+8	<src.util.util.AppendTaskOperator object at 0x000002AA1C4F5BD0>	balanced_hp_load_sharing_f7g2
+9	<src.util.util.AppendTaskOperator object at 0x000002AA1C4F62D0>	balanced_hp_load_sharing_f7g2
+10	<src.util.util.AppendTaskOperator object at 0x000002AA1C4F4510>	balanced_hp_load_sharing_f7g2
+11	<src.util.util.AppendTaskOperator object at 0x000002AA1C4F4850>	balanced_hp_load_sharing_f7g2
+12	<src.util.util.AppendTaskOperator object at 0x000002AA1C4F4750>	balanced_hp_load_sharing_f7g2
+13	<src.util.util.AppendTaskOperator object at 0x000002AA1C4F76D0>	balanced_hp_load_sharing_f7g2
+14	<src.util.util.AppendTaskOperator object at 0x000002AA1C4F6A90>	balanced_hp_load_sharing_f7g2
+15	<src.util.util.AppendTaskOperator object at 0x000002AA1C4F5C10>	balanced_hp_load_sharing_f7g2
+16	<src.util.util.AppendTaskOperator object at 0x000002AA1C4F67D0>	balanced_hp_load_sharing_f7g2
+17	<src.util.util.AppendTaskOperator object at 0x000002AA1C4F7C50>	balanced_hp_load_sharing_f7g2
+18	<src.util.util.AppendTaskOperator object at 0x000002AA1D681D90>	balanced_hp_load_sharing_f7g2
+19	<src.util.util.AppendTaskOperator object at 0x000002AA1C4F4390>	balanced_hp_load_sharing_f7g2
+20	<src.util.util.AppendTaskOperator object at 0x000002AA1C4F5710>	balanced_hp_load_sharing_f7g2
+21	<src.util.util.AppendTaskOperator object at 0x000002AA1C4F4C10>	balanced_hp_load_sharing_f7g2
+22	<src.util.util.AppendTaskOperator object at 0x000002AA1D612B90>	balanced_hp_load_sharing_f7g2
+23	<src.util.util.AppendTaskOperator object at 0x000002AA1D6132D0>	balanced_hp_load_sharing_f7g2
+24	<src.util.util.AppendTaskOperator object at 0x000002AA1C474810>	balanced_hp_load_sharing_f7g2
+25	<src.util.util.AppendTaskOperator object at 0x000002AA1C474750>	balanced_hp_load_sharing_f7g2
+26	<src.util.util.AppendTaskOperator object at 0x000002AA1C47E950>	balanced_hp_load_sharing_f7g2
+27	<src.util.util.AppendTaskOperator object at 0x000002AA1C47F710>	balanced_hp_load_sharing_f7g2
+28	<src.util.util.AppendTaskOperator object at 0x000002AA1C47D310>	balanced_hp_load_sharing_f7g2
+29	<src.util.util.AppendTaskOperator object at 0x000002AA1C47DD90>	balanced_hp_load_sharing_f7g2
+30	<src.util.util.AppendTaskOperator object at 0x000002AA1C47E090>	balanced_hp_load_sharing_f7g2
+31	<src.util.util.AppendTaskOperator object at 0x000002AA1C47E050>	balanced_hp_load_sharing_f7g2
+32	<src.util.util.AppendTaskOperator object at 0x000002AA1C47FED0>	balanced_hp_load_sharing_f7g2
+33	<src.util.util.AppendTaskOperator object at 0x000002AA1C47DFD0>	balanced_hp_load_sharing_f7g2
+34	<src.util.util.AppendTaskOperator object at 0x000002AA1C47D1D0>	balanced_hp_load_sharing_f7g2
+35	<src.util.util.AppendTaskOperator object at 0x000002AA1C47C950>	balanced_hp_load_sharing_f7g2
+36	<src.util.util.AppendTaskOperator object at 0x000002AA1C47D950>	balanced_hp_load_sharing_f7g2
+37	<src.util.util.AppendTaskOperator object at 0x000002AA1C47D990>	balanced_hp_load_sharing_f7g2
+38	<src.util.util.AppendTaskOperator object at 0x000002AA1C47C850>	balanced_hp_load_sharing_f7g2
+39	<src.util.util.AppendTaskOperator object at 0x000002AA1C47D410>	balanced_hp_load_sharing_f7g2
+40	<src.util.util.AppendTaskOperator object at 0x000002AA1C47D5D0>	balanced_hp_load_sharing_f7g2

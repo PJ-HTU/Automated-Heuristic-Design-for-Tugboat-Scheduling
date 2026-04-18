@@ -1,0 +1,65 @@
+-data: src\problems\mtrsp_vs\instances_model2_vs\VS_X_40_10_v3.json
+-current_solution:
+MTRSP-VS Solution:
+================================================================================
+Tugboat Routes (with transit speeds):
+  Tugboat 0: Not used
+  Tugboat 1: Not used
+  Tugboat 2: Not used
+  Tugboat 3: Not used
+  Tugboat 4: Not used
+  Tugboat 5: Not used
+  Tugboat 6: Not used
+  Tugboat 7: Not used
+  Tugboat 8: Not used
+  Tugboat 9: Not used
+
+Task Assignments (with service speeds and start times):
+  No tasks executed
+================================================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 4000000.0
+-trajectory:
+operation_id	operator	heuristic
+0	<src.util.util.AppendTaskOperator object at 0x000001C61B5C00D0>	bottleneck_aware_greedy_c8f2
+1	<src.util.util.AppendTaskOperator object at 0x000001C61A2D75D0>	bottleneck_aware_greedy_c8f2
+2	<src.util.util.AppendTaskOperator object at 0x000001C61B58F710>	bottleneck_aware_greedy_c8f2
+3	<src.util.util.AppendTaskOperator object at 0x000001C61A04F950>	bottleneck_aware_greedy_c8f2
+4	<src.util.util.AppendTaskOperator object at 0x000001C61A04F090>	bottleneck_aware_greedy_c8f2
+5	<src.util.util.AppendTaskOperator object at 0x000001C61A04CA10>	bottleneck_aware_greedy_c8f2
+6	<src.util.util.AppendTaskOperator object at 0x000001C61A04C910>	bottleneck_aware_greedy_c8f2
+7	<src.util.util.AppendTaskOperator object at 0x000001C61A04CB10>	bottleneck_aware_greedy_c8f2
+8	<src.util.util.AppendTaskOperator object at 0x000001C61A04E910>	bottleneck_aware_greedy_c8f2
+9	<src.util.util.AppendTaskOperator object at 0x000001C61A04FB50>	bottleneck_aware_greedy_c8f2
+10	<src.util.util.AppendTaskOperator object at 0x000001C61A04C150>	bottleneck_aware_greedy_c8f2
+11	<src.util.util.AppendTaskOperator object at 0x000001C61A04EA10>	bottleneck_aware_greedy_c8f2
+12	<src.util.util.AppendTaskOperator object at 0x000001C61A04D410>	bottleneck_aware_greedy_c8f2
+13	<src.util.util.AppendTaskOperator object at 0x000001C61A04EC90>	bottleneck_aware_greedy_c8f2
+14	<src.util.util.AppendTaskOperator object at 0x000001C61A04DAD0>	bottleneck_aware_greedy_c8f2
+15	<src.util.util.AppendTaskOperator object at 0x000001C61A04FDD0>	bottleneck_aware_greedy_c8f2
+16	<src.util.util.AppendTaskOperator object at 0x000001C61A04E610>	bottleneck_aware_greedy_c8f2
+17	<src.util.util.AppendTaskOperator object at 0x000001C61A04E790>	bottleneck_aware_greedy_c8f2
+18	<src.util.util.AppendTaskOperator object at 0x000001C61A04FBD0>	bottleneck_aware_greedy_c8f2
+19	<src.util.util.AppendTaskOperator object at 0x000001C61A04D110>	bottleneck_aware_greedy_c8f2
+20	<src.util.util.AppendTaskOperator object at 0x000001C61A04CC10>	bottleneck_aware_greedy_c8f2
+21	<src.util.util.AppendTaskOperator object at 0x000001C61A04C890>	bottleneck_aware_greedy_c8f2
+22	<src.util.util.AppendTaskOperator object at 0x000001C61A04EE50>	bottleneck_aware_greedy_c8f2
+23	<src.util.util.AppendTaskOperator object at 0x000001C61BA0DD10>	bottleneck_aware_greedy_c8f2
+24	<src.util.util.AppendTaskOperator object at 0x000001C61BFA02D0>	bottleneck_aware_greedy_c8f2
+25	<src.util.util.AppendTaskOperator object at 0x000001C61BFA01D0>	bottleneck_aware_greedy_c8f2
+26	<src.util.util.AppendTaskOperator object at 0x000001C61BFA00D0>	bottleneck_aware_greedy_c8f2
+27	<src.util.util.AppendTaskOperator object at 0x000001C61A079E50>	bottleneck_aware_greedy_c8f2
+28	<src.util.util.AppendTaskOperator object at 0x000001C61A079DD0>	bottleneck_aware_greedy_c8f2
+29	<src.util.util.AppendTaskOperator object at 0x000001C61A079B50>	bottleneck_aware_greedy_c8f2
+30	<src.util.util.AppendTaskOperator object at 0x000001C61A079910>	bottleneck_aware_greedy_c8f2
+31	<src.util.util.AppendTaskOperator object at 0x000001C61A079790>	bottleneck_aware_greedy_c8f2
+32	<src.util.util.AppendTaskOperator object at 0x000001C61A079650>	bottleneck_aware_greedy_c8f2
+33	<src.util.util.AppendTaskOperator object at 0x000001C61A0794D0>	bottleneck_aware_greedy_c8f2
+34	<src.util.util.AppendTaskOperator object at 0x000001C61A079310>	bottleneck_aware_greedy_c8f2
+35	<src.util.util.AppendTaskOperator object at 0x000001C61A079390>	bottleneck_aware_greedy_c8f2
+36	<src.util.util.AppendTaskOperator object at 0x000001C61A079090>	bottleneck_aware_greedy_c8f2
+37	<src.util.util.AppendTaskOperator object at 0x000001C61A078F50>	bottleneck_aware_greedy_c8f2
+38	<src.util.util.AppendTaskOperator object at 0x000001C61A078E10>	bottleneck_aware_greedy_c8f2
+39	<src.util.util.AppendTaskOperator object at 0x000001C61A078CD0>	bottleneck_aware_greedy_c8f2
+40	<src.util.util.AppendTaskOperator object at 0x000001C61A078B90>	bottleneck_aware_greedy_c8f2

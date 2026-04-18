@@ -1,0 +1,88 @@
+-data: src\problems\mtrsp_vs\instances_model2_vs\VS_X_40_10_v3.json
+-current_solution:
+MTRSP-VS Solution:
+================================================================================
+Tugboat Routes (with transit speeds):
+  Tugboat 0: Depot -[Fast]-> Task24 -[Medium]-> Task25 -[Slow]-> Depot
+  Tugboat 1: Depot -[Fast]-> Task17 -[Fast]-> Task18 -[Medium]-> Task31 -[Slow]-> Depot
+  Tugboat 2: Depot -[Fast]-> Task2 -[Medium]-> Task6 -[Slow]-> Depot
+  Tugboat 3: Depot -[Medium]-> Task4 -[Medium]-> Task7 -[Fast]-> Task37 -[Medium]-> Task40 -[Slow]-> Depot
+  Tugboat 4: Depot -[Fast]-> Task2 -[Medium]-> Task6 -[Fast]-> Task9 -[Medium]-> Task13 -[Slow]-> Depot
+  Tugboat 5: Depot -[Fast]-> Task14 -[Fast]-> Task16 -[Medium]-> Depot
+  Tugboat 6: Depot -[Fast]-> Task21 -[Fast]-> Task23 -[Fast]-> Task26 -[Fast]-> Task29 -[Medium]-> Depot
+  Tugboat 7: Depot -[Fast]-> Task14 -[Medium]-> Task20 -[Slow]-> Depot
+  Tugboat 8: Depot -[Fast]-> Task10 -[Medium]-> Task12 -[Medium]-> Task15 -[Slow]-> Depot
+  Tugboat 9: Depot -[Fast]-> Task14 -[Fast]-> Task19 -[Medium]-> Depot
+
+Task Assignments (with service speeds and start times):
+  Task 2: [Tugboat2, Tugboat4] at 1.35h, Service Speed: Medium [COLLABORATIVE]
+  Task 4: [Tugboat3] at 2.15h, Service Speed: Slow
+  Task 6: [Tugboat2, Tugboat4] at 3.67h, Service Speed: Slow [COLLABORATIVE]
+  Task 7: [Tugboat3] at 3.80h, Service Speed: Slow
+  Task 9: [Tugboat4] at 5.08h, Service Speed: Medium
+  Task 10: [Tugboat8] at 5.45h, Service Speed: Medium
+  Task 12: [Tugboat8] at 6.95h, Service Speed: Slow
+  Task 13: [Tugboat4] at 7.10h, Service Speed: Slow
+  Task 14: [Tugboat5, Tugboat7, Tugboat9] at 7.65h, Service Speed: Medium [COLLABORATIVE]
+  Task 15: [Tugboat8] at 8.37h, Service Speed: Slow
+  Task 16: [Tugboat5] at 9.05h, Service Speed: Medium
+  Task 17: [Tugboat1] at 9.30h, Service Speed: Medium
+  Task 18: [Tugboat1] at 10.19h, Service Speed: Medium
+  Task 19: [Tugboat9] at 10.40h, Service Speed: Medium
+  Task 20: [Tugboat7] at 10.95h, Service Speed: Slow
+  Task 21: [Tugboat6] at 11.50h, Service Speed: Medium
+  Task 23: [Tugboat6] at 12.60h, Service Speed: Medium
+  Task 24: [Tugboat0] at 13.15h, Service Speed: Medium
+  Task 25: [Tugboat0] at 14.27h, Service Speed: Slow
+  Task 26: [Tugboat6] at 14.25h, Service Speed: Medium
+  Task 29: [Tugboat6] at 16.24h, Service Speed: Medium
+  Task 31: [Tugboat1] at 17.00h, Service Speed: Slow
+  Task 37: [Tugboat3] at 20.30h, Service Speed: Medium
+  Task 40: [Tugboat3] at 22.53h, Service Speed: Slow
+================================================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 1640261.1168932656
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[2, 4], transit_speeds_to=[2, 2], transit_speeds_from=[1, 1], task_id=2, start_time=1.3506783024861226, service_speed=1)	lex_urgent_load_fuel_aware_1a7b
+1	AppendTaskOperator(tugboat_ids=[2, 4], transit_speeds_to=[1, 1], transit_speeds_from=[0, 0], task_id=6, start_time=3.6708610803318082, service_speed=0)	lex_urgent_load_fuel_aware_1a7b
+2	AppendTaskOperator(tugboat_ids=[3], transit_speeds_to=[1], transit_speeds_from=[0], task_id=4, start_time=2.15, service_speed=0)	lex_urgent_load_fuel_aware_1a7b
+3	AppendTaskOperator(tugboat_ids=[3], transit_speeds_to=[1], transit_speeds_from=[0], task_id=7, start_time=3.8, service_speed=0)	lex_urgent_load_fuel_aware_1a7b
+4	AppendTaskOperator(tugboat_ids=[4], transit_speeds_to=[2], transit_speeds_from=[1], task_id=9, start_time=5.082211255494538, service_speed=1)	lex_urgent_load_fuel_aware_1a7b
+5	AppendTaskOperator(tugboat_ids=[8], transit_speeds_to=[2], transit_speeds_from=[1], task_id=10, start_time=5.45, service_speed=1)	lex_urgent_load_fuel_aware_1a7b
+6	AppendTaskOperator(tugboat_ids=[8], transit_speeds_to=[1], transit_speeds_from=[0], task_id=12, start_time=6.9493010519827925, service_speed=0)	lex_urgent_load_fuel_aware_1a7b
+7	AppendTaskOperator(tugboat_ids=[4], transit_speeds_to=[1], transit_speeds_from=[0], task_id=13, start_time=7.1, service_speed=0)	lex_urgent_load_fuel_aware_1a7b
+8	AppendTaskOperator(tugboat_ids=[5, 7, 9], transit_speeds_to=[2, 2, 2], transit_speeds_from=[1, 1, 1], task_id=14, start_time=7.65, service_speed=1)	lex_urgent_load_fuel_aware_1a7b
+9	AppendTaskOperator(tugboat_ids=[8], transit_speeds_to=[1], transit_speeds_from=[0], task_id=15, start_time=8.36533738255147, service_speed=0)	lex_urgent_load_fuel_aware_1a7b
+10	AppendTaskOperator(tugboat_ids=[5], transit_speeds_to=[2], transit_speeds_from=[1], task_id=16, start_time=9.048300916117334, service_speed=1)	lex_urgent_load_fuel_aware_1a7b
+11	AppendTaskOperator(tugboat_ids=[1], transit_speeds_to=[2], transit_speeds_from=[1], task_id=17, start_time=9.3, service_speed=1)	lex_urgent_load_fuel_aware_1a7b
+12	AppendTaskOperator(tugboat_ids=[1], transit_speeds_to=[2], transit_speeds_from=[1], task_id=18, start_time=10.190865244528247, service_speed=1)	lex_urgent_load_fuel_aware_1a7b
+13	AppendTaskOperator(tugboat_ids=[9], transit_speeds_to=[2], transit_speeds_from=[1], task_id=19, start_time=10.4, service_speed=1)	lex_urgent_load_fuel_aware_1a7b
+14	AppendTaskOperator(tugboat_ids=[7], transit_speeds_to=[1], transit_speeds_from=[0], task_id=20, start_time=10.95, service_speed=0)	lex_urgent_load_fuel_aware_1a7b
+15	AppendTaskOperator(tugboat_ids=[6], transit_speeds_to=[2], transit_speeds_from=[1], task_id=21, start_time=11.5, service_speed=1)	lex_urgent_load_fuel_aware_1a7b
+16	AppendTaskOperator(tugboat_ids=[6], transit_speeds_to=[2], transit_speeds_from=[1], task_id=23, start_time=12.6, service_speed=1)	lex_urgent_load_fuel_aware_1a7b
+17	AppendTaskOperator(tugboat_ids=[0], transit_speeds_to=[2], transit_speeds_from=[1], task_id=24, start_time=13.15, service_speed=1)	lex_urgent_load_fuel_aware_1a7b
+18	AppendTaskOperator(tugboat_ids=[0], transit_speeds_to=[1], transit_speeds_from=[0], task_id=25, start_time=14.272475519749898, service_speed=0)	lex_urgent_load_fuel_aware_1a7b
+19	AppendTaskOperator(tugboat_ids=[6], transit_speeds_to=[2], transit_speeds_from=[1], task_id=26, start_time=14.25, service_speed=1)	lex_urgent_load_fuel_aware_1a7b
+20	AppendTaskOperator(tugboat_ids=[6], transit_speeds_to=[2], transit_speeds_from=[1], task_id=29, start_time=16.24073659139077, service_speed=1)	lex_urgent_load_fuel_aware_1a7b
+21	AppendTaskOperator(tugboat_ids=[1], transit_speeds_to=[1], transit_speeds_from=[0], task_id=31, start_time=17.0, service_speed=0)	lex_urgent_load_fuel_aware_1a7b
+22	AppendTaskOperator(tugboat_ids=[3], transit_speeds_to=[2], transit_speeds_from=[1], task_id=37, start_time=20.3, service_speed=1)	lex_urgent_load_fuel_aware_1a7b
+23	AppendTaskOperator(tugboat_ids=[3], transit_speeds_to=[1], transit_speeds_from=[0], task_id=40, start_time=22.530273664305792, service_speed=0)	lex_urgent_load_fuel_aware_1a7b
+24	None	lex_urgent_load_fuel_aware_1a7b
+25	None	lex_urgent_load_fuel_aware_1a7b
+26	None	lex_urgent_load_fuel_aware_1a7b
+27	None	lex_urgent_load_fuel_aware_1a7b
+28	None	lex_urgent_load_fuel_aware_1a7b
+29	None	lex_urgent_load_fuel_aware_1a7b
+30	None	lex_urgent_load_fuel_aware_1a7b
+31	None	lex_urgent_load_fuel_aware_1a7b
+32	None	lex_urgent_load_fuel_aware_1a7b
+33	None	lex_urgent_load_fuel_aware_1a7b
+34	None	lex_urgent_load_fuel_aware_1a7b
+35	None	lex_urgent_load_fuel_aware_1a7b
+36	None	lex_urgent_load_fuel_aware_1a7b
+37	None	lex_urgent_load_fuel_aware_1a7b
+38	None	lex_urgent_load_fuel_aware_1a7b
+39	None	lex_urgent_load_fuel_aware_1a7b
+40	None	lex_urgent_load_fuel_aware_1a7b

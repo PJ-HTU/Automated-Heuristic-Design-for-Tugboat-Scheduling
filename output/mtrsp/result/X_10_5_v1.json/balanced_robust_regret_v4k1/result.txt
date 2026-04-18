@@ -1,0 +1,33 @@
+-data: src\problems\mtrsp\instances\X_10_5_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task8 -> Task10 -> Depot
+  Tugboat 1: Depot -> Task7 -> Depot
+  Tugboat 2: Depot -> Task7 -> Depot
+  Tugboat 3: Depot -> Task7 -> Task9 -> Depot
+  Tugboat 4: Depot -> Task8 -> Depot
+
+Task Assignments:
+  Task 7: Served by [Tugboat1, Tugboat2, Tugboat3] at 13.70h [COLLABORATIVE]
+  Task 8: Served by [Tugboat0, Tugboat4] at 15.90h [COLLABORATIVE]
+  Task 9: Served by [Tugboat3] at 18.10h
+  Task 10: Served by [Tugboat0] at 20.30h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 75460.1138738
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0, 4], task_id=8, start_time=15.9)	balanced_robust_regret_v4k1
+1	AppendTaskOperator(tugboat_ids=[1, 2, 3], task_id=7, start_time=13.7)	balanced_robust_regret_v4k1
+2	AppendTaskOperator(tugboat_ids=[0], task_id=10, start_time=20.3)	balanced_robust_regret_v4k1
+3	AppendTaskOperator(tugboat_ids=[3], task_id=9, start_time=18.1)	balanced_robust_regret_v4k1
+4	None	balanced_robust_regret_v4k1
+5	None	balanced_robust_regret_v4k1
+6	None	balanced_robust_regret_v4k1
+7	None	balanced_robust_regret_v4k1
+8	None	balanced_robust_regret_v4k1
+9	None	balanced_robust_regret_v4k1
+10	None	balanced_robust_regret_v4k1

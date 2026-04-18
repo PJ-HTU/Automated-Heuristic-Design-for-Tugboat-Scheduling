@@ -1,0 +1,65 @@
+-data: src\problems\mtrsp_vs\instances_model2_vs\VS_X_40_10_v3.json
+-current_solution:
+MTRSP-VS Solution:
+================================================================================
+Tugboat Routes (with transit speeds):
+  Tugboat 0: Not used
+  Tugboat 1: Not used
+  Tugboat 2: Not used
+  Tugboat 3: Not used
+  Tugboat 4: Not used
+  Tugboat 5: Not used
+  Tugboat 6: Not used
+  Tugboat 7: Not used
+  Tugboat 8: Not used
+  Tugboat 9: Not used
+
+Task Assignments (with service speeds and start times):
+  No tasks executed
+================================================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 4000000.0
+-trajectory:
+operation_id	operator	heuristic
+0	<src.util.util.AppendTaskOperator object at 0x000002AA1CC651D0>	greedy_coordinated_tug_matching_x7a2
+1	<src.util.util.AppendTaskOperator object at 0x000002AA1E82A110>	greedy_coordinated_tug_matching_x7a2
+2	<src.util.util.AppendTaskOperator object at 0x000002AA1CC67450>	greedy_coordinated_tug_matching_x7a2
+3	<src.util.util.AppendTaskOperator object at 0x000002AA1C049310>	greedy_coordinated_tug_matching_x7a2
+4	<src.util.util.AppendTaskOperator object at 0x000002AA1C04B050>	greedy_coordinated_tug_matching_x7a2
+5	<src.util.util.AppendTaskOperator object at 0x000002AA1C04A090>	greedy_coordinated_tug_matching_x7a2
+6	<src.util.util.AppendTaskOperator object at 0x000002AA1C048D90>	greedy_coordinated_tug_matching_x7a2
+7	<src.util.util.AppendTaskOperator object at 0x000002AA1C049C10>	greedy_coordinated_tug_matching_x7a2
+8	<src.util.util.AppendTaskOperator object at 0x000002AA1CDC0150>	greedy_coordinated_tug_matching_x7a2
+9	<src.util.util.AppendTaskOperator object at 0x000002AA1C04B150>	greedy_coordinated_tug_matching_x7a2
+10	<src.util.util.AppendTaskOperator object at 0x000002AA1CDC1D10>	greedy_coordinated_tug_matching_x7a2
+11	<src.util.util.AppendTaskOperator object at 0x000002AA1C9EDBD0>	greedy_coordinated_tug_matching_x7a2
+12	<src.util.util.AppendTaskOperator object at 0x000002AA1C9ED9D0>	greedy_coordinated_tug_matching_x7a2
+13	<src.util.util.AppendTaskOperator object at 0x000002AA1C9EF210>	greedy_coordinated_tug_matching_x7a2
+14	<src.util.util.AppendTaskOperator object at 0x000002AA1C9ED090>	greedy_coordinated_tug_matching_x7a2
+15	<src.util.util.AppendTaskOperator object at 0x000002AA1C9EE310>	greedy_coordinated_tug_matching_x7a2
+16	<src.util.util.AppendTaskOperator object at 0x000002AA1C9EC190>	greedy_coordinated_tug_matching_x7a2
+17	<src.util.util.AppendTaskOperator object at 0x000002AA1C9ECE50>	greedy_coordinated_tug_matching_x7a2
+18	<src.util.util.AppendTaskOperator object at 0x000002AA1C9ECA50>	greedy_coordinated_tug_matching_x7a2
+19	<src.util.util.AppendTaskOperator object at 0x000002AA1C9EE6D0>	greedy_coordinated_tug_matching_x7a2
+20	<src.util.util.AppendTaskOperator object at 0x000002AA1C9EC550>	greedy_coordinated_tug_matching_x7a2
+21	<src.util.util.AppendTaskOperator object at 0x000002AA1C9EDB10>	greedy_coordinated_tug_matching_x7a2
+22	<src.util.util.AppendTaskOperator object at 0x000002AA1C9ED310>	greedy_coordinated_tug_matching_x7a2
+23	<src.util.util.AppendTaskOperator object at 0x000002AA1C9ECA10>	greedy_coordinated_tug_matching_x7a2
+24	<src.util.util.AppendTaskOperator object at 0x000002AA1C9EFAD0>	greedy_coordinated_tug_matching_x7a2
+25	<src.util.util.AppendTaskOperator object at 0x000002AA1C9ED510>	greedy_coordinated_tug_matching_x7a2
+26	<src.util.util.AppendTaskOperator object at 0x000002AA1C9EDED0>	greedy_coordinated_tug_matching_x7a2
+27	<src.util.util.AppendTaskOperator object at 0x000002AA1C9EFFD0>	greedy_coordinated_tug_matching_x7a2
+28	<src.util.util.AppendTaskOperator object at 0x000002AA1C9EE750>	greedy_coordinated_tug_matching_x7a2
+29	<src.util.util.AppendTaskOperator object at 0x000002AA1C9EE010>	greedy_coordinated_tug_matching_x7a2
+30	<src.util.util.AppendTaskOperator object at 0x000002AA1C9ED4D0>	greedy_coordinated_tug_matching_x7a2
+31	<src.util.util.AppendTaskOperator object at 0x000002AA1C9ED910>	greedy_coordinated_tug_matching_x7a2
+32	<src.util.util.AppendTaskOperator object at 0x000002AA1C9ECED0>	greedy_coordinated_tug_matching_x7a2
+33	<src.util.util.AppendTaskOperator object at 0x000002AA1C9EFBD0>	greedy_coordinated_tug_matching_x7a2
+34	<src.util.util.AppendTaskOperator object at 0x000002AA1C9ECD90>	greedy_coordinated_tug_matching_x7a2
+35	<src.util.util.AppendTaskOperator object at 0x000002AA1C9EEFD0>	greedy_coordinated_tug_matching_x7a2
+36	<src.util.util.AppendTaskOperator object at 0x000002AA1C9EDC90>	greedy_coordinated_tug_matching_x7a2
+37	<src.util.util.AppendTaskOperator object at 0x000002AA1C9EC510>	greedy_coordinated_tug_matching_x7a2
+38	<src.util.util.AppendTaskOperator object at 0x000002AA1C9EE550>	greedy_coordinated_tug_matching_x7a2
+39	<src.util.util.AppendTaskOperator object at 0x000002AA1C9EC990>	greedy_coordinated_tug_matching_x7a2
+40	<src.util.util.AppendTaskOperator object at 0x000002AA1C9EDDD0>	greedy_coordinated_tug_matching_x7a2

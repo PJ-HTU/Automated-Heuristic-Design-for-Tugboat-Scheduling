@@ -1,0 +1,32 @@
+-data: output\mtrsp\data\test_data\X_10_3_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task1 -> Task2 -> Task4 -> Task7 -> Task9 -> Depot
+  Tugboat 1: Depot -> Task1 -> Task2 -> Task4 -> Task7 -> Depot
+  Tugboat 2: Depot -> Task1 -> Task2 -> Task4 -> Task7 -> Depot
+
+Task Assignments:
+  Task 1: Served by [Tugboat0, Tugboat1, Tugboat2] at 1.13h [COLLABORATIVE]
+  Task 2: Served by [Tugboat0, Tugboat1, Tugboat2] at 4.00h [COLLABORATIVE]
+  Task 4: Served by [Tugboat0, Tugboat1, Tugboat2] at 8.00h [COLLABORATIVE]
+  Task 7: Served by [Tugboat0, Tugboat1, Tugboat2] at 13.70h [COLLABORATIVE]
+  Task 9: Served by [Tugboat0] at 18.10h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 79345.2954884
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0, 1, 2], task_id=1, start_time=1.129)	robust_collaborative_greedy_v8n2
+1	AppendTaskOperator(tugboat_ids=[0, 1, 2], task_id=2, start_time=3.998)	robust_collaborative_greedy_v8n2
+2	AppendTaskOperator(tugboat_ids=[0, 1, 2], task_id=4, start_time=7.9998000000000005)	robust_collaborative_greedy_v8n2
+3	AppendTaskOperator(tugboat_ids=[0, 1, 2], task_id=7, start_time=13.7)	robust_collaborative_greedy_v8n2
+4	AppendTaskOperator(tugboat_ids=[0], task_id=9, start_time=18.1)	robust_collaborative_greedy_v8n2
+5	None	robust_collaborative_greedy_v8n2
+6	None	robust_collaborative_greedy_v8n2
+7	None	robust_collaborative_greedy_v8n2
+8	None	robust_collaborative_greedy_v8n2
+9	None	robust_collaborative_greedy_v8n2
+10	None	robust_collaborative_greedy_v8n2

@@ -1,0 +1,45 @@
+-data: output\mtrsp\data\test_data\M_20_5_v2.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task14 -> Task16 -> Task19 -> Depot
+  Tugboat 1: Depot -> Task14 -> Task17 -> Task19 -> Depot
+  Tugboat 2: Depot -> Task2 -> Task14 -> Task17 -> Task19 -> Depot
+  Tugboat 3: Depot -> Task14 -> Task17 -> Task19 -> Depot
+  Tugboat 4: Depot -> Task20 -> Depot
+
+Task Assignments:
+  Task 2: Served by [Tugboat2] at 2.53h
+  Task 14: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 14.80h [COLLABORATIVE]
+  Task 16: Served by [Tugboat0] at 18.00h
+  Task 17: Served by [Tugboat1, Tugboat2, Tugboat3] at 19.05h [COLLABORATIVE]
+  Task 19: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 22.00h [COLLABORATIVE]
+  Task 20: Served by [Tugboat4] at 21.39h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 168390.3662987
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[2], task_id=2, start_time=2.5331)	robust_regret_smooth_a9k4
+1	AppendTaskOperator(tugboat_ids=[4], task_id=20, start_time=21.39)	robust_regret_smooth_a9k4
+2	AppendTaskOperator(tugboat_ids=[0, 1, 2, 3], task_id=14, start_time=14.8)	robust_regret_smooth_a9k4
+3	AppendTaskOperator(tugboat_ids=[0], task_id=16, start_time=17.997200000000003)	robust_regret_smooth_a9k4
+4	AppendTaskOperator(tugboat_ids=[1, 2, 3], task_id=17, start_time=19.046000000000003)	robust_regret_smooth_a9k4
+5	AppendTaskOperator(tugboat_ids=[0, 1, 2, 3], task_id=19, start_time=22.0024)	robust_regret_smooth_a9k4
+6	None	robust_regret_smooth_a9k4
+7	None	robust_regret_smooth_a9k4
+8	None	robust_regret_smooth_a9k4
+9	None	robust_regret_smooth_a9k4
+10	None	robust_regret_smooth_a9k4
+11	None	robust_regret_smooth_a9k4
+12	None	robust_regret_smooth_a9k4
+13	None	robust_regret_smooth_a9k4
+14	None	robust_regret_smooth_a9k4
+15	None	robust_regret_smooth_a9k4
+16	None	robust_regret_smooth_a9k4
+17	None	robust_regret_smooth_a9k4
+18	None	robust_regret_smooth_a9k4
+19	None	robust_regret_smooth_a9k4
+20	None	robust_regret_smooth_a9k4

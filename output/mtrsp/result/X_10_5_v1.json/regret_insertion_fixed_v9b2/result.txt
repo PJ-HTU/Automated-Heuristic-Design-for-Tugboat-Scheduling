@@ -1,0 +1,38 @@
+-data: src\problems\mtrsp\instances\X_10_5_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task2 -> Task3 -> Task8 -> Depot
+  Tugboat 1: Depot -> Task1 -> Task4 -> Depot
+  Tugboat 2: Depot -> Task1 -> Task10 -> Depot
+  Tugboat 3: Depot -> Task6 -> Task9 -> Depot
+  Tugboat 4: Depot -> Task5 -> Task6 -> Task8 -> Depot
+
+Task Assignments:
+  Task 1: Served by [Tugboat1, Tugboat2] at 1.13h [COLLABORATIVE]
+  Task 2: Served by [Tugboat0] at 2.70h
+  Task 3: Served by [Tugboat0] at 6.37h
+  Task 4: Served by [Tugboat1] at 7.10h
+  Task 5: Served by [Tugboat4] at 9.30h
+  Task 6: Served by [Tugboat3, Tugboat4] at 12.35h [COLLABORATIVE]
+  Task 8: Served by [Tugboat0, Tugboat4] at 16.08h [COLLABORATIVE]
+  Task 9: Served by [Tugboat3] at 18.10h
+  Task 10: Served by [Tugboat2] at 20.30h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 34172.052411799996
+-trajectory:
+operation_id	operator	heuristic
+0	InsertTaskOperator(tugboat_ids=[0], positions=[0], task_id=2, start_time=2.7)	regret_insertion_fixed_v9b2
+1	InsertTaskOperator(tugboat_ids=[4], positions=[0], task_id=5, start_time=9.3)	regret_insertion_fixed_v9b2
+2	InsertTaskOperator(tugboat_ids=[3], positions=[0], task_id=9, start_time=18.1)	regret_insertion_fixed_v9b2
+3	InsertTaskOperator(tugboat_ids=[1], positions=[0], task_id=4, start_time=7.1)	regret_insertion_fixed_v9b2
+4	InsertTaskOperator(tugboat_ids=[2], positions=[0], task_id=10, start_time=20.3)	regret_insertion_fixed_v9b2
+5	InsertTaskOperator(tugboat_ids=[0], positions=[1], task_id=3, start_time=6.3673)	regret_insertion_fixed_v9b2
+6	InsertTaskOperator(tugboat_ids=[4, 3], positions=[1, 0], task_id=6, start_time=12.347800000000001)	regret_insertion_fixed_v9b2
+7	InsertTaskOperator(tugboat_ids=[1, 2], positions=[0, 0], task_id=1, start_time=1.129)	regret_insertion_fixed_v9b2
+8	InsertTaskOperator(tugboat_ids=[0, 4], positions=[2, 2], task_id=8, start_time=16.0759)	regret_insertion_fixed_v9b2
+9	None	regret_insertion_fixed_v9b2
+10	None	regret_insertion_fixed_v9b2

@@ -1,0 +1,46 @@
+-data: output\mtrsp\data\test_data\X_20_5_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task2 -> Task4 -> Task7 -> Task13 -> Task19 -> Depot
+  Tugboat 1: Depot -> Task2 -> Task4 -> Task9 -> Task19 -> Depot
+  Tugboat 2: Depot -> Task2 -> Task4 -> Task13 -> Task19 -> Depot
+  Tugboat 3: Depot -> Task2 -> Task7 -> Task13 -> Task20 -> Depot
+  Tugboat 4: Depot -> Task4 -> Task13 -> Task20 -> Depot
+
+Task Assignments:
+  Task 2: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 1.61h [COLLABORATIVE]
+  Task 4: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat4] at 3.80h [COLLABORATIVE]
+  Task 7: Served by [Tugboat0, Tugboat3] at 8.36h [COLLABORATIVE]
+  Task 9: Served by [Tugboat1] at 9.30h
+  Task 13: Served by [Tugboat0, Tugboat2, Tugboat3, Tugboat4] at 13.70h [COLLABORATIVE]
+  Task 19: Served by [Tugboat0, Tugboat1, Tugboat2] at 20.30h [COLLABORATIVE]
+  Task 20: Served by [Tugboat3, Tugboat4] at 20.64h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 176416.9300368
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0, 1, 2, 3], task_id=2, start_time=1.6099)	cluster_forward_schedule_m4x9
+1	AppendTaskOperator(tugboat_ids=[0, 1, 2, 4], task_id=4, start_time=3.8)	cluster_forward_schedule_m4x9
+2	AppendTaskOperator(tugboat_ids=[0, 3], task_id=7, start_time=8.3559)	cluster_forward_schedule_m4x9
+3	AppendTaskOperator(tugboat_ids=[1], task_id=9, start_time=9.3)	cluster_forward_schedule_m4x9
+4	AppendTaskOperator(tugboat_ids=[0, 2, 3, 4], task_id=13, start_time=13.7)	cluster_forward_schedule_m4x9
+5	AppendTaskOperator(tugboat_ids=[0, 1, 2], task_id=19, start_time=20.3)	cluster_forward_schedule_m4x9
+6	AppendTaskOperator(tugboat_ids=[3, 4], task_id=20, start_time=20.64)	cluster_forward_schedule_m4x9
+7	None	cluster_forward_schedule_m4x9
+8	None	cluster_forward_schedule_m4x9
+9	None	cluster_forward_schedule_m4x9
+10	None	cluster_forward_schedule_m4x9
+11	None	cluster_forward_schedule_m4x9
+12	None	cluster_forward_schedule_m4x9
+13	None	cluster_forward_schedule_m4x9
+14	None	cluster_forward_schedule_m4x9
+15	None	cluster_forward_schedule_m4x9
+16	None	cluster_forward_schedule_m4x9
+17	None	cluster_forward_schedule_m4x9
+18	None	cluster_forward_schedule_m4x9
+19	None	cluster_forward_schedule_m4x9
+20	None	cluster_forward_schedule_m4x9

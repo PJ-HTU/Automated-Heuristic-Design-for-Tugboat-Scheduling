@@ -1,0 +1,31 @@
+-data: output\mtrsp\data\test_data\M_10_3_v2.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task5 -> Task10 -> Depot
+  Tugboat 1: Depot -> Task10 -> Depot
+  Tugboat 2: Depot -> Task7 -> Task8 -> Depot
+
+Task Assignments:
+  Task 5: Served by [Tugboat0] at 9.30h
+  Task 7: Served by [Tugboat2] at 13.70h
+  Task 8: Served by [Tugboat2] at 15.90h
+  Task 10: Served by [Tugboat0, Tugboat1] at 20.30h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 67785.570285
+-trajectory:
+operation_id	operator	heuristic
+0	InsertTaskOperator(tugboat_ids=[0], positions=[0], task_id=5, start_time=9.3)	greedy_feasible_insertion_v2a8
+1	InsertTaskOperator(tugboat_ids=[0, 1], positions=[1, 0], task_id=10, start_time=20.3)	greedy_feasible_insertion_v2a8
+2	InsertTaskOperator(tugboat_ids=[2], positions=[0], task_id=7, start_time=13.7)	greedy_feasible_insertion_v2a8
+3	InsertTaskOperator(tugboat_ids=[2], positions=[1], task_id=8, start_time=15.9)	greedy_feasible_insertion_v2a8
+4	None	greedy_feasible_insertion_v2a8
+5	None	greedy_feasible_insertion_v2a8
+6	None	greedy_feasible_insertion_v2a8
+7	None	greedy_feasible_insertion_v2a8
+8	None	greedy_feasible_insertion_v2a8
+9	None	greedy_feasible_insertion_v2a8
+10	None	greedy_feasible_insertion_v2a8

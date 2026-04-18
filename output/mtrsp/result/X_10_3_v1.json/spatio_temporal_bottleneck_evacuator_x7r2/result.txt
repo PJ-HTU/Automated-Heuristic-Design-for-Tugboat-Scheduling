@@ -1,0 +1,32 @@
+-data: output\mtrsp\data\test_data\X_10_3_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task1 -> Task2 -> Task4 -> Task8 -> Depot
+  Tugboat 1: Depot -> Task1 -> Task2 -> Task4 -> Task8 -> Depot
+  Tugboat 2: Depot -> Task1 -> Task2 -> Task4 -> Task9 -> Depot
+
+Task Assignments:
+  Task 1: Served by [Tugboat0, Tugboat1, Tugboat2] at 1.13h [COLLABORATIVE]
+  Task 2: Served by [Tugboat0, Tugboat1, Tugboat2] at 4.00h [COLLABORATIVE]
+  Task 4: Served by [Tugboat0, Tugboat1, Tugboat2] at 8.00h [COLLABORATIVE]
+  Task 8: Served by [Tugboat0, Tugboat1] at 15.90h [COLLABORATIVE]
+  Task 9: Served by [Tugboat2] at 18.10h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 77014.7603616
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0, 1, 2], task_id=1, start_time=1.129)	spatio_temporal_bottleneck_evacuator_x7r2
+1	AppendTaskOperator(tugboat_ids=[0, 1, 2], task_id=2, start_time=3.998)	spatio_temporal_bottleneck_evacuator_x7r2
+2	AppendTaskOperator(tugboat_ids=[0, 1, 2], task_id=4, start_time=7.9998000000000005)	spatio_temporal_bottleneck_evacuator_x7r2
+3	AppendTaskOperator(tugboat_ids=[2], task_id=9, start_time=18.1)	spatio_temporal_bottleneck_evacuator_x7r2
+4	AppendTaskOperator(tugboat_ids=[0, 1], task_id=8, start_time=15.9)	spatio_temporal_bottleneck_evacuator_x7r2
+5	None	spatio_temporal_bottleneck_evacuator_x7r2
+6	None	spatio_temporal_bottleneck_evacuator_x7r2
+7	None	spatio_temporal_bottleneck_evacuator_x7r2
+8	None	spatio_temporal_bottleneck_evacuator_x7r2
+9	None	spatio_temporal_bottleneck_evacuator_x7r2
+10	None	spatio_temporal_bottleneck_evacuator_x7r2

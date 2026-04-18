@@ -1,0 +1,42 @@
+-data: output\mtrsp\data\test_data\X_15_4_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task2 -> Task5 -> Task9 -> Task11 -> Task13 -> Depot
+  Tugboat 1: Depot -> Task2 -> Task6 -> Task10 -> Task12 -> Depot
+  Tugboat 2: Depot -> Task2 -> Task6 -> Task12 -> Depot
+  Tugboat 3: Depot -> Task2 -> Task5 -> Task7 -> Task11 -> Task13 -> Depot
+
+Task Assignments:
+  Task 2: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 1.98h [COLLABORATIVE]
+  Task 5: Served by [Tugboat0, Tugboat3] at 6.37h [COLLABORATIVE]
+  Task 6: Served by [Tugboat1, Tugboat2] at 7.83h [COLLABORATIVE]
+  Task 7: Served by [Tugboat3] at 9.30h
+  Task 9: Served by [Tugboat0] at 12.23h
+  Task 10: Served by [Tugboat1] at 13.70h
+  Task 11: Served by [Tugboat0, Tugboat3] at 15.17h [COLLABORATIVE]
+  Task 12: Served by [Tugboat1, Tugboat2] at 16.93h [COLLABORATIVE]
+  Task 13: Served by [Tugboat0, Tugboat3] at 18.42h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 95249.7394517
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0, 1, 2, 3], task_id=2, start_time=1.982)	stoch_opportunity_cost_v9b2
+1	AppendTaskOperator(tugboat_ids=[0, 3], task_id=5, start_time=6.37)	stoch_opportunity_cost_v9b2
+2	AppendTaskOperator(tugboat_ids=[3], task_id=7, start_time=9.3)	stoch_opportunity_cost_v9b2
+3	AppendTaskOperator(tugboat_ids=[0], task_id=9, start_time=12.23)	stoch_opportunity_cost_v9b2
+4	AppendTaskOperator(tugboat_ids=[1, 2], task_id=6, start_time=7.83)	stoch_opportunity_cost_v9b2
+5	AppendTaskOperator(tugboat_ids=[0, 3], task_id=11, start_time=15.17)	stoch_opportunity_cost_v9b2
+6	AppendTaskOperator(tugboat_ids=[1], task_id=10, start_time=13.7)	stoch_opportunity_cost_v9b2
+7	AppendTaskOperator(tugboat_ids=[1, 2], task_id=12, start_time=16.933799999999998)	stoch_opportunity_cost_v9b2
+8	AppendTaskOperator(tugboat_ids=[0, 3], task_id=13, start_time=18.418200000000002)	stoch_opportunity_cost_v9b2
+9	None	stoch_opportunity_cost_v9b2
+10	None	stoch_opportunity_cost_v9b2
+11	None	stoch_opportunity_cost_v9b2
+12	None	stoch_opportunity_cost_v9b2
+13	None	stoch_opportunity_cost_v9b2
+14	None	stoch_opportunity_cost_v9b2
+15	None	stoch_opportunity_cost_v9b2

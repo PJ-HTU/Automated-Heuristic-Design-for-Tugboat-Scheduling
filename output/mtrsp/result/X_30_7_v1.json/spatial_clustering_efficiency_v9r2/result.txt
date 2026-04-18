@@ -1,0 +1,60 @@
+-data: output\mtrsp\data\test_data\X_30_7_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task21 -> Task30 -> Depot
+  Tugboat 1: Depot -> Task8 -> Task24 -> Task29 -> Depot
+  Tugboat 2: Depot -> Task8 -> Task24 -> Task28 -> Depot
+  Tugboat 3: Depot -> Task21 -> Task28 -> Depot
+  Tugboat 4: Depot -> Task15 -> Task20 -> Task30 -> Depot
+  Tugboat 5: Depot -> Task3 -> Task21 -> Task30 -> Depot
+  Tugboat 6: Depot -> Task21 -> Task28 -> Depot
+
+Task Assignments:
+  Task 3: Served by [Tugboat5] at 1.97h
+  Task 8: Served by [Tugboat1, Tugboat2] at 5.63h [COLLABORATIVE]
+  Task 15: Served by [Tugboat4] at 10.77h
+  Task 20: Served by [Tugboat4] at 14.43h
+  Task 21: Served by [Tugboat0, Tugboat3, Tugboat5, Tugboat6] at 15.17h [COLLABORATIVE]
+  Task 24: Served by [Tugboat1, Tugboat2] at 17.37h [COLLABORATIVE]
+  Task 28: Served by [Tugboat2, Tugboat3, Tugboat6] at 21.43h [COLLABORATIVE]
+  Task 29: Served by [Tugboat1] at 21.35h
+  Task 30: Served by [Tugboat0, Tugboat4, Tugboat5] at 21.06h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 243965.8804826
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[5], task_id=3, start_time=1.97)	spatial_clustering_efficiency_v9r2
+1	AppendTaskOperator(tugboat_ids=[1, 2], task_id=8, start_time=5.63)	spatial_clustering_efficiency_v9r2
+2	AppendTaskOperator(tugboat_ids=[4], task_id=15, start_time=10.77)	spatial_clustering_efficiency_v9r2
+3	AppendTaskOperator(tugboat_ids=[0, 3, 5, 6], task_id=21, start_time=15.17)	spatial_clustering_efficiency_v9r2
+4	AppendTaskOperator(tugboat_ids=[1, 2], task_id=24, start_time=17.37)	spatial_clustering_efficiency_v9r2
+5	AppendTaskOperator(tugboat_ids=[4], task_id=20, start_time=14.43)	spatial_clustering_efficiency_v9r2
+6	AppendTaskOperator(tugboat_ids=[0, 4, 5], task_id=30, start_time=21.06)	spatial_clustering_efficiency_v9r2
+7	AppendTaskOperator(tugboat_ids=[2, 3, 6], task_id=28, start_time=21.4296)	spatial_clustering_efficiency_v9r2
+8	AppendTaskOperator(tugboat_ids=[1], task_id=29, start_time=21.3494)	spatial_clustering_efficiency_v9r2
+9	None	spatial_clustering_efficiency_v9r2
+10	None	spatial_clustering_efficiency_v9r2
+11	None	spatial_clustering_efficiency_v9r2
+12	None	spatial_clustering_efficiency_v9r2
+13	None	spatial_clustering_efficiency_v9r2
+14	None	spatial_clustering_efficiency_v9r2
+15	None	spatial_clustering_efficiency_v9r2
+16	None	spatial_clustering_efficiency_v9r2
+17	None	spatial_clustering_efficiency_v9r2
+18	None	spatial_clustering_efficiency_v9r2
+19	None	spatial_clustering_efficiency_v9r2
+20	None	spatial_clustering_efficiency_v9r2
+21	None	spatial_clustering_efficiency_v9r2
+22	None	spatial_clustering_efficiency_v9r2
+23	None	spatial_clustering_efficiency_v9r2
+24	None	spatial_clustering_efficiency_v9r2
+25	None	spatial_clustering_efficiency_v9r2
+26	None	spatial_clustering_efficiency_v9r2
+27	None	spatial_clustering_efficiency_v9r2
+28	None	spatial_clustering_efficiency_v9r2
+29	None	spatial_clustering_efficiency_v9r2
+30	None	spatial_clustering_efficiency_v9r2

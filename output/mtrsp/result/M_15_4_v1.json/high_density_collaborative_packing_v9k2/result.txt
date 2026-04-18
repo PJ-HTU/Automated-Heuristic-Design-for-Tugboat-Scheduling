@@ -1,0 +1,43 @@
+-data: output\mtrsp\data\test_data\M_15_4_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task6 -> Task10 -> Task15 -> Depot
+  Tugboat 1: Depot -> Task1 -> Task4 -> Task5 -> Task7 -> Task11 -> Task12 -> Task13 -> Depot
+  Tugboat 2: Depot -> Task6 -> Task10 -> Task15 -> Depot
+  Tugboat 3: Depot -> Task6 -> Task10 -> Task15 -> Depot
+
+Task Assignments:
+  Task 1: Served by [Tugboat1] at 1.66h
+  Task 4: Served by [Tugboat1] at 6.47h
+  Task 5: Served by [Tugboat1] at 8.15h
+  Task 6: Served by [Tugboat0, Tugboat2, Tugboat3] at 7.83h [COLLABORATIVE]
+  Task 7: Served by [Tugboat1] at 11.57h
+  Task 10: Served by [Tugboat0, Tugboat2, Tugboat3] at 13.70h [COLLABORATIVE]
+  Task 11: Served by [Tugboat1] at 15.27h
+  Task 12: Served by [Tugboat1] at 18.21h
+  Task 13: Served by [Tugboat1] at 20.13h
+  Task 15: Served by [Tugboat0, Tugboat2, Tugboat3] at 21.03h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 80225.20277999999
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0, 2, 3], task_id=6, start_time=7.83)	high_density_collaborative_packing_v9k2
+1	AppendTaskOperator(tugboat_ids=[1], task_id=1, start_time=1.6605)	high_density_collaborative_packing_v9k2
+2	AppendTaskOperator(tugboat_ids=[0, 2, 3], task_id=10, start_time=13.7)	high_density_collaborative_packing_v9k2
+3	AppendTaskOperator(tugboat_ids=[1], task_id=4, start_time=6.4726)	high_density_collaborative_packing_v9k2
+4	AppendTaskOperator(tugboat_ids=[1], task_id=5, start_time=8.1487)	high_density_collaborative_packing_v9k2
+5	AppendTaskOperator(tugboat_ids=[1], task_id=7, start_time=11.568)	high_density_collaborative_packing_v9k2
+6	AppendTaskOperator(tugboat_ids=[0, 2, 3], task_id=15, start_time=21.03)	high_density_collaborative_packing_v9k2
+7	AppendTaskOperator(tugboat_ids=[1], task_id=11, start_time=15.2689)	high_density_collaborative_packing_v9k2
+8	AppendTaskOperator(tugboat_ids=[1], task_id=12, start_time=18.212600000000002)	high_density_collaborative_packing_v9k2
+9	AppendTaskOperator(tugboat_ids=[1], task_id=13, start_time=20.127900000000004)	high_density_collaborative_packing_v9k2
+10	None	high_density_collaborative_packing_v9k2
+11	None	high_density_collaborative_packing_v9k2
+12	None	high_density_collaborative_packing_v9k2
+13	None	high_density_collaborative_packing_v9k2
+14	None	high_density_collaborative_packing_v9k2
+15	None	high_density_collaborative_packing_v9k2

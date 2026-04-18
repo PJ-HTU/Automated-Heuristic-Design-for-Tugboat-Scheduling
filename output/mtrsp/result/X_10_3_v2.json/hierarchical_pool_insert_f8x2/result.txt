@@ -1,0 +1,33 @@
+-data: output\mtrsp\data\test_data\X_10_3_v2.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task2 -> Task5 -> Task7 -> Task8 -> Task10 -> Depot
+  Tugboat 1: Depot -> Task2 -> Task5 -> Task9 -> Task10 -> Depot
+  Tugboat 2: Depot -> Task9 -> Depot
+
+Task Assignments:
+  Task 2: Served by [Tugboat0, Tugboat1] at 2.70h [COLLABORATIVE]
+  Task 5: Served by [Tugboat0, Tugboat1] at 9.30h [COLLABORATIVE]
+  Task 7: Served by [Tugboat0] at 13.70h
+  Task 8: Served by [Tugboat0] at 15.90h
+  Task 9: Served by [Tugboat1, Tugboat2] at 18.10h [COLLABORATIVE]
+  Task 10: Served by [Tugboat0, Tugboat1] at 21.17h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 58799.3824964
+-trajectory:
+operation_id	operator	heuristic
+0	InsertTaskOperator(tugboat_ids=[0], positions=[0], task_id=7, start_time=13.7)	hierarchical_pool_insert_f8x2
+1	InsertTaskOperator(tugboat_ids=[0], positions=[1], task_id=8, start_time=15.9)	hierarchical_pool_insert_f8x2
+2	InsertTaskOperator(tugboat_ids=[0, 1], positions=[0, 0], task_id=2, start_time=2.7)	hierarchical_pool_insert_f8x2
+3	InsertTaskOperator(tugboat_ids=[0, 1], positions=[1, 1], task_id=5, start_time=9.3)	hierarchical_pool_insert_f8x2
+4	InsertTaskOperator(tugboat_ids=[1, 2], positions=[2, 0], task_id=9, start_time=18.1)	hierarchical_pool_insert_f8x2
+5	InsertTaskOperator(tugboat_ids=[0, 1], positions=[4, 3], task_id=10, start_time=21.169400000000003)	hierarchical_pool_insert_f8x2
+6	None	hierarchical_pool_insert_f8x2
+7	None	hierarchical_pool_insert_f8x2
+8	None	hierarchical_pool_insert_f8x2
+9	None	hierarchical_pool_insert_f8x2
+10	None	hierarchical_pool_insert_f8x2

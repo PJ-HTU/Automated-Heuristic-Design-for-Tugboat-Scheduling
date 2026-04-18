@@ -1,0 +1,46 @@
+-data: output\mtrsp\data\test_data\X_20_5_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task2 -> Task4 -> Task12 -> Task19 -> Depot
+  Tugboat 1: Depot -> Task2 -> Task4 -> Task12 -> Task19 -> Depot
+  Tugboat 2: Depot -> Task2 -> Task4 -> Task12 -> Task14 -> Task17 -> Depot
+  Tugboat 3: Depot -> Task8 -> Task14 -> Task17 -> Depot
+  Tugboat 4: Depot -> Task2 -> Task4 -> Task12 -> Task19 -> Depot
+
+Task Assignments:
+  Task 2: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat4] at 1.61h [COLLABORATIVE]
+  Task 4: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat4] at 3.80h [COLLABORATIVE]
+  Task 8: Served by [Tugboat3] at 8.20h
+  Task 12: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat4] at 12.60h [COLLABORATIVE]
+  Task 14: Served by [Tugboat2, Tugboat3] at 15.31h [COLLABORATIVE]
+  Task 17: Served by [Tugboat2, Tugboat3] at 19.14h [COLLABORATIVE]
+  Task 19: Served by [Tugboat0, Tugboat1, Tugboat4] at 20.30h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 170246.2738364
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0, 1, 2, 4], task_id=2, start_time=1.6099)	high_density_collaborative_packing_v9k2
+1	AppendTaskOperator(tugboat_ids=[0, 1, 2, 4], task_id=4, start_time=3.8)	high_density_collaborative_packing_v9k2
+2	AppendTaskOperator(tugboat_ids=[0, 1, 2, 4], task_id=12, start_time=12.6)	high_density_collaborative_packing_v9k2
+3	AppendTaskOperator(tugboat_ids=[3], task_id=8, start_time=8.2)	high_density_collaborative_packing_v9k2
+4	AppendTaskOperator(tugboat_ids=[0, 1, 4], task_id=19, start_time=20.3)	high_density_collaborative_packing_v9k2
+5	AppendTaskOperator(tugboat_ids=[2, 3], task_id=14, start_time=15.3123)	high_density_collaborative_packing_v9k2
+6	AppendTaskOperator(tugboat_ids=[2, 3], task_id=17, start_time=19.139300000000002)	high_density_collaborative_packing_v9k2
+7	None	high_density_collaborative_packing_v9k2
+8	None	high_density_collaborative_packing_v9k2
+9	None	high_density_collaborative_packing_v9k2
+10	None	high_density_collaborative_packing_v9k2
+11	None	high_density_collaborative_packing_v9k2
+12	None	high_density_collaborative_packing_v9k2
+13	None	high_density_collaborative_packing_v9k2
+14	None	high_density_collaborative_packing_v9k2
+15	None	high_density_collaborative_packing_v9k2
+16	None	high_density_collaborative_packing_v9k2
+17	None	high_density_collaborative_packing_v9k2
+18	None	high_density_collaborative_packing_v9k2
+19	None	high_density_collaborative_packing_v9k2
+20	None	high_density_collaborative_packing_v9k2

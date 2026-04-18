@@ -1,0 +1,47 @@
+-data: output\mtrsp\data\test_data\X_20_5_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task6 -> Task11 -> Task12 -> Task15 -> Task17 -> Depot
+  Tugboat 1: Depot -> Task6 -> Task12 -> Task17 -> Depot
+  Tugboat 2: Depot -> Task1 -> Task6 -> Task11 -> Task12 -> Task16 -> Depot
+  Tugboat 3: Depot -> Task1 -> Task6 -> Task11 -> Task12 -> Task16 -> Depot
+  Tugboat 4: Depot -> Task10 -> Depot
+
+Task Assignments:
+  Task 1: Served by [Tugboat2, Tugboat3] at 1.62h [COLLABORATIVE]
+  Task 6: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 6.00h [COLLABORATIVE]
+  Task 10: Served by [Tugboat4] at 10.40h
+  Task 11: Served by [Tugboat0, Tugboat2, Tugboat3] at 11.50h [COLLABORATIVE]
+  Task 12: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 13.84h [COLLABORATIVE]
+  Task 15: Served by [Tugboat0] at 16.06h
+  Task 16: Served by [Tugboat2, Tugboat3] at 17.72h [COLLABORATIVE]
+  Task 17: Served by [Tugboat0, Tugboat1] at 19.38h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 162056.8154418
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[2, 3], task_id=1, start_time=1.6192)	robust_dynamic_scheduling_v2n9
+1	AppendTaskOperator(tugboat_ids=[0, 1, 2, 3], task_id=6, start_time=6.0)	robust_dynamic_scheduling_v2n9
+2	AppendTaskOperator(tugboat_ids=[0, 2, 3], task_id=11, start_time=11.5)	robust_dynamic_scheduling_v2n9
+3	AppendTaskOperator(tugboat_ids=[0, 1, 2, 3], task_id=12, start_time=13.839599999999999)	robust_dynamic_scheduling_v2n9
+4	AppendTaskOperator(tugboat_ids=[4], task_id=10, start_time=10.4)	robust_dynamic_scheduling_v2n9
+5	AppendTaskOperator(tugboat_ids=[2, 3], task_id=16, start_time=17.7193)	robust_dynamic_scheduling_v2n9
+6	AppendTaskOperator(tugboat_ids=[0], task_id=15, start_time=16.0555)	robust_dynamic_scheduling_v2n9
+7	AppendTaskOperator(tugboat_ids=[0, 1], task_id=17, start_time=19.375999999999998)	robust_dynamic_scheduling_v2n9
+8	None	robust_dynamic_scheduling_v2n9
+9	None	robust_dynamic_scheduling_v2n9
+10	None	robust_dynamic_scheduling_v2n9
+11	None	robust_dynamic_scheduling_v2n9
+12	None	robust_dynamic_scheduling_v2n9
+13	None	robust_dynamic_scheduling_v2n9
+14	None	robust_dynamic_scheduling_v2n9
+15	None	robust_dynamic_scheduling_v2n9
+16	None	robust_dynamic_scheduling_v2n9
+17	None	robust_dynamic_scheduling_v2n9
+18	None	robust_dynamic_scheduling_v2n9
+19	None	robust_dynamic_scheduling_v2n9
+20	None	robust_dynamic_scheduling_v2n9

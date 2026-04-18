@@ -1,0 +1,66 @@
+-data: output\mtrsp\data\test_data\M_30_7_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task6 -> Task10 -> Task27 -> Depot
+  Tugboat 1: Depot -> Task6 -> Task10 -> Task24 -> Depot
+  Tugboat 2: Depot -> Task6 -> Task8 -> Task10 -> Task18 -> Task25 -> Depot
+  Tugboat 3: Depot -> Task1 -> Task9 -> Task12 -> Task21 -> Task22 -> Depot
+  Tugboat 4: Depot -> Task9 -> Task12 -> Task20 -> Depot
+  Tugboat 5: Depot -> Task9 -> Task12 -> Task21 -> Task26 -> Depot
+  Tugboat 6: Depot -> Task6 -> Task9 -> Task12 -> Task21 -> Task23 -> Depot
+
+Task Assignments:
+  Task 1: Served by [Tugboat3] at 0.80h
+  Task 6: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat6] at 4.17h [COLLABORATIVE]
+  Task 8: Served by [Tugboat2] at 7.56h
+  Task 9: Served by [Tugboat3, Tugboat4, Tugboat5, Tugboat6] at 8.35h [COLLABORATIVE]
+  Task 10: Served by [Tugboat0, Tugboat1, Tugboat2] at 9.47h [COLLABORATIVE]
+  Task 12: Served by [Tugboat3, Tugboat4, Tugboat5, Tugboat6] at 10.52h [COLLABORATIVE]
+  Task 18: Served by [Tugboat2] at 15.36h
+  Task 20: Served by [Tugboat4] at 14.43h
+  Task 21: Served by [Tugboat3, Tugboat5, Tugboat6] at 15.19h [COLLABORATIVE]
+  Task 22: Served by [Tugboat3] at 18.13h
+  Task 23: Served by [Tugboat6] at 18.55h
+  Task 24: Served by [Tugboat1] at 17.37h
+  Task 25: Served by [Tugboat2] at 19.66h
+  Task 26: Served by [Tugboat5] at 19.85h
+  Task 27: Served by [Tugboat0] at 19.57h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 210385.01210290001
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[3], task_id=1, start_time=0.8037)	robust_slack_prioritization_v2f8
+1	AppendTaskOperator(tugboat_ids=[0, 1, 2, 6], task_id=6, start_time=4.17)	robust_slack_prioritization_v2f8
+2	AppendTaskOperator(tugboat_ids=[3, 4, 5, 6], task_id=9, start_time=8.3498)	robust_slack_prioritization_v2f8
+3	AppendTaskOperator(tugboat_ids=[3, 4, 5, 6], task_id=12, start_time=10.5244)	robust_slack_prioritization_v2f8
+4	AppendTaskOperator(tugboat_ids=[2], task_id=8, start_time=7.5586)	robust_slack_prioritization_v2f8
+5	AppendTaskOperator(tugboat_ids=[0, 1, 2], task_id=10, start_time=9.474699999999999)	robust_slack_prioritization_v2f8
+6	AppendTaskOperator(tugboat_ids=[2], task_id=18, start_time=15.357899999999997)	robust_slack_prioritization_v2f8
+7	AppendTaskOperator(tugboat_ids=[2], task_id=25, start_time=19.655299999999997)	robust_slack_prioritization_v2f8
+8	AppendTaskOperator(tugboat_ids=[1], task_id=24, start_time=17.37)	robust_slack_prioritization_v2f8
+9	AppendTaskOperator(tugboat_ids=[0], task_id=27, start_time=19.57)	robust_slack_prioritization_v2f8
+10	AppendTaskOperator(tugboat_ids=[3, 5, 6], task_id=21, start_time=15.1944)	robust_slack_prioritization_v2f8
+11	AppendTaskOperator(tugboat_ids=[3], task_id=22, start_time=18.1322)	robust_slack_prioritization_v2f8
+12	AppendTaskOperator(tugboat_ids=[6], task_id=23, start_time=18.5529)	robust_slack_prioritization_v2f8
+13	AppendTaskOperator(tugboat_ids=[5], task_id=26, start_time=19.854100000000003)	robust_slack_prioritization_v2f8
+14	AppendTaskOperator(tugboat_ids=[4], task_id=20, start_time=14.43)	robust_slack_prioritization_v2f8
+15	None	robust_slack_prioritization_v2f8
+16	None	robust_slack_prioritization_v2f8
+17	None	robust_slack_prioritization_v2f8
+18	None	robust_slack_prioritization_v2f8
+19	None	robust_slack_prioritization_v2f8
+20	None	robust_slack_prioritization_v2f8
+21	None	robust_slack_prioritization_v2f8
+22	None	robust_slack_prioritization_v2f8
+23	None	robust_slack_prioritization_v2f8
+24	None	robust_slack_prioritization_v2f8
+25	None	robust_slack_prioritization_v2f8
+26	None	robust_slack_prioritization_v2f8
+27	None	robust_slack_prioritization_v2f8
+28	None	robust_slack_prioritization_v2f8
+29	None	robust_slack_prioritization_v2f8
+30	None	robust_slack_prioritization_v2f8

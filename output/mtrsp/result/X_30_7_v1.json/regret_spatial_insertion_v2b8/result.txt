@@ -1,0 +1,71 @@
+-data: output\mtrsp\data\test_data\X_30_7_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task2 -> Task6 -> Task11 -> Task17 -> Task19 -> Task30 -> Depot
+  Tugboat 1: Depot -> Task3 -> Task8 -> Task13 -> Task17 -> Task19 -> Task27 -> Depot
+  Tugboat 2: Depot -> Task4 -> Task8 -> Task13 -> Task17 -> Task19 -> Task27 -> Depot
+  Tugboat 3: Depot -> Task4 -> Task9 -> Task18 -> Task23 -> Task30 -> Depot
+  Tugboat 4: Depot -> Task4 -> Task9 -> Task20 -> Task24 -> Task30 -> Depot
+  Tugboat 5: Depot -> Task5 -> Task12 -> Task23 -> Depot
+  Tugboat 6: Depot -> Task5 -> Task15 -> Task24 -> Task29 -> Depot
+
+Task Assignments:
+  Task 2: Served by [Tugboat0] at 1.23h
+  Task 3: Served by [Tugboat1] at 1.97h
+  Task 4: Served by [Tugboat2, Tugboat3, Tugboat4] at 2.70h [COLLABORATIVE]
+  Task 5: Served by [Tugboat5, Tugboat6] at 3.43h [COLLABORATIVE]
+  Task 6: Served by [Tugboat0] at 4.59h
+  Task 8: Served by [Tugboat1, Tugboat2] at 5.63h [COLLABORATIVE]
+  Task 9: Served by [Tugboat3, Tugboat4] at 6.37h [COLLABORATIVE]
+  Task 11: Served by [Tugboat0] at 7.83h
+  Task 12: Served by [Tugboat5] at 8.57h
+  Task 13: Served by [Tugboat1, Tugboat2] at 9.50h [COLLABORATIVE]
+  Task 15: Served by [Tugboat6] at 10.77h
+  Task 17: Served by [Tugboat0, Tugboat1, Tugboat2] at 12.23h [COLLABORATIVE]
+  Task 18: Served by [Tugboat3] at 12.97h
+  Task 19: Served by [Tugboat0, Tugboat1, Tugboat2] at 14.96h [COLLABORATIVE]
+  Task 20: Served by [Tugboat4] at 14.43h
+  Task 23: Served by [Tugboat3, Tugboat5] at 16.63h [COLLABORATIVE]
+  Task 24: Served by [Tugboat4, Tugboat6] at 17.37h [COLLABORATIVE]
+  Task 27: Served by [Tugboat1, Tugboat2] at 19.57h [COLLABORATIVE]
+  Task 29: Served by [Tugboat6] at 21.35h
+  Task 30: Served by [Tugboat0, Tugboat3, Tugboat4] at 21.06h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 168218.4824503
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0], task_id=2, start_time=1.23)	regret_spatial_insertion_v2b8
+1	AppendTaskOperator(tugboat_ids=[1], task_id=3, start_time=1.97)	regret_spatial_insertion_v2b8
+2	AppendTaskOperator(tugboat_ids=[2, 3, 4], task_id=4, start_time=2.7)	regret_spatial_insertion_v2b8
+3	AppendTaskOperator(tugboat_ids=[5, 6], task_id=5, start_time=3.43)	regret_spatial_insertion_v2b8
+4	AppendTaskOperator(tugboat_ids=[0], task_id=6, start_time=4.585999999999999)	regret_spatial_insertion_v2b8
+5	AppendTaskOperator(tugboat_ids=[1, 2], task_id=8, start_time=5.63)	regret_spatial_insertion_v2b8
+6	AppendTaskOperator(tugboat_ids=[3, 4], task_id=9, start_time=6.37)	regret_spatial_insertion_v2b8
+7	AppendTaskOperator(tugboat_ids=[0], task_id=11, start_time=7.83)	regret_spatial_insertion_v2b8
+8	AppendTaskOperator(tugboat_ids=[5], task_id=12, start_time=8.57)	regret_spatial_insertion_v2b8
+9	AppendTaskOperator(tugboat_ids=[1, 2], task_id=13, start_time=9.5024)	regret_spatial_insertion_v2b8
+10	AppendTaskOperator(tugboat_ids=[6], task_id=15, start_time=10.77)	regret_spatial_insertion_v2b8
+11	AppendTaskOperator(tugboat_ids=[0, 1, 2], task_id=17, start_time=12.23)	regret_spatial_insertion_v2b8
+12	AppendTaskOperator(tugboat_ids=[3], task_id=18, start_time=12.97)	regret_spatial_insertion_v2b8
+13	AppendTaskOperator(tugboat_ids=[4], task_id=20, start_time=14.43)	regret_spatial_insertion_v2b8
+14	AppendTaskOperator(tugboat_ids=[0, 1, 2], task_id=19, start_time=14.9578)	regret_spatial_insertion_v2b8
+15	AppendTaskOperator(tugboat_ids=[3, 5], task_id=23, start_time=16.63)	regret_spatial_insertion_v2b8
+16	AppendTaskOperator(tugboat_ids=[4, 6], task_id=24, start_time=17.37)	regret_spatial_insertion_v2b8
+17	AppendTaskOperator(tugboat_ids=[1, 2], task_id=27, start_time=19.57)	regret_spatial_insertion_v2b8
+18	AppendTaskOperator(tugboat_ids=[0, 3, 4], task_id=30, start_time=21.06)	regret_spatial_insertion_v2b8
+19	AppendTaskOperator(tugboat_ids=[6], task_id=29, start_time=21.3494)	regret_spatial_insertion_v2b8
+20	None	regret_spatial_insertion_v2b8
+21	None	regret_spatial_insertion_v2b8
+22	None	regret_spatial_insertion_v2b8
+23	None	regret_spatial_insertion_v2b8
+24	None	regret_spatial_insertion_v2b8
+25	None	regret_spatial_insertion_v2b8
+26	None	regret_spatial_insertion_v2b8
+27	None	regret_spatial_insertion_v2b8
+28	None	regret_spatial_insertion_v2b8
+29	None	regret_spatial_insertion_v2b8
+30	None	regret_spatial_insertion_v2b8

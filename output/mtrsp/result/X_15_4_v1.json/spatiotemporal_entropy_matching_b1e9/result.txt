@@ -1,0 +1,40 @@
+-data: output\mtrsp\data\test_data\X_15_4_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task3 -> Task8 -> Depot
+  Tugboat 1: Depot -> Task1 -> Task3 -> Task8 -> Task13 -> Depot
+  Tugboat 2: Depot -> Task1 -> Task3 -> Task8 -> Task10 -> Task13 -> Depot
+  Tugboat 3: Depot -> Task7 -> Task14 -> Depot
+
+Task Assignments:
+  Task 1: Served by [Tugboat1, Tugboat2] at 1.89h [COLLABORATIVE]
+  Task 3: Served by [Tugboat0, Tugboat1, Tugboat2] at 4.18h [COLLABORATIVE]
+  Task 7: Served by [Tugboat3] at 9.30h
+  Task 8: Served by [Tugboat0, Tugboat1, Tugboat2] at 10.77h [COLLABORATIVE]
+  Task 10: Served by [Tugboat2] at 14.73h
+  Task 13: Served by [Tugboat1, Tugboat2] at 18.10h [COLLABORATIVE]
+  Task 14: Served by [Tugboat3] at 19.57h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 110412.990286
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[1, 2], task_id=1, start_time=1.8907)	spatiotemporal_entropy_matching_b1e9
+1	AppendTaskOperator(tugboat_ids=[0, 1, 2], task_id=3, start_time=4.1791)	spatiotemporal_entropy_matching_b1e9
+2	AppendTaskOperator(tugboat_ids=[0, 1, 2], task_id=8, start_time=10.77)	spatiotemporal_entropy_matching_b1e9
+3	AppendTaskOperator(tugboat_ids=[3], task_id=7, start_time=9.3)	spatiotemporal_entropy_matching_b1e9
+4	AppendTaskOperator(tugboat_ids=[3], task_id=14, start_time=19.57)	spatiotemporal_entropy_matching_b1e9
+5	AppendTaskOperator(tugboat_ids=[2], task_id=10, start_time=14.729800000000001)	spatiotemporal_entropy_matching_b1e9
+6	AppendTaskOperator(tugboat_ids=[1, 2], task_id=13, start_time=18.1)	spatiotemporal_entropy_matching_b1e9
+7	None	spatiotemporal_entropy_matching_b1e9
+8	None	spatiotemporal_entropy_matching_b1e9
+9	None	spatiotemporal_entropy_matching_b1e9
+10	None	spatiotemporal_entropy_matching_b1e9
+11	None	spatiotemporal_entropy_matching_b1e9
+12	None	spatiotemporal_entropy_matching_b1e9
+13	None	spatiotemporal_entropy_matching_b1e9
+14	None	spatiotemporal_entropy_matching_b1e9
+15	None	spatiotemporal_entropy_matching_b1e9

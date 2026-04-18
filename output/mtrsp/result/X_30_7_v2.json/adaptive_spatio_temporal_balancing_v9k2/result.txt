@@ -1,0 +1,68 @@
+-data: output\mtrsp\data\test_data\X_30_7_v2.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task2 -> Task12 -> Task16 -> Task22 -> Task26 -> Depot
+  Tugboat 1: Depot -> Task2 -> Task7 -> Task13 -> Task26 -> Depot
+  Tugboat 2: Depot -> Task2 -> Task8 -> Task14 -> Task18 -> Task22 -> Task26 -> Depot
+  Tugboat 3: Depot -> Task3 -> Task6 -> Task12 -> Task17 -> Task20 -> Task23 -> Depot
+  Tugboat 4: Depot -> Task3 -> Task6 -> Task12 -> Task17 -> Task21 -> Depot
+  Tugboat 5: Depot -> Task3 -> Task6 -> Task12 -> Task18 -> Task22 -> Depot
+  Tugboat 6: Depot -> Task25 -> Depot
+
+Task Assignments:
+  Task 2: Served by [Tugboat0, Tugboat1, Tugboat2] at 1.93h [COLLABORATIVE]
+  Task 3: Served by [Tugboat3, Tugboat4, Tugboat5] at 2.20h [COLLABORATIVE]
+  Task 6: Served by [Tugboat3, Tugboat4, Tugboat5] at 5.20h [COLLABORATIVE]
+  Task 7: Served by [Tugboat1] at 6.16h
+  Task 8: Served by [Tugboat2] at 6.72h
+  Task 12: Served by [Tugboat0, Tugboat3, Tugboat4, Tugboat5] at 8.57h [COLLABORATIVE]
+  Task 13: Served by [Tugboat1] at 10.50h
+  Task 14: Served by [Tugboat2] at 10.03h
+  Task 16: Served by [Tugboat0] at 11.50h
+  Task 17: Served by [Tugboat3, Tugboat4] at 12.36h [COLLABORATIVE]
+  Task 18: Served by [Tugboat2, Tugboat5] at 13.15h [COLLABORATIVE]
+  Task 20: Served by [Tugboat3] at 14.43h
+  Task 21: Served by [Tugboat4] at 16.38h
+  Task 22: Served by [Tugboat0, Tugboat2, Tugboat5] at 16.86h [COLLABORATIVE]
+  Task 23: Served by [Tugboat3] at 17.55h
+  Task 25: Served by [Tugboat6] at 18.10h
+  Task 26: Served by [Tugboat0, Tugboat1, Tugboat2] at 19.57h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 198834.75625859998
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0, 1, 2], task_id=2, start_time=1.9349)	adaptive_spatio_temporal_balancing_v9k2
+1	AppendTaskOperator(tugboat_ids=[3, 4, 5], task_id=3, start_time=2.1972)	adaptive_spatio_temporal_balancing_v9k2
+2	AppendTaskOperator(tugboat_ids=[3, 4, 5], task_id=6, start_time=5.1992)	adaptive_spatio_temporal_balancing_v9k2
+3	AppendTaskOperator(tugboat_ids=[0, 3, 4, 5], task_id=12, start_time=8.57)	adaptive_spatio_temporal_balancing_v9k2
+4	AppendTaskOperator(tugboat_ids=[0], task_id=16, start_time=11.5)	adaptive_spatio_temporal_balancing_v9k2
+5	AppendTaskOperator(tugboat_ids=[3, 4], task_id=17, start_time=12.3636)	adaptive_spatio_temporal_balancing_v9k2
+6	AppendTaskOperator(tugboat_ids=[3], task_id=20, start_time=14.43)	adaptive_spatio_temporal_balancing_v9k2
+7	AppendTaskOperator(tugboat_ids=[3], task_id=23, start_time=17.549)	adaptive_spatio_temporal_balancing_v9k2
+8	AppendTaskOperator(tugboat_ids=[1], task_id=7, start_time=6.1602)	adaptive_spatio_temporal_balancing_v9k2
+9	AppendTaskOperator(tugboat_ids=[1], task_id=13, start_time=10.5038)	adaptive_spatio_temporal_balancing_v9k2
+10	AppendTaskOperator(tugboat_ids=[4], task_id=21, start_time=16.379)	adaptive_spatio_temporal_balancing_v9k2
+11	AppendTaskOperator(tugboat_ids=[2], task_id=8, start_time=6.7248)	adaptive_spatio_temporal_balancing_v9k2
+12	AppendTaskOperator(tugboat_ids=[2], task_id=14, start_time=10.03)	adaptive_spatio_temporal_balancing_v9k2
+13	AppendTaskOperator(tugboat_ids=[2, 5], task_id=18, start_time=13.1532)	adaptive_spatio_temporal_balancing_v9k2
+14	AppendTaskOperator(tugboat_ids=[0, 2, 5], task_id=22, start_time=16.8599)	adaptive_spatio_temporal_balancing_v9k2
+15	AppendTaskOperator(tugboat_ids=[0, 1, 2], task_id=26, start_time=19.565900000000003)	adaptive_spatio_temporal_balancing_v9k2
+16	AppendTaskOperator(tugboat_ids=[6], task_id=25, start_time=18.1)	adaptive_spatio_temporal_balancing_v9k2
+17	None	adaptive_spatio_temporal_balancing_v9k2
+18	None	adaptive_spatio_temporal_balancing_v9k2
+19	None	adaptive_spatio_temporal_balancing_v9k2
+20	None	adaptive_spatio_temporal_balancing_v9k2
+21	None	adaptive_spatio_temporal_balancing_v9k2
+22	None	adaptive_spatio_temporal_balancing_v9k2
+23	None	adaptive_spatio_temporal_balancing_v9k2
+24	None	adaptive_spatio_temporal_balancing_v9k2
+25	None	adaptive_spatio_temporal_balancing_v9k2
+26	None	adaptive_spatio_temporal_balancing_v9k2
+27	None	adaptive_spatio_temporal_balancing_v9k2
+28	None	adaptive_spatio_temporal_balancing_v9k2
+29	None	adaptive_spatio_temporal_balancing_v9k2
+30	None	adaptive_spatio_temporal_balancing_v9k2

@@ -1,0 +1,58 @@
+-data: output\mtrsp\data\test_data\M_30_7_v2.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task4 -> Task28 -> Depot
+  Tugboat 1: Depot -> Task4 -> Task28 -> Depot
+  Tugboat 2: Depot -> Task4 -> Task28 -> Depot
+  Tugboat 3: Depot -> Task4 -> Task28 -> Depot
+  Tugboat 4: Depot -> Task1 -> Task24 -> Task29 -> Depot
+  Tugboat 5: Depot -> Task1 -> Task24 -> Task30 -> Depot
+  Tugboat 6: Depot -> Task1 -> Task24 -> Task26 -> Depot
+
+Task Assignments:
+  Task 1: Served by [Tugboat4, Tugboat5, Tugboat6] at 1.45h [COLLABORATIVE]
+  Task 4: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 2.70h [COLLABORATIVE]
+  Task 24: Served by [Tugboat4, Tugboat5, Tugboat6] at 17.37h [COLLABORATIVE]
+  Task 26: Served by [Tugboat6] at 19.78h
+  Task 28: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 20.30h [COLLABORATIVE]
+  Task 29: Served by [Tugboat4] at 21.03h
+  Task 30: Served by [Tugboat5] at 21.65h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 260117.45913889998
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0, 1, 2, 3], task_id=4, start_time=2.7)	greedy_slack_priority_scheduler_x7w2
+1	AppendTaskOperator(tugboat_ids=[0, 1, 2, 3], task_id=28, start_time=20.3)	greedy_slack_priority_scheduler_x7w2
+2	AppendTaskOperator(tugboat_ids=[4, 5, 6], task_id=1, start_time=1.4456)	greedy_slack_priority_scheduler_x7w2
+3	AppendTaskOperator(tugboat_ids=[4, 5, 6], task_id=24, start_time=17.37)	greedy_slack_priority_scheduler_x7w2
+4	AppendTaskOperator(tugboat_ids=[4], task_id=29, start_time=21.03)	greedy_slack_priority_scheduler_x7w2
+5	AppendTaskOperator(tugboat_ids=[5], task_id=30, start_time=21.65)	greedy_slack_priority_scheduler_x7w2
+6	AppendTaskOperator(tugboat_ids=[6], task_id=26, start_time=19.7828)	greedy_slack_priority_scheduler_x7w2
+7	None	greedy_slack_priority_scheduler_x7w2
+8	None	greedy_slack_priority_scheduler_x7w2
+9	None	greedy_slack_priority_scheduler_x7w2
+10	None	greedy_slack_priority_scheduler_x7w2
+11	None	greedy_slack_priority_scheduler_x7w2
+12	None	greedy_slack_priority_scheduler_x7w2
+13	None	greedy_slack_priority_scheduler_x7w2
+14	None	greedy_slack_priority_scheduler_x7w2
+15	None	greedy_slack_priority_scheduler_x7w2
+16	None	greedy_slack_priority_scheduler_x7w2
+17	None	greedy_slack_priority_scheduler_x7w2
+18	None	greedy_slack_priority_scheduler_x7w2
+19	None	greedy_slack_priority_scheduler_x7w2
+20	None	greedy_slack_priority_scheduler_x7w2
+21	None	greedy_slack_priority_scheduler_x7w2
+22	None	greedy_slack_priority_scheduler_x7w2
+23	None	greedy_slack_priority_scheduler_x7w2
+24	None	greedy_slack_priority_scheduler_x7w2
+25	None	greedy_slack_priority_scheduler_x7w2
+26	None	greedy_slack_priority_scheduler_x7w2
+27	None	greedy_slack_priority_scheduler_x7w2
+28	None	greedy_slack_priority_scheduler_x7w2
+29	None	greedy_slack_priority_scheduler_x7w2
+30	None	greedy_slack_priority_scheduler_x7w2

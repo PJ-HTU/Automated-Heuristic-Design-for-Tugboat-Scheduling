@@ -1,0 +1,42 @@
+-data: output\mtrsp\data\test_data\M_20_5_v2.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task14 -> Task17 -> Task19 -> Depot
+  Tugboat 1: Depot -> Task14 -> Task17 -> Task19 -> Depot
+  Tugboat 2: Depot -> Task14 -> Task19 -> Depot
+  Tugboat 3: Depot -> Task14 -> Task19 -> Depot
+  Tugboat 4: Depot -> Task17 -> Depot
+
+Task Assignments:
+  Task 14: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 14.80h [COLLABORATIVE]
+  Task 17: Served by [Tugboat0, Tugboat1, Tugboat4] at 19.05h [COLLABORATIVE]
+  Task 19: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 22.00h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 192420.9078495
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0, 1, 2, 3], task_id=14, start_time=14.8)	spatiotemporal_bottleneck_regret_h9b2
+1	AppendTaskOperator(tugboat_ids=[0, 1, 4], task_id=17, start_time=19.046000000000003)	spatiotemporal_bottleneck_regret_h9b2
+2	AppendTaskOperator(tugboat_ids=[0, 1, 2, 3], task_id=19, start_time=22.0024)	spatiotemporal_bottleneck_regret_h9b2
+3	None	spatiotemporal_bottleneck_regret_h9b2
+4	None	spatiotemporal_bottleneck_regret_h9b2
+5	None	spatiotemporal_bottleneck_regret_h9b2
+6	None	spatiotemporal_bottleneck_regret_h9b2
+7	None	spatiotemporal_bottleneck_regret_h9b2
+8	None	spatiotemporal_bottleneck_regret_h9b2
+9	None	spatiotemporal_bottleneck_regret_h9b2
+10	None	spatiotemporal_bottleneck_regret_h9b2
+11	None	spatiotemporal_bottleneck_regret_h9b2
+12	None	spatiotemporal_bottleneck_regret_h9b2
+13	None	spatiotemporal_bottleneck_regret_h9b2
+14	None	spatiotemporal_bottleneck_regret_h9b2
+15	None	spatiotemporal_bottleneck_regret_h9b2
+16	None	spatiotemporal_bottleneck_regret_h9b2
+17	None	spatiotemporal_bottleneck_regret_h9b2
+18	None	spatiotemporal_bottleneck_regret_h9b2
+19	None	spatiotemporal_bottleneck_regret_h9b2
+20	None	spatiotemporal_bottleneck_regret_h9b2

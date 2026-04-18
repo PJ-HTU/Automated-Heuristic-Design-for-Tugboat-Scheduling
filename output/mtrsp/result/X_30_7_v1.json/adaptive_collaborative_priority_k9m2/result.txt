@@ -1,0 +1,60 @@
+-data: output\mtrsp\data\test_data\X_30_7_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task21 -> Task28 -> Depot
+  Tugboat 1: Depot -> Task21 -> Task28 -> Depot
+  Tugboat 2: Depot -> Task21 -> Task28 -> Depot
+  Tugboat 3: Depot -> Task21 -> Task29 -> Depot
+  Tugboat 4: Depot -> Task12 -> Task18 -> Depot
+  Tugboat 5: Depot -> Task15 -> Task20 -> Depot
+  Tugboat 6: Depot -> Task3 -> Task6 -> Depot
+
+Task Assignments:
+  Task 3: Served by [Tugboat6] at 1.97h
+  Task 6: Served by [Tugboat6] at 5.18h
+  Task 12: Served by [Tugboat4] at 8.57h
+  Task 15: Served by [Tugboat5] at 10.77h
+  Task 18: Served by [Tugboat4] at 12.97h
+  Task 20: Served by [Tugboat5] at 14.43h
+  Task 21: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 15.17h [COLLABORATIVE]
+  Task 28: Served by [Tugboat0, Tugboat1, Tugboat2] at 20.30h [COLLABORATIVE]
+  Task 29: Served by [Tugboat3] at 20.89h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 238253.76108240001
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0, 1, 2, 3], task_id=21, start_time=15.17)	adaptive_collaborative_priority_k9m2
+1	AppendTaskOperator(tugboat_ids=[0, 1, 2], task_id=28, start_time=20.3)	adaptive_collaborative_priority_k9m2
+2	AppendTaskOperator(tugboat_ids=[6], task_id=3, start_time=1.97)	adaptive_collaborative_priority_k9m2
+3	AppendTaskOperator(tugboat_ids=[4], task_id=12, start_time=8.57)	adaptive_collaborative_priority_k9m2
+4	AppendTaskOperator(tugboat_ids=[5], task_id=15, start_time=10.77)	adaptive_collaborative_priority_k9m2
+5	AppendTaskOperator(tugboat_ids=[3], task_id=29, start_time=20.89)	adaptive_collaborative_priority_k9m2
+6	AppendTaskOperator(tugboat_ids=[6], task_id=6, start_time=5.1827000000000005)	adaptive_collaborative_priority_k9m2
+7	AppendTaskOperator(tugboat_ids=[4], task_id=18, start_time=12.97)	adaptive_collaborative_priority_k9m2
+8	AppendTaskOperator(tugboat_ids=[5], task_id=20, start_time=14.43)	adaptive_collaborative_priority_k9m2
+9	None	adaptive_collaborative_priority_k9m2
+10	None	adaptive_collaborative_priority_k9m2
+11	None	adaptive_collaborative_priority_k9m2
+12	None	adaptive_collaborative_priority_k9m2
+13	None	adaptive_collaborative_priority_k9m2
+14	None	adaptive_collaborative_priority_k9m2
+15	None	adaptive_collaborative_priority_k9m2
+16	None	adaptive_collaborative_priority_k9m2
+17	None	adaptive_collaborative_priority_k9m2
+18	None	adaptive_collaborative_priority_k9m2
+19	None	adaptive_collaborative_priority_k9m2
+20	None	adaptive_collaborative_priority_k9m2
+21	None	adaptive_collaborative_priority_k9m2
+22	None	adaptive_collaborative_priority_k9m2
+23	None	adaptive_collaborative_priority_k9m2
+24	None	adaptive_collaborative_priority_k9m2
+25	None	adaptive_collaborative_priority_k9m2
+26	None	adaptive_collaborative_priority_k9m2
+27	None	adaptive_collaborative_priority_k9m2
+28	None	adaptive_collaborative_priority_k9m2
+29	None	adaptive_collaborative_priority_k9m2
+30	None	adaptive_collaborative_priority_k9m2

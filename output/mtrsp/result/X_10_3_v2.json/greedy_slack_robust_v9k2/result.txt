@@ -1,0 +1,34 @@
+-data: output\mtrsp\data\test_data\X_10_3_v2.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task1 -> Task3 -> Task5 -> Task7 -> Task8 -> Task10 -> Depot
+  Tugboat 1: Depot -> Task1 -> Task5 -> Task9 -> Task10 -> Depot
+  Tugboat 2: Depot -> Task3 -> Task9 -> Depot
+
+Task Assignments:
+  Task 1: Served by [Tugboat0, Tugboat1] at 1.39h [COLLABORATIVE]
+  Task 3: Served by [Tugboat0, Tugboat2] at 5.03h [COLLABORATIVE]
+  Task 5: Served by [Tugboat0, Tugboat1] at 9.30h [COLLABORATIVE]
+  Task 7: Served by [Tugboat0] at 13.70h
+  Task 8: Served by [Tugboat0] at 15.90h
+  Task 9: Served by [Tugboat1, Tugboat2] at 18.10h [COLLABORATIVE]
+  Task 10: Served by [Tugboat0, Tugboat1] at 21.17h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 51967.2967066
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0, 1], task_id=1, start_time=1.3865)	greedy_slack_robust_v9k2
+1	AppendTaskOperator(tugboat_ids=[0, 2], task_id=3, start_time=5.032500000000001)	greedy_slack_robust_v9k2
+2	AppendTaskOperator(tugboat_ids=[0, 1], task_id=5, start_time=9.3)	greedy_slack_robust_v9k2
+3	AppendTaskOperator(tugboat_ids=[0], task_id=7, start_time=13.7)	greedy_slack_robust_v9k2
+4	AppendTaskOperator(tugboat_ids=[0], task_id=8, start_time=15.9)	greedy_slack_robust_v9k2
+5	AppendTaskOperator(tugboat_ids=[1, 2], task_id=9, start_time=18.1)	greedy_slack_robust_v9k2
+6	AppendTaskOperator(tugboat_ids=[0, 1], task_id=10, start_time=21.169400000000003)	greedy_slack_robust_v9k2
+7	None	greedy_slack_robust_v9k2
+8	None	greedy_slack_robust_v9k2
+9	None	greedy_slack_robust_v9k2
+10	None	greedy_slack_robust_v9k2

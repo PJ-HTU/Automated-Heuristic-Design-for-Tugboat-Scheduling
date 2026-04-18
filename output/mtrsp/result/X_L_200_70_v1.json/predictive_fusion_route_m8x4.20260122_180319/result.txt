@@ -1,0 +1,451 @@
+-data: src\problems\mtrsp\instances\X_L_200_70_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task80 -> Task136 -> Task193 -> Depot
+  Tugboat 1: Depot -> Task84 -> Task138 -> Task200 -> Depot
+  Tugboat 2: Depot -> Task38 -> Task94 -> Task188 -> Depot
+  Tugboat 3: Depot -> Task59 -> Task120 -> Task158 -> Depot
+  Tugboat 4: Depot -> Task71 -> Task89 -> Task197 -> Depot
+  Tugboat 5: Depot -> Task71 -> Task89 -> Task131 -> Task169 -> Depot
+  Tugboat 6: Depot -> Task31 -> Task48 -> Task124 -> Task195 -> Depot
+  Tugboat 7: Depot -> Task84 -> Task138 -> Task185 -> Depot
+  Tugboat 8: Depot -> Task63 -> Task123 -> Task167 -> Task184 -> Depot
+  Tugboat 9: Depot -> Task46 -> Task93 -> Task133 -> Depot
+  Tugboat 10: Depot -> Task96 -> Task174 -> Task191 -> Depot
+  Tugboat 11: Depot -> Task67 -> Task109 -> Task127 -> Task165 -> Depot
+  Tugboat 12: Depot -> Task82 -> Task126 -> Task175 -> Depot
+  Tugboat 13: Depot -> Task50 -> Task122 -> Task164 -> Task185 -> Depot
+  Tugboat 14: Depot -> Task43 -> Task110 -> Task140 -> Task193 -> Depot
+  Tugboat 15: Depot -> Task99 -> Task168 -> Depot
+  Tugboat 16: Depot -> Task60 -> Task81 -> Task132 -> Task199 -> Depot
+  Tugboat 17: Depot -> Task45 -> Task52 -> Task111 -> Task157 -> Depot
+  Tugboat 18: Depot -> Task73 -> Task142 -> Task194 -> Depot
+  Tugboat 19: Depot -> Task12 -> Task56 -> Task124 -> Task143 -> Depot
+  Tugboat 20: Depot -> Task100 -> Task195 -> Depot
+  Tugboat 21: Depot -> Task66 -> Task114 -> Task183 -> Depot
+  Tugboat 22: Depot -> Task76 -> Task134 -> Task187 -> Depot
+  Tugboat 23: Depot -> Task96 -> Task174 -> Task191 -> Depot
+  Tugboat 24: Depot -> Task5 -> Task35 -> Task65 -> Task118 -> Task146 -> Task178 -> Depot
+  Tugboat 25: Depot -> Task44 -> Task97 -> Task125 -> Task144 -> Task173 -> Depot
+  Tugboat 26: Depot -> Task53 -> Task92 -> Task130 -> Task176 -> Depot
+  Tugboat 27: Depot -> Task61 -> Task112 -> Task161 -> Task179 -> Depot
+  Tugboat 28: Depot -> Task70 -> Task163 -> Depot
+  Tugboat 29: Depot -> Task47 -> Task162 -> Depot
+  Tugboat 30: Depot -> Task63 -> Task123 -> Task156 -> Task172 -> Depot
+  Tugboat 31: Depot -> Task67 -> Task109 -> Task127 -> Task165 -> Depot
+  Tugboat 32: Depot -> Task42 -> Task88 -> Task198 -> Depot
+  Tugboat 33: Depot -> Task53 -> Task92 -> Task130 -> Task166 -> Depot
+  Tugboat 34: Depot -> Task36 -> Task72 -> Task87 -> Task150 -> Depot
+  Tugboat 35: Depot -> Task73 -> Task142 -> Task194 -> Depot
+  Tugboat 36: Depot -> Task44 -> Task97 -> Task125 -> Task144 -> Task173 -> Depot
+  Tugboat 37: Depot -> Task42 -> Task102 -> Task159 -> Depot
+  Tugboat 38: Depot -> Task33 -> Task128 -> Task175 -> Depot
+  Tugboat 39: Depot -> Task37 -> Task83 -> Task116 -> Task190 -> Depot
+  Tugboat 40: Depot -> Task74 -> Task113 -> Task141 -> Task183 -> Depot
+  Tugboat 41: Depot -> Task78 -> Task103 -> Task155 -> Depot
+  Tugboat 42: Depot -> Task58 -> Task139 -> Task182 -> Depot
+  Tugboat 43: Depot -> Task57 -> Task115 -> Task135 -> Task152 -> Depot
+  Tugboat 44: Depot -> Task91 -> Task121 -> Task192 -> Depot
+  Tugboat 45: Depot -> Task28 -> Task75 -> Task101 -> Task148 -> Task180 -> Depot
+  Tugboat 46: Depot -> Task79 -> Task196 -> Depot
+  Tugboat 47: Depot -> Task39 -> Task85 -> Task119 -> Task147 -> Task172 -> Depot
+  Tugboat 48: Depot -> Task5 -> Task41 -> Task98 -> Task137 -> Task178 -> Depot
+  Tugboat 49: Depot -> Task78 -> Task103 -> Task155 -> Depot
+  Tugboat 50: Depot -> Task47 -> Task104 -> Task145 -> Task173 -> Depot
+  Tugboat 51: Depot -> Task90 -> Task149 -> Depot
+  Tugboat 52: Depot -> Task55 -> Task106 -> Task189 -> Depot
+  Tugboat 53: Depot -> Task27 -> Task77 -> Task117 -> Task186 -> Depot
+  Tugboat 54: Depot -> Task43 -> Task108 -> Task195 -> Depot
+  Tugboat 55: Depot -> Task53 -> Task139 -> Task182 -> Depot
+  Tugboat 56: Depot -> Task4 -> Task68 -> Task153 -> Task171 -> Depot
+  Tugboat 57: Depot -> Task57 -> Task115 -> Task135 -> Task177 -> Depot
+  Tugboat 58: Depot -> Task82 -> Task126 -> Task175 -> Depot
+  Tugboat 59: Depot -> Task39 -> Task85 -> Task119 -> Task151 -> Task191 -> Depot
+  Tugboat 60: Depot -> Task69 -> Task160 -> Depot
+  Tugboat 61: Depot -> Task64 -> Task105 -> Task198 -> Depot
+  Tugboat 62: Depot -> Task40 -> Task81 -> Task132 -> Task199 -> Depot
+  Tugboat 63: Depot -> Task12 -> Task56 -> Task124 -> Task143 -> Task181 -> Depot
+  Tugboat 64: Depot -> Task91 -> Task121 -> Task192 -> Depot
+  Tugboat 65: Depot -> Task28 -> Task75 -> Task101 -> Task148 -> Task180 -> Depot
+  Tugboat 66: Depot -> Task59 -> Task120 -> Task158 -> Depot
+  Tugboat 67: Depot -> Task62 -> Task129 -> Task176 -> Depot
+  Tugboat 68: Depot -> Task76 -> Task142 -> Task194 -> Depot
+  Tugboat 69: Depot -> Task51 -> Task95 -> Task116 -> Task190 -> Depot
+
+Task Assignments:
+  Task 4: Served by [Tugboat56] at 2.19h
+  Task 5: Served by [Tugboat24, Tugboat48] at 2.28h [COLLABORATIVE]
+  Task 12: Served by [Tugboat19, Tugboat63] at 2.37h [COLLABORATIVE]
+  Task 27: Served by [Tugboat53] at 3.95h
+  Task 28: Served by [Tugboat45, Tugboat65] at 4.55h [COLLABORATIVE]
+  Task 31: Served by [Tugboat6] at 3.80h
+  Task 33: Served by [Tugboat38] at 4.02h
+  Task 35: Served by [Tugboat24] at 5.19h
+  Task 36: Served by [Tugboat34] at 5.00h
+  Task 37: Served by [Tugboat39] at 4.46h
+  Task 38: Served by [Tugboat2] at 4.57h
+  Task 39: Served by [Tugboat47, Tugboat59] at 5.93h [COLLABORATIVE]
+  Task 40: Served by [Tugboat62] at 4.79h
+  Task 41: Served by [Tugboat48] at 5.79h
+  Task 42: Served by [Tugboat32, Tugboat37] at 5.01h [COLLABORATIVE]
+  Task 43: Served by [Tugboat14, Tugboat54] at 5.14h [COLLABORATIVE]
+  Task 44: Served by [Tugboat25, Tugboat36] at 6.23h [COLLABORATIVE]
+  Task 45: Served by [Tugboat17] at 5.34h
+  Task 46: Served by [Tugboat9] at 6.42h
+  Task 47: Served by [Tugboat29, Tugboat50] at 6.42h [COLLABORATIVE]
+  Task 48: Served by [Tugboat6] at 6.00h
+  Task 50: Served by [Tugboat13] at 5.89h
+  Task 51: Served by [Tugboat69] at 6.52h
+  Task 52: Served by [Tugboat17] at 7.59h
+  Task 53: Served by [Tugboat26, Tugboat33, Tugboat55] at 6.93h [COLLABORATIVE]
+  Task 55: Served by [Tugboat52] at 6.44h
+  Task 56: Served by [Tugboat19, Tugboat63] at 6.55h [COLLABORATIVE]
+  Task 57: Served by [Tugboat43, Tugboat57] at 6.66h [COLLABORATIVE]
+  Task 58: Served by [Tugboat42] at 6.77h
+  Task 59: Served by [Tugboat3, Tugboat66] at 6.88h [COLLABORATIVE]
+  Task 60: Served by [Tugboat16] at 6.99h
+  Task 61: Served by [Tugboat27] at 7.10h
+  Task 62: Served by [Tugboat67] at 7.21h
+  Task 63: Served by [Tugboat8, Tugboat30] at 7.32h [COLLABORATIVE]
+  Task 64: Served by [Tugboat61] at 7.43h
+  Task 65: Served by [Tugboat24] at 7.54h
+  Task 66: Served by [Tugboat21] at 7.65h
+  Task 67: Served by [Tugboat11, Tugboat31] at 7.76h [COLLABORATIVE]
+  Task 68: Served by [Tugboat56] at 7.87h
+  Task 69: Served by [Tugboat60] at 7.98h
+  Task 70: Served by [Tugboat28] at 8.09h
+  Task 71: Served by [Tugboat4, Tugboat5] at 8.20h [COLLABORATIVE]
+  Task 72: Served by [Tugboat34] at 8.31h
+  Task 73: Served by [Tugboat18, Tugboat35] at 8.42h [COLLABORATIVE]
+  Task 74: Served by [Tugboat40] at 8.53h
+  Task 75: Served by [Tugboat45, Tugboat65] at 8.75h [COLLABORATIVE]
+  Task 76: Served by [Tugboat22, Tugboat68] at 8.75h [COLLABORATIVE]
+  Task 77: Served by [Tugboat53] at 8.86h
+  Task 78: Served by [Tugboat41, Tugboat49] at 8.97h [COLLABORATIVE]
+  Task 79: Served by [Tugboat46] at 9.08h
+  Task 80: Served by [Tugboat0] at 9.19h
+  Task 81: Served by [Tugboat16, Tugboat62] at 9.90h [COLLABORATIVE]
+  Task 82: Served by [Tugboat12, Tugboat58] at 9.41h [COLLABORATIVE]
+  Task 83: Served by [Tugboat39] at 9.52h
+  Task 84: Served by [Tugboat1, Tugboat7] at 9.63h [COLLABORATIVE]
+  Task 85: Served by [Tugboat47, Tugboat59] at 9.88h [COLLABORATIVE]
+  Task 87: Served by [Tugboat34] at 10.33h
+  Task 88: Served by [Tugboat32] at 10.07h
+  Task 89: Served by [Tugboat4, Tugboat5] at 11.33h [COLLABORATIVE]
+  Task 90: Served by [Tugboat51] at 10.29h
+  Task 91: Served by [Tugboat44, Tugboat64] at 10.40h [COLLABORATIVE]
+  Task 92: Served by [Tugboat26, Tugboat33] at 10.51h [COLLABORATIVE]
+  Task 93: Served by [Tugboat9] at 10.62h
+  Task 94: Served by [Tugboat2] at 10.73h
+  Task 95: Served by [Tugboat69] at 10.84h
+  Task 96: Served by [Tugboat10, Tugboat23] at 10.95h [COLLABORATIVE]
+  Task 97: Served by [Tugboat25, Tugboat36] at 11.06h [COLLABORATIVE]
+  Task 98: Served by [Tugboat48] at 11.17h
+  Task 99: Served by [Tugboat15] at 11.28h
+  Task 100: Served by [Tugboat20] at 11.39h
+  Task 101: Served by [Tugboat45, Tugboat65] at 11.50h [COLLABORATIVE]
+  Task 102: Served by [Tugboat37] at 11.61h
+  Task 103: Served by [Tugboat41, Tugboat49] at 12.50h [COLLABORATIVE]
+  Task 104: Served by [Tugboat50] at 11.83h
+  Task 105: Served by [Tugboat61] at 11.94h
+  Task 106: Served by [Tugboat52] at 12.05h
+  Task 108: Served by [Tugboat54] at 13.67h
+  Task 109: Served by [Tugboat11, Tugboat31] at 12.38h [COLLABORATIVE]
+  Task 110: Served by [Tugboat14] at 12.49h
+  Task 111: Served by [Tugboat17] at 12.60h
+  Task 112: Served by [Tugboat27] at 12.71h
+  Task 113: Served by [Tugboat40] at 12.82h
+  Task 114: Served by [Tugboat21] at 12.93h
+  Task 115: Served by [Tugboat43, Tugboat57] at 13.04h [COLLABORATIVE]
+  Task 116: Served by [Tugboat39, Tugboat69] at 13.48h [COLLABORATIVE]
+  Task 117: Served by [Tugboat53] at 13.26h
+  Task 118: Served by [Tugboat24] at 13.37h
+  Task 119: Served by [Tugboat47, Tugboat59] at 13.48h [COLLABORATIVE]
+  Task 120: Served by [Tugboat3, Tugboat66] at 13.59h [COLLABORATIVE]
+  Task 121: Served by [Tugboat44, Tugboat64] at 13.70h [COLLABORATIVE]
+  Task 122: Served by [Tugboat13] at 13.81h
+  Task 123: Served by [Tugboat8, Tugboat30] at 13.92h [COLLABORATIVE]
+  Task 124: Served by [Tugboat6, Tugboat19, Tugboat63] at 14.03h [COLLABORATIVE]
+  Task 125: Served by [Tugboat25, Tugboat36] at 14.14h [COLLABORATIVE]
+  Task 126: Served by [Tugboat12, Tugboat58] at 14.25h [COLLABORATIVE]
+  Task 127: Served by [Tugboat11, Tugboat31] at 15.33h [COLLABORATIVE]
+  Task 128: Served by [Tugboat38] at 14.47h
+  Task 129: Served by [Tugboat67] at 14.58h
+  Task 130: Served by [Tugboat26, Tugboat33] at 14.95h [COLLABORATIVE]
+  Task 131: Served by [Tugboat5] at 14.80h
+  Task 132: Served by [Tugboat16, Tugboat62] at 15.89h [COLLABORATIVE]
+  Task 133: Served by [Tugboat9] at 15.02h
+  Task 134: Served by [Tugboat22] at 15.13h
+  Task 135: Served by [Tugboat43, Tugboat57] at 16.15h [COLLABORATIVE]
+  Task 136: Served by [Tugboat0] at 15.35h
+  Task 137: Served by [Tugboat48] at 15.46h
+  Task 138: Served by [Tugboat1, Tugboat7] at 15.57h [COLLABORATIVE]
+  Task 139: Served by [Tugboat42, Tugboat55] at 15.68h [COLLABORATIVE]
+  Task 140: Served by [Tugboat14] at 15.79h
+  Task 141: Served by [Tugboat40] at 15.90h
+  Task 142: Served by [Tugboat18, Tugboat35, Tugboat68] at 16.01h [COLLABORATIVE]
+  Task 143: Served by [Tugboat19, Tugboat63] at 17.58h [COLLABORATIVE]
+  Task 144: Served by [Tugboat25, Tugboat36] at 17.59h [COLLABORATIVE]
+  Task 145: Served by [Tugboat50] at 16.34h
+  Task 146: Served by [Tugboat24] at 16.61h
+  Task 147: Served by [Tugboat47] at 16.56h
+  Task 148: Served by [Tugboat45, Tugboat65] at 16.67h [COLLABORATIVE]
+  Task 149: Served by [Tugboat51] at 16.78h
+  Task 150: Served by [Tugboat34] at 16.89h
+  Task 151: Served by [Tugboat59] at 17.00h
+  Task 152: Served by [Tugboat43] at 17.82h
+  Task 153: Served by [Tugboat56] at 17.22h
+  Task 155: Served by [Tugboat41, Tugboat49] at 17.44h [COLLABORATIVE]
+  Task 156: Served by [Tugboat30] at 17.55h
+  Task 157: Served by [Tugboat17] at 17.66h
+  Task 158: Served by [Tugboat3, Tugboat66] at 18.57h [COLLABORATIVE]
+  Task 159: Served by [Tugboat37] at 17.88h
+  Task 160: Served by [Tugboat60] at 17.99h
+  Task 161: Served by [Tugboat27] at 18.10h
+  Task 162: Served by [Tugboat29] at 18.21h
+  Task 163: Served by [Tugboat28] at 18.32h
+  Task 164: Served by [Tugboat13] at 18.43h
+  Task 165: Served by [Tugboat11, Tugboat31] at 18.54h [COLLABORATIVE]
+  Task 166: Served by [Tugboat33] at 18.65h
+  Task 167: Served by [Tugboat8] at 18.76h
+  Task 168: Served by [Tugboat15] at 18.87h
+  Task 169: Served by [Tugboat5] at 19.59h
+  Task 171: Served by [Tugboat56] at 19.65h
+  Task 172: Served by [Tugboat30, Tugboat47] at 19.82h [COLLABORATIVE]
+  Task 173: Served by [Tugboat25, Tugboat36, Tugboat50] at 20.82h [COLLABORATIVE]
+  Task 174: Served by [Tugboat10, Tugboat23] at 19.75h [COLLABORATIVE]
+  Task 175: Served by [Tugboat12, Tugboat38, Tugboat58] at 20.99h [COLLABORATIVE]
+  Task 176: Served by [Tugboat26, Tugboat67] at 20.23h [COLLABORATIVE]
+  Task 177: Served by [Tugboat57] at 19.86h
+  Task 178: Served by [Tugboat24, Tugboat48] at 21.27h [COLLABORATIVE]
+  Task 179: Served by [Tugboat27] at 20.65h
+  Task 180: Served by [Tugboat45, Tugboat65] at 21.33h [COLLABORATIVE]
+  Task 181: Served by [Tugboat63] at 20.73h
+  Task 182: Served by [Tugboat42, Tugboat55] at 21.70h [COLLABORATIVE]
+  Task 183: Served by [Tugboat21, Tugboat40] at 20.52h [COLLABORATIVE]
+  Task 184: Served by [Tugboat8] at 21.83h
+  Task 185: Served by [Tugboat7, Tugboat13] at 21.26h [COLLABORATIVE]
+  Task 186: Served by [Tugboat53] at 20.55h
+  Task 187: Served by [Tugboat22] at 20.52h
+  Task 188: Served by [Tugboat2] at 20.78h
+  Task 189: Served by [Tugboat52] at 20.59h
+  Task 190: Served by [Tugboat39, Tugboat69] at 21.10h [COLLABORATIVE]
+  Task 191: Served by [Tugboat10, Tugboat23, Tugboat59] at 21.82h [COLLABORATIVE]
+  Task 192: Served by [Tugboat44, Tugboat64] at 21.08h [COLLABORATIVE]
+  Task 193: Served by [Tugboat0, Tugboat14] at 21.27h [COLLABORATIVE]
+  Task 194: Served by [Tugboat18, Tugboat35, Tugboat68] at 21.04h [COLLABORATIVE]
+  Task 195: Served by [Tugboat6, Tugboat20, Tugboat54] at 21.10h [COLLABORATIVE]
+  Task 196: Served by [Tugboat46] at 21.27h
+  Task 197: Served by [Tugboat4] at 20.70h
+  Task 198: Served by [Tugboat32, Tugboat61] at 21.19h [COLLABORATIVE]
+  Task 199: Served by [Tugboat16, Tugboat62] at 21.13h [COLLABORATIVE]
+  Task 200: Served by [Tugboat1] at 21.25h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 1028491.760797399
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[56], task_id=4, start_time=2.1887)	predictive_fusion_route_m8x4
+1	AppendTaskOperator(tugboat_ids=[24, 48], task_id=5, start_time=2.2791)	predictive_fusion_route_m8x4
+2	AppendTaskOperator(tugboat_ids=[19, 63], task_id=12, start_time=2.3652)	predictive_fusion_route_m8x4
+3	AppendTaskOperator(tugboat_ids=[38], task_id=33, start_time=4.02)	predictive_fusion_route_m8x4
+4	AppendTaskOperator(tugboat_ids=[6], task_id=31, start_time=3.8)	predictive_fusion_route_m8x4
+5	AppendTaskOperator(tugboat_ids=[2], task_id=38, start_time=4.57)	predictive_fusion_route_m8x4
+6	AppendTaskOperator(tugboat_ids=[53], task_id=27, start_time=3.9455)	predictive_fusion_route_m8x4
+7	AppendTaskOperator(tugboat_ids=[39], task_id=37, start_time=4.46)	predictive_fusion_route_m8x4
+8	AppendTaskOperator(tugboat_ids=[24], task_id=35, start_time=5.1935)	predictive_fusion_route_m8x4
+9	AppendTaskOperator(tugboat_ids=[6], task_id=48, start_time=5.9983)	predictive_fusion_route_m8x4
+10	AppendTaskOperator(tugboat_ids=[32, 37], task_id=42, start_time=5.01)	predictive_fusion_route_m8x4
+11	AppendTaskOperator(tugboat_ids=[62], task_id=40, start_time=4.79)	predictive_fusion_route_m8x4
+12	AppendTaskOperator(tugboat_ids=[34], task_id=36, start_time=5.0037)	predictive_fusion_route_m8x4
+13	AppendTaskOperator(tugboat_ids=[13], task_id=50, start_time=5.89)	predictive_fusion_route_m8x4
+14	AppendTaskOperator(tugboat_ids=[19, 63], task_id=56, start_time=6.55)	predictive_fusion_route_m8x4
+15	AppendTaskOperator(tugboat_ids=[14, 54], task_id=43, start_time=5.1376)	predictive_fusion_route_m8x4
+16	AppendTaskOperator(tugboat_ids=[52], task_id=55, start_time=6.44)	predictive_fusion_route_m8x4
+17	AppendTaskOperator(tugboat_ids=[45, 65], task_id=28, start_time=4.5487)	predictive_fusion_route_m8x4
+18	AppendTaskOperator(tugboat_ids=[43, 57], task_id=57, start_time=6.66)	predictive_fusion_route_m8x4
+19	AppendTaskOperator(tugboat_ids=[48], task_id=41, start_time=5.787)	predictive_fusion_route_m8x4
+20	AppendTaskOperator(tugboat_ids=[8, 30], task_id=63, start_time=7.32)	predictive_fusion_route_m8x4
+21	AppendTaskOperator(tugboat_ids=[17], task_id=45, start_time=5.34)	predictive_fusion_route_m8x4
+22	AppendTaskOperator(tugboat_ids=[56], task_id=68, start_time=7.87)	predictive_fusion_route_m8x4
+23	AppendTaskOperator(tugboat_ids=[61], task_id=64, start_time=7.43)	predictive_fusion_route_m8x4
+24	AppendTaskOperator(tugboat_ids=[60], task_id=69, start_time=7.98)	predictive_fusion_route_m8x4
+25	AppendTaskOperator(tugboat_ids=[9], task_id=46, start_time=6.4196)	predictive_fusion_route_m8x4
+26	AppendTaskOperator(tugboat_ids=[47, 59], task_id=39, start_time=5.9316)	predictive_fusion_route_m8x4
+27	AppendTaskOperator(tugboat_ids=[16], task_id=60, start_time=6.99)	predictive_fusion_route_m8x4
+28	AppendTaskOperator(tugboat_ids=[24], task_id=65, start_time=7.54)	predictive_fusion_route_m8x4
+29	AppendTaskOperator(tugboat_ids=[25, 36], task_id=44, start_time=6.2257)	predictive_fusion_route_m8x4
+30	AppendTaskOperator(tugboat_ids=[46], task_id=79, start_time=9.08)	predictive_fusion_route_m8x4
+31	AppendTaskOperator(tugboat_ids=[3, 66], task_id=59, start_time=6.88)	predictive_fusion_route_m8x4
+32	AppendTaskOperator(tugboat_ids=[11, 31], task_id=67, start_time=7.76)	predictive_fusion_route_m8x4
+33	AppendTaskOperator(tugboat_ids=[29, 50], task_id=47, start_time=6.4189)	predictive_fusion_route_m8x4
+34	AppendTaskOperator(tugboat_ids=[69], task_id=51, start_time=6.5224)	predictive_fusion_route_m8x4
+35	AppendTaskOperator(tugboat_ids=[22, 68], task_id=76, start_time=8.75)	predictive_fusion_route_m8x4
+36	AppendTaskOperator(tugboat_ids=[67], task_id=62, start_time=7.21)	predictive_fusion_route_m8x4
+37	AppendTaskOperator(tugboat_ids=[4, 5], task_id=71, start_time=8.2)	predictive_fusion_route_m8x4
+38	AppendTaskOperator(tugboat_ids=[41, 49], task_id=78, start_time=8.97)	predictive_fusion_route_m8x4
+39	AppendTaskOperator(tugboat_ids=[17], task_id=52, start_time=7.588699999999999)	predictive_fusion_route_m8x4
+40	AppendTaskOperator(tugboat_ids=[27], task_id=61, start_time=7.1)	predictive_fusion_route_m8x4
+41	AppendTaskOperator(tugboat_ids=[21], task_id=66, start_time=7.65)	predictive_fusion_route_m8x4
+42	AppendTaskOperator(tugboat_ids=[18, 35], task_id=73, start_time=8.42)	predictive_fusion_route_m8x4
+43	AppendTaskOperator(tugboat_ids=[28], task_id=70, start_time=8.09)	predictive_fusion_route_m8x4
+44	AppendTaskOperator(tugboat_ids=[40], task_id=74, start_time=8.53)	predictive_fusion_route_m8x4
+45	AppendTaskOperator(tugboat_ids=[0], task_id=80, start_time=9.19)	predictive_fusion_route_m8x4
+46	AppendTaskOperator(tugboat_ids=[26, 33, 55], task_id=53, start_time=6.9324)	predictive_fusion_route_m8x4
+47	AppendTaskOperator(tugboat_ids=[34], task_id=72, start_time=8.31)	predictive_fusion_route_m8x4
+48	AppendTaskOperator(tugboat_ids=[42], task_id=58, start_time=6.77)	predictive_fusion_route_m8x4
+49	AppendTaskOperator(tugboat_ids=[53], task_id=77, start_time=8.86)	predictive_fusion_route_m8x4
+50	AppendTaskOperator(tugboat_ids=[44, 64], task_id=91, start_time=10.4)	predictive_fusion_route_m8x4
+51	AppendTaskOperator(tugboat_ids=[12, 58], task_id=82, start_time=9.41)	predictive_fusion_route_m8x4
+52	AppendTaskOperator(tugboat_ids=[10, 23], task_id=96, start_time=10.95)	predictive_fusion_route_m8x4
+53	AppendTaskOperator(tugboat_ids=[45, 65], task_id=75, start_time=8.7531)	predictive_fusion_route_m8x4
+54	AppendTaskOperator(tugboat_ids=[1, 7], task_id=84, start_time=9.63)	predictive_fusion_route_m8x4
+55	AppendTaskOperator(tugboat_ids=[51], task_id=90, start_time=10.29)	predictive_fusion_route_m8x4
+56	AppendTaskOperator(tugboat_ids=[48], task_id=98, start_time=11.17)	predictive_fusion_route_m8x4
+57	AppendTaskOperator(tugboat_ids=[15], task_id=99, start_time=11.28)	predictive_fusion_route_m8x4
+58	AppendTaskOperator(tugboat_ids=[34], task_id=87, start_time=10.3321)	predictive_fusion_route_m8x4
+59	AppendTaskOperator(tugboat_ids=[20], task_id=100, start_time=11.39)	predictive_fusion_route_m8x4
+60	AppendTaskOperator(tugboat_ids=[39], task_id=83, start_time=9.52)	predictive_fusion_route_m8x4
+61	AppendTaskOperator(tugboat_ids=[14], task_id=110, start_time=12.49)	predictive_fusion_route_m8x4
+62	AppendTaskOperator(tugboat_ids=[2], task_id=94, start_time=10.73)	predictive_fusion_route_m8x4
+63	AppendTaskOperator(tugboat_ids=[32], task_id=88, start_time=10.07)	predictive_fusion_route_m8x4
+64	AppendTaskOperator(tugboat_ids=[26, 33], task_id=92, start_time=10.51)	predictive_fusion_route_m8x4
+65	AppendTaskOperator(tugboat_ids=[16, 62], task_id=81, start_time=9.904100000000001)	predictive_fusion_route_m8x4
+66	AppendTaskOperator(tugboat_ids=[45, 65], task_id=101, start_time=11.5)	predictive_fusion_route_m8x4
+67	AppendTaskOperator(tugboat_ids=[52], task_id=106, start_time=12.05)	predictive_fusion_route_m8x4
+68	AppendTaskOperator(tugboat_ids=[47, 59], task_id=85, start_time=9.8827)	predictive_fusion_route_m8x4
+69	AppendTaskOperator(tugboat_ids=[4, 5], task_id=89, start_time=11.3295)	predictive_fusion_route_m8x4
+70	AppendTaskOperator(tugboat_ids=[41, 49], task_id=103, start_time=12.504100000000001)	predictive_fusion_route_m8x4
+71	AppendTaskOperator(tugboat_ids=[9], task_id=93, start_time=10.62)	predictive_fusion_route_m8x4
+72	AppendTaskOperator(tugboat_ids=[37], task_id=102, start_time=11.61)	predictive_fusion_route_m8x4
+73	AppendTaskOperator(tugboat_ids=[69], task_id=95, start_time=10.84)	predictive_fusion_route_m8x4
+74	AppendTaskOperator(tugboat_ids=[61], task_id=105, start_time=11.94)	predictive_fusion_route_m8x4
+75	AppendTaskOperator(tugboat_ids=[27], task_id=112, start_time=12.71)	predictive_fusion_route_m8x4
+76	AppendTaskOperator(tugboat_ids=[21], task_id=114, start_time=12.93)	predictive_fusion_route_m8x4
+77	AppendTaskOperator(tugboat_ids=[43, 57], task_id=115, start_time=13.04)	predictive_fusion_route_m8x4
+78	AppendTaskOperator(tugboat_ids=[50], task_id=104, start_time=11.83)	predictive_fusion_route_m8x4
+79	AppendTaskOperator(tugboat_ids=[40], task_id=113, start_time=12.82)	predictive_fusion_route_m8x4
+80	AppendTaskOperator(tugboat_ids=[25, 36], task_id=97, start_time=11.06)	predictive_fusion_route_m8x4
+81	AppendTaskOperator(tugboat_ids=[17], task_id=111, start_time=12.6)	predictive_fusion_route_m8x4
+82	AppendTaskOperator(tugboat_ids=[11, 31], task_id=109, start_time=12.38)	predictive_fusion_route_m8x4
+83	AppendTaskOperator(tugboat_ids=[3, 66], task_id=120, start_time=13.59)	predictive_fusion_route_m8x4
+84	AppendTaskOperator(tugboat_ids=[38], task_id=128, start_time=14.47)	predictive_fusion_route_m8x4
+85	AppendTaskOperator(tugboat_ids=[53], task_id=117, start_time=13.26)	predictive_fusion_route_m8x4
+86	AppendTaskOperator(tugboat_ids=[6, 19, 63], task_id=124, start_time=14.03)	predictive_fusion_route_m8x4
+87	AppendTaskOperator(tugboat_ids=[13], task_id=122, start_time=13.81)	predictive_fusion_route_m8x4
+88	AppendTaskOperator(tugboat_ids=[67], task_id=129, start_time=14.58)	predictive_fusion_route_m8x4
+89	AppendTaskOperator(tugboat_ids=[47, 59], task_id=119, start_time=13.48)	predictive_fusion_route_m8x4
+90	AppendTaskOperator(tugboat_ids=[8, 30], task_id=123, start_time=13.92)	predictive_fusion_route_m8x4
+91	AppendTaskOperator(tugboat_ids=[22], task_id=134, start_time=15.13)	predictive_fusion_route_m8x4
+92	AppendTaskOperator(tugboat_ids=[44, 64], task_id=121, start_time=13.7)	predictive_fusion_route_m8x4
+93	AppendTaskOperator(tugboat_ids=[24], task_id=118, start_time=13.37)	predictive_fusion_route_m8x4
+94	AppendTaskOperator(tugboat_ids=[54], task_id=108, start_time=13.6719)	predictive_fusion_route_m8x4
+95	AppendTaskOperator(tugboat_ids=[18, 35, 68], task_id=142, start_time=16.01)	predictive_fusion_route_m8x4
+96	AppendTaskOperator(tugboat_ids=[12, 58], task_id=126, start_time=14.25)	predictive_fusion_route_m8x4
+97	AppendTaskOperator(tugboat_ids=[39, 69], task_id=116, start_time=13.475100000000001)	predictive_fusion_route_m8x4
+98	AppendTaskOperator(tugboat_ids=[48], task_id=137, start_time=15.46)	predictive_fusion_route_m8x4
+99	AppendTaskOperator(tugboat_ids=[26, 33], task_id=130, start_time=14.950999999999999)	predictive_fusion_route_m8x4
+100	AppendTaskOperator(tugboat_ids=[47], task_id=147, start_time=16.56)	predictive_fusion_route_m8x4
+101	AppendTaskOperator(tugboat_ids=[14], task_id=140, start_time=15.79)	predictive_fusion_route_m8x4
+102	AppendTaskOperator(tugboat_ids=[5], task_id=131, start_time=14.8)	predictive_fusion_route_m8x4
+103	AppendTaskOperator(tugboat_ids=[0], task_id=136, start_time=15.35)	predictive_fusion_route_m8x4
+104	AppendTaskOperator(tugboat_ids=[11, 31], task_id=127, start_time=15.330900000000002)	predictive_fusion_route_m8x4
+105	AppendTaskOperator(tugboat_ids=[9], task_id=133, start_time=15.02)	predictive_fusion_route_m8x4
+106	AppendTaskOperator(tugboat_ids=[43, 57], task_id=135, start_time=16.1466)	predictive_fusion_route_m8x4
+107	AppendTaskOperator(tugboat_ids=[59], task_id=151, start_time=17.0)	predictive_fusion_route_m8x4
+108	AppendTaskOperator(tugboat_ids=[40], task_id=141, start_time=15.9)	predictive_fusion_route_m8x4
+109	AppendTaskOperator(tugboat_ids=[19, 63], task_id=143, start_time=17.584799999999998)	predictive_fusion_route_m8x4
+110	AppendTaskOperator(tugboat_ids=[30], task_id=156, start_time=17.55)	predictive_fusion_route_m8x4
+111	AppendTaskOperator(tugboat_ids=[45, 65], task_id=148, start_time=16.67)	predictive_fusion_route_m8x4
+112	AppendTaskOperator(tugboat_ids=[16, 62], task_id=132, start_time=15.887000000000002)	predictive_fusion_route_m8x4
+113	AppendTaskOperator(tugboat_ids=[56], task_id=153, start_time=17.22)	predictive_fusion_route_m8x4
+114	AppendTaskOperator(tugboat_ids=[25, 36], task_id=125, start_time=14.14)	predictive_fusion_route_m8x4
+115	AppendTaskOperator(tugboat_ids=[34], task_id=150, start_time=16.89)	predictive_fusion_route_m8x4
+116	AppendTaskOperator(tugboat_ids=[60], task_id=160, start_time=17.99)	predictive_fusion_route_m8x4
+117	AppendTaskOperator(tugboat_ids=[1, 7], task_id=138, start_time=15.57)	predictive_fusion_route_m8x4
+118	AppendTaskOperator(tugboat_ids=[42, 55], task_id=139, start_time=15.68)	predictive_fusion_route_m8x4
+119	AppendTaskOperator(tugboat_ids=[28], task_id=163, start_time=18.32)	predictive_fusion_route_m8x4
+120	AppendTaskOperator(tugboat_ids=[24], task_id=146, start_time=16.6066)	predictive_fusion_route_m8x4
+121	AppendTaskOperator(tugboat_ids=[27], task_id=161, start_time=18.1)	predictive_fusion_route_m8x4
+122	AppendTaskOperator(tugboat_ids=[17], task_id=157, start_time=17.66)	predictive_fusion_route_m8x4
+123	AppendTaskOperator(tugboat_ids=[25, 36], task_id=144, start_time=17.5892)	predictive_fusion_route_m8x4
+124	AppendTaskOperator(tugboat_ids=[50], task_id=145, start_time=16.34)	predictive_fusion_route_m8x4
+125	AppendTaskOperator(tugboat_ids=[43], task_id=152, start_time=17.8161)	predictive_fusion_route_m8x4
+126	AppendTaskOperator(tugboat_ids=[11, 31], task_id=165, start_time=18.54)	predictive_fusion_route_m8x4
+127	AppendTaskOperator(tugboat_ids=[41, 49], task_id=155, start_time=17.44)	predictive_fusion_route_m8x4
+128	AppendTaskOperator(tugboat_ids=[51], task_id=149, start_time=16.78)	predictive_fusion_route_m8x4
+129	AppendTaskOperator(tugboat_ids=[15], task_id=168, start_time=18.87)	predictive_fusion_route_m8x4
+130	AppendTaskOperator(tugboat_ids=[8], task_id=167, start_time=18.76)	predictive_fusion_route_m8x4
+131	AppendTaskOperator(tugboat_ids=[13], task_id=164, start_time=18.43)	predictive_fusion_route_m8x4
+132	AppendTaskOperator(tugboat_ids=[3, 66], task_id=158, start_time=18.5708)	predictive_fusion_route_m8x4
+133	AppendTaskOperator(tugboat_ids=[25, 36, 50], task_id=173, start_time=20.824600000000004)	predictive_fusion_route_m8x4
+134	AppendTaskOperator(tugboat_ids=[12, 38, 58], task_id=175, start_time=20.991)	predictive_fusion_route_m8x4
+135	AppendTaskOperator(tugboat_ids=[33], task_id=166, start_time=18.65)	predictive_fusion_route_m8x4
+136	AppendTaskOperator(tugboat_ids=[37], task_id=159, start_time=17.88)	predictive_fusion_route_m8x4
+137	AppendTaskOperator(tugboat_ids=[29], task_id=162, start_time=18.21)	predictive_fusion_route_m8x4
+138	AppendTaskOperator(tugboat_ids=[18, 35, 68], task_id=194, start_time=21.037200000000002)	predictive_fusion_route_m8x4
+139	AppendTaskOperator(tugboat_ids=[44, 64], task_id=192, start_time=21.08)	predictive_fusion_route_m8x4
+140	AppendTaskOperator(tugboat_ids=[10, 23], task_id=174, start_time=19.7461)	predictive_fusion_route_m8x4
+141	AppendTaskOperator(tugboat_ids=[10, 23, 59], task_id=191, start_time=21.821099999999998)	predictive_fusion_route_m8x4
+142	AppendTaskOperator(tugboat_ids=[45, 65], task_id=180, start_time=21.326)	predictive_fusion_route_m8x4
+143	AppendTaskOperator(tugboat_ids=[0, 14], task_id=193, start_time=21.267400000000002)	predictive_fusion_route_m8x4
+144	AppendTaskOperator(tugboat_ids=[39, 69], task_id=190, start_time=21.1)	predictive_fusion_route_m8x4
+145	AppendTaskOperator(tugboat_ids=[46], task_id=196, start_time=21.27)	predictive_fusion_route_m8x4
+146	AppendTaskOperator(tugboat_ids=[2], task_id=188, start_time=20.78)	predictive_fusion_route_m8x4
+147	AppendTaskOperator(tugboat_ids=[16, 62], task_id=199, start_time=21.13)	predictive_fusion_route_m8x4
+148	AppendTaskOperator(tugboat_ids=[53], task_id=186, start_time=20.55)	predictive_fusion_route_m8x4
+149	AppendTaskOperator(tugboat_ids=[52], task_id=189, start_time=20.59)	predictive_fusion_route_m8x4
+150	AppendTaskOperator(tugboat_ids=[6, 20, 54], task_id=195, start_time=21.1)	predictive_fusion_route_m8x4
+151	AppendTaskOperator(tugboat_ids=[24, 48], task_id=178, start_time=21.2744)	predictive_fusion_route_m8x4
+152	AppendTaskOperator(tugboat_ids=[32, 61], task_id=198, start_time=21.19)	predictive_fusion_route_m8x4
+153	AppendTaskOperator(tugboat_ids=[4], task_id=197, start_time=20.7)	predictive_fusion_route_m8x4
+154	AppendTaskOperator(tugboat_ids=[1], task_id=200, start_time=21.25)	predictive_fusion_route_m8x4
+155	AppendTaskOperator(tugboat_ids=[22], task_id=187, start_time=20.52)	predictive_fusion_route_m8x4
+156	AppendTaskOperator(tugboat_ids=[5], task_id=169, start_time=19.585)	predictive_fusion_route_m8x4
+157	AppendTaskOperator(tugboat_ids=[30, 47], task_id=172, start_time=19.818099999999998)	predictive_fusion_route_m8x4
+158	AppendTaskOperator(tugboat_ids=[26, 67], task_id=176, start_time=20.2315)	predictive_fusion_route_m8x4
+159	AppendTaskOperator(tugboat_ids=[42, 55], task_id=182, start_time=21.697899999999997)	predictive_fusion_route_m8x4
+160	AppendTaskOperator(tugboat_ids=[27], task_id=179, start_time=20.6487)	predictive_fusion_route_m8x4
+161	AppendTaskOperator(tugboat_ids=[7, 13], task_id=185, start_time=21.2617)	predictive_fusion_route_m8x4
+162	AppendTaskOperator(tugboat_ids=[21, 40], task_id=183, start_time=20.52)	predictive_fusion_route_m8x4
+163	AppendTaskOperator(tugboat_ids=[8], task_id=184, start_time=21.8337)	predictive_fusion_route_m8x4
+164	AppendTaskOperator(tugboat_ids=[63], task_id=181, start_time=20.7285)	predictive_fusion_route_m8x4
+165	AppendTaskOperator(tugboat_ids=[56], task_id=171, start_time=19.6541)	predictive_fusion_route_m8x4
+166	AppendTaskOperator(tugboat_ids=[57], task_id=177, start_time=19.86)	predictive_fusion_route_m8x4
+167	None	predictive_fusion_route_m8x4
+168	None	predictive_fusion_route_m8x4
+169	None	predictive_fusion_route_m8x4
+170	None	predictive_fusion_route_m8x4
+171	None	predictive_fusion_route_m8x4
+172	None	predictive_fusion_route_m8x4
+173	None	predictive_fusion_route_m8x4
+174	None	predictive_fusion_route_m8x4
+175	None	predictive_fusion_route_m8x4
+176	None	predictive_fusion_route_m8x4
+177	None	predictive_fusion_route_m8x4
+178	None	predictive_fusion_route_m8x4
+179	None	predictive_fusion_route_m8x4
+180	None	predictive_fusion_route_m8x4
+181	None	predictive_fusion_route_m8x4
+182	None	predictive_fusion_route_m8x4
+183	None	predictive_fusion_route_m8x4
+184	None	predictive_fusion_route_m8x4
+185	None	predictive_fusion_route_m8x4
+186	None	predictive_fusion_route_m8x4
+187	None	predictive_fusion_route_m8x4
+188	None	predictive_fusion_route_m8x4
+189	None	predictive_fusion_route_m8x4
+190	None	predictive_fusion_route_m8x4
+191	None	predictive_fusion_route_m8x4
+192	None	predictive_fusion_route_m8x4
+193	None	predictive_fusion_route_m8x4
+194	None	predictive_fusion_route_m8x4
+195	None	predictive_fusion_route_m8x4
+196	None	predictive_fusion_route_m8x4
+197	None	predictive_fusion_route_m8x4
+198	None	predictive_fusion_route_m8x4
+199	None	predictive_fusion_route_m8x4
+200	None	predictive_fusion_route_m8x4

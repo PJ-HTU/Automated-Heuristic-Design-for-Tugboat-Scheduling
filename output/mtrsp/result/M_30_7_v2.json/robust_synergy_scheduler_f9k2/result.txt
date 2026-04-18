@@ -1,0 +1,61 @@
+-data: output\mtrsp\data\test_data\M_30_7_v2.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task4 -> Task16 -> Task19 -> Task28 -> Depot
+  Tugboat 1: Depot -> Task4 -> Task16 -> Task28 -> Depot
+  Tugboat 2: Depot -> Task4 -> Task16 -> Task28 -> Depot
+  Tugboat 3: Depot -> Task4 -> Task16 -> Task28 -> Depot
+  Tugboat 4: Depot -> Task1 -> Task7 -> Task19 -> Task24 -> Task26 -> Depot
+  Tugboat 5: Depot -> Task1 -> Task7 -> Task19 -> Task24 -> Task29 -> Depot
+  Tugboat 6: Depot -> Task1 -> Task7 -> Task19 -> Task24 -> Task27 -> Depot
+
+Task Assignments:
+  Task 1: Served by [Tugboat4, Tugboat5, Tugboat6] at 1.45h [COLLABORATIVE]
+  Task 4: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 2.70h [COLLABORATIVE]
+  Task 7: Served by [Tugboat4, Tugboat5, Tugboat6] at 5.02h [COLLABORATIVE]
+  Task 16: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 11.50h [COLLABORATIVE]
+  Task 19: Served by [Tugboat0, Tugboat4, Tugboat5, Tugboat6] at 13.70h [COLLABORATIVE]
+  Task 24: Served by [Tugboat4, Tugboat5, Tugboat6] at 18.13h [COLLABORATIVE]
+  Task 26: Served by [Tugboat4] at 20.54h
+  Task 27: Served by [Tugboat6] at 21.03h
+  Task 28: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 20.30h [COLLABORATIVE]
+  Task 29: Served by [Tugboat5] at 21.03h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 253371.0024826
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0, 1, 2, 3], task_id=4, start_time=2.7)	robust_synergy_scheduler_f9k2
+1	AppendTaskOperator(tugboat_ids=[4, 5, 6], task_id=1, start_time=1.4456)	robust_synergy_scheduler_f9k2
+2	AppendTaskOperator(tugboat_ids=[4, 5, 6], task_id=7, start_time=5.0217)	robust_synergy_scheduler_f9k2
+3	AppendTaskOperator(tugboat_ids=[0, 1, 2, 3], task_id=16, start_time=11.5)	robust_synergy_scheduler_f9k2
+4	AppendTaskOperator(tugboat_ids=[0, 4, 5, 6], task_id=19, start_time=13.7)	robust_synergy_scheduler_f9k2
+5	AppendTaskOperator(tugboat_ids=[0, 1, 2, 3], task_id=28, start_time=20.3)	robust_synergy_scheduler_f9k2
+6	AppendTaskOperator(tugboat_ids=[4, 5, 6], task_id=24, start_time=18.1298)	robust_synergy_scheduler_f9k2
+7	AppendTaskOperator(tugboat_ids=[4], task_id=26, start_time=20.5426)	robust_synergy_scheduler_f9k2
+8	AppendTaskOperator(tugboat_ids=[5], task_id=29, start_time=21.03)	robust_synergy_scheduler_f9k2
+9	AppendTaskOperator(tugboat_ids=[6], task_id=27, start_time=21.0262)	robust_synergy_scheduler_f9k2
+10	None	robust_synergy_scheduler_f9k2
+11	None	robust_synergy_scheduler_f9k2
+12	None	robust_synergy_scheduler_f9k2
+13	None	robust_synergy_scheduler_f9k2
+14	None	robust_synergy_scheduler_f9k2
+15	None	robust_synergy_scheduler_f9k2
+16	None	robust_synergy_scheduler_f9k2
+17	None	robust_synergy_scheduler_f9k2
+18	None	robust_synergy_scheduler_f9k2
+19	None	robust_synergy_scheduler_f9k2
+20	None	robust_synergy_scheduler_f9k2
+21	None	robust_synergy_scheduler_f9k2
+22	None	robust_synergy_scheduler_f9k2
+23	None	robust_synergy_scheduler_f9k2
+24	None	robust_synergy_scheduler_f9k2
+25	None	robust_synergy_scheduler_f9k2
+26	None	robust_synergy_scheduler_f9k2
+27	None	robust_synergy_scheduler_f9k2
+28	None	robust_synergy_scheduler_f9k2
+29	None	robust_synergy_scheduler_f9k2
+30	None	robust_synergy_scheduler_f9k2

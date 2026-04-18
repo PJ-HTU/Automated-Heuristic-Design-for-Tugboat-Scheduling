@@ -1,0 +1,53 @@
+-data: output\mtrsp\data\test_data\M_20_5_v2.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task7 -> Task9 -> Depot
+  Tugboat 1: Depot -> Task4 -> Task5 -> Task15 -> Task16 -> Depot
+  Tugboat 2: Depot -> Task2 -> Task6 -> Task8 -> Task12 -> Depot
+  Tugboat 3: Depot -> Task3 -> Task11 -> Task18 -> Depot
+  Tugboat 4: Depot -> Task20 -> Depot
+
+Task Assignments:
+  Task 2: Served by [Tugboat2] at 2.53h
+  Task 3: Served by [Tugboat3] at 2.70h
+  Task 4: Served by [Tugboat1] at 3.80h
+  Task 5: Served by [Tugboat1] at 6.14h
+  Task 6: Served by [Tugboat2] at 6.00h
+  Task 7: Served by [Tugboat0] at 7.10h
+  Task 8: Served by [Tugboat2] at 8.20h
+  Task 9: Served by [Tugboat0] at 9.99h
+  Task 11: Served by [Tugboat3] at 11.50h
+  Task 12: Served by [Tugboat2] at 12.60h
+  Task 15: Served by [Tugboat1] at 15.90h
+  Task 16: Served by [Tugboat1] at 17.36h
+  Task 18: Served by [Tugboat3] at 19.20h
+  Task 20: Served by [Tugboat4] at 21.39h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 86861.7442853
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[4], task_id=20, start_time=21.39)	regret_two_insertion_a9f2
+1	AppendTaskOperator(tugboat_ids=[2], task_id=2, start_time=2.5331)	regret_two_insertion_a9f2
+2	AppendTaskOperator(tugboat_ids=[2], task_id=6, start_time=6.0)	regret_two_insertion_a9f2
+3	AppendTaskOperator(tugboat_ids=[2], task_id=8, start_time=8.2)	regret_two_insertion_a9f2
+4	AppendTaskOperator(tugboat_ids=[1], task_id=4, start_time=3.8)	regret_two_insertion_a9f2
+5	AppendTaskOperator(tugboat_ids=[1], task_id=5, start_time=6.1391)	regret_two_insertion_a9f2
+6	AppendTaskOperator(tugboat_ids=[0], task_id=7, start_time=7.1)	regret_two_insertion_a9f2
+7	AppendTaskOperator(tugboat_ids=[3], task_id=3, start_time=2.7)	regret_two_insertion_a9f2
+8	AppendTaskOperator(tugboat_ids=[3], task_id=11, start_time=11.5)	regret_two_insertion_a9f2
+9	AppendTaskOperator(tugboat_ids=[3], task_id=18, start_time=19.2)	regret_two_insertion_a9f2
+10	AppendTaskOperator(tugboat_ids=[1], task_id=15, start_time=15.9)	regret_two_insertion_a9f2
+11	AppendTaskOperator(tugboat_ids=[2], task_id=12, start_time=12.6)	regret_two_insertion_a9f2
+12	AppendTaskOperator(tugboat_ids=[0], task_id=9, start_time=9.9895)	regret_two_insertion_a9f2
+13	AppendTaskOperator(tugboat_ids=[1], task_id=16, start_time=17.3555)	regret_two_insertion_a9f2
+14	None	regret_two_insertion_a9f2
+15	None	regret_two_insertion_a9f2
+16	None	regret_two_insertion_a9f2
+17	None	regret_two_insertion_a9f2
+18	None	regret_two_insertion_a9f2
+19	None	regret_two_insertion_a9f2
+20	None	regret_two_insertion_a9f2

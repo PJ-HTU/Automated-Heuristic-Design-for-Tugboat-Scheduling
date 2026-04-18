@@ -1,0 +1,32 @@
+-data: output\mtrsp\data\test_data\X_10_3_v2.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task2 -> Task5 -> Task9 -> Task10 -> Depot
+  Tugboat 1: Depot -> Task2 -> Task9 -> Depot
+  Tugboat 2: Depot -> Task5 -> Task8 -> Task10 -> Depot
+
+Task Assignments:
+  Task 2: Served by [Tugboat0, Tugboat1] at 2.70h [COLLABORATIVE]
+  Task 5: Served by [Tugboat0, Tugboat2] at 9.30h [COLLABORATIVE]
+  Task 8: Served by [Tugboat2] at 15.90h
+  Task 9: Served by [Tugboat0, Tugboat1] at 18.10h [COLLABORATIVE]
+  Task 10: Served by [Tugboat0, Tugboat2] at 21.17h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 67929.64784359999
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0, 1], task_id=2, start_time=2.7)	collaborative_tight_window_first_y9k2
+1	AppendTaskOperator(tugboat_ids=[0, 2], task_id=5, start_time=9.3)	collaborative_tight_window_first_y9k2
+2	AppendTaskOperator(tugboat_ids=[0, 1], task_id=9, start_time=18.1)	collaborative_tight_window_first_y9k2
+3	AppendTaskOperator(tugboat_ids=[2], task_id=8, start_time=15.9)	collaborative_tight_window_first_y9k2
+4	AppendTaskOperator(tugboat_ids=[0, 2], task_id=10, start_time=21.169400000000003)	collaborative_tight_window_first_y9k2
+5	None	collaborative_tight_window_first_y9k2
+6	None	collaborative_tight_window_first_y9k2
+7	None	collaborative_tight_window_first_y9k2
+8	None	collaborative_tight_window_first_y9k2
+9	None	collaborative_tight_window_first_y9k2
+10	None	collaborative_tight_window_first_y9k2

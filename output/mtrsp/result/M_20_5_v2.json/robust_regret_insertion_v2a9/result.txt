@@ -1,0 +1,44 @@
+-data: output\mtrsp\data\test_data\M_20_5_v2.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task14 -> Task19 -> Depot
+  Tugboat 1: Depot -> Task9 -> Task15 -> Task17 -> Depot
+  Tugboat 2: Depot -> Task14 -> Task17 -> Task19 -> Depot
+  Tugboat 3: Depot -> Task14 -> Task19 -> Depot
+  Tugboat 4: Depot -> Task14 -> Task17 -> Task19 -> Depot
+
+Task Assignments:
+  Task 9: Served by [Tugboat1] at 9.30h
+  Task 14: Served by [Tugboat0, Tugboat2, Tugboat3, Tugboat4] at 14.80h [COLLABORATIVE]
+  Task 15: Served by [Tugboat1] at 15.90h
+  Task 17: Served by [Tugboat1, Tugboat2, Tugboat4] at 19.05h [COLLABORATIVE]
+  Task 19: Served by [Tugboat0, Tugboat2, Tugboat3, Tugboat4] at 22.00h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 174846.8515787
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0, 2, 3, 4], task_id=14, start_time=14.8)	robust_regret_insertion_v2a9
+1	AppendTaskOperator(tugboat_ids=[1], task_id=9, start_time=9.3)	robust_regret_insertion_v2a9
+2	AppendTaskOperator(tugboat_ids=[1], task_id=15, start_time=15.9)	robust_regret_insertion_v2a9
+3	AppendTaskOperator(tugboat_ids=[1, 2, 4], task_id=17, start_time=19.046000000000003)	robust_regret_insertion_v2a9
+4	AppendTaskOperator(tugboat_ids=[0, 2, 3, 4], task_id=19, start_time=22.0024)	robust_regret_insertion_v2a9
+5	None	robust_regret_insertion_v2a9
+6	None	robust_regret_insertion_v2a9
+7	None	robust_regret_insertion_v2a9
+8	None	robust_regret_insertion_v2a9
+9	None	robust_regret_insertion_v2a9
+10	None	robust_regret_insertion_v2a9
+11	None	robust_regret_insertion_v2a9
+12	None	robust_regret_insertion_v2a9
+13	None	robust_regret_insertion_v2a9
+14	None	robust_regret_insertion_v2a9
+15	None	robust_regret_insertion_v2a9
+16	None	robust_regret_insertion_v2a9
+17	None	robust_regret_insertion_v2a9
+18	None	robust_regret_insertion_v2a9
+19	None	robust_regret_insertion_v2a9
+20	None	robust_regret_insertion_v2a9

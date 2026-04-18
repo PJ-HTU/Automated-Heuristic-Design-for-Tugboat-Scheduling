@@ -1,0 +1,45 @@
+-data: src\problems\mtrsp\instances\X_15_6_v2.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task3 -> Depot
+  Tugboat 1: Depot -> Task6 -> Depot
+  Tugboat 2: Depot -> Task4 -> Task5 -> Task8 -> Depot
+  Tugboat 3: Depot -> Task3 -> Depot
+  Tugboat 4: Depot -> Task2 -> Task7 -> Task11 -> Task12 -> Depot
+  Tugboat 5: Depot -> Task5 -> Task10 -> Depot
+
+Task Assignments:
+  Task 2: Served by [Tugboat4] at 1.97h
+  Task 3: Served by [Tugboat0, Tugboat3] at 3.43h [COLLABORATIVE]
+  Task 4: Served by [Tugboat2] at 4.90h
+  Task 5: Served by [Tugboat2, Tugboat5] at 7.11h [COLLABORATIVE]
+  Task 6: Served by [Tugboat1] at 7.83h
+  Task 7: Served by [Tugboat4] at 9.30h
+  Task 8: Served by [Tugboat2] at 11.58h
+  Task 10: Served by [Tugboat5] at 13.70h
+  Task 11: Served by [Tugboat4] at 15.17h
+  Task 12: Served by [Tugboat4] at 17.22h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 76239.74786239999
+-trajectory:
+operation_id	operator	heuristic
+0	InsertTaskOperator(tugboat_ids=[4], positions=[0], task_id=2, start_time=1.97)	clarke_wright_savings_a9f2
+1	InsertTaskOperator(tugboat_ids=[4], positions=[1], task_id=7, start_time=9.3)	clarke_wright_savings_a9f2
+2	InsertTaskOperator(tugboat_ids=[2], positions=[0], task_id=4, start_time=4.9)	clarke_wright_savings_a9f2
+3	InsertTaskOperator(tugboat_ids=[4], positions=[2], task_id=11, start_time=15.17)	clarke_wright_savings_a9f2
+4	InsertTaskOperator(tugboat_ids=[2, 5], positions=[1, 0], task_id=5, start_time=7.112300000000001)	clarke_wright_savings_a9f2
+5	InsertTaskOperator(tugboat_ids=[1], positions=[0], task_id=6, start_time=7.83)	clarke_wright_savings_a9f2
+6	InsertTaskOperator(tugboat_ids=[3, 0], positions=[0, 0], task_id=3, start_time=3.43)	clarke_wright_savings_a9f2
+7	InsertTaskOperator(tugboat_ids=[4], positions=[3], task_id=12, start_time=17.2247)	clarke_wright_savings_a9f2
+8	InsertTaskOperator(tugboat_ids=[2], positions=[2], task_id=8, start_time=11.577100000000002)	clarke_wright_savings_a9f2
+9	InsertTaskOperator(tugboat_ids=[5], positions=[1], task_id=10, start_time=13.7)	clarke_wright_savings_a9f2
+10	None	clarke_wright_savings_a9f2
+11	None	clarke_wright_savings_a9f2
+12	None	clarke_wright_savings_a9f2
+13	None	clarke_wright_savings_a9f2
+14	None	clarke_wright_savings_a9f2
+15	None	clarke_wright_savings_a9f2

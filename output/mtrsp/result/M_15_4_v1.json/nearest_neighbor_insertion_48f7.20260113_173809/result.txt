@@ -1,0 +1,37 @@
+-data: output\mtrsp\data\test_data\M_15_4_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task12 -> Task13 -> Depot
+  Tugboat 1: Not used
+  Tugboat 2: Not used
+  Tugboat 3: Depot -> Task3 -> Task7 -> Depot
+
+Task Assignments:
+  Task 3: Served by [Tugboat3] at 3.43h
+  Task 7: Served by [Tugboat3] at 9.30h
+  Task 12: Served by [Tugboat0] at 16.63h
+  Task 13: Served by [Tugboat0] at 18.55h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 116404.1442787
+-trajectory:
+operation_id	operator	heuristic
+0	InsertTaskOperator(tugboat_ids=[0], positions=[0], task_id=12, start_time=16.63)	nearest_neighbor_insertion_48f7
+1	InsertTaskOperator(tugboat_ids=[0], positions=[1], task_id=13, start_time=18.5453)	nearest_neighbor_insertion_48f7
+2	InsertTaskOperator(tugboat_ids=[3], positions=[0], task_id=7, start_time=9.3)	nearest_neighbor_insertion_48f7
+3	InsertTaskOperator(tugboat_ids=[3], positions=[0], task_id=3, start_time=3.43)	nearest_neighbor_insertion_48f7
+4	None	nearest_neighbor_insertion_48f7
+5	None	nearest_neighbor_insertion_48f7
+6	None	nearest_neighbor_insertion_48f7
+7	None	nearest_neighbor_insertion_48f7
+8	None	nearest_neighbor_insertion_48f7
+9	None	nearest_neighbor_insertion_48f7
+10	None	nearest_neighbor_insertion_48f7
+11	None	nearest_neighbor_insertion_48f7
+12	None	nearest_neighbor_insertion_48f7
+13	None	nearest_neighbor_insertion_48f7
+14	None	nearest_neighbor_insertion_48f7
+15	None	nearest_neighbor_insertion_48f7

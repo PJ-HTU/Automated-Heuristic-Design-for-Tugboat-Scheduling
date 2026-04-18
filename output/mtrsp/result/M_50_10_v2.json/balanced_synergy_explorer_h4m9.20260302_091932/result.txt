@@ -1,0 +1,121 @@
+-data: src\problems\mtrsp\instances_dense\M_50_10_v2.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task1 -> Task12 -> Task17 -> Task28 -> Task36 -> Task43 -> Depot
+  Tugboat 1: Depot -> Task5 -> Task13 -> Task25 -> Task32 -> Task41 -> Depot
+  Tugboat 2: Depot -> Task5 -> Task15 -> Task24 -> Task31 -> Task40 -> Depot
+  Tugboat 3: Depot -> Task4 -> Task10 -> Task12 -> Task22 -> Task29 -> Task39 -> Task45 -> Depot
+  Tugboat 4: Depot -> Task7 -> Task12 -> Task30 -> Task39 -> Depot
+  Tugboat 5: Depot -> Task8 -> Task18 -> Task22 -> Task34 -> Task48 -> Depot
+  Tugboat 6: Depot -> Task6 -> Task11 -> Task23 -> Task33 -> Task46 -> Depot
+  Tugboat 7: Depot -> Task3 -> Task9 -> Task14 -> Task20 -> Task27 -> Task38 -> Task46 -> Depot
+  Tugboat 8: Depot -> Task2 -> Task9 -> Task16 -> Task21 -> Task26 -> Task37 -> Task42 -> Depot
+  Tugboat 9: Depot -> Task8 -> Task19 -> Task24 -> Task35 -> Task47 -> Depot
+
+Task Assignments:
+  Task 1: Served by [Tugboat0] at 2.70h
+  Task 2: Served by [Tugboat8] at 1.06h
+  Task 3: Served by [Tugboat7] at 1.65h
+  Task 4: Served by [Tugboat3] at 2.73h
+  Task 5: Served by [Tugboat1, Tugboat2] at 2.39h [COLLABORATIVE]
+  Task 6: Served by [Tugboat6] at 2.70h
+  Task 7: Served by [Tugboat4] at 3.14h
+  Task 8: Served by [Tugboat5, Tugboat9] at 3.58h [COLLABORATIVE]
+  Task 9: Served by [Tugboat7, Tugboat8] at 4.86h [COLLABORATIVE]
+  Task 10: Served by [Tugboat3] at 4.54h
+  Task 11: Served by [Tugboat6] at 6.18h
+  Task 12: Served by [Tugboat0, Tugboat3, Tugboat4] at 7.43h [COLLABORATIVE]
+  Task 13: Served by [Tugboat1] at 5.78h
+  Task 14: Served by [Tugboat7] at 6.22h
+  Task 15: Served by [Tugboat2] at 6.66h
+  Task 16: Served by [Tugboat8] at 7.10h
+  Task 17: Served by [Tugboat0] at 8.94h
+  Task 18: Served by [Tugboat5] at 7.98h
+  Task 19: Served by [Tugboat9] at 8.42h
+  Task 20: Served by [Tugboat7] at 8.86h
+  Task 21: Served by [Tugboat8] at 10.07h
+  Task 22: Served by [Tugboat3, Tugboat5] at 10.46h [COLLABORATIVE]
+  Task 23: Served by [Tugboat6] at 10.18h
+  Task 24: Served by [Tugboat2, Tugboat9] at 10.70h [COLLABORATIVE]
+  Task 25: Served by [Tugboat1] at 11.06h
+  Task 26: Served by [Tugboat8] at 11.50h
+  Task 27: Served by [Tugboat7] at 11.96h
+  Task 28: Served by [Tugboat0] at 12.38h
+  Task 29: Served by [Tugboat3] at 12.82h
+  Task 30: Served by [Tugboat4] at 13.26h
+  Task 31: Served by [Tugboat2] at 13.70h
+  Task 32: Served by [Tugboat1] at 14.14h
+  Task 33: Served by [Tugboat6] at 14.58h
+  Task 34: Served by [Tugboat5] at 15.02h
+  Task 35: Served by [Tugboat9] at 15.46h
+  Task 36: Served by [Tugboat0] at 15.90h
+  Task 37: Served by [Tugboat8] at 16.34h
+  Task 38: Served by [Tugboat7] at 16.78h
+  Task 39: Served by [Tugboat3, Tugboat4] at 17.22h [COLLABORATIVE]
+  Task 40: Served by [Tugboat2] at 19.25h
+  Task 41: Served by [Tugboat1] at 18.81h
+  Task 42: Served by [Tugboat8] at 19.07h
+  Task 43: Served by [Tugboat0] at 18.98h
+  Task 45: Served by [Tugboat3] at 19.86h
+  Task 46: Served by [Tugboat6, Tugboat7] at 20.30h [COLLABORATIVE]
+  Task 47: Served by [Tugboat9] at 20.74h
+  Task 48: Served by [Tugboat5] at 21.18h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 128515.56803190004
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0], task_id=1, start_time=2.6954)	balanced_synergy_explorer_h4m9
+1	AppendTaskOperator(tugboat_ids=[7], task_id=3, start_time=1.652)	balanced_synergy_explorer_h4m9
+2	AppendTaskOperator(tugboat_ids=[8], task_id=2, start_time=1.0595)	balanced_synergy_explorer_h4m9
+3	AppendTaskOperator(tugboat_ids=[3], task_id=4, start_time=2.7286)	balanced_synergy_explorer_h4m9
+4	AppendTaskOperator(tugboat_ids=[1, 2], task_id=5, start_time=2.3878)	balanced_synergy_explorer_h4m9
+5	AppendTaskOperator(tugboat_ids=[6], task_id=6, start_time=2.7)	balanced_synergy_explorer_h4m9
+6	AppendTaskOperator(tugboat_ids=[4], task_id=7, start_time=3.14)	balanced_synergy_explorer_h4m9
+7	AppendTaskOperator(tugboat_ids=[5, 9], task_id=8, start_time=3.58)	balanced_synergy_explorer_h4m9
+8	AppendTaskOperator(tugboat_ids=[7, 8], task_id=9, start_time=4.860399999999999)	balanced_synergy_explorer_h4m9
+9	AppendTaskOperator(tugboat_ids=[3], task_id=10, start_time=4.5448)	balanced_synergy_explorer_h4m9
+10	AppendTaskOperator(tugboat_ids=[6], task_id=11, start_time=6.1806)	balanced_synergy_explorer_h4m9
+11	AppendTaskOperator(tugboat_ids=[1], task_id=13, start_time=5.78)	balanced_synergy_explorer_h4m9
+12	AppendTaskOperator(tugboat_ids=[0, 3, 4], task_id=12, start_time=7.430400000000001)	balanced_synergy_explorer_h4m9
+13	AppendTaskOperator(tugboat_ids=[7], task_id=14, start_time=6.22)	balanced_synergy_explorer_h4m9
+14	AppendTaskOperator(tugboat_ids=[2], task_id=15, start_time=6.66)	balanced_synergy_explorer_h4m9
+15	AppendTaskOperator(tugboat_ids=[8], task_id=16, start_time=7.1)	balanced_synergy_explorer_h4m9
+16	AppendTaskOperator(tugboat_ids=[0], task_id=17, start_time=8.9375)	balanced_synergy_explorer_h4m9
+17	AppendTaskOperator(tugboat_ids=[5], task_id=18, start_time=7.98)	balanced_synergy_explorer_h4m9
+18	AppendTaskOperator(tugboat_ids=[9], task_id=19, start_time=8.42)	balanced_synergy_explorer_h4m9
+19	AppendTaskOperator(tugboat_ids=[7], task_id=20, start_time=8.86)	balanced_synergy_explorer_h4m9
+20	AppendTaskOperator(tugboat_ids=[8], task_id=21, start_time=10.0684)	balanced_synergy_explorer_h4m9
+21	AppendTaskOperator(tugboat_ids=[6], task_id=23, start_time=10.18)	balanced_synergy_explorer_h4m9
+22	AppendTaskOperator(tugboat_ids=[3, 5], task_id=22, start_time=10.4571)	balanced_synergy_explorer_h4m9
+23	AppendTaskOperator(tugboat_ids=[2, 9], task_id=24, start_time=10.698799999999999)	balanced_synergy_explorer_h4m9
+24	AppendTaskOperator(tugboat_ids=[1], task_id=25, start_time=11.06)	balanced_synergy_explorer_h4m9
+25	AppendTaskOperator(tugboat_ids=[7], task_id=27, start_time=11.9567)	balanced_synergy_explorer_h4m9
+26	AppendTaskOperator(tugboat_ids=[8], task_id=26, start_time=11.5)	balanced_synergy_explorer_h4m9
+27	AppendTaskOperator(tugboat_ids=[3], task_id=29, start_time=12.82)	balanced_synergy_explorer_h4m9
+28	AppendTaskOperator(tugboat_ids=[0], task_id=28, start_time=12.38)	balanced_synergy_explorer_h4m9
+29	AppendTaskOperator(tugboat_ids=[2], task_id=31, start_time=13.7)	balanced_synergy_explorer_h4m9
+30	AppendTaskOperator(tugboat_ids=[4], task_id=30, start_time=13.26)	balanced_synergy_explorer_h4m9
+31	AppendTaskOperator(tugboat_ids=[6], task_id=33, start_time=14.58)	balanced_synergy_explorer_h4m9
+32	AppendTaskOperator(tugboat_ids=[1], task_id=32, start_time=14.14)	balanced_synergy_explorer_h4m9
+33	AppendTaskOperator(tugboat_ids=[5], task_id=34, start_time=15.02)	balanced_synergy_explorer_h4m9
+34	AppendTaskOperator(tugboat_ids=[9], task_id=35, start_time=15.46)	balanced_synergy_explorer_h4m9
+35	AppendTaskOperator(tugboat_ids=[0], task_id=36, start_time=15.9)	balanced_synergy_explorer_h4m9
+36	AppendTaskOperator(tugboat_ids=[8], task_id=37, start_time=16.34)	balanced_synergy_explorer_h4m9
+37	AppendTaskOperator(tugboat_ids=[7], task_id=38, start_time=16.78)	balanced_synergy_explorer_h4m9
+38	AppendTaskOperator(tugboat_ids=[3, 4], task_id=39, start_time=17.22)	balanced_synergy_explorer_h4m9
+39	AppendTaskOperator(tugboat_ids=[2], task_id=40, start_time=19.246699999999997)	balanced_synergy_explorer_h4m9
+40	AppendTaskOperator(tugboat_ids=[1], task_id=41, start_time=18.809)	balanced_synergy_explorer_h4m9
+41	AppendTaskOperator(tugboat_ids=[8], task_id=42, start_time=19.067)	balanced_synergy_explorer_h4m9
+42	AppendTaskOperator(tugboat_ids=[0], task_id=43, start_time=18.98)	balanced_synergy_explorer_h4m9
+43	AppendTaskOperator(tugboat_ids=[3], task_id=45, start_time=19.86)	balanced_synergy_explorer_h4m9
+44	AppendTaskOperator(tugboat_ids=[6, 7], task_id=46, start_time=20.3)	balanced_synergy_explorer_h4m9
+45	AppendTaskOperator(tugboat_ids=[5], task_id=48, start_time=21.18)	balanced_synergy_explorer_h4m9
+46	AppendTaskOperator(tugboat_ids=[9], task_id=47, start_time=20.74)	balanced_synergy_explorer_h4m9
+47	None	balanced_synergy_explorer_h4m9
+48	None	balanced_synergy_explorer_h4m9
+49	None	balanced_synergy_explorer_h4m9
+50	None	balanced_synergy_explorer_h4m9

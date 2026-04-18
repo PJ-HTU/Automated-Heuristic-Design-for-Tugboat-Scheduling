@@ -1,0 +1,192 @@
+-data: src\problems\mtrsp\instances\X_80_25_v2.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task9 -> Task20 -> Task32 -> Task51 -> Task73 -> Depot
+  Tugboat 1: Depot -> Task11 -> Task25 -> Task45 -> Task52 -> Task67 -> Depot
+  Tugboat 2: Depot -> Task13 -> Task41 -> Task53 -> Task62 -> Task77 -> Depot
+  Tugboat 3: Depot -> Task14 -> Task34 -> Task55 -> Task64 -> Depot
+  Tugboat 4: Depot -> Task21 -> Task40 -> Task50 -> Depot
+  Tugboat 5: Depot -> Task13 -> Task30 -> Task62 -> Task80 -> Depot
+  Tugboat 6: Depot -> Task8 -> Task22 -> Task49 -> Task68 -> Depot
+  Tugboat 7: Depot -> Task6 -> Task33 -> Task43 -> Task54 -> Task67 -> Depot
+  Tugboat 8: Depot -> Task19 -> Task46 -> Task69 -> Depot
+  Tugboat 9: Depot -> Task5 -> Task27 -> Task66 -> Depot
+  Tugboat 10: Depot -> Task5 -> Task27 -> Task66 -> Depot
+  Tugboat 11: Depot -> Task19 -> Task44 -> Task69 -> Depot
+  Tugboat 12: Depot -> Task7 -> Task36 -> Task56 -> Task75 -> Depot
+  Tugboat 13: Depot -> Task16 -> Task23 -> Task47 -> Task65 -> Task74 -> Depot
+  Tugboat 14: Depot -> Task4 -> Depot
+  Tugboat 15: Depot -> Task29 -> Task50 -> Depot
+  Tugboat 16: Depot -> Task18 -> Task35 -> Task60 -> Depot
+  Tugboat 17: Depot -> Task17 -> Task26 -> Task49 -> Task58 -> Task76 -> Depot
+  Tugboat 18: Depot -> Task12 -> Task31 -> Task48 -> Task59 -> Task70 -> Depot
+  Tugboat 19: Depot -> Task7 -> Task28 -> Task51 -> Task79 -> Depot
+  Tugboat 20: Depot -> Task21 -> Task42 -> Task72 -> Depot
+  Tugboat 21: Depot -> Task1 -> Task15 -> Task38 -> Task61 -> Task78 -> Depot
+  Tugboat 22: Depot -> Task18 -> Task35 -> Task60 -> Depot
+  Tugboat 23: Depot -> Task10 -> Task55 -> Task63 -> Task72 -> Depot
+  Tugboat 24: Depot -> Task4 -> Task70 -> Depot
+
+Task Assignments:
+  Task 1: Served by [Tugboat21] at 1.03h
+  Task 4: Served by [Tugboat14, Tugboat24] at 2.56h [COLLABORATIVE]
+  Task 5: Served by [Tugboat9, Tugboat10] at 1.60h [COLLABORATIVE]
+  Task 6: Served by [Tugboat7] at 3.06h
+  Task 7: Served by [Tugboat12, Tugboat19] at 3.09h [COLLABORATIVE]
+  Task 8: Served by [Tugboat6] at 3.29h
+  Task 9: Served by [Tugboat0] at 2.70h
+  Task 10: Served by [Tugboat23] at 3.45h
+  Task 11: Served by [Tugboat1] at 3.25h
+  Task 12: Served by [Tugboat18] at 3.53h
+  Task 13: Served by [Tugboat2, Tugboat5] at 3.80h [COLLABORATIVE]
+  Task 14: Served by [Tugboat3] at 4.08h
+  Task 15: Served by [Tugboat21] at 4.90h
+  Task 16: Served by [Tugboat13] at 4.62h
+  Task 17: Served by [Tugboat17] at 4.90h
+  Task 18: Served by [Tugboat16, Tugboat22] at 5.18h [COLLABORATIVE]
+  Task 19: Served by [Tugboat8, Tugboat11] at 5.45h [COLLABORATIVE]
+  Task 20: Served by [Tugboat0] at 5.73h
+  Task 21: Served by [Tugboat4, Tugboat20] at 6.00h [COLLABORATIVE]
+  Task 22: Served by [Tugboat6] at 6.94h
+  Task 23: Served by [Tugboat13] at 7.61h
+  Task 25: Served by [Tugboat1] at 7.42h
+  Task 26: Served by [Tugboat17] at 8.16h
+  Task 27: Served by [Tugboat9, Tugboat10] at 7.65h [COLLABORATIVE]
+  Task 28: Served by [Tugboat19] at 7.93h
+  Task 29: Served by [Tugboat15] at 8.20h
+  Task 30: Served by [Tugboat5] at 8.48h
+  Task 31: Served by [Tugboat18] at 8.75h
+  Task 32: Served by [Tugboat0] at 9.09h
+  Task 33: Served by [Tugboat7] at 9.30h
+  Task 34: Served by [Tugboat3] at 9.58h
+  Task 35: Served by [Tugboat16, Tugboat22] at 10.82h [COLLABORATIVE]
+  Task 36: Served by [Tugboat12] at 10.12h
+  Task 38: Served by [Tugboat21] at 10.68h
+  Task 40: Served by [Tugboat4] at 11.23h
+  Task 41: Served by [Tugboat2] at 11.50h
+  Task 42: Served by [Tugboat20] at 11.78h
+  Task 43: Served by [Tugboat7] at 12.05h
+  Task 44: Served by [Tugboat11] at 12.33h
+  Task 45: Served by [Tugboat1] at 12.60h
+  Task 46: Served by [Tugboat8] at 12.88h
+  Task 47: Served by [Tugboat13] at 13.15h
+  Task 48: Served by [Tugboat18] at 13.43h
+  Task 49: Served by [Tugboat6, Tugboat17] at 13.70h [COLLABORATIVE]
+  Task 50: Served by [Tugboat4, Tugboat15] at 14.21h [COLLABORATIVE]
+  Task 51: Served by [Tugboat0, Tugboat19] at 15.03h [COLLABORATIVE]
+  Task 52: Served by [Tugboat1] at 15.01h
+  Task 53: Served by [Tugboat2] at 14.80h
+  Task 54: Served by [Tugboat7] at 15.35h
+  Task 55: Served by [Tugboat3, Tugboat23] at 15.35h [COLLABORATIVE]
+  Task 56: Served by [Tugboat12] at 16.84h
+  Task 58: Served by [Tugboat17] at 17.22h
+  Task 59: Served by [Tugboat18] at 17.88h
+  Task 60: Served by [Tugboat16, Tugboat22] at 17.22h [COLLABORATIVE]
+  Task 61: Served by [Tugboat21] at 17.21h
+  Task 62: Served by [Tugboat2, Tugboat5] at 18.12h [COLLABORATIVE]
+  Task 63: Served by [Tugboat23] at 19.03h
+  Task 64: Served by [Tugboat3] at 18.72h
+  Task 65: Served by [Tugboat13] at 18.10h
+  Task 66: Served by [Tugboat9, Tugboat10] at 18.38h [COLLABORATIVE]
+  Task 67: Served by [Tugboat1, Tugboat7] at 19.55h [COLLABORATIVE]
+  Task 68: Served by [Tugboat6] at 18.93h
+  Task 69: Served by [Tugboat8, Tugboat11] at 19.20h [COLLABORATIVE]
+  Task 70: Served by [Tugboat18, Tugboat24] at 19.84h [COLLABORATIVE]
+  Task 72: Served by [Tugboat20, Tugboat23] at 21.08h [COLLABORATIVE]
+  Task 73: Served by [Tugboat0] at 20.30h
+  Task 74: Served by [Tugboat13] at 20.68h
+  Task 75: Served by [Tugboat12] at 20.87h
+  Task 76: Served by [Tugboat17] at 20.54h
+  Task 77: Served by [Tugboat2] at 20.68h
+  Task 78: Served by [Tugboat21] at 21.02h
+  Task 79: Served by [Tugboat19] at 21.55h
+  Task 80: Served by [Tugboat5] at 20.92h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 309955.07611190004
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[6], task_id=8, start_time=3.2903)	adaptive_greedy_proximity_scheduler_v7x2
+1	AppendTaskOperator(tugboat_ids=[17], task_id=17, start_time=4.9)	adaptive_greedy_proximity_scheduler_v7x2
+2	AppendTaskOperator(tugboat_ids=[0], task_id=9, start_time=2.7)	adaptive_greedy_proximity_scheduler_v7x2
+3	AppendTaskOperator(tugboat_ids=[12, 19], task_id=7, start_time=3.0876)	adaptive_greedy_proximity_scheduler_v7x2
+4	AppendTaskOperator(tugboat_ids=[21], task_id=1, start_time=1.0269)	adaptive_greedy_proximity_scheduler_v7x2
+5	AppendTaskOperator(tugboat_ids=[6], task_id=22, start_time=6.943499999999999)	adaptive_greedy_proximity_scheduler_v7x2
+6	AppendTaskOperator(tugboat_ids=[17], task_id=26, start_time=8.1618)	adaptive_greedy_proximity_scheduler_v7x2
+7	AppendTaskOperator(tugboat_ids=[0], task_id=20, start_time=5.73)	adaptive_greedy_proximity_scheduler_v7x2
+8	AppendTaskOperator(tugboat_ids=[0], task_id=32, start_time=9.0883)	adaptive_greedy_proximity_scheduler_v7x2
+9	AppendTaskOperator(tugboat_ids=[13], task_id=16, start_time=4.62)	adaptive_greedy_proximity_scheduler_v7x2
+10	AppendTaskOperator(tugboat_ids=[21], task_id=15, start_time=4.8976)	adaptive_greedy_proximity_scheduler_v7x2
+11	AppendTaskOperator(tugboat_ids=[7], task_id=6, start_time=3.0636)	adaptive_greedy_proximity_scheduler_v7x2
+12	AppendTaskOperator(tugboat_ids=[19], task_id=28, start_time=7.93)	adaptive_greedy_proximity_scheduler_v7x2
+13	AppendTaskOperator(tugboat_ids=[3], task_id=14, start_time=4.08)	adaptive_greedy_proximity_scheduler_v7x2
+14	AppendTaskOperator(tugboat_ids=[6, 17], task_id=49, start_time=13.7)	adaptive_greedy_proximity_scheduler_v7x2
+15	AppendTaskOperator(tugboat_ids=[23], task_id=10, start_time=3.4468)	adaptive_greedy_proximity_scheduler_v7x2
+16	AppendTaskOperator(tugboat_ids=[1], task_id=11, start_time=3.25)	adaptive_greedy_proximity_scheduler_v7x2
+17	AppendTaskOperator(tugboat_ids=[13], task_id=23, start_time=7.6093)	adaptive_greedy_proximity_scheduler_v7x2
+18	AppendTaskOperator(tugboat_ids=[0, 19], task_id=51, start_time=15.0257)	adaptive_greedy_proximity_scheduler_v7x2
+19	AppendTaskOperator(tugboat_ids=[12], task_id=36, start_time=10.12)	adaptive_greedy_proximity_scheduler_v7x2
+20	AppendTaskOperator(tugboat_ids=[21], task_id=38, start_time=10.68)	adaptive_greedy_proximity_scheduler_v7x2
+21	AppendTaskOperator(tugboat_ids=[18], task_id=12, start_time=3.53)	adaptive_greedy_proximity_scheduler_v7x2
+22	AppendTaskOperator(tugboat_ids=[6], task_id=68, start_time=18.93)	adaptive_greedy_proximity_scheduler_v7x2
+23	AppendTaskOperator(tugboat_ids=[7], task_id=33, start_time=9.3)	adaptive_greedy_proximity_scheduler_v7x2
+24	AppendTaskOperator(tugboat_ids=[2, 5], task_id=13, start_time=3.8)	adaptive_greedy_proximity_scheduler_v7x2
+25	AppendTaskOperator(tugboat_ids=[8, 11], task_id=19, start_time=5.45)	adaptive_greedy_proximity_scheduler_v7x2
+26	AppendTaskOperator(tugboat_ids=[3], task_id=34, start_time=9.58)	adaptive_greedy_proximity_scheduler_v7x2
+27	AppendTaskOperator(tugboat_ids=[21], task_id=61, start_time=17.2092)	adaptive_greedy_proximity_scheduler_v7x2
+28	AppendTaskOperator(tugboat_ids=[12], task_id=56, start_time=16.8406)	adaptive_greedy_proximity_scheduler_v7x2
+29	AppendTaskOperator(tugboat_ids=[13], task_id=47, start_time=13.15)	adaptive_greedy_proximity_scheduler_v7x2
+30	AppendTaskOperator(tugboat_ids=[1], task_id=25, start_time=7.422700000000001)	adaptive_greedy_proximity_scheduler_v7x2
+31	AppendTaskOperator(tugboat_ids=[7], task_id=43, start_time=12.05)	adaptive_greedy_proximity_scheduler_v7x2
+32	AppendTaskOperator(tugboat_ids=[7], task_id=54, start_time=15.347900000000001)	adaptive_greedy_proximity_scheduler_v7x2
+33	AppendTaskOperator(tugboat_ids=[3, 23], task_id=55, start_time=15.35)	adaptive_greedy_proximity_scheduler_v7x2
+34	AppendTaskOperator(tugboat_ids=[17], task_id=58, start_time=17.2202)	adaptive_greedy_proximity_scheduler_v7x2
+35	AppendTaskOperator(tugboat_ids=[18], task_id=31, start_time=8.75)	adaptive_greedy_proximity_scheduler_v7x2
+36	AppendTaskOperator(tugboat_ids=[17], task_id=76, start_time=20.54)	adaptive_greedy_proximity_scheduler_v7x2
+37	AppendTaskOperator(tugboat_ids=[1], task_id=45, start_time=12.6)	adaptive_greedy_proximity_scheduler_v7x2
+38	AppendTaskOperator(tugboat_ids=[2], task_id=41, start_time=11.5)	adaptive_greedy_proximity_scheduler_v7x2
+39	AppendTaskOperator(tugboat_ids=[4, 20], task_id=21, start_time=6.0)	adaptive_greedy_proximity_scheduler_v7x2
+40	AppendTaskOperator(tugboat_ids=[5], task_id=30, start_time=8.48)	adaptive_greedy_proximity_scheduler_v7x2
+41	AppendTaskOperator(tugboat_ids=[13], task_id=65, start_time=18.1)	adaptive_greedy_proximity_scheduler_v7x2
+42	AppendTaskOperator(tugboat_ids=[0], task_id=73, start_time=20.3)	adaptive_greedy_proximity_scheduler_v7x2
+43	AppendTaskOperator(tugboat_ids=[1], task_id=52, start_time=15.0056)	adaptive_greedy_proximity_scheduler_v7x2
+44	AppendTaskOperator(tugboat_ids=[18], task_id=48, start_time=13.43)	adaptive_greedy_proximity_scheduler_v7x2
+45	AppendTaskOperator(tugboat_ids=[16, 22], task_id=18, start_time=5.18)	adaptive_greedy_proximity_scheduler_v7x2
+46	AppendTaskOperator(tugboat_ids=[3], task_id=64, start_time=18.7196)	adaptive_greedy_proximity_scheduler_v7x2
+47	AppendTaskOperator(tugboat_ids=[11], task_id=44, start_time=12.33)	adaptive_greedy_proximity_scheduler_v7x2
+48	AppendTaskOperator(tugboat_ids=[15], task_id=29, start_time=8.2)	adaptive_greedy_proximity_scheduler_v7x2
+49	AppendTaskOperator(tugboat_ids=[19], task_id=79, start_time=21.545099999999998)	adaptive_greedy_proximity_scheduler_v7x2
+50	AppendTaskOperator(tugboat_ids=[8], task_id=46, start_time=12.88)	adaptive_greedy_proximity_scheduler_v7x2
+51	AppendTaskOperator(tugboat_ids=[20], task_id=42, start_time=11.78)	adaptive_greedy_proximity_scheduler_v7x2
+52	AppendTaskOperator(tugboat_ids=[23], task_id=63, start_time=19.027)	adaptive_greedy_proximity_scheduler_v7x2
+53	AppendTaskOperator(tugboat_ids=[4], task_id=40, start_time=11.23)	adaptive_greedy_proximity_scheduler_v7x2
+54	AppendTaskOperator(tugboat_ids=[9, 10], task_id=5, start_time=1.6)	adaptive_greedy_proximity_scheduler_v7x2
+55	AppendTaskOperator(tugboat_ids=[1, 7], task_id=67, start_time=19.5481)	adaptive_greedy_proximity_scheduler_v7x2
+56	AppendTaskOperator(tugboat_ids=[2], task_id=53, start_time=14.8)	adaptive_greedy_proximity_scheduler_v7x2
+57	AppendTaskOperator(tugboat_ids=[13], task_id=74, start_time=20.684800000000003)	adaptive_greedy_proximity_scheduler_v7x2
+58	AppendTaskOperator(tugboat_ids=[12], task_id=75, start_time=20.8663)	adaptive_greedy_proximity_scheduler_v7x2
+59	AppendTaskOperator(tugboat_ids=[21], task_id=78, start_time=21.02)	adaptive_greedy_proximity_scheduler_v7x2
+60	AppendTaskOperator(tugboat_ids=[18], task_id=59, start_time=17.8807)	adaptive_greedy_proximity_scheduler_v7x2
+61	AppendTaskOperator(tugboat_ids=[9, 10], task_id=27, start_time=7.65)	adaptive_greedy_proximity_scheduler_v7x2
+62	AppendTaskOperator(tugboat_ids=[2, 5], task_id=62, start_time=18.1237)	adaptive_greedy_proximity_scheduler_v7x2
+63	AppendTaskOperator(tugboat_ids=[2], task_id=77, start_time=20.6786)	adaptive_greedy_proximity_scheduler_v7x2
+64	AppendTaskOperator(tugboat_ids=[14, 24], task_id=4, start_time=2.5645)	adaptive_greedy_proximity_scheduler_v7x2
+65	AppendTaskOperator(tugboat_ids=[5], task_id=80, start_time=20.92)	adaptive_greedy_proximity_scheduler_v7x2
+66	AppendTaskOperator(tugboat_ids=[8, 11], task_id=69, start_time=19.2)	adaptive_greedy_proximity_scheduler_v7x2
+67	AppendTaskOperator(tugboat_ids=[16, 22], task_id=35, start_time=10.8173)	adaptive_greedy_proximity_scheduler_v7x2
+68	AppendTaskOperator(tugboat_ids=[20, 23], task_id=72, start_time=21.080500000000004)	adaptive_greedy_proximity_scheduler_v7x2
+69	AppendTaskOperator(tugboat_ids=[16, 22], task_id=60, start_time=17.219099999999997)	adaptive_greedy_proximity_scheduler_v7x2
+70	AppendTaskOperator(tugboat_ids=[4, 15], task_id=50, start_time=14.206399999999999)	adaptive_greedy_proximity_scheduler_v7x2
+71	AppendTaskOperator(tugboat_ids=[9, 10], task_id=66, start_time=18.38)	adaptive_greedy_proximity_scheduler_v7x2
+72	AppendTaskOperator(tugboat_ids=[18, 24], task_id=70, start_time=19.8406)	adaptive_greedy_proximity_scheduler_v7x2
+73	None	adaptive_greedy_proximity_scheduler_v7x2
+74	None	adaptive_greedy_proximity_scheduler_v7x2
+75	None	adaptive_greedy_proximity_scheduler_v7x2
+76	None	adaptive_greedy_proximity_scheduler_v7x2
+77	None	adaptive_greedy_proximity_scheduler_v7x2
+78	None	adaptive_greedy_proximity_scheduler_v7x2
+79	None	adaptive_greedy_proximity_scheduler_v7x2
+80	None	adaptive_greedy_proximity_scheduler_v7x2

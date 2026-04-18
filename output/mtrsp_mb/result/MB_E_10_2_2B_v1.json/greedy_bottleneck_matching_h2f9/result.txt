@@ -1,0 +1,31 @@
+-data: src\problems\mtrsp_mb\instances_model3_mb\MB_E_10_2_2B_v1.json
+-current_solution:
+MTRSP-MB Solution (Multi-Base):
+============================================================
+Base Assignments:
+  Base -2: [Tugboat1]
+  Base -1: [Tugboat0]
+
+Tugboat Routes:
+  Tugboat 0 (Base -1): Not used
+  Tugboat 1 (Base -2): Not used
+
+Task Assignments:
+  No tasks executed
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 100000.0
+-trajectory:
+operation_id	operator	heuristic
+0	<src.util.util.AppendTaskOperator object at 0x00000231A79B6890>	greedy_bottleneck_matching_h2f9
+1	<src.util.util.AppendTaskOperator object at 0x00000231A0B81710>	greedy_bottleneck_matching_h2f9
+2	<src.util.util.AppendTaskOperator object at 0x00000231A454F390>	greedy_bottleneck_matching_h2f9
+3	<src.util.util.AppendTaskOperator object at 0x00000231A454FE90>	greedy_bottleneck_matching_h2f9
+4	<src.util.util.AppendTaskOperator object at 0x00000231A454F510>	greedy_bottleneck_matching_h2f9
+5	<src.util.util.AppendTaskOperator object at 0x00000231A454DC10>	greedy_bottleneck_matching_h2f9
+6	<src.util.util.AppendTaskOperator object at 0x00000231A517B310>	greedy_bottleneck_matching_h2f9
+7	<src.util.util.AppendTaskOperator object at 0x00000231A454FCD0>	greedy_bottleneck_matching_h2f9
+8	<src.util.util.AppendTaskOperator object at 0x00000231A454FD90>	greedy_bottleneck_matching_h2f9
+9	<src.util.util.AppendTaskOperator object at 0x00000231A454F2D0>	greedy_bottleneck_matching_h2f9
+10	<src.util.util.AppendTaskOperator object at 0x00000231A36DB910>	greedy_bottleneck_matching_h2f9

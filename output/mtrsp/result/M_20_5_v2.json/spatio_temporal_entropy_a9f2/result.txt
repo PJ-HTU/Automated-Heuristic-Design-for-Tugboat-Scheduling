@@ -1,0 +1,45 @@
+-data: output\mtrsp\data\test_data\M_20_5_v2.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task10 -> Task19 -> Depot
+  Tugboat 1: Depot -> Task9 -> Task15 -> Task16 -> Task18 -> Depot
+  Tugboat 2: Depot -> Task10 -> Task19 -> Depot
+  Tugboat 3: Depot -> Task10 -> Task19 -> Depot
+  Tugboat 4: Depot -> Task10 -> Task19 -> Depot
+
+Task Assignments:
+  Task 9: Served by [Tugboat1] at 9.30h
+  Task 10: Served by [Tugboat0, Tugboat2, Tugboat3, Tugboat4] at 10.40h [COLLABORATIVE]
+  Task 15: Served by [Tugboat1] at 15.90h
+  Task 16: Served by [Tugboat1] at 17.36h
+  Task 18: Served by [Tugboat1] at 19.75h
+  Task 19: Served by [Tugboat0, Tugboat2, Tugboat3, Tugboat4] at 20.30h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 161116.7426968
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0, 2, 3, 4], task_id=10, start_time=10.4)	spatio_temporal_entropy_a9f2
+1	AppendTaskOperator(tugboat_ids=[1], task_id=9, start_time=9.3)	spatio_temporal_entropy_a9f2
+2	AppendTaskOperator(tugboat_ids=[0, 2, 3, 4], task_id=19, start_time=20.3)	spatio_temporal_entropy_a9f2
+3	AppendTaskOperator(tugboat_ids=[1], task_id=15, start_time=15.9)	spatio_temporal_entropy_a9f2
+4	AppendTaskOperator(tugboat_ids=[1], task_id=16, start_time=17.3555)	spatio_temporal_entropy_a9f2
+5	AppendTaskOperator(tugboat_ids=[1], task_id=18, start_time=19.747999999999998)	spatio_temporal_entropy_a9f2
+6	None	spatio_temporal_entropy_a9f2
+7	None	spatio_temporal_entropy_a9f2
+8	None	spatio_temporal_entropy_a9f2
+9	None	spatio_temporal_entropy_a9f2
+10	None	spatio_temporal_entropy_a9f2
+11	None	spatio_temporal_entropy_a9f2
+12	None	spatio_temporal_entropy_a9f2
+13	None	spatio_temporal_entropy_a9f2
+14	None	spatio_temporal_entropy_a9f2
+15	None	spatio_temporal_entropy_a9f2
+16	None	spatio_temporal_entropy_a9f2
+17	None	spatio_temporal_entropy_a9f2
+18	None	spatio_temporal_entropy_a9f2
+19	None	spatio_temporal_entropy_a9f2
+20	None	spatio_temporal_entropy_a9f2

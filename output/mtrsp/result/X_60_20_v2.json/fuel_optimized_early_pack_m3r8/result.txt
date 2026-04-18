@@ -1,0 +1,96 @@
+-data: src\problems\mtrsp\instances\X_60_20_v2.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Not used
+  Tugboat 1: Not used
+  Tugboat 2: Not used
+  Tugboat 3: Not used
+  Tugboat 4: Not used
+  Tugboat 5: Not used
+  Tugboat 6: Not used
+  Tugboat 7: Depot -> Task5 -> Task58 -> Depot
+  Tugboat 8: Not used
+  Tugboat 9: Not used
+  Tugboat 10: Not used
+  Tugboat 11: Not used
+  Tugboat 12: Not used
+  Tugboat 13: Not used
+  Tugboat 14: Not used
+  Tugboat 15: Not used
+  Tugboat 16: Not used
+  Tugboat 17: Not used
+  Tugboat 18: Not used
+  Tugboat 19: Not used
+
+Task Assignments:
+  Task 5: Served by [Tugboat7] at 2.21h
+  Task 58: Served by [Tugboat7] at 20.66h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 585498.5417515
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[7], task_id=5, start_time=2.2065)	fuel_optimized_early_pack_m3r8
+1	AppendTaskOperator(tugboat_ids=[7], task_id=58, start_time=20.66)	fuel_optimized_early_pack_m3r8
+2	None	fuel_optimized_early_pack_m3r8
+3	None	fuel_optimized_early_pack_m3r8
+4	None	fuel_optimized_early_pack_m3r8
+5	None	fuel_optimized_early_pack_m3r8
+6	None	fuel_optimized_early_pack_m3r8
+7	None	fuel_optimized_early_pack_m3r8
+8	None	fuel_optimized_early_pack_m3r8
+9	None	fuel_optimized_early_pack_m3r8
+10	None	fuel_optimized_early_pack_m3r8
+11	None	fuel_optimized_early_pack_m3r8
+12	None	fuel_optimized_early_pack_m3r8
+13	None	fuel_optimized_early_pack_m3r8
+14	None	fuel_optimized_early_pack_m3r8
+15	None	fuel_optimized_early_pack_m3r8
+16	None	fuel_optimized_early_pack_m3r8
+17	None	fuel_optimized_early_pack_m3r8
+18	None	fuel_optimized_early_pack_m3r8
+19	None	fuel_optimized_early_pack_m3r8
+20	None	fuel_optimized_early_pack_m3r8
+21	None	fuel_optimized_early_pack_m3r8
+22	None	fuel_optimized_early_pack_m3r8
+23	None	fuel_optimized_early_pack_m3r8
+24	None	fuel_optimized_early_pack_m3r8
+25	None	fuel_optimized_early_pack_m3r8
+26	None	fuel_optimized_early_pack_m3r8
+27	None	fuel_optimized_early_pack_m3r8
+28	None	fuel_optimized_early_pack_m3r8
+29	None	fuel_optimized_early_pack_m3r8
+30	None	fuel_optimized_early_pack_m3r8
+31	None	fuel_optimized_early_pack_m3r8
+32	None	fuel_optimized_early_pack_m3r8
+33	None	fuel_optimized_early_pack_m3r8
+34	None	fuel_optimized_early_pack_m3r8
+35	None	fuel_optimized_early_pack_m3r8
+36	None	fuel_optimized_early_pack_m3r8
+37	None	fuel_optimized_early_pack_m3r8
+38	None	fuel_optimized_early_pack_m3r8
+39	None	fuel_optimized_early_pack_m3r8
+40	None	fuel_optimized_early_pack_m3r8
+41	None	fuel_optimized_early_pack_m3r8
+42	None	fuel_optimized_early_pack_m3r8
+43	None	fuel_optimized_early_pack_m3r8
+44	None	fuel_optimized_early_pack_m3r8
+45	None	fuel_optimized_early_pack_m3r8
+46	None	fuel_optimized_early_pack_m3r8
+47	None	fuel_optimized_early_pack_m3r8
+48	None	fuel_optimized_early_pack_m3r8
+49	None	fuel_optimized_early_pack_m3r8
+50	None	fuel_optimized_early_pack_m3r8
+51	None	fuel_optimized_early_pack_m3r8
+52	None	fuel_optimized_early_pack_m3r8
+53	None	fuel_optimized_early_pack_m3r8
+54	None	fuel_optimized_early_pack_m3r8
+55	None	fuel_optimized_early_pack_m3r8
+56	None	fuel_optimized_early_pack_m3r8
+57	None	fuel_optimized_early_pack_m3r8
+58	None	fuel_optimized_early_pack_m3r8
+59	None	fuel_optimized_early_pack_m3r8
+60	None	fuel_optimized_early_pack_m3r8

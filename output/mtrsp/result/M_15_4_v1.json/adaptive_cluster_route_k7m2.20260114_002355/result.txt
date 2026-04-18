@@ -1,0 +1,35 @@
+-data: output\mtrsp\data\test_data\M_15_4_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task12 -> Task13 -> Depot
+  Tugboat 1: Not used
+  Tugboat 2: Not used
+  Tugboat 3: Not used
+
+Task Assignments:
+  Task 12: Served by [Tugboat0] at 16.63h
+  Task 13: Served by [Tugboat0] at 18.55h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 133157.4353062
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0], task_id=12, start_time=16.63)	adaptive_cluster_route_k7m2
+1	AppendTaskOperator(tugboat_ids=[0], task_id=13, start_time=18.5453)	adaptive_cluster_route_k7m2
+2	None	adaptive_cluster_route_k7m2
+3	None	adaptive_cluster_route_k7m2
+4	None	adaptive_cluster_route_k7m2
+5	None	adaptive_cluster_route_k7m2
+6	None	adaptive_cluster_route_k7m2
+7	None	adaptive_cluster_route_k7m2
+8	None	adaptive_cluster_route_k7m2
+9	None	adaptive_cluster_route_k7m2
+10	None	adaptive_cluster_route_k7m2
+11	None	adaptive_cluster_route_k7m2
+12	None	adaptive_cluster_route_k7m2
+13	None	adaptive_cluster_route_k7m2
+14	None	adaptive_cluster_route_k7m2
+15	None	adaptive_cluster_route_k7m2

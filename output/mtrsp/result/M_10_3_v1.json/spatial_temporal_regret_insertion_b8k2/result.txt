@@ -1,0 +1,34 @@
+-data: output\mtrsp\data\test_data\M_10_3_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task2 -> Task4 -> Depot
+  Tugboat 1: Depot -> Task1 -> Task3 -> Task4 -> Task5 -> Task8 -> Task9 -> Depot
+  Tugboat 2: Depot -> Task2 -> Task5 -> Depot
+
+Task Assignments:
+  Task 1: Served by [Tugboat1] at 1.32h
+  Task 2: Served by [Tugboat0, Tugboat2] at 2.70h [COLLABORATIVE]
+  Task 3: Served by [Tugboat1] at 5.67h
+  Task 4: Served by [Tugboat0, Tugboat1] at 7.53h [COLLABORATIVE]
+  Task 5: Served by [Tugboat1, Tugboat2] at 10.31h [COLLABORATIVE]
+  Task 8: Served by [Tugboat1] at 15.90h
+  Task 9: Served by [Tugboat1] at 18.16h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 45639.0848924
+-trajectory:
+operation_id	operator	heuristic
+0	InsertTaskOperator(tugboat_ids=[1], positions=[0], task_id=8, start_time=15.9)	spatial_temporal_regret_insertion_b8k2
+1	InsertTaskOperator(tugboat_ids=[1], positions=[1], task_id=9, start_time=18.1589)	spatial_temporal_regret_insertion_b8k2
+2	InsertTaskOperator(tugboat_ids=[1], positions=[0], task_id=1, start_time=1.3164)	spatial_temporal_regret_insertion_b8k2
+3	InsertTaskOperator(tugboat_ids=[1], positions=[1], task_id=3, start_time=5.6654)	spatial_temporal_regret_insertion_b8k2
+4	InsertTaskOperator(tugboat_ids=[0, 2], positions=[0, 0], task_id=2, start_time=2.7)	spatial_temporal_regret_insertion_b8k2
+5	InsertTaskOperator(tugboat_ids=[1, 0], positions=[2, 1], task_id=4, start_time=7.5252)	spatial_temporal_regret_insertion_b8k2
+6	InsertTaskOperator(tugboat_ids=[1, 2], positions=[3, 1], task_id=5, start_time=10.3099)	spatial_temporal_regret_insertion_b8k2
+7	None	spatial_temporal_regret_insertion_b8k2
+8	None	spatial_temporal_regret_insertion_b8k2
+9	None	spatial_temporal_regret_insertion_b8k2
+10	None	spatial_temporal_regret_insertion_b8k2

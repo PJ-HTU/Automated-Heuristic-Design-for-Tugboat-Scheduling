@@ -1,0 +1,65 @@
+-data: src\problems\mtrsp_vs\instances_model2_vs\VS_X_40_10_v3.json
+-current_solution:
+MTRSP-VS Solution:
+================================================================================
+Tugboat Routes (with transit speeds):
+  Tugboat 0: Not used
+  Tugboat 1: Not used
+  Tugboat 2: Not used
+  Tugboat 3: Not used
+  Tugboat 4: Not used
+  Tugboat 5: Not used
+  Tugboat 6: Not used
+  Tugboat 7: Not used
+  Tugboat 8: Not used
+  Tugboat 9: Not used
+
+Task Assignments (with service speeds and start times):
+  No tasks executed
+================================================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 4000000.0
+-trajectory:
+operation_id	operator	heuristic
+0	<src.util.util.AppendTaskOperator object at 0x000001C61BBAD5D0>	greedy_bottleneck_assignment_z4p1
+1	<src.util.util.AppendTaskOperator object at 0x000001C61A270490>	greedy_bottleneck_assignment_z4p1
+2	<src.util.util.AppendTaskOperator object at 0x000001C61BBAD050>	greedy_bottleneck_assignment_z4p1
+3	<src.util.util.AppendTaskOperator object at 0x000001C61B8F2250>	greedy_bottleneck_assignment_z4p1
+4	<src.util.util.AppendTaskOperator object at 0x000001C61B8F2810>	greedy_bottleneck_assignment_z4p1
+5	<src.util.util.AppendTaskOperator object at 0x000001C61B8F3490>	greedy_bottleneck_assignment_z4p1
+6	<src.util.util.AppendTaskOperator object at 0x000001C61B8F0790>	greedy_bottleneck_assignment_z4p1
+7	<src.util.util.AppendTaskOperator object at 0x000001C61B8F34D0>	greedy_bottleneck_assignment_z4p1
+8	<src.util.util.AppendTaskOperator object at 0x000001C61B8F1910>	greedy_bottleneck_assignment_z4p1
+9	<src.util.util.AppendTaskOperator object at 0x000001C61B8F1250>	greedy_bottleneck_assignment_z4p1
+10	<src.util.util.AppendTaskOperator object at 0x000001C61B8F1850>	greedy_bottleneck_assignment_z4p1
+11	<src.util.util.AppendTaskOperator object at 0x000001C61B8F0550>	greedy_bottleneck_assignment_z4p1
+12	<src.util.util.AppendTaskOperator object at 0x000001C61B8F0750>	greedy_bottleneck_assignment_z4p1
+13	<src.util.util.AppendTaskOperator object at 0x000001C61B8F07D0>	greedy_bottleneck_assignment_z4p1
+14	<src.util.util.AppendTaskOperator object at 0x000001C61B8F3F10>	greedy_bottleneck_assignment_z4p1
+15	<src.util.util.AppendTaskOperator object at 0x000001C61B8F39D0>	greedy_bottleneck_assignment_z4p1
+16	<src.util.util.AppendTaskOperator object at 0x000001C61B8F1210>	greedy_bottleneck_assignment_z4p1
+17	<src.util.util.AppendTaskOperator object at 0x000001C61B8F0DD0>	greedy_bottleneck_assignment_z4p1
+18	<src.util.util.AppendTaskOperator object at 0x000001C61B8F0450>	greedy_bottleneck_assignment_z4p1
+19	<src.util.util.AppendTaskOperator object at 0x000001C61B8F0350>	greedy_bottleneck_assignment_z4p1
+20	<src.util.util.AppendTaskOperator object at 0x000001C61B8F1390>	greedy_bottleneck_assignment_z4p1
+21	<src.util.util.AppendTaskOperator object at 0x000001C61B8F0090>	greedy_bottleneck_assignment_z4p1
+22	<src.util.util.AppendTaskOperator object at 0x000001C61B8F0290>	greedy_bottleneck_assignment_z4p1
+23	<src.util.util.AppendTaskOperator object at 0x000001C61BCB4110>	greedy_bottleneck_assignment_z4p1
+24	<src.util.util.AppendTaskOperator object at 0x000001C61BCB5190>	greedy_bottleneck_assignment_z4p1
+25	<src.util.util.AppendTaskOperator object at 0x000001C61B89AC90>	greedy_bottleneck_assignment_z4p1
+26	<src.util.util.AppendTaskOperator object at 0x000001C61BCB5790>	greedy_bottleneck_assignment_z4p1
+27	<src.util.util.AppendTaskOperator object at 0x000001C61A23C510>	greedy_bottleneck_assignment_z4p1
+28	<src.util.util.AppendTaskOperator object at 0x000001C61BCB4B90>	greedy_bottleneck_assignment_z4p1
+29	<src.util.util.AppendTaskOperator object at 0x000001C61A23C810>	greedy_bottleneck_assignment_z4p1
+30	<src.util.util.AppendTaskOperator object at 0x000001C61B98AA50>	greedy_bottleneck_assignment_z4p1
+31	<src.util.util.AppendTaskOperator object at 0x000001C61B9891D0>	greedy_bottleneck_assignment_z4p1
+32	<src.util.util.AppendTaskOperator object at 0x000001C61B988690>	greedy_bottleneck_assignment_z4p1
+33	<src.util.util.AppendTaskOperator object at 0x000001C61BFFFCD0>	greedy_bottleneck_assignment_z4p1
+34	<src.util.util.AppendTaskOperator object at 0x000001C61BFFFC50>	greedy_bottleneck_assignment_z4p1
+35	<src.util.util.AppendTaskOperator object at 0x000001C61BFFF750>	greedy_bottleneck_assignment_z4p1
+36	<src.util.util.AppendTaskOperator object at 0x000001C61BFFF090>	greedy_bottleneck_assignment_z4p1
+37	<src.util.util.AppendTaskOperator object at 0x000001C61BFFF2D0>	greedy_bottleneck_assignment_z4p1
+38	<src.util.util.AppendTaskOperator object at 0x000001C61BFFE9D0>	greedy_bottleneck_assignment_z4p1
+39	<src.util.util.AppendTaskOperator object at 0x000001C61BFFDB50>	greedy_bottleneck_assignment_z4p1
+40	<src.util.util.AppendTaskOperator object at 0x000001C61BFFDAD0>	greedy_bottleneck_assignment_z4p1

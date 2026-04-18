@@ -1,0 +1,30 @@
+-data: output\mtrsp\data\test_data\X_10_3_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task1 -> Task2 -> Task9 -> Depot
+  Tugboat 1: Depot -> Task1 -> Task2 -> Depot
+  Tugboat 2: Depot -> Task1 -> Task2 -> Depot
+
+Task Assignments:
+  Task 1: Served by [Tugboat0, Tugboat1, Tugboat2] at 1.13h [COLLABORATIVE]
+  Task 2: Served by [Tugboat0, Tugboat1, Tugboat2] at 4.00h [COLLABORATIVE]
+  Task 9: Served by [Tugboat0] at 18.10h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 84404.1918076
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0, 1, 2], task_id=1, start_time=1.129)	synergy_collaborative_scheduler_x7r2
+1	AppendTaskOperator(tugboat_ids=[0, 1, 2], task_id=2, start_time=3.998)	synergy_collaborative_scheduler_x7r2
+2	AppendTaskOperator(tugboat_ids=[0], task_id=9, start_time=18.1)	synergy_collaborative_scheduler_x7r2
+3	None	synergy_collaborative_scheduler_x7r2
+4	None	synergy_collaborative_scheduler_x7r2
+5	None	synergy_collaborative_scheduler_x7r2
+6	None	synergy_collaborative_scheduler_x7r2
+7	None	synergy_collaborative_scheduler_x7r2
+8	None	synergy_collaborative_scheduler_x7r2
+9	None	synergy_collaborative_scheduler_x7r2
+10	None	synergy_collaborative_scheduler_x7r2

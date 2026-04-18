@@ -1,0 +1,36 @@
+-data: output\mtrsp\data\test_data\M_10_3_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task2 -> Task5 -> Task6 -> Task7 -> Task10 -> Depot
+  Tugboat 1: Depot -> Task1 -> Task3 -> Task7 -> Task10 -> Depot
+  Tugboat 2: Depot -> Task2 -> Task5 -> Task6 -> Task7 -> Task8 -> Task9 -> Task10 -> Depot
+
+Task Assignments:
+  Task 1: Served by [Tugboat1] at 1.32h
+  Task 2: Served by [Tugboat0, Tugboat2] at 2.70h [COLLABORATIVE]
+  Task 3: Served by [Tugboat1] at 5.67h
+  Task 5: Served by [Tugboat0, Tugboat2] at 9.30h [COLLABORATIVE]
+  Task 6: Served by [Tugboat0, Tugboat2] at 13.27h [COLLABORATIVE]
+  Task 7: Served by [Tugboat0, Tugboat1, Tugboat2] at 15.02h [COLLABORATIVE]
+  Task 8: Served by [Tugboat2] at 16.97h
+  Task 9: Served by [Tugboat2] at 19.23h
+  Task 10: Served by [Tugboat0, Tugboat1, Tugboat2] at 22.06h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 37266.5017924
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0, 2], task_id=2, start_time=2.7)	robust_dynamic_scheduling_v2n9
+1	AppendTaskOperator(tugboat_ids=[1], task_id=1, start_time=1.3164)	robust_dynamic_scheduling_v2n9
+2	AppendTaskOperator(tugboat_ids=[0, 2], task_id=5, start_time=9.3)	robust_dynamic_scheduling_v2n9
+3	AppendTaskOperator(tugboat_ids=[0, 2], task_id=6, start_time=13.271600000000001)	robust_dynamic_scheduling_v2n9
+4	AppendTaskOperator(tugboat_ids=[1], task_id=3, start_time=5.6654)	robust_dynamic_scheduling_v2n9
+5	AppendTaskOperator(tugboat_ids=[0, 1, 2], task_id=7, start_time=15.020000000000001)	robust_dynamic_scheduling_v2n9
+6	AppendTaskOperator(tugboat_ids=[2], task_id=8, start_time=16.966400000000004)	robust_dynamic_scheduling_v2n9
+7	AppendTaskOperator(tugboat_ids=[2], task_id=9, start_time=19.225300000000004)	robust_dynamic_scheduling_v2n9
+8	AppendTaskOperator(tugboat_ids=[0, 1, 2], task_id=10, start_time=22.059100000000004)	robust_dynamic_scheduling_v2n9
+9	None	robust_dynamic_scheduling_v2n9
+10	None	robust_dynamic_scheduling_v2n9

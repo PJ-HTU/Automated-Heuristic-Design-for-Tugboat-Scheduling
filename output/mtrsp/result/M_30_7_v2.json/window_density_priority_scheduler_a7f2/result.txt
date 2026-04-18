@@ -1,0 +1,77 @@
+-data: output\mtrsp\data\test_data\M_30_7_v2.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task3 -> Task6 -> Task9 -> Task16 -> Task19 -> Task25 -> Task29 -> Depot
+  Tugboat 1: Depot -> Task5 -> Task7 -> Task15 -> Task16 -> Task19 -> Task27 -> Depot
+  Tugboat 2: Depot -> Task1 -> Task7 -> Task14 -> Task21 -> Depot
+  Tugboat 3: Depot -> Task6 -> Task11 -> Task16 -> Task19 -> Depot
+  Tugboat 4: Depot -> Task1 -> Task8 -> Task13 -> Task17 -> Task20 -> Task26 -> Depot
+  Tugboat 5: Depot -> Task2 -> Task7 -> Task12 -> Task18 -> Task19 -> Task23 -> Depot
+  Tugboat 6: Depot -> Task1 -> Task9 -> Task15 -> Task16 -> Task22 -> Task30 -> Depot
+
+Task Assignments:
+  Task 1: Served by [Tugboat2, Tugboat4, Tugboat6] at 1.45h [COLLABORATIVE]
+  Task 2: Served by [Tugboat5] at 2.22h
+  Task 3: Served by [Tugboat0] at 1.97h
+  Task 5: Served by [Tugboat1] at 3.43h
+  Task 6: Served by [Tugboat0, Tugboat3] at 4.49h [COLLABORATIVE]
+  Task 7: Served by [Tugboat1, Tugboat2, Tugboat5] at 5.02h [COLLABORATIVE]
+  Task 8: Served by [Tugboat4] at 5.63h
+  Task 9: Served by [Tugboat0, Tugboat6] at 8.25h [COLLABORATIVE]
+  Task 11: Served by [Tugboat3] at 9.15h
+  Task 12: Served by [Tugboat5] at 8.84h
+  Task 13: Served by [Tugboat4] at 9.30h
+  Task 14: Served by [Tugboat2] at 10.03h
+  Task 15: Served by [Tugboat1, Tugboat6] at 11.43h [COLLABORATIVE]
+  Task 16: Served by [Tugboat0, Tugboat1, Tugboat3, Tugboat6] at 13.39h [COLLABORATIVE]
+  Task 17: Served by [Tugboat4] at 12.23h
+  Task 18: Served by [Tugboat5] at 13.34h
+  Task 19: Served by [Tugboat0, Tugboat1, Tugboat3, Tugboat5] at 15.45h [COLLABORATIVE]
+  Task 20: Served by [Tugboat4] at 14.90h
+  Task 21: Served by [Tugboat2] at 15.17h
+  Task 22: Served by [Tugboat6] at 16.81h
+  Task 23: Served by [Tugboat5] at 17.44h
+  Task 25: Served by [Tugboat0] at 18.10h
+  Task 26: Served by [Tugboat4] at 18.83h
+  Task 27: Served by [Tugboat1] at 19.57h
+  Task 29: Served by [Tugboat0] at 21.03h
+  Task 30: Served by [Tugboat6] at 21.65h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 106776.26961580002
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[5], task_id=2, start_time=2.2169)	window_density_priority_scheduler_a7f2
+1	AppendTaskOperator(tugboat_ids=[2, 4, 6], task_id=1, start_time=1.4456)	window_density_priority_scheduler_a7f2
+2	AppendTaskOperator(tugboat_ids=[0], task_id=3, start_time=1.97)	window_density_priority_scheduler_a7f2
+3	AppendTaskOperator(tugboat_ids=[1], task_id=5, start_time=3.43)	window_density_priority_scheduler_a7f2
+4	AppendTaskOperator(tugboat_ids=[0, 3], task_id=6, start_time=4.4948)	window_density_priority_scheduler_a7f2
+5	AppendTaskOperator(tugboat_ids=[4], task_id=8, start_time=5.63)	window_density_priority_scheduler_a7f2
+6	AppendTaskOperator(tugboat_ids=[1, 2, 5], task_id=7, start_time=5.0217)	window_density_priority_scheduler_a7f2
+7	AppendTaskOperator(tugboat_ids=[0, 6], task_id=9, start_time=8.2538)	window_density_priority_scheduler_a7f2
+8	AppendTaskOperator(tugboat_ids=[3], task_id=11, start_time=9.1487)	window_density_priority_scheduler_a7f2
+9	AppendTaskOperator(tugboat_ids=[5], task_id=12, start_time=8.836)	window_density_priority_scheduler_a7f2
+10	AppendTaskOperator(tugboat_ids=[4], task_id=13, start_time=9.3)	window_density_priority_scheduler_a7f2
+11	AppendTaskOperator(tugboat_ids=[2], task_id=14, start_time=10.03)	window_density_priority_scheduler_a7f2
+12	AppendTaskOperator(tugboat_ids=[1, 6], task_id=15, start_time=11.433)	window_density_priority_scheduler_a7f2
+13	AppendTaskOperator(tugboat_ids=[4], task_id=17, start_time=12.23)	window_density_priority_scheduler_a7f2
+14	AppendTaskOperator(tugboat_ids=[5], task_id=18, start_time=13.3354)	window_density_priority_scheduler_a7f2
+15	AppendTaskOperator(tugboat_ids=[0, 1, 3, 6], task_id=16, start_time=13.387599999999999)	window_density_priority_scheduler_a7f2
+16	AppendTaskOperator(tugboat_ids=[4], task_id=20, start_time=14.9037)	window_density_priority_scheduler_a7f2
+17	AppendTaskOperator(tugboat_ids=[2], task_id=21, start_time=15.17)	window_density_priority_scheduler_a7f2
+18	AppendTaskOperator(tugboat_ids=[6], task_id=22, start_time=16.8099)	window_density_priority_scheduler_a7f2
+19	AppendTaskOperator(tugboat_ids=[0, 1, 3, 5], task_id=19, start_time=15.4537)	window_density_priority_scheduler_a7f2
+20	AppendTaskOperator(tugboat_ids=[5], task_id=23, start_time=17.4357)	window_density_priority_scheduler_a7f2
+21	AppendTaskOperator(tugboat_ids=[0], task_id=25, start_time=18.1)	window_density_priority_scheduler_a7f2
+22	AppendTaskOperator(tugboat_ids=[4], task_id=26, start_time=18.83)	window_density_priority_scheduler_a7f2
+23	AppendTaskOperator(tugboat_ids=[1], task_id=27, start_time=19.57)	window_density_priority_scheduler_a7f2
+24	AppendTaskOperator(tugboat_ids=[0], task_id=29, start_time=21.03)	window_density_priority_scheduler_a7f2
+25	AppendTaskOperator(tugboat_ids=[6], task_id=30, start_time=21.65)	window_density_priority_scheduler_a7f2
+26	None	window_density_priority_scheduler_a7f2
+27	None	window_density_priority_scheduler_a7f2
+28	None	window_density_priority_scheduler_a7f2
+29	None	window_density_priority_scheduler_a7f2
+30	None	window_density_priority_scheduler_a7f2

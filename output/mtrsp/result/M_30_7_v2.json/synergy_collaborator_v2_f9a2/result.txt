@@ -1,0 +1,59 @@
+-data: output\mtrsp\data\test_data\M_30_7_v2.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task1 -> Task5 -> Task11 -> Task17 -> Task23 -> Depot
+  Tugboat 1: Depot -> Task1 -> Task30 -> Depot
+  Tugboat 2: Depot -> Task29 -> Depot
+  Tugboat 3: Depot -> Task28 -> Depot
+  Tugboat 4: Depot -> Task28 -> Depot
+  Tugboat 5: Depot -> Task28 -> Depot
+  Tugboat 6: Depot -> Task28 -> Depot
+
+Task Assignments:
+  Task 1: Served by [Tugboat0, Tugboat1] at 1.45h [COLLABORATIVE]
+  Task 5: Served by [Tugboat0] at 5.12h
+  Task 11: Served by [Tugboat0] at 9.23h
+  Task 17: Served by [Tugboat0] at 14.42h
+  Task 23: Served by [Tugboat0] at 18.81h
+  Task 28: Served by [Tugboat3, Tugboat4, Tugboat5, Tugboat6] at 20.30h [COLLABORATIVE]
+  Task 29: Served by [Tugboat2] at 21.03h
+  Task 30: Served by [Tugboat1] at 21.65h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 246384.8253312
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0, 1], task_id=1, start_time=1.4456)	synergy_collaborator_v2_f9a2
+1	AppendTaskOperator(tugboat_ids=[2], task_id=29, start_time=21.03)	synergy_collaborator_v2_f9a2
+2	AppendTaskOperator(tugboat_ids=[3, 4, 5, 6], task_id=28, start_time=20.3)	synergy_collaborator_v2_f9a2
+3	AppendTaskOperator(tugboat_ids=[0], task_id=5, start_time=5.1218)	synergy_collaborator_v2_f9a2
+4	AppendTaskOperator(tugboat_ids=[1], task_id=30, start_time=21.65)	synergy_collaborator_v2_f9a2
+5	AppendTaskOperator(tugboat_ids=[0], task_id=11, start_time=9.225800000000001)	synergy_collaborator_v2_f9a2
+6	AppendTaskOperator(tugboat_ids=[0], task_id=17, start_time=14.420200000000001)	synergy_collaborator_v2_f9a2
+7	AppendTaskOperator(tugboat_ids=[0], task_id=23, start_time=18.812)	synergy_collaborator_v2_f9a2
+8	None	synergy_collaborator_v2_f9a2
+9	None	synergy_collaborator_v2_f9a2
+10	None	synergy_collaborator_v2_f9a2
+11	None	synergy_collaborator_v2_f9a2
+12	None	synergy_collaborator_v2_f9a2
+13	None	synergy_collaborator_v2_f9a2
+14	None	synergy_collaborator_v2_f9a2
+15	None	synergy_collaborator_v2_f9a2
+16	None	synergy_collaborator_v2_f9a2
+17	None	synergy_collaborator_v2_f9a2
+18	None	synergy_collaborator_v2_f9a2
+19	None	synergy_collaborator_v2_f9a2
+20	None	synergy_collaborator_v2_f9a2
+21	None	synergy_collaborator_v2_f9a2
+22	None	synergy_collaborator_v2_f9a2
+23	None	synergy_collaborator_v2_f9a2
+24	None	synergy_collaborator_v2_f9a2
+25	None	synergy_collaborator_v2_f9a2
+26	None	synergy_collaborator_v2_f9a2
+27	None	synergy_collaborator_v2_f9a2
+28	None	synergy_collaborator_v2_f9a2
+29	None	synergy_collaborator_v2_f9a2
+30	None	synergy_collaborator_v2_f9a2

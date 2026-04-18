@@ -1,0 +1,41 @@
+-data: output\mtrsp\data\test_data\X_15_4_v2.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task1 -> Task3 -> Task5 -> Task7 -> Task10 -> Task12 -> Depot
+  Tugboat 1: Depot -> Task3 -> Task5 -> Task10 -> Task11 -> Depot
+  Tugboat 2: Depot -> Task2 -> Task11 -> Depot
+  Tugboat 3: Depot -> Task11 -> Depot
+
+Task Assignments:
+  Task 1: Served by [Tugboat0] at 0.92h
+  Task 2: Served by [Tugboat2] at 1.97h
+  Task 3: Served by [Tugboat0, Tugboat1] at 4.34h [COLLABORATIVE]
+  Task 5: Served by [Tugboat0, Tugboat1] at 7.82h [COLLABORATIVE]
+  Task 7: Served by [Tugboat0] at 9.44h
+  Task 10: Served by [Tugboat0, Tugboat1] at 14.84h [COLLABORATIVE]
+  Task 11: Served by [Tugboat1, Tugboat2, Tugboat3] at 16.62h [COLLABORATIVE]
+  Task 12: Served by [Tugboat0] at 16.98h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 98760.4186842
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0], task_id=1, start_time=0.9216)	spatial_temporal_opportunity_v8k2
+1	AppendTaskOperator(tugboat_ids=[0, 1], task_id=3, start_time=4.3383)	spatial_temporal_opportunity_v8k2
+2	AppendTaskOperator(tugboat_ids=[0, 1], task_id=5, start_time=7.8169)	spatial_temporal_opportunity_v8k2
+3	AppendTaskOperator(tugboat_ids=[0], task_id=7, start_time=9.435000000000002)	spatial_temporal_opportunity_v8k2
+4	AppendTaskOperator(tugboat_ids=[2], task_id=2, start_time=1.97)	spatial_temporal_opportunity_v8k2
+5	AppendTaskOperator(tugboat_ids=[0, 1], task_id=10, start_time=14.843900000000003)	spatial_temporal_opportunity_v8k2
+6	AppendTaskOperator(tugboat_ids=[0], task_id=12, start_time=16.984100000000005)	spatial_temporal_opportunity_v8k2
+7	AppendTaskOperator(tugboat_ids=[1, 2, 3], task_id=11, start_time=16.619500000000006)	spatial_temporal_opportunity_v8k2
+8	None	spatial_temporal_opportunity_v8k2
+9	None	spatial_temporal_opportunity_v8k2
+10	None	spatial_temporal_opportunity_v8k2
+11	None	spatial_temporal_opportunity_v8k2
+12	None	spatial_temporal_opportunity_v8k2
+13	None	spatial_temporal_opportunity_v8k2
+14	None	spatial_temporal_opportunity_v8k2
+15	None	spatial_temporal_opportunity_v8k2

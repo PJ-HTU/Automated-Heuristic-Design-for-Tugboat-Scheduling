@@ -1,0 +1,64 @@
+-data: output\mtrsp\data\test_data\X_30_7_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task11 -> Task23 -> Depot
+  Tugboat 1: Depot -> Task3 -> Task6 -> Task15 -> Task18 -> Task20 -> Task23 -> Depot
+  Tugboat 2: Depot -> Task17 -> Depot
+  Tugboat 3: Depot -> Task9 -> Task28 -> Depot
+  Tugboat 4: Depot -> Task8 -> Task17 -> Task25 -> Depot
+  Tugboat 5: Depot -> Task9 -> Task17 -> Task28 -> Depot
+  Tugboat 6: Depot -> Task8 -> Task12 -> Task28 -> Depot
+
+Task Assignments:
+  Task 3: Served by [Tugboat1] at 1.97h
+  Task 6: Served by [Tugboat1] at 5.18h
+  Task 8: Served by [Tugboat4, Tugboat6] at 5.63h [COLLABORATIVE]
+  Task 9: Served by [Tugboat3, Tugboat5] at 6.37h [COLLABORATIVE]
+  Task 11: Served by [Tugboat0] at 7.83h
+  Task 12: Served by [Tugboat6] at 8.62h
+  Task 15: Served by [Tugboat1] at 10.77h
+  Task 17: Served by [Tugboat2, Tugboat4, Tugboat5] at 12.23h [COLLABORATIVE]
+  Task 18: Served by [Tugboat1] at 13.26h
+  Task 20: Served by [Tugboat1] at 15.79h
+  Task 23: Served by [Tugboat0, Tugboat1] at 18.06h [COLLABORATIVE]
+  Task 25: Served by [Tugboat4] at 18.10h
+  Task 28: Served by [Tugboat3, Tugboat5, Tugboat6] at 20.30h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 214441.4373209
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[3, 5], task_id=9, start_time=6.37)	regret_cluster_assign_k7m2
+1	AppendTaskOperator(tugboat_ids=[4, 6], task_id=8, start_time=5.63)	regret_cluster_assign_k7m2
+2	AppendTaskOperator(tugboat_ids=[2, 4, 5], task_id=17, start_time=12.23)	regret_cluster_assign_k7m2
+3	AppendTaskOperator(tugboat_ids=[6], task_id=12, start_time=8.621)	regret_cluster_assign_k7m2
+4	AppendTaskOperator(tugboat_ids=[3, 5, 6], task_id=28, start_time=20.3)	regret_cluster_assign_k7m2
+5	AppendTaskOperator(tugboat_ids=[4], task_id=25, start_time=18.1)	regret_cluster_assign_k7m2
+6	AppendTaskOperator(tugboat_ids=[1], task_id=3, start_time=1.97)	regret_cluster_assign_k7m2
+7	AppendTaskOperator(tugboat_ids=[1], task_id=6, start_time=5.1827000000000005)	regret_cluster_assign_k7m2
+8	AppendTaskOperator(tugboat_ids=[1], task_id=15, start_time=10.77)	regret_cluster_assign_k7m2
+9	AppendTaskOperator(tugboat_ids=[0], task_id=11, start_time=7.83)	regret_cluster_assign_k7m2
+10	AppendTaskOperator(tugboat_ids=[1], task_id=18, start_time=13.259999999999998)	regret_cluster_assign_k7m2
+11	AppendTaskOperator(tugboat_ids=[1], task_id=20, start_time=15.787999999999998)	regret_cluster_assign_k7m2
+12	AppendTaskOperator(tugboat_ids=[0, 1], task_id=23, start_time=18.062099999999997)	regret_cluster_assign_k7m2
+13	None	regret_cluster_assign_k7m2
+14	None	regret_cluster_assign_k7m2
+15	None	regret_cluster_assign_k7m2
+16	None	regret_cluster_assign_k7m2
+17	None	regret_cluster_assign_k7m2
+18	None	regret_cluster_assign_k7m2
+19	None	regret_cluster_assign_k7m2
+20	None	regret_cluster_assign_k7m2
+21	None	regret_cluster_assign_k7m2
+22	None	regret_cluster_assign_k7m2
+23	None	regret_cluster_assign_k7m2
+24	None	regret_cluster_assign_k7m2
+25	None	regret_cluster_assign_k7m2
+26	None	regret_cluster_assign_k7m2
+27	None	regret_cluster_assign_k7m2
+28	None	regret_cluster_assign_k7m2
+29	None	regret_cluster_assign_k7m2
+30	None	regret_cluster_assign_k7m2

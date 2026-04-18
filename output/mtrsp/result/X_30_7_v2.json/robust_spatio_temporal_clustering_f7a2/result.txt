@@ -1,0 +1,68 @@
+-data: output\mtrsp\data\test_data\X_30_7_v2.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task2 -> Task7 -> Task14 -> Task20 -> Task24 -> Depot
+  Tugboat 1: Depot -> Task2 -> Task8 -> Task16 -> Task21 -> Depot
+  Tugboat 2: Depot -> Task2 -> Task10 -> Task13 -> Task23 -> Depot
+  Tugboat 3: Depot -> Task3 -> Task6 -> Task11 -> Task15 -> Task22 -> Depot
+  Tugboat 4: Depot -> Task3 -> Task6 -> Task11 -> Task15 -> Task22 -> Depot
+  Tugboat 5: Depot -> Task3 -> Task6 -> Task11 -> Task15 -> Task22 -> Depot
+  Tugboat 6: Depot -> Task10 -> Task25 -> Depot
+
+Task Assignments:
+  Task 2: Served by [Tugboat0, Tugboat1, Tugboat2] at 1.93h [COLLABORATIVE]
+  Task 3: Served by [Tugboat3, Tugboat4, Tugboat5] at 2.20h [COLLABORATIVE]
+  Task 6: Served by [Tugboat3, Tugboat4, Tugboat5] at 5.20h [COLLABORATIVE]
+  Task 7: Served by [Tugboat0] at 6.16h
+  Task 8: Served by [Tugboat1] at 6.72h
+  Task 10: Served by [Tugboat2, Tugboat6] at 7.10h [COLLABORATIVE]
+  Task 11: Served by [Tugboat3, Tugboat4, Tugboat5] at 9.21h [COLLABORATIVE]
+  Task 13: Served by [Tugboat2] at 9.62h
+  Task 14: Served by [Tugboat0] at 10.03h
+  Task 15: Served by [Tugboat3, Tugboat4, Tugboat5] at 11.86h [COLLABORATIVE]
+  Task 16: Served by [Tugboat1] at 11.50h
+  Task 20: Served by [Tugboat0] at 14.43h
+  Task 21: Served by [Tugboat1] at 15.17h
+  Task 22: Served by [Tugboat3, Tugboat4, Tugboat5] at 16.44h [COLLABORATIVE]
+  Task 23: Served by [Tugboat2] at 16.63h
+  Task 24: Served by [Tugboat0] at 17.37h
+  Task 25: Served by [Tugboat6] at 18.10h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 194336.2806942
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0, 1, 2], task_id=2, start_time=1.9349)	robust_spatio_temporal_clustering_f7a2
+1	AppendTaskOperator(tugboat_ids=[3, 4, 5], task_id=3, start_time=2.1972)	robust_spatio_temporal_clustering_f7a2
+2	AppendTaskOperator(tugboat_ids=[3, 4, 5], task_id=6, start_time=5.1992)	robust_spatio_temporal_clustering_f7a2
+3	AppendTaskOperator(tugboat_ids=[3, 4, 5], task_id=11, start_time=9.207799999999999)	robust_spatio_temporal_clustering_f7a2
+4	AppendTaskOperator(tugboat_ids=[3, 4, 5], task_id=15, start_time=11.857299999999999)	robust_spatio_temporal_clustering_f7a2
+5	AppendTaskOperator(tugboat_ids=[0], task_id=7, start_time=6.1602)	robust_spatio_temporal_clustering_f7a2
+6	AppendTaskOperator(tugboat_ids=[0], task_id=14, start_time=10.03)	robust_spatio_temporal_clustering_f7a2
+7	AppendTaskOperator(tugboat_ids=[0], task_id=20, start_time=14.43)	robust_spatio_temporal_clustering_f7a2
+8	AppendTaskOperator(tugboat_ids=[0], task_id=24, start_time=17.37)	robust_spatio_temporal_clustering_f7a2
+9	AppendTaskOperator(tugboat_ids=[3, 4, 5], task_id=22, start_time=16.438399999999998)	robust_spatio_temporal_clustering_f7a2
+10	AppendTaskOperator(tugboat_ids=[1], task_id=8, start_time=6.7248)	robust_spatio_temporal_clustering_f7a2
+11	AppendTaskOperator(tugboat_ids=[1], task_id=16, start_time=11.5)	robust_spatio_temporal_clustering_f7a2
+12	AppendTaskOperator(tugboat_ids=[1], task_id=21, start_time=15.17)	robust_spatio_temporal_clustering_f7a2
+13	AppendTaskOperator(tugboat_ids=[2, 6], task_id=10, start_time=7.1)	robust_spatio_temporal_clustering_f7a2
+14	AppendTaskOperator(tugboat_ids=[2], task_id=13, start_time=9.6207)	robust_spatio_temporal_clustering_f7a2
+15	AppendTaskOperator(tugboat_ids=[2], task_id=23, start_time=16.63)	robust_spatio_temporal_clustering_f7a2
+16	AppendTaskOperator(tugboat_ids=[6], task_id=25, start_time=18.1)	robust_spatio_temporal_clustering_f7a2
+17	None	robust_spatio_temporal_clustering_f7a2
+18	None	robust_spatio_temporal_clustering_f7a2
+19	None	robust_spatio_temporal_clustering_f7a2
+20	None	robust_spatio_temporal_clustering_f7a2
+21	None	robust_spatio_temporal_clustering_f7a2
+22	None	robust_spatio_temporal_clustering_f7a2
+23	None	robust_spatio_temporal_clustering_f7a2
+24	None	robust_spatio_temporal_clustering_f7a2
+25	None	robust_spatio_temporal_clustering_f7a2
+26	None	robust_spatio_temporal_clustering_f7a2
+27	None	robust_spatio_temporal_clustering_f7a2
+28	None	robust_spatio_temporal_clustering_f7a2
+29	None	robust_spatio_temporal_clustering_f7a2
+30	None	robust_spatio_temporal_clustering_f7a2

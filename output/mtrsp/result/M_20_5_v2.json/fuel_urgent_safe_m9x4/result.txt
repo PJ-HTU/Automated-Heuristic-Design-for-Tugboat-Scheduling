@@ -1,0 +1,42 @@
+-data: output\mtrsp\data\test_data\M_20_5_v2.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task16 -> Task17 -> Depot
+  Tugboat 1: Depot -> Task17 -> Depot
+  Tugboat 2: Depot -> Task17 -> Depot
+  Tugboat 3: Depot -> Task17 -> Depot
+  Tugboat 4: Depot -> Task18 -> Depot
+
+Task Assignments:
+  Task 16: Served by [Tugboat0] at 17.00h
+  Task 17: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 20.08h [COLLABORATIVE]
+  Task 18: Served by [Tugboat4] at 19.20h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 183676.0566383
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[4], task_id=18, start_time=19.2)	fuel_urgent_safe_m9x4
+1	AppendTaskOperator(tugboat_ids=[0], task_id=16, start_time=17.0)	fuel_urgent_safe_m9x4
+2	AppendTaskOperator(tugboat_ids=[0, 1, 2, 3], task_id=17, start_time=20.0784)	fuel_urgent_safe_m9x4
+3	None	fuel_urgent_safe_m9x4
+4	None	fuel_urgent_safe_m9x4
+5	None	fuel_urgent_safe_m9x4
+6	None	fuel_urgent_safe_m9x4
+7	None	fuel_urgent_safe_m9x4
+8	None	fuel_urgent_safe_m9x4
+9	None	fuel_urgent_safe_m9x4
+10	None	fuel_urgent_safe_m9x4
+11	None	fuel_urgent_safe_m9x4
+12	None	fuel_urgent_safe_m9x4
+13	None	fuel_urgent_safe_m9x4
+14	None	fuel_urgent_safe_m9x4
+15	None	fuel_urgent_safe_m9x4
+16	None	fuel_urgent_safe_m9x4
+17	None	fuel_urgent_safe_m9x4
+18	None	fuel_urgent_safe_m9x4
+19	None	fuel_urgent_safe_m9x4
+20	None	fuel_urgent_safe_m9x4

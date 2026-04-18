@@ -1,0 +1,38 @@
+-data: output\mtrsp\data\test_data\X_15_4_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task6 -> Task12 -> Depot
+  Tugboat 1: Depot -> Task11 -> Task15 -> Depot
+  Tugboat 2: Depot -> Task11 -> Task14 -> Depot
+  Tugboat 3: Depot -> Task6 -> Task12 -> Depot
+
+Task Assignments:
+  Task 6: Served by [Tugboat0, Tugboat3] at 7.83h [COLLABORATIVE]
+  Task 11: Served by [Tugboat1, Tugboat2] at 15.17h [COLLABORATIVE]
+  Task 12: Served by [Tugboat0, Tugboat3] at 16.63h [COLLABORATIVE]
+  Task 14: Served by [Tugboat2] at 19.57h
+  Task 15: Served by [Tugboat1] at 21.03h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 116415.7547975
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[1, 2], task_id=11, start_time=15.17)	spatio_temporal_bottleneck_matching_v9p2
+1	AppendTaskOperator(tugboat_ids=[0, 3], task_id=6, start_time=7.83)	spatio_temporal_bottleneck_matching_v9p2
+2	AppendTaskOperator(tugboat_ids=[2], task_id=14, start_time=19.57)	spatio_temporal_bottleneck_matching_v9p2
+3	AppendTaskOperator(tugboat_ids=[0, 3], task_id=12, start_time=16.63)	spatio_temporal_bottleneck_matching_v9p2
+4	AppendTaskOperator(tugboat_ids=[1], task_id=15, start_time=21.03)	spatio_temporal_bottleneck_matching_v9p2
+5	None	spatio_temporal_bottleneck_matching_v9p2
+6	None	spatio_temporal_bottleneck_matching_v9p2
+7	None	spatio_temporal_bottleneck_matching_v9p2
+8	None	spatio_temporal_bottleneck_matching_v9p2
+9	None	spatio_temporal_bottleneck_matching_v9p2
+10	None	spatio_temporal_bottleneck_matching_v9p2
+11	None	spatio_temporal_bottleneck_matching_v9p2
+12	None	spatio_temporal_bottleneck_matching_v9p2
+13	None	spatio_temporal_bottleneck_matching_v9p2
+14	None	spatio_temporal_bottleneck_matching_v9p2
+15	None	spatio_temporal_bottleneck_matching_v9p2

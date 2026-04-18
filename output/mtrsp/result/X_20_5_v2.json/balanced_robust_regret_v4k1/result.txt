@@ -1,0 +1,44 @@
+-data: output\mtrsp\data\test_data\X_20_5_v2.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task13 -> Task18 -> Depot
+  Tugboat 1: Depot -> Task13 -> Task17 -> Depot
+  Tugboat 2: Depot -> Task7 -> Task13 -> Task18 -> Depot
+  Tugboat 3: Depot -> Task7 -> Task14 -> Task18 -> Depot
+  Tugboat 4: Depot -> Task7 -> Task14 -> Task17 -> Depot
+
+Task Assignments:
+  Task 7: Served by [Tugboat2, Tugboat3, Tugboat4] at 7.10h [COLLABORATIVE]
+  Task 13: Served by [Tugboat0, Tugboat1, Tugboat2] at 13.70h [COLLABORATIVE]
+  Task 14: Served by [Tugboat3, Tugboat4] at 14.80h [COLLABORATIVE]
+  Task 17: Served by [Tugboat1, Tugboat4] at 18.13h [COLLABORATIVE]
+  Task 18: Served by [Tugboat0, Tugboat2, Tugboat3] at 19.27h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 184744.1673691
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[2, 3, 4], task_id=7, start_time=7.1)	balanced_robust_regret_v4k1
+1	AppendTaskOperator(tugboat_ids=[0, 1, 2], task_id=13, start_time=13.7)	balanced_robust_regret_v4k1
+2	AppendTaskOperator(tugboat_ids=[3, 4], task_id=14, start_time=14.8)	balanced_robust_regret_v4k1
+3	AppendTaskOperator(tugboat_ids=[1, 4], task_id=17, start_time=18.13)	balanced_robust_regret_v4k1
+4	AppendTaskOperator(tugboat_ids=[0, 2, 3], task_id=18, start_time=19.268900000000002)	balanced_robust_regret_v4k1
+5	None	balanced_robust_regret_v4k1
+6	None	balanced_robust_regret_v4k1
+7	None	balanced_robust_regret_v4k1
+8	None	balanced_robust_regret_v4k1
+9	None	balanced_robust_regret_v4k1
+10	None	balanced_robust_regret_v4k1
+11	None	balanced_robust_regret_v4k1
+12	None	balanced_robust_regret_v4k1
+13	None	balanced_robust_regret_v4k1
+14	None	balanced_robust_regret_v4k1
+15	None	balanced_robust_regret_v4k1
+16	None	balanced_robust_regret_v4k1
+17	None	balanced_robust_regret_v4k1
+18	None	balanced_robust_regret_v4k1
+19	None	balanced_robust_regret_v4k1
+20	None	balanced_robust_regret_v4k1

@@ -1,0 +1,66 @@
+-data: src\problems\mtrsp_vs\instances_model2_vs\VS_X_40_10_v3.json
+-current_solution:
+MTRSP-VS Solution:
+================================================================================
+Tugboat Routes (with transit speeds):
+  Tugboat 0: Depot -[Fast]-> Task3 -[Medium]-> Task14 -[Medium]-> Depot
+  Tugboat 1: Depot -[Fast]-> Task3 -[Medium]-> Task14 -[Medium]-> Depot
+  Tugboat 2: Depot -[Fast]-> Task3 -[Medium]-> Task14 -[Medium]-> Depot
+  Tugboat 3: Not used
+  Tugboat 4: Not used
+  Tugboat 5: Not used
+  Tugboat 6: Not used
+  Tugboat 7: Not used
+  Tugboat 8: Not used
+  Tugboat 9: Not used
+
+Task Assignments (with service speeds and start times):
+  Task 3: [Tugboat0, Tugboat1, Tugboat2] at 1.60h, Service Speed: Medium [COLLABORATIVE]
+  Task 14: [Tugboat0, Tugboat1, Tugboat2] at 7.65h, Service Speed: Medium [COLLABORATIVE]
+================================================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 3815034.4532305617
+-trajectory:
+operation_id	operator	heuristic
+0	InsertTaskOperator(tugboat_ids=[0, 1, 2], positions=[0, 0, 0], transit_speeds_to=[0, 0, 0], transit_speeds_from=[1, 1, 1], task_id=14, start_time=7.65, service_speed=1)	slack_prioritized_collaborative_insertion_r4t1
+1	InsertTaskOperator(tugboat_ids=[0, 1, 2], positions=[0, 0, 0], transit_speeds_to=[2, 2, 2], transit_speeds_from=[1, 1, 1], task_id=3, start_time=1.6, service_speed=1)	slack_prioritized_collaborative_insertion_r4t1
+2	None	slack_prioritized_collaborative_insertion_r4t1
+3	None	slack_prioritized_collaborative_insertion_r4t1
+4	None	slack_prioritized_collaborative_insertion_r4t1
+5	None	slack_prioritized_collaborative_insertion_r4t1
+6	None	slack_prioritized_collaborative_insertion_r4t1
+7	None	slack_prioritized_collaborative_insertion_r4t1
+8	None	slack_prioritized_collaborative_insertion_r4t1
+9	None	slack_prioritized_collaborative_insertion_r4t1
+10	None	slack_prioritized_collaborative_insertion_r4t1
+11	None	slack_prioritized_collaborative_insertion_r4t1
+12	None	slack_prioritized_collaborative_insertion_r4t1
+13	None	slack_prioritized_collaborative_insertion_r4t1
+14	None	slack_prioritized_collaborative_insertion_r4t1
+15	None	slack_prioritized_collaborative_insertion_r4t1
+16	None	slack_prioritized_collaborative_insertion_r4t1
+17	None	slack_prioritized_collaborative_insertion_r4t1
+18	None	slack_prioritized_collaborative_insertion_r4t1
+19	None	slack_prioritized_collaborative_insertion_r4t1
+20	None	slack_prioritized_collaborative_insertion_r4t1
+21	None	slack_prioritized_collaborative_insertion_r4t1
+22	None	slack_prioritized_collaborative_insertion_r4t1
+23	None	slack_prioritized_collaborative_insertion_r4t1
+24	None	slack_prioritized_collaborative_insertion_r4t1
+25	None	slack_prioritized_collaborative_insertion_r4t1
+26	None	slack_prioritized_collaborative_insertion_r4t1
+27	None	slack_prioritized_collaborative_insertion_r4t1
+28	None	slack_prioritized_collaborative_insertion_r4t1
+29	None	slack_prioritized_collaborative_insertion_r4t1
+30	None	slack_prioritized_collaborative_insertion_r4t1
+31	None	slack_prioritized_collaborative_insertion_r4t1
+32	None	slack_prioritized_collaborative_insertion_r4t1
+33	None	slack_prioritized_collaborative_insertion_r4t1
+34	None	slack_prioritized_collaborative_insertion_r4t1
+35	None	slack_prioritized_collaborative_insertion_r4t1
+36	None	slack_prioritized_collaborative_insertion_r4t1
+37	None	slack_prioritized_collaborative_insertion_r4t1
+38	None	slack_prioritized_collaborative_insertion_r4t1
+39	None	slack_prioritized_collaborative_insertion_r4t1
+40	None	slack_prioritized_collaborative_insertion_r4t1

@@ -1,0 +1,65 @@
+-data: output\mtrsp\data\test_data\X_30_7_v2.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task4 -> Task9 -> Task13 -> Task30 -> Depot
+  Tugboat 1: Depot -> Task4 -> Task9 -> Task14 -> Task23 -> Depot
+  Tugboat 2: Depot -> Task9 -> Task30 -> Depot
+  Tugboat 3: Depot -> Task7 -> Task20 -> Task24 -> Task28 -> Depot
+  Tugboat 4: Depot -> Task30 -> Depot
+  Tugboat 5: Depot -> Task16 -> Task21 -> Depot
+  Tugboat 6: Depot -> Task8 -> Task27 -> Depot
+
+Task Assignments:
+  Task 4: Served by [Tugboat0, Tugboat1] at 2.70h [COLLABORATIVE]
+  Task 7: Served by [Tugboat3] at 4.90h
+  Task 8: Served by [Tugboat6] at 5.63h
+  Task 9: Served by [Tugboat0, Tugboat1, Tugboat2] at 6.37h [COLLABORATIVE]
+  Task 13: Served by [Tugboat0] at 9.44h
+  Task 14: Served by [Tugboat1] at 10.03h
+  Task 16: Served by [Tugboat5] at 11.50h
+  Task 20: Served by [Tugboat3] at 14.43h
+  Task 21: Served by [Tugboat5] at 15.17h
+  Task 23: Served by [Tugboat1] at 16.63h
+  Task 24: Served by [Tugboat3] at 17.37h
+  Task 27: Served by [Tugboat6] at 19.57h
+  Task 28: Served by [Tugboat3] at 21.22h
+  Task 30: Served by [Tugboat0, Tugboat2, Tugboat4] at 20.80h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 197456.8869722
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0, 1], task_id=4, start_time=2.7)	hybrid_dynamic_affinity_k9p3
+1	AppendTaskOperator(tugboat_ids=[0, 1, 2], task_id=9, start_time=6.37)	hybrid_dynamic_affinity_k9p3
+2	AppendTaskOperator(tugboat_ids=[3], task_id=7, start_time=4.9)	hybrid_dynamic_affinity_k9p3
+3	AppendTaskOperator(tugboat_ids=[3], task_id=20, start_time=14.43)	hybrid_dynamic_affinity_k9p3
+4	AppendTaskOperator(tugboat_ids=[1], task_id=14, start_time=10.03)	hybrid_dynamic_affinity_k9p3
+5	AppendTaskOperator(tugboat_ids=[0], task_id=13, start_time=9.4351)	hybrid_dynamic_affinity_k9p3
+6	AppendTaskOperator(tugboat_ids=[6], task_id=8, start_time=5.63)	hybrid_dynamic_affinity_k9p3
+7	AppendTaskOperator(tugboat_ids=[6], task_id=27, start_time=19.57)	hybrid_dynamic_affinity_k9p3
+8	AppendTaskOperator(tugboat_ids=[5], task_id=16, start_time=11.5)	hybrid_dynamic_affinity_k9p3
+9	AppendTaskOperator(tugboat_ids=[5], task_id=21, start_time=15.17)	hybrid_dynamic_affinity_k9p3
+10	AppendTaskOperator(tugboat_ids=[0, 2, 4], task_id=30, start_time=20.8)	hybrid_dynamic_affinity_k9p3
+11	AppendTaskOperator(tugboat_ids=[3], task_id=24, start_time=17.37)	hybrid_dynamic_affinity_k9p3
+12	AppendTaskOperator(tugboat_ids=[1], task_id=23, start_time=16.63)	hybrid_dynamic_affinity_k9p3
+13	AppendTaskOperator(tugboat_ids=[3], task_id=28, start_time=21.2211)	hybrid_dynamic_affinity_k9p3
+14	None	hybrid_dynamic_affinity_k9p3
+15	None	hybrid_dynamic_affinity_k9p3
+16	None	hybrid_dynamic_affinity_k9p3
+17	None	hybrid_dynamic_affinity_k9p3
+18	None	hybrid_dynamic_affinity_k9p3
+19	None	hybrid_dynamic_affinity_k9p3
+20	None	hybrid_dynamic_affinity_k9p3
+21	None	hybrid_dynamic_affinity_k9p3
+22	None	hybrid_dynamic_affinity_k9p3
+23	None	hybrid_dynamic_affinity_k9p3
+24	None	hybrid_dynamic_affinity_k9p3
+25	None	hybrid_dynamic_affinity_k9p3
+26	None	hybrid_dynamic_affinity_k9p3
+27	None	hybrid_dynamic_affinity_k9p3
+28	None	hybrid_dynamic_affinity_k9p3
+29	None	hybrid_dynamic_affinity_k9p3
+30	None	hybrid_dynamic_affinity_k9p3

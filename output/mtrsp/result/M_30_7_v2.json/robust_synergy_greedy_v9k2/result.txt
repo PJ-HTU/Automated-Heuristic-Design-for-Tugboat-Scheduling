@@ -1,0 +1,77 @@
+-data: output\mtrsp\data\test_data\M_30_7_v2.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task3 -> Task6 -> Task9 -> Task16 -> Task21 -> Task26 -> Depot
+  Tugboat 1: Depot -> Task4 -> Task14 -> Task19 -> Task30 -> Depot
+  Tugboat 2: Depot -> Task1 -> Task6 -> Task8 -> Task13 -> Task17 -> Task20 -> Task22 -> Depot
+  Tugboat 3: Depot -> Task4 -> Task15 -> Task18 -> Task23 -> Depot
+  Tugboat 4: Depot -> Task1 -> Task4 -> Task11 -> Task16 -> Task19 -> Task25 -> Depot
+  Tugboat 5: Depot -> Task1 -> Task4 -> Task12 -> Task16 -> Task19 -> Task29 -> Depot
+  Tugboat 6: Depot -> Task2 -> Task5 -> Task9 -> Task15 -> Task16 -> Task19 -> Task27 -> Depot
+
+Task Assignments:
+  Task 1: Served by [Tugboat2, Tugboat4, Tugboat5] at 1.45h [COLLABORATIVE]
+  Task 2: Served by [Tugboat6] at 2.22h
+  Task 3: Served by [Tugboat0] at 1.97h
+  Task 4: Served by [Tugboat1, Tugboat3, Tugboat4, Tugboat5] at 4.81h [COLLABORATIVE]
+  Task 5: Served by [Tugboat6] at 4.37h
+  Task 6: Served by [Tugboat0, Tugboat2] at 5.03h [COLLABORATIVE]
+  Task 8: Served by [Tugboat2] at 6.84h
+  Task 9: Served by [Tugboat0, Tugboat6] at 8.79h [COLLABORATIVE]
+  Task 11: Served by [Tugboat4] at 8.77h
+  Task 12: Served by [Tugboat5] at 8.57h
+  Task 13: Served by [Tugboat2] at 9.30h
+  Task 14: Served by [Tugboat1] at 10.03h
+  Task 15: Served by [Tugboat3, Tugboat6] at 11.97h [COLLABORATIVE]
+  Task 16: Served by [Tugboat0, Tugboat4, Tugboat5, Tugboat6] at 13.40h [COLLABORATIVE]
+  Task 17: Served by [Tugboat2] at 12.23h
+  Task 18: Served by [Tugboat3] at 14.54h
+  Task 19: Served by [Tugboat1, Tugboat4, Tugboat5, Tugboat6] at 15.47h [COLLABORATIVE]
+  Task 20: Served by [Tugboat2] at 14.90h
+  Task 21: Served by [Tugboat0] at 16.45h
+  Task 22: Served by [Tugboat2] at 17.60h
+  Task 23: Served by [Tugboat3] at 16.97h
+  Task 25: Served by [Tugboat4] at 18.10h
+  Task 26: Served by [Tugboat0] at 18.83h
+  Task 27: Served by [Tugboat6] at 19.57h
+  Task 29: Served by [Tugboat5] at 21.03h
+  Task 30: Served by [Tugboat1] at 21.65h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 109195.6744205
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[2, 4, 5], task_id=1, start_time=1.4456)	robust_synergy_greedy_v9k2
+1	AppendTaskOperator(tugboat_ids=[6], task_id=2, start_time=2.2169)	robust_synergy_greedy_v9k2
+2	AppendTaskOperator(tugboat_ids=[0], task_id=3, start_time=1.97)	robust_synergy_greedy_v9k2
+3	AppendTaskOperator(tugboat_ids=[1, 3, 4, 5], task_id=4, start_time=4.8118)	robust_synergy_greedy_v9k2
+4	AppendTaskOperator(tugboat_ids=[6], task_id=5, start_time=4.369)	robust_synergy_greedy_v9k2
+5	AppendTaskOperator(tugboat_ids=[0, 2], task_id=6, start_time=5.0282)	robust_synergy_greedy_v9k2
+6	AppendTaskOperator(tugboat_ids=[2], task_id=8, start_time=6.8433)	robust_synergy_greedy_v9k2
+7	AppendTaskOperator(tugboat_ids=[0, 6], task_id=9, start_time=8.7872)	robust_synergy_greedy_v9k2
+8	AppendTaskOperator(tugboat_ids=[4], task_id=11, start_time=8.7669)	robust_synergy_greedy_v9k2
+9	AppendTaskOperator(tugboat_ids=[5], task_id=12, start_time=8.57)	robust_synergy_greedy_v9k2
+10	AppendTaskOperator(tugboat_ids=[2], task_id=13, start_time=9.3)	robust_synergy_greedy_v9k2
+11	AppendTaskOperator(tugboat_ids=[1], task_id=14, start_time=10.03)	robust_synergy_greedy_v9k2
+12	AppendTaskOperator(tugboat_ids=[3, 6], task_id=15, start_time=11.9664)	robust_synergy_greedy_v9k2
+13	AppendTaskOperator(tugboat_ids=[0, 4, 5, 6], task_id=16, start_time=13.404200000000001)	robust_synergy_greedy_v9k2
+14	AppendTaskOperator(tugboat_ids=[2], task_id=17, start_time=12.23)	robust_synergy_greedy_v9k2
+15	AppendTaskOperator(tugboat_ids=[3], task_id=18, start_time=14.544500000000001)	robust_synergy_greedy_v9k2
+16	AppendTaskOperator(tugboat_ids=[1, 4, 5, 6], task_id=19, start_time=15.470300000000002)	robust_synergy_greedy_v9k2
+17	AppendTaskOperator(tugboat_ids=[2], task_id=20, start_time=14.9037)	robust_synergy_greedy_v9k2
+18	AppendTaskOperator(tugboat_ids=[0], task_id=21, start_time=16.448400000000003)	robust_synergy_greedy_v9k2
+19	AppendTaskOperator(tugboat_ids=[2], task_id=22, start_time=17.5987)	robust_synergy_greedy_v9k2
+20	AppendTaskOperator(tugboat_ids=[3], task_id=23, start_time=16.9696)	robust_synergy_greedy_v9k2
+21	AppendTaskOperator(tugboat_ids=[4], task_id=25, start_time=18.1)	robust_synergy_greedy_v9k2
+22	AppendTaskOperator(tugboat_ids=[0], task_id=26, start_time=18.83)	robust_synergy_greedy_v9k2
+23	AppendTaskOperator(tugboat_ids=[5], task_id=29, start_time=21.03)	robust_synergy_greedy_v9k2
+24	AppendTaskOperator(tugboat_ids=[6], task_id=27, start_time=19.57)	robust_synergy_greedy_v9k2
+25	AppendTaskOperator(tugboat_ids=[1], task_id=30, start_time=21.65)	robust_synergy_greedy_v9k2
+26	None	robust_synergy_greedy_v9k2
+27	None	robust_synergy_greedy_v9k2
+28	None	robust_synergy_greedy_v9k2
+29	None	robust_synergy_greedy_v9k2
+30	None	robust_synergy_greedy_v9k2

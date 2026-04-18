@@ -1,0 +1,38 @@
+-data: output\mtrsp\data\test_data\M_15_4_v2.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task13 -> Depot
+  Tugboat 1: Depot -> Task13 -> Depot
+  Tugboat 2: Depot -> Task2 -> Task7 -> Task14 -> Depot
+  Tugboat 3: Depot -> Task12 -> Task13 -> Depot
+
+Task Assignments:
+  Task 2: Served by [Tugboat2] at 1.97h
+  Task 7: Served by [Tugboat2] at 9.30h
+  Task 12: Served by [Tugboat3] at 16.63h
+  Task 13: Served by [Tugboat0, Tugboat1, Tugboat3] at 18.90h [COLLABORATIVE]
+  Task 14: Served by [Tugboat2] at 19.57h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 114204.4482424
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[3], task_id=12, start_time=16.63)	adaptive_fuel_aware_k9m2
+1	AppendTaskOperator(tugboat_ids=[2], task_id=2, start_time=1.97)	adaptive_fuel_aware_k9m2
+2	AppendTaskOperator(tugboat_ids=[0, 1, 3], task_id=13, start_time=18.8975)	adaptive_fuel_aware_k9m2
+3	AppendTaskOperator(tugboat_ids=[2], task_id=7, start_time=9.3)	adaptive_fuel_aware_k9m2
+4	AppendTaskOperator(tugboat_ids=[2], task_id=14, start_time=19.57)	adaptive_fuel_aware_k9m2
+5	None	adaptive_fuel_aware_k9m2
+6	None	adaptive_fuel_aware_k9m2
+7	None	adaptive_fuel_aware_k9m2
+8	None	adaptive_fuel_aware_k9m2
+9	None	adaptive_fuel_aware_k9m2
+10	None	adaptive_fuel_aware_k9m2
+11	None	adaptive_fuel_aware_k9m2
+12	None	adaptive_fuel_aware_k9m2
+13	None	adaptive_fuel_aware_k9m2
+14	None	adaptive_fuel_aware_k9m2
+15	None	adaptive_fuel_aware_k9m2

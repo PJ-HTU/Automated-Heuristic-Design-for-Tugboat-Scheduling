@@ -1,0 +1,41 @@
+-data: output\mtrsp\data\test_data\M_15_4_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task7 -> Task15 -> Depot
+  Tugboat 1: Depot -> Task3 -> Task15 -> Depot
+  Tugboat 2: Depot -> Task5 -> Task9 -> Task11 -> Task15 -> Depot
+  Tugboat 3: Depot -> Task12 -> Task14 -> Depot
+
+Task Assignments:
+  Task 3: Served by [Tugboat1] at 3.43h
+  Task 5: Served by [Tugboat2] at 6.37h
+  Task 7: Served by [Tugboat0] at 9.30h
+  Task 9: Served by [Tugboat2] at 12.23h
+  Task 11: Served by [Tugboat2] at 15.17h
+  Task 12: Served by [Tugboat3] at 16.63h
+  Task 14: Served by [Tugboat3] at 19.57h
+  Task 15: Served by [Tugboat0, Tugboat1, Tugboat2] at 21.03h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 88323.6386142
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[3], task_id=12, start_time=16.63)	spatio_temporal_entropy_assisted_matching_v3k8
+1	AppendTaskOperator(tugboat_ids=[2], task_id=5, start_time=6.37)	spatio_temporal_entropy_assisted_matching_v3k8
+2	AppendTaskOperator(tugboat_ids=[0], task_id=7, start_time=9.3)	spatio_temporal_entropy_assisted_matching_v3k8
+3	AppendTaskOperator(tugboat_ids=[2], task_id=9, start_time=12.23)	spatio_temporal_entropy_assisted_matching_v3k8
+4	AppendTaskOperator(tugboat_ids=[1], task_id=3, start_time=3.43)	spatio_temporal_entropy_assisted_matching_v3k8
+5	AppendTaskOperator(tugboat_ids=[3], task_id=14, start_time=19.57)	spatio_temporal_entropy_assisted_matching_v3k8
+6	AppendTaskOperator(tugboat_ids=[2], task_id=11, start_time=15.17)	spatio_temporal_entropy_assisted_matching_v3k8
+7	AppendTaskOperator(tugboat_ids=[0, 1, 2], task_id=15, start_time=21.03)	spatio_temporal_entropy_assisted_matching_v3k8
+8	None	spatio_temporal_entropy_assisted_matching_v3k8
+9	None	spatio_temporal_entropy_assisted_matching_v3k8
+10	None	spatio_temporal_entropy_assisted_matching_v3k8
+11	None	spatio_temporal_entropy_assisted_matching_v3k8
+12	None	spatio_temporal_entropy_assisted_matching_v3k8
+13	None	spatio_temporal_entropy_assisted_matching_v3k8
+14	None	spatio_temporal_entropy_assisted_matching_v3k8
+15	None	spatio_temporal_entropy_assisted_matching_v3k8

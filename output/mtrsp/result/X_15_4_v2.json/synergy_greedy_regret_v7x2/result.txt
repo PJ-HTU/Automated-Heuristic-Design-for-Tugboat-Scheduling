@@ -1,0 +1,36 @@
+-data: output\mtrsp\data\test_data\X_15_4_v2.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task11 -> Task15 -> Depot
+  Tugboat 1: Depot -> Task11 -> Depot
+  Tugboat 2: Depot -> Task11 -> Task14 -> Depot
+  Tugboat 3: Depot -> Task14 -> Depot
+
+Task Assignments:
+  Task 11: Served by [Tugboat0, Tugboat1, Tugboat2] at 15.17h [COLLABORATIVE]
+  Task 14: Served by [Tugboat2, Tugboat3] at 19.98h [COLLABORATIVE]
+  Task 15: Served by [Tugboat0] at 21.03h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 135809.7671181
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0, 1, 2], task_id=11, start_time=15.17)	synergy_greedy_regret_v7x2
+1	AppendTaskOperator(tugboat_ids=[2, 3], task_id=14, start_time=19.978700000000003)	synergy_greedy_regret_v7x2
+2	AppendTaskOperator(tugboat_ids=[0], task_id=15, start_time=21.03)	synergy_greedy_regret_v7x2
+3	None	synergy_greedy_regret_v7x2
+4	None	synergy_greedy_regret_v7x2
+5	None	synergy_greedy_regret_v7x2
+6	None	synergy_greedy_regret_v7x2
+7	None	synergy_greedy_regret_v7x2
+8	None	synergy_greedy_regret_v7x2
+9	None	synergy_greedy_regret_v7x2
+10	None	synergy_greedy_regret_v7x2
+11	None	synergy_greedy_regret_v7x2
+12	None	synergy_greedy_regret_v7x2
+13	None	synergy_greedy_regret_v7x2
+14	None	synergy_greedy_regret_v7x2
+15	None	synergy_greedy_regret_v7x2

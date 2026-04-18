@@ -1,0 +1,48 @@
+-data: output\mtrsp\data\test_data\X_20_5_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task3 -> Task5 -> Task9 -> Task14 -> Task16 -> Depot
+  Tugboat 1: Depot -> Task15 -> Depot
+  Tugboat 2: Depot -> Task3 -> Task5 -> Task10 -> Task14 -> Task16 -> Depot
+  Tugboat 3: Depot -> Task1 -> Task20 -> Depot
+  Tugboat 4: Depot -> Task1 -> Task20 -> Depot
+
+Task Assignments:
+  Task 1: Served by [Tugboat3, Tugboat4] at 1.62h [COLLABORATIVE]
+  Task 3: Served by [Tugboat0, Tugboat2] at 2.70h [COLLABORATIVE]
+  Task 5: Served by [Tugboat0, Tugboat2] at 5.32h [COLLABORATIVE]
+  Task 9: Served by [Tugboat0] at 9.35h
+  Task 10: Served by [Tugboat2] at 10.40h
+  Task 14: Served by [Tugboat0, Tugboat2] at 14.80h [COLLABORATIVE]
+  Task 15: Served by [Tugboat1] at 15.90h
+  Task 16: Served by [Tugboat0, Tugboat2] at 18.19h [COLLABORATIVE]
+  Task 20: Served by [Tugboat3, Tugboat4] at 20.64h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 149288.0314644
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[3, 4], task_id=1, start_time=1.6192)	temporal_bottleneck_fleet_sync_r8k2
+1	AppendTaskOperator(tugboat_ids=[3, 4], task_id=20, start_time=20.64)	temporal_bottleneck_fleet_sync_r8k2
+2	AppendTaskOperator(tugboat_ids=[1], task_id=15, start_time=15.9)	temporal_bottleneck_fleet_sync_r8k2
+3	AppendTaskOperator(tugboat_ids=[0, 2], task_id=3, start_time=2.7)	temporal_bottleneck_fleet_sync_r8k2
+4	AppendTaskOperator(tugboat_ids=[0, 2], task_id=5, start_time=5.3165000000000004)	temporal_bottleneck_fleet_sync_r8k2
+5	AppendTaskOperator(tugboat_ids=[0], task_id=9, start_time=9.351)	temporal_bottleneck_fleet_sync_r8k2
+6	AppendTaskOperator(tugboat_ids=[2], task_id=10, start_time=10.4)	temporal_bottleneck_fleet_sync_r8k2
+7	AppendTaskOperator(tugboat_ids=[0, 2], task_id=14, start_time=14.8)	temporal_bottleneck_fleet_sync_r8k2
+8	AppendTaskOperator(tugboat_ids=[0, 2], task_id=16, start_time=18.194000000000003)	temporal_bottleneck_fleet_sync_r8k2
+9	None	temporal_bottleneck_fleet_sync_r8k2
+10	None	temporal_bottleneck_fleet_sync_r8k2
+11	None	temporal_bottleneck_fleet_sync_r8k2
+12	None	temporal_bottleneck_fleet_sync_r8k2
+13	None	temporal_bottleneck_fleet_sync_r8k2
+14	None	temporal_bottleneck_fleet_sync_r8k2
+15	None	temporal_bottleneck_fleet_sync_r8k2
+16	None	temporal_bottleneck_fleet_sync_r8k2
+17	None	temporal_bottleneck_fleet_sync_r8k2
+18	None	temporal_bottleneck_fleet_sync_r8k2
+19	None	temporal_bottleneck_fleet_sync_r8k2
+20	None	temporal_bottleneck_fleet_sync_r8k2

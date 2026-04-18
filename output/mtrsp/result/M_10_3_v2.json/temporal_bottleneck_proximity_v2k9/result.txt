@@ -1,0 +1,32 @@
+-data: output\mtrsp\data\test_data\M_10_3_v2.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task2 -> Task5 -> Task6 -> Task8 -> Depot
+  Tugboat 1: Depot -> Task10 -> Depot
+  Tugboat 2: Depot -> Task10 -> Depot
+
+Task Assignments:
+  Task 2: Served by [Tugboat0] at 2.70h
+  Task 5: Served by [Tugboat0] at 9.30h
+  Task 6: Served by [Tugboat0] at 12.21h
+  Task 8: Served by [Tugboat0] at 16.33h
+  Task 10: Served by [Tugboat1, Tugboat2] at 20.30h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 60963.446664999996
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[1, 2], task_id=10, start_time=20.3)	temporal_bottleneck_proximity_v2k9
+1	AppendTaskOperator(tugboat_ids=[0], task_id=2, start_time=2.7)	temporal_bottleneck_proximity_v2k9
+2	AppendTaskOperator(tugboat_ids=[0], task_id=5, start_time=9.3)	temporal_bottleneck_proximity_v2k9
+3	AppendTaskOperator(tugboat_ids=[0], task_id=6, start_time=12.2063)	temporal_bottleneck_proximity_v2k9
+4	AppendTaskOperator(tugboat_ids=[0], task_id=8, start_time=16.3307)	temporal_bottleneck_proximity_v2k9
+5	None	temporal_bottleneck_proximity_v2k9
+6	None	temporal_bottleneck_proximity_v2k9
+7	None	temporal_bottleneck_proximity_v2k9
+8	None	temporal_bottleneck_proximity_v2k9
+9	None	temporal_bottleneck_proximity_v2k9
+10	None	temporal_bottleneck_proximity_v2k9

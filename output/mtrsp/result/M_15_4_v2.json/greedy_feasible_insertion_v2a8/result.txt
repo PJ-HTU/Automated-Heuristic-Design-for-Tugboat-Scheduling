@@ -1,0 +1,39 @@
+-data: output\mtrsp\data\test_data\M_15_4_v2.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task7 -> Task10 -> Task11 -> Task13 -> Depot
+  Tugboat 1: Depot -> Task4 -> Task10 -> Task11 -> Task13 -> Depot
+  Tugboat 2: Depot -> Task4 -> Task10 -> Task13 -> Depot
+  Tugboat 3: Depot -> Task14 -> Depot
+
+Task Assignments:
+  Task 4: Served by [Tugboat1, Tugboat2] at 4.90h [COLLABORATIVE]
+  Task 7: Served by [Tugboat0] at 9.30h
+  Task 10: Served by [Tugboat0, Tugboat1, Tugboat2] at 13.70h [COLLABORATIVE]
+  Task 11: Served by [Tugboat0, Tugboat1] at 16.63h [COLLABORATIVE]
+  Task 13: Served by [Tugboat0, Tugboat1, Tugboat2] at 19.82h [COLLABORATIVE]
+  Task 14: Served by [Tugboat3] at 19.57h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 113491.8776106
+-trajectory:
+operation_id	operator	heuristic
+0	InsertTaskOperator(tugboat_ids=[3], positions=[0], task_id=14, start_time=19.57)	greedy_feasible_insertion_v2a8
+1	InsertTaskOperator(tugboat_ids=[0], positions=[0], task_id=7, start_time=9.3)	greedy_feasible_insertion_v2a8
+2	InsertTaskOperator(tugboat_ids=[1, 2], positions=[0, 0], task_id=4, start_time=4.9)	greedy_feasible_insertion_v2a8
+3	InsertTaskOperator(tugboat_ids=[0, 1, 2], positions=[1, 1, 1], task_id=10, start_time=13.7)	greedy_feasible_insertion_v2a8
+4	InsertTaskOperator(tugboat_ids=[0, 1], positions=[2, 2], task_id=11, start_time=16.6338)	greedy_feasible_insertion_v2a8
+5	InsertTaskOperator(tugboat_ids=[0, 1, 2], positions=[3, 3, 2], task_id=13, start_time=19.8176)	greedy_feasible_insertion_v2a8
+6	None	greedy_feasible_insertion_v2a8
+7	None	greedy_feasible_insertion_v2a8
+8	None	greedy_feasible_insertion_v2a8
+9	None	greedy_feasible_insertion_v2a8
+10	None	greedy_feasible_insertion_v2a8
+11	None	greedy_feasible_insertion_v2a8
+12	None	greedy_feasible_insertion_v2a8
+13	None	greedy_feasible_insertion_v2a8
+14	None	greedy_feasible_insertion_v2a8
+15	None	greedy_feasible_insertion_v2a8

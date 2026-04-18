@@ -1,0 +1,31 @@
+-data: output\mtrsp\data\test_data\X_10_3_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task4 -> Task8 -> Depot
+  Tugboat 1: Depot -> Task4 -> Task8 -> Depot
+  Tugboat 2: Depot -> Task3 -> Task4 -> Task9 -> Depot
+
+Task Assignments:
+  Task 3: Served by [Tugboat2] at 4.90h
+  Task 4: Served by [Tugboat0, Tugboat1, Tugboat2] at 8.14h [COLLABORATIVE]
+  Task 8: Served by [Tugboat0, Tugboat1] at 15.90h [COLLABORATIVE]
+  Task 9: Served by [Tugboat2] at 18.10h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 76674.2231974
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[2], task_id=3, start_time=4.9)	robust_temporal_fuel_balancing_q9w2
+1	AppendTaskOperator(tugboat_ids=[0, 1, 2], task_id=4, start_time=8.1366)	robust_temporal_fuel_balancing_q9w2
+2	AppendTaskOperator(tugboat_ids=[2], task_id=9, start_time=18.1)	robust_temporal_fuel_balancing_q9w2
+3	AppendTaskOperator(tugboat_ids=[0, 1], task_id=8, start_time=15.9)	robust_temporal_fuel_balancing_q9w2
+4	None	robust_temporal_fuel_balancing_q9w2
+5	None	robust_temporal_fuel_balancing_q9w2
+6	None	robust_temporal_fuel_balancing_q9w2
+7	None	robust_temporal_fuel_balancing_q9w2
+8	None	robust_temporal_fuel_balancing_q9w2
+9	None	robust_temporal_fuel_balancing_q9w2
+10	None	robust_temporal_fuel_balancing_q9w2

@@ -1,0 +1,78 @@
+-data: src\problems\mtrsp_vs\instances_model2_vs\VS_X_40_10_v3.json
+-current_solution:
+MTRSP-VS Solution:
+================================================================================
+Tugboat Routes (with transit speeds):
+  Tugboat 0: Depot -[Medium]-> Task6 -[Medium]-> Task12 -[Medium]-> Task34 -[Medium]-> Depot
+  Tugboat 1: Depot -[Medium]-> Task22 -[Medium]-> Depot
+  Tugboat 2: Depot -[Medium]-> Task6 -[Medium]-> Task11 -[Medium]-> Task18 -[Medium]-> Task40 -[Medium]-> Depot
+  Tugboat 3: Depot -[Medium]-> Task38 -[Medium]-> Depot
+  Tugboat 4: Depot -[Medium]-> Task17 -[Medium]-> Task35 -[Medium]-> Depot
+  Tugboat 5: Depot -[Medium]-> Task21 -[Medium]-> Depot
+  Tugboat 6: Depot -[Medium]-> Task4 -[Medium]-> Task7 -[Medium]-> Task20 -[Medium]-> Depot
+  Tugboat 7: Depot -[Medium]-> Task38 -[Medium]-> Depot
+  Tugboat 8: Depot -[Medium]-> Task22 -[Medium]-> Depot
+  Tugboat 9: Depot -[Medium]-> Task22 -[Medium]-> Depot
+
+Task Assignments (with service speeds and start times):
+  Task 4: [Tugboat6] at 2.15h, Service Speed: Medium
+  Task 6: [Tugboat0, Tugboat2] at 3.25h, Service Speed: Medium [COLLABORATIVE]
+  Task 7: [Tugboat6] at 3.80h, Service Speed: Medium
+  Task 11: [Tugboat2] at 6.00h, Service Speed: Medium
+  Task 12: [Tugboat0] at 6.55h, Service Speed: Medium
+  Task 17: [Tugboat4] at 9.30h, Service Speed: Medium
+  Task 18: [Tugboat2] at 9.85h, Service Speed: Medium
+  Task 20: [Tugboat6] at 10.95h, Service Speed: Medium
+  Task 21: [Tugboat5] at 11.50h, Service Speed: Medium
+  Task 22: [Tugboat1, Tugboat8, Tugboat9] at 12.05h, Service Speed: Medium [COLLABORATIVE]
+  Task 34: [Tugboat0] at 18.65h, Service Speed: Medium
+  Task 35: [Tugboat4] at 19.20h, Service Speed: Medium
+  Task 38: [Tugboat3, Tugboat7] at 20.85h, Service Speed: Medium [COLLABORATIVE]
+  Task 40: [Tugboat2] at 21.95h, Service Speed: Medium
+================================================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 2631174.053648983
+-trajectory:
+operation_id	operator	heuristic
+0	InsertTaskOperator(tugboat_ids=[6], positions=[0], transit_speeds_to=[1], transit_speeds_from=[1], task_id=4, start_time=2.15, service_speed=1)	dynamic_window_clustering_f8a2
+1	InsertTaskOperator(tugboat_ids=[4], positions=[0], transit_speeds_to=[1], transit_speeds_from=[1], task_id=17, start_time=9.3, service_speed=1)	dynamic_window_clustering_f8a2
+2	InsertTaskOperator(tugboat_ids=[5], positions=[0], transit_speeds_to=[1], transit_speeds_from=[1], task_id=21, start_time=11.5, service_speed=1)	dynamic_window_clustering_f8a2
+3	InsertTaskOperator(tugboat_ids=[2, 0], positions=[0, 0], transit_speeds_to=[1, 1], transit_speeds_from=[1, 1], task_id=6, start_time=3.25, service_speed=1)	dynamic_window_clustering_f8a2
+4	InsertTaskOperator(tugboat_ids=[8, 1, 9], positions=[0, 0, 0], transit_speeds_to=[1, 1, 1], transit_speeds_from=[1, 1, 1], task_id=22, start_time=12.05, service_speed=1)	dynamic_window_clustering_f8a2
+5	InsertTaskOperator(tugboat_ids=[3, 7], positions=[0, 0], transit_speeds_to=[1, 1], transit_speeds_from=[1, 1], task_id=38, start_time=20.85, service_speed=1)	dynamic_window_clustering_f8a2
+6	InsertTaskOperator(tugboat_ids=[6], positions=[1], transit_speeds_to=[1], transit_speeds_from=[1], task_id=7, start_time=3.8, service_speed=1)	dynamic_window_clustering_f8a2
+7	InsertTaskOperator(tugboat_ids=[2], positions=[1], transit_speeds_to=[1], transit_speeds_from=[1], task_id=11, start_time=6.0, service_speed=1)	dynamic_window_clustering_f8a2
+8	InsertTaskOperator(tugboat_ids=[0], positions=[1], transit_speeds_to=[1], transit_speeds_from=[1], task_id=12, start_time=6.55, service_speed=1)	dynamic_window_clustering_f8a2
+9	InsertTaskOperator(tugboat_ids=[2], positions=[2], transit_speeds_to=[1], transit_speeds_from=[1], task_id=18, start_time=9.85, service_speed=1)	dynamic_window_clustering_f8a2
+10	InsertTaskOperator(tugboat_ids=[6], positions=[2], transit_speeds_to=[1], transit_speeds_from=[1], task_id=20, start_time=10.95, service_speed=1)	dynamic_window_clustering_f8a2
+11	InsertTaskOperator(tugboat_ids=[0], positions=[2], transit_speeds_to=[1], transit_speeds_from=[1], task_id=34, start_time=18.65, service_speed=1)	dynamic_window_clustering_f8a2
+12	InsertTaskOperator(tugboat_ids=[4], positions=[1], transit_speeds_to=[1], transit_speeds_from=[1], task_id=35, start_time=19.2, service_speed=1)	dynamic_window_clustering_f8a2
+13	InsertTaskOperator(tugboat_ids=[2], positions=[3], transit_speeds_to=[1], transit_speeds_from=[1], task_id=40, start_time=21.95, service_speed=1)	dynamic_window_clustering_f8a2
+14	None	dynamic_window_clustering_f8a2
+15	None	dynamic_window_clustering_f8a2
+16	None	dynamic_window_clustering_f8a2
+17	None	dynamic_window_clustering_f8a2
+18	None	dynamic_window_clustering_f8a2
+19	None	dynamic_window_clustering_f8a2
+20	None	dynamic_window_clustering_f8a2
+21	None	dynamic_window_clustering_f8a2
+22	None	dynamic_window_clustering_f8a2
+23	None	dynamic_window_clustering_f8a2
+24	None	dynamic_window_clustering_f8a2
+25	None	dynamic_window_clustering_f8a2
+26	None	dynamic_window_clustering_f8a2
+27	None	dynamic_window_clustering_f8a2
+28	None	dynamic_window_clustering_f8a2
+29	None	dynamic_window_clustering_f8a2
+30	None	dynamic_window_clustering_f8a2
+31	None	dynamic_window_clustering_f8a2
+32	None	dynamic_window_clustering_f8a2
+33	None	dynamic_window_clustering_f8a2
+34	None	dynamic_window_clustering_f8a2
+35	None	dynamic_window_clustering_f8a2
+36	None	dynamic_window_clustering_f8a2
+37	None	dynamic_window_clustering_f8a2
+38	None	dynamic_window_clustering_f8a2
+39	None	dynamic_window_clustering_f8a2
+40	None	dynamic_window_clustering_f8a2

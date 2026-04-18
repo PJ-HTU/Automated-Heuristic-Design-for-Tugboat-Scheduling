@@ -1,0 +1,93 @@
+-data: src\problems\mtrsp_vs\instances_model2_vs\VS_X_40_10_v3.json
+-current_solution:
+MTRSP-VS Solution:
+================================================================================
+Tugboat Routes (with transit speeds):
+  Tugboat 0: Depot -[Fast]-> Task2 -[Slow]-> Task22 -[Medium]-> Task28 -[Slow]-> Task33 -[Medium]-> Depot
+  Tugboat 1: Depot -[Medium]-> Task5 -[Slow]-> Task14 -[Slow]-> Task27 -[Slow]-> Task38 -[Fast]-> Task39 -[Medium]-> Depot
+  Tugboat 2: Depot -[Fast]-> Task2 -[Slow]-> Task30 -[Medium]-> Depot
+  Tugboat 3: Depot -[Slow]-> Task30 -[Medium]-> Depot
+  Tugboat 4: Depot -[Fast]-> Task3 -[Fast]-> Task6 -[Medium]-> Task11 -[Slow]-> Task19 -[Fast]-> Task23 -[Medium]-> Depot
+  Tugboat 5: Depot -[Fast]-> Task3 -[Medium]-> Task7 -[Fast]-> Task13 -[Fast]-> Task17 -[Slow]-> Task21 -[Slow]-> Task26 -[Medium]-> Depot
+  Tugboat 6: Depot -[Fast]-> Task3 -[Fast]-> Task6 -[Medium]-> Task12 -[Slow]-> Task16 -[Medium]-> Task20 -[Medium]-> Task25 -[Medium]-> Depot
+  Tugboat 7: Depot -[Slow]-> Task14 -[Slow]-> Task27 -[Slow]-> Task38 -[Slow]-> Task40 -[Medium]-> Depot
+  Tugboat 8: Depot -[Medium]-> Task4 -[Slow]-> Task22 -[Medium]-> Task24 -[Slow]-> Task29 -[Medium]-> Depot
+  Tugboat 9: Depot -[Slow]-> Task14 -[Slow]-> Task22 -[Slow]-> Task31 -[Medium]-> Depot
+
+Task Assignments (with service speeds and start times):
+  Task 2: [Tugboat0, Tugboat2] at 1.35h, Service Speed: Slow [COLLABORATIVE]
+  Task 3: [Tugboat4, Tugboat5, Tugboat6] at 1.60h, Service Speed: Slow [COLLABORATIVE]
+  Task 4: [Tugboat8] at 2.15h, Service Speed: Slow
+  Task 5: [Tugboat1] at 2.70h, Service Speed: Slow
+  Task 6: [Tugboat4, Tugboat6] at 3.49h, Service Speed: Slow [COLLABORATIVE]
+  Task 7: [Tugboat5] at 4.21h, Service Speed: Slow
+  Task 11: [Tugboat4] at 6.26h, Service Speed: Slow
+  Task 12: [Tugboat6] at 6.55h, Service Speed: Slow
+  Task 13: [Tugboat5] at 7.14h, Service Speed: Slow
+  Task 14: [Tugboat1, Tugboat7, Tugboat9] at 7.65h, Service Speed: Slow [COLLABORATIVE]
+  Task 16: [Tugboat6] at 9.17h, Service Speed: Slow
+  Task 17: [Tugboat5] at 9.74h, Service Speed: Slow
+  Task 19: [Tugboat4] at 10.40h, Service Speed: Slow
+  Task 20: [Tugboat6] at 11.29h, Service Speed: Slow
+  Task 21: [Tugboat5] at 11.68h, Service Speed: Slow
+  Task 22: [Tugboat0, Tugboat8, Tugboat9] at 12.05h, Service Speed: Slow [COLLABORATIVE]
+  Task 23: [Tugboat4] at 13.03h, Service Speed: Slow
+  Task 24: [Tugboat8] at 13.69h, Service Speed: Slow
+  Task 25: [Tugboat6] at 13.70h, Service Speed: Slow
+  Task 26: [Tugboat5] at 14.55h, Service Speed: Slow
+  Task 27: [Tugboat1, Tugboat7] at 14.80h, Service Speed: Slow [COLLABORATIVE]
+  Task 28: [Tugboat0] at 15.35h, Service Speed: Slow
+  Task 29: [Tugboat8] at 16.44h, Service Speed: Slow
+  Task 30: [Tugboat2, Tugboat3] at 16.45h, Service Speed: Slow [COLLABORATIVE]
+  Task 31: [Tugboat9] at 17.00h, Service Speed: Slow
+  Task 33: [Tugboat0] at 18.22h, Service Speed: Slow
+  Task 38: [Tugboat1, Tugboat7] at 20.85h, Service Speed: Slow [COLLABORATIVE]
+  Task 39: [Tugboat1] at 21.96h, Service Speed: Slow
+  Task 40: [Tugboat7] at 22.39h, Service Speed: Slow
+================================================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 1140941.827116482
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[4, 5, 6], transit_speeds_to=[2, 2, 2], transit_speeds_from=[1, 1, 1], task_id=3, start_time=1.6, service_speed=0)	fuel_efficient_multi_objective_regret_x9b2
+1	AppendTaskOperator(tugboat_ids=[0, 2], transit_speeds_to=[2, 2], transit_speeds_from=[1, 1], task_id=2, start_time=1.3506783024861226, service_speed=0)	fuel_efficient_multi_objective_regret_x9b2
+2	AppendTaskOperator(tugboat_ids=[8], transit_speeds_to=[1], transit_speeds_from=[1], task_id=4, start_time=2.15, service_speed=0)	fuel_efficient_multi_objective_regret_x9b2
+3	AppendTaskOperator(tugboat_ids=[1], transit_speeds_to=[1], transit_speeds_from=[1], task_id=5, start_time=2.7, service_speed=0)	fuel_efficient_multi_objective_regret_x9b2
+4	AppendTaskOperator(tugboat_ids=[1, 7, 9], transit_speeds_to=[0, 0, 0], transit_speeds_from=[1, 1, 1], task_id=14, start_time=7.65, service_speed=0)	fuel_efficient_multi_objective_regret_x9b2
+5	AppendTaskOperator(tugboat_ids=[2, 3], transit_speeds_to=[0, 0], transit_speeds_from=[1, 1], task_id=30, start_time=16.45, service_speed=0)	fuel_efficient_multi_objective_regret_x9b2
+6	AppendTaskOperator(tugboat_ids=[1, 7], transit_speeds_to=[0, 0], transit_speeds_from=[1, 1], task_id=27, start_time=14.8, service_speed=0)	fuel_efficient_multi_objective_regret_x9b2
+7	AppendTaskOperator(tugboat_ids=[0, 8, 9], transit_speeds_to=[0, 0, 0], transit_speeds_from=[1, 1, 1], task_id=22, start_time=12.05, service_speed=0)	fuel_efficient_multi_objective_regret_x9b2
+8	AppendTaskOperator(tugboat_ids=[4, 6], transit_speeds_to=[2, 2], transit_speeds_from=[1, 1], task_id=6, start_time=3.4900181827974937, service_speed=0)	fuel_efficient_multi_objective_regret_x9b2
+9	AppendTaskOperator(tugboat_ids=[5], transit_speeds_to=[1], transit_speeds_from=[1], task_id=7, start_time=4.2056108707917765, service_speed=0)	fuel_efficient_multi_objective_regret_x9b2
+10	AppendTaskOperator(tugboat_ids=[4], transit_speeds_to=[1], transit_speeds_from=[1], task_id=11, start_time=6.259814398535515, service_speed=0)	fuel_efficient_multi_objective_regret_x9b2
+11	AppendTaskOperator(tugboat_ids=[6], transit_speeds_to=[1], transit_speeds_from=[1], task_id=12, start_time=6.55, service_speed=0)	fuel_efficient_multi_objective_regret_x9b2
+12	AppendTaskOperator(tugboat_ids=[5], transit_speeds_to=[2], transit_speeds_from=[1], task_id=13, start_time=7.142656411012505, service_speed=0)	fuel_efficient_multi_objective_regret_x9b2
+13	AppendTaskOperator(tugboat_ids=[4], transit_speeds_to=[0], transit_speeds_from=[1], task_id=19, start_time=10.4, service_speed=0)	fuel_efficient_multi_objective_regret_x9b2
+14	AppendTaskOperator(tugboat_ids=[6], transit_speeds_to=[0], transit_speeds_from=[1], task_id=16, start_time=9.166626708558672, service_speed=0)	fuel_efficient_multi_objective_regret_x9b2
+15	AppendTaskOperator(tugboat_ids=[5], transit_speeds_to=[2], transit_speeds_from=[1], task_id=17, start_time=9.736934275135106, service_speed=0)	fuel_efficient_multi_objective_regret_x9b2
+16	AppendTaskOperator(tugboat_ids=[6], transit_speeds_to=[1], transit_speeds_from=[1], task_id=20, start_time=11.287516682862401, service_speed=0)	fuel_efficient_multi_objective_regret_x9b2
+17	AppendTaskOperator(tugboat_ids=[5], transit_speeds_to=[0], transit_speeds_from=[1], task_id=21, start_time=11.682881450169745, service_speed=0)	fuel_efficient_multi_objective_regret_x9b2
+18	AppendTaskOperator(tugboat_ids=[1, 7], transit_speeds_to=[0, 0], transit_speeds_from=[1, 1], task_id=38, start_time=20.85, service_speed=0)	fuel_efficient_multi_objective_regret_x9b2
+19	AppendTaskOperator(tugboat_ids=[5], transit_speeds_to=[0], transit_speeds_from=[1], task_id=26, start_time=14.551141437647424, service_speed=0)	fuel_efficient_multi_objective_regret_x9b2
+20	AppendTaskOperator(tugboat_ids=[0], transit_speeds_to=[1], transit_speeds_from=[1], task_id=28, start_time=15.35, service_speed=0)	fuel_efficient_multi_objective_regret_x9b2
+21	AppendTaskOperator(tugboat_ids=[6], transit_speeds_to=[1], transit_speeds_from=[1], task_id=25, start_time=13.7, service_speed=0)	fuel_efficient_multi_objective_regret_x9b2
+22	AppendTaskOperator(tugboat_ids=[4], transit_speeds_to=[2], transit_speeds_from=[1], task_id=23, start_time=13.030506040513599, service_speed=0)	fuel_efficient_multi_objective_regret_x9b2
+23	AppendTaskOperator(tugboat_ids=[8], transit_speeds_to=[1], transit_speeds_from=[1], task_id=24, start_time=13.693913576656755, service_speed=0)	fuel_efficient_multi_objective_regret_x9b2
+24	AppendTaskOperator(tugboat_ids=[8], transit_speeds_to=[0], transit_speeds_from=[1], task_id=29, start_time=16.43563448841284, service_speed=0)	fuel_efficient_multi_objective_regret_x9b2
+25	AppendTaskOperator(tugboat_ids=[9], transit_speeds_to=[0], transit_speeds_from=[1], task_id=31, start_time=17.0, service_speed=0)	fuel_efficient_multi_objective_regret_x9b2
+26	AppendTaskOperator(tugboat_ids=[0], transit_speeds_to=[0], transit_speeds_from=[1], task_id=33, start_time=18.218996597700777, service_speed=0)	fuel_efficient_multi_objective_regret_x9b2
+27	AppendTaskOperator(tugboat_ids=[1], transit_speeds_to=[2], transit_speeds_from=[1], task_id=39, start_time=21.961206302028987, service_speed=0)	fuel_efficient_multi_objective_regret_x9b2
+28	AppendTaskOperator(tugboat_ids=[7], transit_speeds_to=[0], transit_speeds_from=[1], task_id=40, start_time=22.394600463549274, service_speed=0)	fuel_efficient_multi_objective_regret_x9b2
+29	None	fuel_efficient_multi_objective_regret_x9b2
+30	None	fuel_efficient_multi_objective_regret_x9b2
+31	None	fuel_efficient_multi_objective_regret_x9b2
+32	None	fuel_efficient_multi_objective_regret_x9b2
+33	None	fuel_efficient_multi_objective_regret_x9b2
+34	None	fuel_efficient_multi_objective_regret_x9b2
+35	None	fuel_efficient_multi_objective_regret_x9b2
+36	None	fuel_efficient_multi_objective_regret_x9b2
+37	None	fuel_efficient_multi_objective_regret_x9b2
+38	None	fuel_efficient_multi_objective_regret_x9b2
+39	None	fuel_efficient_multi_objective_regret_x9b2
+40	None	fuel_efficient_multi_objective_regret_x9b2

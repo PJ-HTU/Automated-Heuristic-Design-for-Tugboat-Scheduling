@@ -1,0 +1,800 @@
+user
+I am working on Hyper-heuristics for Combinatorial Operation (CO) problem.
+
+Currently, I am working on mtrsp_vs problem:
+# MTRSP-VS: Multi-Tugboat Routing Problem with Variable Speed
+
+## Problem Overview
+Optimize tugboat scheduling to maximize completed tasks while minimizing fuel consumption. Tugboats can choose different speeds (slow/medium/fast) for service and transit, creating a fuel-time tradeoff.
+
+---
+
+## Sets & Indices
+- **S**: Tasks (s = 1,...,n)
+- **K**: Tugboats (k = 1,...,m)  
+- **L**: Speed levels {slow, medium, fast} = {0, 1, 2}
+- **0**: Depot (start), **n+1**: Depot (end)
+
+---
+
+## Key Parameters
+
+### Tasks
+- Γₛ: Max tugboats needed
+- H^min_s: Min total horsepower (kW)
+- [aₛ, bₛ]: Time window (hours)
+- dₛ: Service distance (nautical miles)
+
+### Tugboats
+- HPₖ: Horsepower (kW)
+- F^max_k: Fuel capacity (kg)
+- αₖ: Service fuel coefficient (kg/kW/h)
+- βₖ: Transit fuel coefficient (kg/kW/h)
+
+### Speeds
+| Level | Speed vₗ | Power ρₗ |
+|-------|----------|----------|
+| 0 (slow) | 6 kn | 0.22 |
+| 1 (medium) | 10 kn | 1.00 |
+| 2 (fast) | 15 kn | 3.38 |
+
+ρₗ = (vₗ/10)³
+
+### Constants
+- M = 1000 (Big-M)
+- T^max = 24 hours
+- W = 100000 (penalty weight)
+
+---
+
+## Decision Variables
+- **xᵢⱼₖ**: Binary, tugboat k travels i→j
+- **yₛₖ**: Binary, tugboat k serves task s
+- **zₛ**: Binary, task s executed
+- **uₛₗ**: Binary, task s uses service speed l
+- **vᵢⱼₖₗ**: Binary, arc (i,j,k) uses transit speed l
+- **τₛ**: Continuous, task s start time
+
+---
+
+## Objective Function
+
+```
+min Z = Service_Fuel + Transit_Fuel + W × Unexecuted_Tasks
+```
+
+**Service Fuel:**
+```
+Σₛ Σₖ Σₗ wₛₖₗ × ψₛₖₗ
+```
+where ψₛₖₗ = αₖ × HPₖ × dₛ × (vₗ²/10³)
+
+**Transit Fuel:**
+```
+Σᵢ Σⱼ Σₖ Σₗ vᵢⱼₖₗ × φᵢⱼₖₗ
+```
+where φᵢⱼₖₗ = βₖ × HPₖ × dᵢⱼ × (vₗ²/10³)
+
+**Penalty:**
+```
+Σₛ (1 - zₛ)
+```
+
+---
+
+## Core Constraints
+
+### Task Requirements
+**(C1)** Tugboat count: `Σₖ yₛₖ ≤ Γₛ × zₛ`
+**(C2)** Horsepower: `Σₖ yₛₖ × HPₖ ≥ H^min_s × zₛ`
+
+### Routing
+**(C3)** Depart depot once: `Σⱼ x₀ⱼₖ ≤ 1`
+**(C4)** Return depot once: `Σᵢ xᵢ,ₙ₊₁,ₖ ≤ 1`
+**(C5)** Flow conservation: `Σᵢ xᵢⱼₖ = Σᵢ xⱼᵢₖ`
+**(C6)** Service-route link: `yₛₖ = Σᵢ xᵢₛₖ`
+
+### Speed Selection
+**(C7)** Transit speed: `Σₗ vᵢⱼₖₗ = xᵢⱼₖ` (exactly one speed per arc)
+**(C8)** Service speed: `Σₗ uₛₗ = zₛ` (exactly one speed per task)
+
+### Time Windows
+**(C9)** Time window: `aₛ × zₛ ≤ τₛ ≤ bₛ + M(1-zₛ)`
+**(C10)** Horizon: `τₛ + Σₗ uₛₗ × Tₛₗ ≤ T^max + M(1-zₛ)`
+
+where Tₛₗ = dₛ/vₗ (service time at speed l)
+
+### Time Propagation
+**(C11)** From depot: `τⱼ ≥ Σₗ v₀ⱼₖₗ × t₀ⱼₗ - M(1-x₀ⱼₖ)`
+**(C12)** Between tasks: `τⱼ ≥ τᵢ + Σₗ uᵢₗ×Tᵢₗ + Σₗ vᵢⱼₖₗ×tᵢⱼₗ - M(1-xᵢⱼₖ)`
+
+where tᵢⱼₗ = dᵢⱼ/vₗ (transit time at speed l)
+
+### Fuel Capacity
+**(C13)** `Σₛ Σₗ wₛₖₗ×ψₛₖₗ + Σᵢⱼ Σₗ vᵢⱼₖₗ×φᵢⱼₖₗ ≤ F^max_k`
+
+---
+
+## Linearization
+
+**Bilinear term:** yₛₖ × uₛₗ requires auxiliary variable wₛₖₗ
+
+**Constraints:**
+```
+wₛₖₗ ≤ yₛₖ
+wₛₖₗ ≤ uₛₗ  
+wₛₖₗ ≥ yₛₖ + uₛₗ - 1
+```
+
+---
+
+## Input Data Format
+
+### Lists (0-indexed)
+```python
+task_max_tugs[s-1] = Γₛ           # s=1..n
+task_min_horsepower[s-1] = H^min_s
+task_time_window_lower[s-1] = aₛ
+task_time_window_upper[s-1] = bₛ
+task_service_distance[s-1] = dₛ
+
+tugboat_horsepower[k-1] = HPₖ     # k=1..m
+tugboat_fuel_capacity[k-1] = F^max_k
+tugboat_alpha[k-1] = αₖ
+tugboat_beta[k-1] = βₖ
+
+speed_values = [6.0, 10.0, 15.0]  # vₗ for l=0,1,2
+```
+
+### Distance Matrix (dict)
+```python
+distance_matrix = {
+    '0_j': d₀ⱼ,         # depot → task j
+    'i_j': dᵢⱼ,         # task i → task j (i≠j)
+    'i_{n+1}': dᵢ,ₙ₊₁   # task i → depot
+}
+```
+
+---
+
+## Key Tradeoffs
+
+| Decision | Fast Speed | Slow Speed |
+|----------|-----------|-----------|
+| **Service** | Short time, high fuel | Long time, low fuel |
+| **Transit** | Early arrival, more tasks | Late arrival, fewer tasks |
+
+
+Please consider is mtrsp_vs a combinatorial operation problem and can be solved by heuristics?
+If you think this problem is not a combinatorial operation problem or the solution, operator, data are incorrect, response ***is_cop:no*** to me, or response ***is_cop:yes***.
+
+The response format is very important. For better communication, please respond to me in this format:
+***is_cop:yes/no***
+Ensure there is no other content inside the ***, and analysis outside *** is welcome.
+If you have no information to provide, simply respond with ***None***.
+------------------------------------------------------------------------------------
+
+assistant
+***is_cop:yes***
+
+### Analysis
+Yes, MTRSP-VS is a classic **combinatorial optimization (CO) problem**. It is a multi-vehicle routing problem (extension of VRPs like MDVRPTW with added complexities: variable speeds, fuel-time tradeoffs, task requirements for multiple tugboats/horsepower, and service/transit speed choices). Key indicators:
+- **Discrete decisions**: Binary variables for routes (x), assignments (y), speeds (u,v), task execution (z).
+- **NP-hard nature**: Exponential solution space due to routing permutations, speed combinations, and assignments.
+- **Heuristic suitability**: Perfect for hyper-heuristics, as exact MILP solvers (e.g., Gurobi/CPLEX) scale poorly for realistic n>20, m>5. Low-level heuristics (e.g., LNS, ALNS, tabu search) + high-level selection/hyper-heuristics excel here.
+  - **Operators**: Neighborhoods like 2-opt/relocate for routes, speed swaps, tugboat reassignments.
+  - **Data/ formulation**: Correct and standard (MTZ-style time feasibility, McCormick linearization for y*u). Fuel models cubic power scaling realistically.
+
+Hyper-heuristics can generate/adapt operators dynamically for this. If implementing, consider graph-based distances, precompute t_ij_l / psi_skl for efficiency.
+------------------------------------------------------------------------------------
+
+user
+We aim to collaboratively create the functions to generate some problem states(statistics data), which captures the high-level features of problem instance for the mtrsp_vs. 
+
+These functions will be underpinned by rigorous statistical analysis and domain-specific knowledge, ensuring they are both accurate and relevant.
+
+
+In determining the optimal problem states to represent instance, we must adhere to the following criteria:
+1. The data representation should be succinct to minimize computational load while retaining sufficient granularity to recognize the feature of the problem and solution.
+2. It must incorporate unique attributes that aid in the clear distinction between different instances.
+3. The most important, these data only focus on instance and has nothing to do with solution.
+
+Now, please tell me which statistical data are best serve as instance problem state.
+
+The response format is very important. For better communication, please respond to me in this format:
+***instance_problem_state:
+problem_state_name;how_to_calculate;reason
+problem_state_name;how_to_calculate;reason
+....
+***
+Ensure there is no other content inside the ***, and analysis outside *** is welcome.
+If you have no information to provide, simply respond with ***None***.
+------------------------------------------------------------------------------------
+
+assistant
+***instance_problem_state:
+num_tasks;len(task_service_distance);Core scale indicator: larger n increases routing complexity exponentially.
+num_tugs;len(tugboat_horsepower);Fleet size: low m/n strains capacity and requires efficient sharing.
+task_tug_ratio;num_tasks / num_tugs;Load balancing pressure: high ratio demands better assignment heuristics.
+avg_service_dist;np.mean(task_service_distance);Average service effort: correlates with total work and fuel baseline.
+cv_service_dist;np.std(task_service_distance, ddof=0) / np.mean(task_service_distance);Service load heterogeneity: high CV favors specialized tug assignments.
+avg_tw_width;np.mean(np.array(task_time_window_upper) - np.array(task_time_window_lower));Temporal slack: narrow windows tighten feasibility and prioritize time-aware operators.
+tw_tightness;np.mean(np.array(task_time_window_lower)) / 24.0;Window positioning: early/tight windows increase depot departure urgency.
+avg_task_hp_demand;np.mean(task_min_horsepower);Aggregate horsepower needs: sets resource demand level.
+hp_supply_demand_ratio;(np.mean(tugboat_horsepower) * num_tugs) / np.sum(task_min_horsepower);Overall HP availability: scarcity drives multi-tug coordination.
+avg_max_tugs;np.mean(task_max_tugs);Multi-tug intensity: higher values emphasize collaboration over solo routing.
+cv_hp_demands;np.std(task_min_horsepower, ddof=0) / np.mean(task_min_horsepower);HP demand variability: high CV requires matching diverse tugs to tasks.
+avg_depot_task_dist;np.mean([distance_matrix['0_{}'.format(j+1)] for j in range(num_tasks)]);Spatial spread from depot: affects initial routing and return feasibility.
+avg_intertask_dist;np.mean([distance_matrix['{}_{}'.format(i+1,j+1)] for i in range(num_tasks) for j in range(num_tasks) if i != j]);Task clustering: low values indicate dense instances favoring local search.
+avg_fuel_capacity;np.mean(tugboat_fuel_capacity);Fuel budget baseline: limits tour length under speed choices.
+avg_alpha;np.mean(tugboat_alpha);Service fuel intensity: high values amplify service speed tradeoffs.
+avg_beta;np.mean(tugboat_beta);Transit fuel intensity: influences repositioning costs and speed decisions.
+***
+
+### Analysis
+These 16 features form a **succinct vector** (low dim for ML/hyper-heuristics, e.g., input to selector NN or clustering). They capture **4 key dimensions**:
+- **Scale & Structure** (1-4,13-14): Size/spatial layout distinguish small/dense vs large/sparse.
+- **Temporal** (6-7): TW tightness critical for routing feasibility.
+- **Resource** (8-12): HP/multi-tug scarcity unique to MTRSP-VS, differentiates from std VRP.
+- **Fuel** (15-18? wait 15-17): Speed-fuel tradeoffs.
+
+**Calculations assume**:
+- 0-indexed lists → tasks 0..n-1 map to nodes 1..n.
+- `distance_matrix['0_1']`, `'1_2'`, `'1_{n+1}'` (str(n+1)); adjust parsing if needed (e.g., f'0_{j+1}').
+- `np` for stats (import numpy as np); `ddof=0` for population std.
+- No solution data (e.g., no route lengths).
+
+**Validation tips**: Correlate with solver time/gaps on benchmarks. PCA to reduce if redundant (e.g., avg_tw_width + tw_tightness). For hyper-heuristics, normalize (z-score) across training instances. These enable distinguishing "tight HP-scarce dense" vs "loose fuel-rich sparse".
+------------------------------------------------------------------------------------
+
+user
+Try to implement the get_instance_problem_state function in python:
+def get_instance_problem_state(instance_data: dict) -> dict:
+
+The input is instance_data
+- num_tasks (int): The total number of tasks in the problem.
+    - num_tugboats (int): The total number of tugboats available.
+    - num_speed_levels (int): The total number of speed levels available (typically 3: slow, medium, fast).
+    - task_max_tugs (list[int]): Maximum number of tugboats that can be assigned to each task (Γ_s for each task s). Length: num_tasks. Example: [1, 2, 1, 3, 1, 2, ...] where task 2 needs at most 2 tugboats, task 4 needs at most 3 tugboats.
+    - task_min_horsepower (list[float]): Minimum total horsepower required for each task (H^min_s in kW). Length: num_tasks. Example: [3500.0, 7500.0, 4200.0, ...] corresponding to horsepower requirements.
+    - task_time_window_lower (list[float]): Earliest allowable service start time for each task (a_s in hours). Length: num_tasks. Example: [0.5, 1.2, 2.0, ...] representing earliest start times.
+    - task_time_window_upper (list[float]): Latest allowable service start time for each task (b_s in hours). Length: num_tasks. Example: [3.5, 4.0, 5.2, ...] representing latest start times. Must satisfy task_time_window_lower[i] < task_time_window_upper[i] for all tasks.
+    - task_service_distance (list[float]): Service distance for each task from entrance to exit (d_s in nautical miles). Length: num_tasks. Example: [5.5, 7.2, 6.8, ...] representing the distance tugboat(s) must travel while serving each task. Service time is computed as T^ℓ_s = task_service_distance[s] / speed_values[ℓ], depending on the speed level ℓ chosen for task s.
+    - tugboat_horsepower (list[float]): Horsepower of each tugboat (HP_k in kW). Length: num_tugboats. Example: [5000.0, 4800.0, 5500.0, ...] representing tugboat capacities.
+    - tugboat_fuel_capacity (list[float]): Maximum fuel capacity of each tugboat (F^max_k in kg). Length: num_tugboats. Example: [7000.0, 6500.0, 7200.0, ...] representing fuel tank sizes.
+    - tugboat_alpha (list[float]): Fuel consumption coefficient during service for each tugboat (α_k in kg per kW per hour). Length: num_tugboats. Example: [0.16, 0.17, 0.15, ...] representing service fuel consumption rates.
+    - tugboat_beta (list[float]): Fuel consumption coefficient during transit for each tugboat (β_k in kg per kW per hour). Length: num_tugboats. Example: [0.07, 0.08, 0.06, ...] representing transit fuel consumption rates. Typically β_k < α_k since transit is less fuel-intensive than service.
+    - speed_level_names (list[str]): Names of the speed levels. Length: num_speed_levels. Example: ['slow', 'medium', 'fast']. These are descriptive labels for the speed options available.
+    - speed_values (list[float]): Speed value for each speed level (v_ℓ in knots). Length: num_speed_levels. Example: [6.0, 10.0, 15.0] representing slow, medium, and fast speeds. Index ℓ corresponds to speed level (ℓ = 0 for slow, ℓ = 1 for medium, ℓ = 2 for fast).
+    - speed_power_coefficients (list[float]): Power coefficient for each speed level (ρ_ℓ, dimensionless). Length: num_speed_levels. Example: [0.22, 1.0, 3.38] calculated as ρ_ℓ = (v_ℓ / v_medium)³. Formula: ρ_ℓ = (speed_values[ℓ] / speed_values[1])³. This represents the relative power consumption at each speed level. Medium speed (index 1) has ρ = 1.0 by definition.
+    - distance_matrix (dict[str, float]): Distance matrix stored as sparse dictionary with string keys in format 'i_j' representing distance from node i to node j (nautical miles).
+        Key format:
+        - '0_j': depot → task j entrance (j = 1, 2, ..., num_tasks)
+        - 'i_j': task i exit → task j entrance (i, j = 1, 2, ..., num_tasks, i ≠ j)
+        - 'i_{num_tasks+1}': task i exit → depot (i = 1, 2, ..., num_tasks)
+        Note: Node 0 is the start depot, nodes 1 to num_tasks are task nodes, and node num_tasks+1 is the end depot. Each task has distinct start (entrance) and end (exit) locations, so completing a task changes the tugboat's position. Transit time is computed as t^ℓ_ij = distance_matrix['i_j'] / speed_values[ℓ], allowing the model to optimize speed choice independently for each transit segment. All routing, timing, and fuel calculations must use this distance_matrix combined with speed choices.
+    - big_M (float): Large constant used in mathematical model constraints. Typical value: 1000.0. Used in Big-M constraints for logical implications (e.g., time precedence, conditional constraints).
+    - planning_horizon (float): Total available time for all operations (T^max in hours). Typical value: 24.0 (one day planning period). All tasks must be completed (if selected) within [0, planning_horizon].
+    - penalty_weight (float): Large penalty applied to each unexecuted task in the objective (W). Typical value: 100000.0. Objective includes W × Σ(1 - z_s) where z_s indicates if task s is executed.
+
+The output is algo a dict, which contains the following problem states as keys: num_tasks,num_tugs,task_tug_ratio,avg_service_dist,cv_service_dist,avg_tw_width,tw_tightness,avg_task_hp_demand,hp_supply_demand_ratio,avg_max_tugs,cv_hp_demands,avg_depot_task_dist,avg_intertask_dist,avg_fuel_capacity,avg_alpha,avg_beta.
+
+Please note:
+1. Never modify the instance_data.
+2. The name of function must be get_instance_problem_state.
+3. No any omissions or placeholders, I'm just going to use the code.
+4. Comments in the code are very important.
+
+
+The response format is very important. For better communication, please respond to me in this format:
+***python_code:
+import library (if necessary)
+def get_instance_problem_state(instance_data: dict) -> dict:
+    """Extract instance problem state from instance data.
+
+    Args:
+        instance_data (dict): The dictionary contains the instance data.
+
+    Returns:
+        dict: The dictionary contains the instance problem state with:
+            - problem_state_name (type): description
+            - problem_state_name (type): description
+            ...
+    """
+    ...
+***
+Ensure there is no other content inside the ***, and analysis outside *** is welcome.
+If you have no information to provide, simply respond with ***None***.
+------------------------------------------------------------------------------------
+
+assistant
+***python_code:
+import numpy as np
+
+def get_instance_problem_state(instance_data: dict) -> dict:
+    """Extract instance problem state from instance data.
+
+    Args:
+        instance_data (dict): The dictionary contains the instance data.
+
+    Returns:
+        dict: The dictionary contains the instance problem state with:
+            - num_tasks (int): Number of tasks in the problem.
+            - num_tugs (int): Number of tugboats available.
+            - task_tug_ratio (float): Ratio of tasks to tugboats (num_tasks / num_tugs).
+            - avg_service_dist (float): Average service distance across all tasks.
+            - cv_service_dist (float): Coefficient of variation for service distances (std/mean).
+            - avg_tw_width (float): Average time window width (upper - lower bounds).
+            - tw_tightness (float): Average lower time window bound relative to planning horizon.
+            - avg_task_hp_demand (float): Average minimum horsepower demand per task.
+            - hp_supply_demand_ratio (float): Total supply HP vs total demand HP (mean_HP * num_tugs / sum(min_HP)).
+            - avg_max_tugs (float): Average maximum tugboats allowed per task.
+            - cv_hp_demands (float): Coefficient of variation for horsepower demands (std/mean).
+            - avg_depot_task_dist (float): Average distance from depot to task entrances.
+            - avg_intertask_dist (float): Average distance between task exit and task entrance (i != j).
+            - avg_fuel_capacity (float): Average fuel capacity across tugboats.
+            - avg_alpha (float): Average service fuel coefficient across tugboats.
+            - avg_beta (float): Average transit fuel coefficient across tugboats.
+    """
+    # Extract core counts (integers, no computation needed)
+    num_tasks = instance_data['num_tasks']
+    num_tugs = instance_data['num_tugboats']
+    
+    # Convert lists to numpy arrays for efficient vectorized computations
+    task_max_tugs = np.array(instance_data['task_max_tugs'])
+    task_min_horsepower = np.array(instance_data['task_min_horsepower'])
+    task_time_window_lower = np.array(instance_data['task_time_window_lower'])
+    task_time_window_upper = np.array(instance_data['task_time_window_upper'])
+    task_service_distance = np.array(instance_data['task_service_distance'])
+    tugboat_horsepower = np.array(instance_data['tugboat_horsepower'])
+    tugboat_fuel_capacity = np.array(instance_data['tugboat_fuel_capacity'])
+    tugboat_alpha = np.array(instance_data['tugboat_alpha'])
+    tugboat_beta = np.array(instance_data['tugboat_beta'])
+    
+    # Compute scale and load ratios
+    task_tug_ratio = num_tasks / num_tugs
+    
+    # Service distance statistics
+    avg_service_dist = np.mean(task_service_distance)
+    cv_service_dist = np.std(task_service_distance, ddof=0) / avg_service_dist if avg_service_dist > 0 else 0.0
+    
+    # Time window statistics
+    tw_widths = task_time_window_upper - task_time_window_lower
+    avg_tw_width = np.mean(tw_widths)
+    tw_tightness = np.mean(task_time_window_lower) / instance_data['planning_horizon']
+    
+    # Horsepower demand statistics
+    avg_task_hp_demand = np.mean(task_min_horsepower)
+    total_hp_supply = np.mean(tugboat_horsepower) * num_tugs
+    total_hp_demand = np.sum(task_min_horsepower)
+    hp_supply_demand_ratio = total_hp_supply / total_hp_demand if total_hp_demand > 0 else float('inf')
+    
+    # Task tug limits statistics
+    avg_max_tugs = np.mean(task_max_tugs)
+    
+    # HP demand variability
+    cv_hp_demands = np.std(task_min_horsepower, ddof=0) / avg_task_hp_demand if avg_task_hp_demand > 0 else 0.0
+    
+    # Fuel and coefficient averages
+    avg_fuel_capacity = np.mean(tugboat_fuel_capacity)
+    avg_alpha = np.mean(tugboat_alpha)
+    avg_beta = np.mean(tugboat_beta)
+    
+    # Distance statistics from distance_matrix (sparse dict)
+    # Average depot to task distances ('0_j' for j=1 to num_tasks)
+    depot_task_dists = [instance_data['distance_matrix'][f'0_{j+1}'] for j in range(num_tasks)]
+    avg_depot_task_dist = np.mean(depot_task_dists)
+    
+    # Average inter-task distances ('i_j' for i != j, i,j=1 to num_tasks)
+    intertask_dists = []
+    for i in range(num_tasks):
+        for j in range(num_tasks):
+            if i != j:
+                intertask_dists.append(instance_data['distance_matrix'][f'{i+1}_{j+1}'])
+    avg_intertask_dist = np.mean(intertask_dists) if intertask_dists else 0.0  # Handle num_tasks < 2
+    
+    # Assemble the problem state dictionary
+    problem_state = {
+        'num_tasks': num_tasks,
+        'num_tugs': num_tugs,
+        'task_tug_ratio': task_tug_ratio,
+        'avg_service_dist': avg_service_dist,
+        'cv_service_dist': cv_service_dist,
+        'avg_tw_width': avg_tw_width,
+        'tw_tightness': tw_tightness,
+        'avg_task_hp_demand': avg_task_hp_demand,
+        'hp_supply_demand_ratio': hp_supply_demand_ratio,
+        'avg_max_tugs': avg_max_tugs,
+        'cv_hp_demands': cv_hp_demands,
+        'avg_depot_task_dist': avg_depot_task_dist,
+        'avg_intertask_dist': avg_intertask_dist,
+        'avg_fuel_capacity': avg_fuel_capacity,
+        'avg_alpha': avg_alpha,
+        'avg_beta': avg_beta
+    }
+    
+    return problem_state
+***
+### Analysis
+- **Robustness**: Handles edge cases (e.g., zero means → CV=0, no intertask → 0, zero demand → inf ratio) without crashing; assumes valid positive data otherwise.
+- **Efficiency**: Vectorized np ops; intertask O(n²) fine for CO (n≤50 typically). No mods to input.
+- **Precision**: Matches prior defs (ddof=0 pop std, planning_horizon for tightness). Keys/types/descriptions exact.
+- **Comments**: Inline explanations for clarity/maintainability.
+- **Docstring**: Comprehensive, lists all 16 features w/ types & succinct descs. Ready-to-use/copy-paste.
+------------------------------------------------------------------------------------
+
+user
+Now, we aim to collaboratively create the functions to generate some problem states(statistics data), which captures the high-level features of current (partial) solution for the mtrsp_vs.
+
+These functions will be underpinned by rigorous statistical analysis and domain-specific knowledge, ensuring they are both accurate and relevant.
+
+
+In determining the optimal problem states to represent instance, we must adhere to the following criteria:
+1. The data representation should be succinct to minimize computational load while retaining sufficient granularity to recognize the solution feature.
+2. It must incorporate unique attributes that aid in the clear distinction between different solution stage.
+3. We need to evaluate the current status from multiple dimensions, including the current progress of the solution, the quality of the solution, the status of the remaining data, etc.
+4. The most important, these data relates to both instance and current solution, and will update during the problem solving process.
+
+Now, please tell me which statistical data are best serve as solution problem state.
+
+The response format is very important. For better communication, please respond to me in this format:
+***solution_problem_state:
+problem_state_name;how_to_calculate;reason
+problem_state_name;how_to_calculate;reason
+....
+***
+Ensure there is no other content inside the ***, and analysis outside *** is welcome.
+If you have no information to provide, simply respond with ***None***.
+------------------------------------------------------------------------------------
+
+assistant
+***solution_problem_state:
+frac_tasks_solved;len(solved_tasks) / num_tasks;Progress: low values signal early stage needing diversification/insertions.
+num_active_tugs;sum(1 for k in range(num_tugs) if len(routes[k]) > 0);Fleet utilization: low → route construction; high → improvement.
+avg_route_tasks;np.mean([len(route) for route in routes if route]);Solution density: short → expansion ops; long → ejection/2-opt.
+frac_fuel_used;np.mean(current_fuel_used / tugboat_fuel_capacity);Constraint pressure: high → slow-speed neighborhoods or pruning.
+frac_time_used;np.mean(current_end_times / planning_horizon);Temporal saturation: near 1 → time-feasible only moves.
+curr_obj_per_task;current_objective / num_tasks;Quality scale: high → intensification; low → exploitation fine-tune.
+num_infeasible_tasks;sum(1 - z_s for s in tasks);Feasibility gap: >0 → repair-focused heuristics.
+avg_hp_utilization;np.mean([sum(HP_k for k assigned to s) / task_min_horsepower[s] for s in solved_tasks]);Resource efficiency: low → better tug matching.
+frac_multi_tug_solved;sum(Γ_s > 1 and z_s for s) / sum(Γ_s > 1 for s);Collaboration progress: low → multi-assignment operators.
+avg_service_speed;np.mean(service_speeds[s] for s in solved_tasks);Speed profile: slow → accelerate; fast → fuel-saving swaps.
+avg_transit_speed;np.mean(transit_speeds[arc] for arc in all_arcs);Transit tempo: fast early → balance later.
+remaining_task_ratio;(num_tasks - len(solved_tasks)) / num_tasks;Workload left: high → greedy construction.
+remaining_hp_demand_ratio;sum(task_min_horsepower[s] for s not solved) / sum(task_min_horsepower);HP backlog: scarcity → prioritize high-demand.
+route_length_cv;np.std([sum(dists in route_k) for route_k], ddof=0) / np.mean([...]);Balance: high CV → rebalancing moves.
+unsolved_tw_tightness;np.mean(lower_tw[s] / planning_horizon for s not solved);Remaining urgency: tight → time-window aware.
+max_route_fuel_excess;max(0, current_fuel_used[k] - tugboat_fuel_capacity[k] for k);Overload indicator: positive → fuel-reduction priority.
+***
+
+### Analysis
+These 16 features extend instance states to **solution landscape**, forming a **dynamic vector** for hyper-heuristic selection (e.g., input to RL/NN selector). Dimensions:
+- **Progress** (1,3,12,13): % done + structure distinguish initial/greedy vs mature sols.
+- **Quality/Feas** (6-7,16): Obj + violations guide intensification/repair.
+- **Resource/Speed** (4-5,8-11): MTRSP-VS specifics (HP/multi/speed/fuel/time).
+- **Remaining** (14-15): Backlog stats for lookahead (e.g., tight remaining TW → TW-insert).
+
+**Assumptions for calc** (in code: solution_data w/ solved_tasks list/set, routes[list of lists per k], current_fuel_used/list, current_end_times/list, service_speeds/dict[s], z_s/list, assignments, etc.; merge w/ instance_data):
+- `routes`: list[num_tugs] of task seqs per tug.
+- `solved_tasks`: [s for s where z_s==1].
+- `current_objective`: full obj (fuel + penalty).
+- `service_speeds`, `transit_speeds`: from sol vars.
+- Use np for stats; handle empty (e.g., mean([])=nan→0).
+- **Update freq**: Recalc after each iter/neighborhood (cheap O(n+m)).
+- **Normalize**: Z-score across run history for selector. Distinguishes "fuel-tight late-stage" vs "feas early sparse". PCA if needed. Perfect for ALNS reference/hyper-heuristic.
+------------------------------------------------------------------------------------
+
+user
+Try to implement the get_solution_problem_state function in python:
+def get_solution_problem_state(instance_data: dict, solution: Solution) -> dict:
+
+The input is instance_data:
+- num_tasks (int): The total number of tasks in the problem.
+    - num_tugboats (int): The total number of tugboats available.
+    - num_speed_levels (int): The total number of speed levels available (typically 3: slow, medium, fast).
+    - task_max_tugs (list[int]): Maximum number of tugboats that can be assigned to each task (Γ_s for each task s). Length: num_tasks. Example: [1, 2, 1, 3, 1, 2, ...] where task 2 needs at most 2 tugboats, task 4 needs at most 3 tugboats.
+    - task_min_horsepower (list[float]): Minimum total horsepower required for each task (H^min_s in kW). Length: num_tasks. Example: [3500.0, 7500.0, 4200.0, ...] corresponding to horsepower requirements.
+    - task_time_window_lower (list[float]): Earliest allowable service start time for each task (a_s in hours). Length: num_tasks. Example: [0.5, 1.2, 2.0, ...] representing earliest start times.
+    - task_time_window_upper (list[float]): Latest allowable service start time for each task (b_s in hours). Length: num_tasks. Example: [3.5, 4.0, 5.2, ...] representing latest start times. Must satisfy task_time_window_lower[i] < task_time_window_upper[i] for all tasks.
+    - task_service_distance (list[float]): Service distance for each task from entrance to exit (d_s in nautical miles). Length: num_tasks. Example: [5.5, 7.2, 6.8, ...] representing the distance tugboat(s) must travel while serving each task. Service time is computed as T^ℓ_s = task_service_distance[s] / speed_values[ℓ], depending on the speed level ℓ chosen for task s.
+    - tugboat_horsepower (list[float]): Horsepower of each tugboat (HP_k in kW). Length: num_tugboats. Example: [5000.0, 4800.0, 5500.0, ...] representing tugboat capacities.
+    - tugboat_fuel_capacity (list[float]): Maximum fuel capacity of each tugboat (F^max_k in kg). Length: num_tugboats. Example: [7000.0, 6500.0, 7200.0, ...] representing fuel tank sizes.
+    - tugboat_alpha (list[float]): Fuel consumption coefficient during service for each tugboat (α_k in kg per kW per hour). Length: num_tugboats. Example: [0.16, 0.17, 0.15, ...] representing service fuel consumption rates.
+    - tugboat_beta (list[float]): Fuel consumption coefficient during transit for each tugboat (β_k in kg per kW per hour). Length: num_tugboats. Example: [0.07, 0.08, 0.06, ...] representing transit fuel consumption rates. Typically β_k < α_k since transit is less fuel-intensive than service.
+    - speed_level_names (list[str]): Names of the speed levels. Length: num_speed_levels. Example: ['slow', 'medium', 'fast']. These are descriptive labels for the speed options available.
+    - speed_values (list[float]): Speed value for each speed level (v_ℓ in knots). Length: num_speed_levels. Example: [6.0, 10.0, 15.0] representing slow, medium, and fast speeds. Index ℓ corresponds to speed level (ℓ = 0 for slow, ℓ = 1 for medium, ℓ = 2 for fast).
+    - speed_power_coefficients (list[float]): Power coefficient for each speed level (ρ_ℓ, dimensionless). Length: num_speed_levels. Example: [0.22, 1.0, 3.38] calculated as ρ_ℓ = (v_ℓ / v_medium)³. Formula: ρ_ℓ = (speed_values[ℓ] / speed_values[1])³. This represents the relative power consumption at each speed level. Medium speed (index 1) has ρ = 1.0 by definition.
+    - distance_matrix (dict[str, float]): Distance matrix stored as sparse dictionary with string keys in format 'i_j' representing distance from node i to node j (nautical miles).
+        Key format:
+        - '0_j': depot → task j entrance (j = 1, 2, ..., num_tasks)
+        - 'i_j': task i exit → task j entrance (i, j = 1, 2, ..., num_tasks, i ≠ j)
+        - 'i_{num_tasks+1}': task i exit → depot (i = 1, 2, ..., num_tasks)
+        Note: Node 0 is the start depot, nodes 1 to num_tasks are task nodes, and node num_tasks+1 is the end depot. Each task has distinct start (entrance) and end (exit) locations, so completing a task changes the tugboat's position. Transit time is computed as t^ℓ_ij = distance_matrix['i_j'] / speed_values[ℓ], allowing the model to optimize speed choice independently for each transit segment. All routing, timing, and fuel calculations must use this distance_matrix combined with speed choices.
+    - big_M (float): Large constant used in mathematical model constraints. Typical value: 1000.0. Used in Big-M constraints for logical implications (e.g., time precedence, conditional constraints).
+    - planning_horizon (float): Total available time for all operations (T^max in hours). Typical value: 24.0 (one day planning period). All tasks must be completed (if selected) within [0, planning_horizon].
+    - penalty_weight (float): Large penalty applied to each unexecuted task in the objective (W). Typical value: 100000.0. Objective includes W × Σ(1 - z_s) where z_s indicates if task s is executed.
+The format of solution is already defined as:
+class Solution:
+    def __init__(self, routes: List[List[int]], task_tugboats: Dict[int, List[int]], task_start_times: Dict[int, float], task_service_speeds: Dict[int, int], transit_speeds: Dict[Tuple[int, int, int], int], num_tasks: int):
+        self.routes = routes
+        self.task_tugboats = task_tugboats
+        self.task_start_times = task_start_times
+        self.task_service_speeds = task_service_speeds
+        self.transit_speeds = transit_speeds
+        self.num_tasks = num_tasks
+
+The output is algo a dict, which contains the following problem states as keys: frac_tasks_solved,num_active_tugs,avg_route_tasks,frac_fuel_used,frac_time_used,curr_obj_per_task,num_infeasible_tasks,avg_hp_utilization,frac_multi_tug_solved,avg_service_speed,avg_transit_speed,remaining_task_ratio,remaining_hp_demand_ratio,route_length_cv,unsolved_tw_tightness,max_route_fuel_excess.
+
+Please note:
+1. Never modify the instance_data and solution.
+2. The name of function must be get_solution_problem_state.
+3. No any omissions or placeholders, I'm just going to use the code.
+4. Comments in the code are very important.
+5. The solution is already defined, do not implement it again.
+
+The response format is very important. For better communication, please respond to me in this format:
+***python_code:
+import library (if necessary)
+def get_solution_problem_state(instance_data: dict, solution: Solution) -> dict:
+    """Extract instance problem state from instance data.
+
+    Args:
+        instance_data (dict): The dictionary contains the instance data.
+        solution (Solution): The target solution instance.
+    Returns:
+        dict: The dictionary contains the instance problem state with:
+            - problem_state_name (type): description
+            - problem_state_name (type): description
+            ...
+    """
+    ...
+***
+Ensure there is no other content inside the ***, and analysis outside *** is welcome.
+If you have no information to provide, simply respond with ***None***.
+------------------------------------------------------------------------------------
+
+assistant
+***python_code:
+import numpy as np
+from typing import List, Dict, Tuple
+
+def get_solution_problem_state(instance_data: dict, solution: Solution) -> dict:
+    """Extract solution problem state from instance data and current solution.
+
+    Args:
+        instance_data (dict): The dictionary contains the instance data.
+        solution (Solution): The target solution instance.
+
+    Returns:
+        dict: The dictionary contains the solution problem state with:
+            - frac_tasks_solved (float): Fraction of tasks solved (len(solved_tasks) / num_tasks).
+            - num_active_tugs (int): Number of tugboats with non-empty routes.
+            - avg_route_tasks (float): Average number of tasks per active route.
+            - frac_fuel_used (float): Average fuel usage fraction across all tugboats (fuel_used_k / capacity_k).
+            - frac_time_used (float): Average route end time fraction across all tugboats (end_time_k / planning_horizon).
+            - curr_obj_per_task (float): Current objective value normalized per task.
+            - num_infeasible_tasks (int): Number of unsolved tasks (proxy for infeasibility gap).
+            - avg_hp_utilization (float): Average horsepower utilization ratio for solved tasks (assigned_HP / min_HP).
+            - frac_multi_tug_solved (float): Fraction of multi-tug capable tasks that are solved with multiple tugs.
+            - avg_service_speed (float): Average service speed level index for solved tasks.
+            - avg_transit_speed (float): Average transit speed level index over used arcs.
+            - remaining_task_ratio (float): Fraction of unsolved tasks.
+            - remaining_hp_demand_ratio (float): Fraction of remaining horsepower demand.
+            - route_length_cv (float): Coefficient of variation of total distance per active route.
+            - unsolved_tw_tightness (float): Average time window lower bound fraction for unsolved tasks.
+            - max_route_fuel_excess (float): Maximum fuel excess over capacity across tugboats.
+    """
+    # Extract instance basics
+    num_tasks = instance_data['num_tasks']
+    num_tugs = instance_data['num_tugboats']
+    planning_horizon = instance_data['planning_horizon']
+    penalty_weight = instance_data['penalty_weight']
+    end_depot = num_tasks + 1
+    distance_matrix = instance_data['distance_matrix']
+    speed_values = instance_data['speed_values']
+    
+    # Convert instance lists to numpy arrays and prepare
+    task_max_tugs = np.array(instance_data['task_max_tugs'])
+    task_min_horsepower = np.array(instance_data['task_min_horsepower'])
+    task_time_window_lower = np.array(instance_data['task_time_window_lower'])
+    task_service_distance = np.array(instance_data['task_service_distance'])
+    tugboat_horsepower = np.array(instance_data['tugboat_horsepower'])
+    tugboat_fuel_capacity = np.array(instance_data['tugboat_fuel_capacity'])
+    tugboat_alpha = np.array(instance_data['tugboat_alpha'])
+    tugboat_beta = np.array(instance_data['tugboat_beta'])
+    
+    # Identify solved tasks (tasks with assigned tugboats, 1-indexed)
+    solved_tasks = list(solution.task_tugboats.keys())
+    solved_set = set(solved_tasks)
+    num_solved = len(solved_tasks)
+    
+    # Progress metrics
+    frac_tasks_solved = num_solved / num_tasks if num_tasks > 0 else 0.0
+    num_infeasible_tasks = num_tasks - num_solved
+    remaining_task_ratio = 1.0 - frac_tasks_solved
+    
+    # Fleet and route stats
+    num_active_tugs = sum(1 for route in solution.routes if len(route) > 0)
+    non_empty_routes = [route for route in solution.routes if route]
+    avg_route_tasks = np.mean([len(route) for route in non_empty_routes]) if non_empty_routes else 0.0
+    
+    # Multi-tug progress
+    multi_tug_capable = sum(1 for s in range(num_tasks) if task_max_tugs[s] > 1)
+    frac_multi_tug_solved = (
+        sum(1 for s in solved_tasks if len(solution.task_tugboats[s]) > 1) / multi_tug_capable
+        if multi_tug_capable > 0 else 0.0
+    )
+    
+    # Speed stats
+    avg_service_speed = np.mean([solution.task_service_speeds.get(s, 0) for s in solved_tasks]) if solved_tasks else 0.0
+    
+    # Collect used transit speeds
+    used_transit_speeds = []
+    for k, route in enumerate(solution.routes):
+        if not route:
+            continue
+        prev = 0
+        for task in route:
+            arc = (prev, task, k)
+            if arc in solution.transit_speeds:
+                used_transit_speeds.append(solution.transit_speeds[arc])
+            prev = task
+        # Return to depot
+        arc = (prev, end_depot, k)
+        if arc in solution.transit_speeds:
+            used_transit_speeds.append(solution.transit_speeds[arc])
+    avg_transit_speed = np.mean(used_transit_speeds) if used_transit_speeds else 0.0
+    
+    # HP utilization for solved tasks (tugs assumed 0-indexed)
+    hp_utils = []
+    for s in solved_tasks:
+        assigned_tugs = solution.task_tugboats[s]
+        hp_assigned = sum(tugboat_horsepower[t] for t in assigned_tugs if 0 <= t < num_tugs)
+        min_req = task_min_horsepower[s - 1]
+        hp_utils.append(hp_assigned / min_req if min_req > 0 else float('inf'))
+    avg_hp_utilization = np.mean(hp_utils) if hp_utils else 0.0
+    
+    # Remaining HP demand
+    total_hp_demand = np.sum(task_min_horsepower)
+    solved_hp_demand = sum(task_min_horsepower[s - 1] for s in solved_tasks)
+    remaining_hp_demand_ratio = (total_hp_demand - solved_hp_demand) / total_hp_demand if total_hp_demand > 0 else 0.0
+    
+    # Unsolved TW tightness
+    unsolved_tasks = [s for s in range(1, num_tasks + 1) if s not in solved_set]
+    unsolved_tw_lowers = [task_time_window_lower[s - 1] for s in unsolved_tasks]
+    unsolved_tw_tightness = np.mean(unsolved_tw_lowers) / planning_horizon if unsolved_tasks else 0.0
+    
+    # Route length CV (total distance per route including depots)
+    route_dists = []
+    for k, route in enumerate(solution.routes):
+        if not route:
+            continue
+        total_dist = 0.0
+        prev = 0
+        for task in route:
+            key = f'0_{task}' if prev == 0 else f'{prev}_{task}'
+            total_dist += distance_matrix[key]
+            prev = task
+        # To end depot
+        key = f'{prev}_{end_depot}'
+        total_dist += distance_matrix[key]
+        route_dists.append(total_dist)
+    if route_dists:
+        mean_route_dist = np.mean(route_dists)
+        std_route_dist = np.std(route_dists, ddof=0)
+        route_length_cv = std_route_dist / mean_route_dist if mean_route_dist > 0 else 0.0
+    else:
+        route_length_cv = 0.0
+    
+    # Compute fuel used per tug and total fuel
+    fuel_used = np.zeros(num_tugs)
+    
+    # Service fuel: per task per assigned tug
+    for s, assigned_tugs in solution.task_tugboats.items():
+        if s not in solution.task_service_speeds:
+            continue
+        l_serv = solution.task_service_speeds[s]
+        v_serv = speed_values[l_serv]
+        psi_factor = (v_serv ** 2) / 1000.0
+        d_serv = task_service_distance[s - 1]
+        for k in assigned_tugs:
+            if 0 <= k < num_tugs:
+                psi = tugboat_alpha[k] * tugboat_horsepower[k] * d_serv * psi_factor
+                fuel_used[k] += psi
+    
+    # Transit fuel: per arc per tug
+    for k, route in enumerate(solution.routes):
+        if not route:
+            continue
+        prev = 0
+        for task in route:
+            arc = (prev, task, k)
+            if arc in solution.transit_speeds:
+                l_trans = solution.transit_speeds[arc]
+                v_trans = speed_values[l_trans]
+                phi_factor = (v_trans ** 2) / 1000.0
+                key = f'0_{task}' if prev == 0 else f'{prev}_{task}'
+                d_ij = distance_matrix[key]
+                phi = tugboat_beta[k] * tugboat_horsepower[k] * d_ij * phi_factor
+                fuel_used[k] += phi
+            prev = task
+        # To end depot
+        arc = (prev, end_depot, k)
+        if arc in solution.transit_speeds:
+            l_trans = solution.transit_speeds[arc]
+            v_trans = speed_values[l_trans]
+            phi_factor = (v_trans ** 2) / 1000.0
+            key = f'{prev}_{end_depot}'
+            d_ij = distance_matrix[key]
+            phi = tugboat_beta[k] * tugboat_horsepower[k] * d_ij * phi_factor
+            fuel_used[k] += phi
+    
+    # Fuel metrics
+    fuel_fractions = fuel_used / tugboat_fuel_capacity
+    frac_fuel_used = np.mean(fuel_fractions)
+    max_route_fuel_excess = np.max(np.maximum(0.0, fuel_used - tugboat_fuel_capacity))
+    
+    # Current objective
+    total_fuel = np.sum(fuel_used)
+    penalty_term = penalty_weight * num_infeasible_tasks
+    current_objective = total_fuel + penalty_term
+    curr_obj_per_task = current_objective / num_tasks if num_tasks > 0 else 0.0
+    
+    # Time usage: end time per tug (service end of last task + last transit)
+    time_ends = np.zeros(num_tugs)
+    for k, route in enumerate(solution.routes):
+        if not route:
+            continue
+        last_task = route[-1]
+        if last_task not in solution.task_start_times or last_task not in solution.task_service_speeds:
+            continue
+        l_serv = solution.task_service_speeds[last_task]
+        v_serv = speed_values[l_serv]
+        serv_d = task_service_distance[last_task - 1]
+        serv_time = serv_d / v_serv
+        serv_end = solution.task_start_times[last_task] + serv_time
+        
+        # Last transit to depot
+        arc = (last_task, end_depot, k)
+        trans_time = 0.0
+        if arc in solution.transit_speeds:
+            l_trans = solution.transit_speeds[arc]
+            v_trans = speed_values[l_trans]
+            d_trans = distance_matrix[f'{last_task}_{end_depot}']
+            trans_time = d_trans / v_trans
+        
+        time_ends[k] = serv_end + trans_time
+    
+    frac_time_used = np.mean(time_ends / planning_horizon)
+    
+    # Assemble solution state dictionary
+    solution_state = {
+        'frac_tasks_solved': frac_tasks_solved,
+        'num_active_tugs': num_active_tugs,
+        'avg_route_tasks': avg_route_tasks,
+        'frac_fuel_used': frac_fuel_used,
+        'frac_time_used': frac_time_used,
+        'curr_obj_per_task': curr_obj_per_task,
+        'num_infeasible_tasks': num_infeasible_tasks,
+        'avg_hp_utilization': avg_hp_utilization,
+        'frac_multi_tug_solved': frac_multi_tug_solved,
+        'avg_service_speed': avg_service_speed,
+        'avg_transit_speed': avg_transit_speed,
+        'remaining_task_ratio': remaining_task_ratio,
+        'remaining_hp_demand_ratio': remaining_hp_demand_ratio,
+        'route_length_cv': route_length_cv,
+        'unsolved_tw_tightness': unsolved_tw_tightness,
+        'max_route_fuel_excess': max_route_fuel_excess
+    }
+    
+    return solution_state
+***
+### Analysis
+- **Full Computation**: Derives all states from `solution` attrs + `instance_data` without mods. Computes fuels/times/obj exactly per model (v²/1000 factor, per-arc/task).
+- **Indexing**: Tasks 1..n (nodes), tugs 0..m-1. Safe bounds checks. Handles missing speeds/times gracefully (skip/add 0).
+- **Efficiency**: O(m * max_route_len + n) ~ O(n + m*r), fine for hyper-heuristics (r~10).
+- **Edge Cases**: Empty sol/routes → 0/empty means; zero denom → 0/inf handled (mean([])=nan→0 via if); no multi-tug → 0.
+- **Assumptions**: `Solution` feasible/consistent (speeds/times set for used); tug IDs 0-based; routes[task]=1..n.
+- **Docstring**: Exact keys/types/descs matching proposal. Ready-to-use, robust for partial sols.
+------------------------------------------------------------------------------------
+

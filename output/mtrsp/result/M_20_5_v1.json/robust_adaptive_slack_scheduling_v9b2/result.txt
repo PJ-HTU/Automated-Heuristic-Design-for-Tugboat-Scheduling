@@ -1,0 +1,47 @@
+-data: output\mtrsp\data\test_data\M_20_5_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task19 -> Depot
+  Tugboat 1: Depot -> Task1 -> Task3 -> Task4 -> Task20 -> Depot
+  Tugboat 2: Depot -> Task16 -> Task18 -> Depot
+  Tugboat 3: Depot -> Task11 -> Task16 -> Task18 -> Depot
+  Tugboat 4: Depot -> Task19 -> Depot
+
+Task Assignments:
+  Task 1: Served by [Tugboat1] at 1.58h
+  Task 3: Served by [Tugboat1] at 3.69h
+  Task 4: Served by [Tugboat1] at 5.21h
+  Task 11: Served by [Tugboat3] at 11.50h
+  Task 16: Served by [Tugboat2, Tugboat3] at 17.00h [COLLABORATIVE]
+  Task 18: Served by [Tugboat2, Tugboat3] at 20.16h [COLLABORATIVE]
+  Task 19: Served by [Tugboat0, Tugboat4] at 20.30h [COLLABORATIVE]
+  Task 20: Served by [Tugboat1] at 21.40h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 139838.9970628
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0, 4], task_id=19, start_time=20.3)	robust_adaptive_slack_scheduling_v9b2
+1	AppendTaskOperator(tugboat_ids=[1], task_id=1, start_time=1.5769)	robust_adaptive_slack_scheduling_v9b2
+2	AppendTaskOperator(tugboat_ids=[1], task_id=3, start_time=3.6886)	robust_adaptive_slack_scheduling_v9b2
+3	AppendTaskOperator(tugboat_ids=[1], task_id=4, start_time=5.206)	robust_adaptive_slack_scheduling_v9b2
+4	AppendTaskOperator(tugboat_ids=[1], task_id=20, start_time=21.4)	robust_adaptive_slack_scheduling_v9b2
+5	AppendTaskOperator(tugboat_ids=[3], task_id=11, start_time=11.5)	robust_adaptive_slack_scheduling_v9b2
+6	AppendTaskOperator(tugboat_ids=[2, 3], task_id=16, start_time=17.0)	robust_adaptive_slack_scheduling_v9b2
+7	AppendTaskOperator(tugboat_ids=[2, 3], task_id=18, start_time=20.1609)	robust_adaptive_slack_scheduling_v9b2
+8	None	robust_adaptive_slack_scheduling_v9b2
+9	None	robust_adaptive_slack_scheduling_v9b2
+10	None	robust_adaptive_slack_scheduling_v9b2
+11	None	robust_adaptive_slack_scheduling_v9b2
+12	None	robust_adaptive_slack_scheduling_v9b2
+13	None	robust_adaptive_slack_scheduling_v9b2
+14	None	robust_adaptive_slack_scheduling_v9b2
+15	None	robust_adaptive_slack_scheduling_v9b2
+16	None	robust_adaptive_slack_scheduling_v9b2
+17	None	robust_adaptive_slack_scheduling_v9b2
+18	None	robust_adaptive_slack_scheduling_v9b2
+19	None	robust_adaptive_slack_scheduling_v9b2
+20	None	robust_adaptive_slack_scheduling_v9b2

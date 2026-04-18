@@ -1,0 +1,54 @@
+-data: output\mtrsp\data\test_data\M_30_7_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task30 -> Depot
+  Tugboat 1: Depot -> Task30 -> Depot
+  Tugboat 2: Depot -> Task30 -> Depot
+  Tugboat 3: Depot -> Task30 -> Depot
+  Tugboat 4: Depot -> Task10 -> Task28 -> Depot
+  Tugboat 5: Depot -> Task10 -> Task28 -> Depot
+  Tugboat 6: Depot -> Task10 -> Task28 -> Depot
+
+Task Assignments:
+  Task 10: Served by [Tugboat4, Tugboat5, Tugboat6] at 7.10h [COLLABORATIVE]
+  Task 28: Served by [Tugboat4, Tugboat5, Tugboat6] at 20.30h [COLLABORATIVE]
+  Task 30: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 21.43h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 298440.2303486
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0, 1, 2, 3], task_id=30, start_time=21.43)	greedy_bottleneck_synchronizer_x7p2
+1	AppendTaskOperator(tugboat_ids=[4, 5, 6], task_id=10, start_time=7.1)	greedy_bottleneck_synchronizer_x7p2
+2	AppendTaskOperator(tugboat_ids=[4, 5, 6], task_id=28, start_time=20.3)	greedy_bottleneck_synchronizer_x7p2
+3	None	greedy_bottleneck_synchronizer_x7p2
+4	None	greedy_bottleneck_synchronizer_x7p2
+5	None	greedy_bottleneck_synchronizer_x7p2
+6	None	greedy_bottleneck_synchronizer_x7p2
+7	None	greedy_bottleneck_synchronizer_x7p2
+8	None	greedy_bottleneck_synchronizer_x7p2
+9	None	greedy_bottleneck_synchronizer_x7p2
+10	None	greedy_bottleneck_synchronizer_x7p2
+11	None	greedy_bottleneck_synchronizer_x7p2
+12	None	greedy_bottleneck_synchronizer_x7p2
+13	None	greedy_bottleneck_synchronizer_x7p2
+14	None	greedy_bottleneck_synchronizer_x7p2
+15	None	greedy_bottleneck_synchronizer_x7p2
+16	None	greedy_bottleneck_synchronizer_x7p2
+17	None	greedy_bottleneck_synchronizer_x7p2
+18	None	greedy_bottleneck_synchronizer_x7p2
+19	None	greedy_bottleneck_synchronizer_x7p2
+20	None	greedy_bottleneck_synchronizer_x7p2
+21	None	greedy_bottleneck_synchronizer_x7p2
+22	None	greedy_bottleneck_synchronizer_x7p2
+23	None	greedy_bottleneck_synchronizer_x7p2
+24	None	greedy_bottleneck_synchronizer_x7p2
+25	None	greedy_bottleneck_synchronizer_x7p2
+26	None	greedy_bottleneck_synchronizer_x7p2
+27	None	greedy_bottleneck_synchronizer_x7p2
+28	None	greedy_bottleneck_synchronizer_x7p2
+29	None	greedy_bottleneck_synchronizer_x7p2
+30	None	greedy_bottleneck_synchronizer_x7p2

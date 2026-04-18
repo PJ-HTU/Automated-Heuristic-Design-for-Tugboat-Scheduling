@@ -1,0 +1,60 @@
+-data: output\mtrsp\data\test_data\X_30_7_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task7 -> Task18 -> Task20 -> Depot
+  Tugboat 1: Depot -> Task12 -> Depot
+  Tugboat 2: Depot -> Task11 -> Task15 -> Depot
+  Tugboat 3: Depot -> Task3 -> Task6 -> Depot
+  Tugboat 4: Depot -> Task2 -> Depot
+  Tugboat 5: Not used
+  Tugboat 6: Not used
+
+Task Assignments:
+  Task 2: Served by [Tugboat4] at 1.23h
+  Task 3: Served by [Tugboat3] at 1.97h
+  Task 6: Served by [Tugboat3] at 5.18h
+  Task 7: Served by [Tugboat0] at 4.90h
+  Task 11: Served by [Tugboat2] at 7.83h
+  Task 12: Served by [Tugboat1] at 8.57h
+  Task 15: Served by [Tugboat2] at 11.06h
+  Task 18: Served by [Tugboat0] at 12.97h
+  Task 20: Served by [Tugboat0] at 15.50h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 229183.9224767
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0], task_id=7, start_time=4.9)	savings_fast_k7p3
+1	AppendTaskOperator(tugboat_ids=[0], task_id=18, start_time=12.97)	savings_fast_k7p3
+2	AppendTaskOperator(tugboat_ids=[1], task_id=12, start_time=8.57)	savings_fast_k7p3
+3	AppendTaskOperator(tugboat_ids=[2], task_id=11, start_time=7.83)	savings_fast_k7p3
+4	AppendTaskOperator(tugboat_ids=[0], task_id=20, start_time=15.498000000000001)	savings_fast_k7p3
+5	AppendTaskOperator(tugboat_ids=[3], task_id=3, start_time=1.97)	savings_fast_k7p3
+6	AppendTaskOperator(tugboat_ids=[4], task_id=2, start_time=1.23)	savings_fast_k7p3
+7	AppendTaskOperator(tugboat_ids=[2], task_id=15, start_time=11.060200000000002)	savings_fast_k7p3
+8	AppendTaskOperator(tugboat_ids=[3], task_id=6, start_time=5.1827000000000005)	savings_fast_k7p3
+9	None	savings_fast_k7p3
+10	None	savings_fast_k7p3
+11	None	savings_fast_k7p3
+12	None	savings_fast_k7p3
+13	None	savings_fast_k7p3
+14	None	savings_fast_k7p3
+15	None	savings_fast_k7p3
+16	None	savings_fast_k7p3
+17	None	savings_fast_k7p3
+18	None	savings_fast_k7p3
+19	None	savings_fast_k7p3
+20	None	savings_fast_k7p3
+21	None	savings_fast_k7p3
+22	None	savings_fast_k7p3
+23	None	savings_fast_k7p3
+24	None	savings_fast_k7p3
+25	None	savings_fast_k7p3
+26	None	savings_fast_k7p3
+27	None	savings_fast_k7p3
+28	None	savings_fast_k7p3
+29	None	savings_fast_k7p3
+30	None	savings_fast_k7p3

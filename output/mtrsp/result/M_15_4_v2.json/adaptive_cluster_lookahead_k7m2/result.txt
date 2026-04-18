@@ -1,0 +1,46 @@
+-data: output\mtrsp\data\test_data\M_15_4_v2.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task3 -> Task6 -> Task9 -> Task10 -> Task11 -> Task13 -> Depot
+  Tugboat 1: Depot -> Task3 -> Task6 -> Task9 -> Task10 -> Task14 -> Depot
+  Tugboat 2: Depot -> Task2 -> Task4 -> Task5 -> Task9 -> Task12 -> Task13 -> Depot
+  Tugboat 3: Depot -> Task1 -> Task4 -> Task7 -> Task10 -> Task11 -> Task13 -> Depot
+
+Task Assignments:
+  Task 1: Served by [Tugboat3] at 1.72h
+  Task 2: Served by [Tugboat2] at 1.97h
+  Task 3: Served by [Tugboat0, Tugboat1] at 3.43h [COLLABORATIVE]
+  Task 4: Served by [Tugboat2, Tugboat3] at 5.00h [COLLABORATIVE]
+  Task 5: Served by [Tugboat2] at 6.72h
+  Task 6: Served by [Tugboat0, Tugboat1] at 7.83h [COLLABORATIVE]
+  Task 7: Served by [Tugboat3] at 9.30h
+  Task 9: Served by [Tugboat0, Tugboat1, Tugboat2] at 12.23h [COLLABORATIVE]
+  Task 10: Served by [Tugboat0, Tugboat1, Tugboat3] at 14.00h [COLLABORATIVE]
+  Task 11: Served by [Tugboat0, Tugboat3] at 16.93h [COLLABORATIVE]
+  Task 12: Served by [Tugboat2] at 16.63h
+  Task 13: Served by [Tugboat0, Tugboat2, Tugboat3] at 20.12h [COLLABORATIVE]
+  Task 14: Served by [Tugboat1] at 19.57h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 58316.8039511
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[2], task_id=2, start_time=1.97)	adaptive_cluster_lookahead_k7m2
+1	AppendTaskOperator(tugboat_ids=[3], task_id=1, start_time=1.7153)	adaptive_cluster_lookahead_k7m2
+2	AppendTaskOperator(tugboat_ids=[0, 1], task_id=3, start_time=3.43)	adaptive_cluster_lookahead_k7m2
+3	AppendTaskOperator(tugboat_ids=[2, 3], task_id=4, start_time=5.0024999999999995)	adaptive_cluster_lookahead_k7m2
+4	AppendTaskOperator(tugboat_ids=[2], task_id=5, start_time=6.7238)	adaptive_cluster_lookahead_k7m2
+5	AppendTaskOperator(tugboat_ids=[0, 1], task_id=6, start_time=7.83)	adaptive_cluster_lookahead_k7m2
+6	AppendTaskOperator(tugboat_ids=[3], task_id=7, start_time=9.3)	adaptive_cluster_lookahead_k7m2
+7	AppendTaskOperator(tugboat_ids=[0, 1, 2], task_id=9, start_time=12.23)	adaptive_cluster_lookahead_k7m2
+8	AppendTaskOperator(tugboat_ids=[0, 1, 3], task_id=10, start_time=13.999600000000001)	adaptive_cluster_lookahead_k7m2
+9	AppendTaskOperator(tugboat_ids=[2], task_id=12, start_time=16.63)	adaptive_cluster_lookahead_k7m2
+10	AppendTaskOperator(tugboat_ids=[0, 3], task_id=11, start_time=16.933400000000002)	adaptive_cluster_lookahead_k7m2
+11	AppendTaskOperator(tugboat_ids=[1], task_id=14, start_time=19.57)	adaptive_cluster_lookahead_k7m2
+12	AppendTaskOperator(tugboat_ids=[0, 2, 3], task_id=13, start_time=20.1172)	adaptive_cluster_lookahead_k7m2
+13	None	adaptive_cluster_lookahead_k7m2
+14	None	adaptive_cluster_lookahead_k7m2
+15	None	adaptive_cluster_lookahead_k7m2

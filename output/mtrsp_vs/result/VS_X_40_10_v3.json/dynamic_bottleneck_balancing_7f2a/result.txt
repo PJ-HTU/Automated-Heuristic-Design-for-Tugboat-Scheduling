@@ -1,0 +1,92 @@
+-data: src\problems\mtrsp_vs\instances_model2_vs\VS_X_40_10_v3.json
+-current_solution:
+MTRSP-VS Solution:
+================================================================================
+Tugboat Routes (with transit speeds):
+  Tugboat 0: Not used
+  Tugboat 1: Depot -[Fast]-> Task3 -[Medium]-> Task17 -[Medium]-> Task20 -[Medium]-> Task24 -[Medium]-> Depot
+  Tugboat 2: Depot -[Medium]-> Task32 -[Medium]-> Task34 -[Medium]-> Depot
+  Tugboat 3: Depot -[Medium]-> Task5 -[Medium]-> Task7 -[Medium]-> Task13 -[Medium]-> Task16 -[Slow]-> Task19 -[Medium]-> Depot
+  Tugboat 4: Depot -[Medium]-> Task33 -[Medium]-> Task37 -[Medium]-> Task40 -[Medium]-> Depot
+  Tugboat 5: Depot -[Fast]-> Task2 -[Medium]-> Task15 -[Medium]-> Task18 -[Medium]-> Task21 -[Medium]-> Task23 -[Slow]-> Task35 -[Medium]-> Depot
+  Tugboat 6: Not used
+  Tugboat 7: Depot -[Fast]-> Task3 -[Medium]-> Task6 -[Medium]-> Task10 -[Medium]-> Task14 -[Medium]-> Depot
+  Tugboat 8: Depot -[Fast]-> Task2 -[Medium]-> Task4 -[Medium]-> Task6 -[Medium]-> Task9 -[Medium]-> Task12 -[Medium]-> Task14 -[Medium]-> Depot
+  Tugboat 9: Depot -[Fast]-> Task3 -[Medium]-> Task8 -[Medium]-> Task11 -[Medium]-> Task14 -[Medium]-> Depot
+
+Task Assignments (with service speeds and start times):
+  Task 2: [Tugboat5, Tugboat8] at 1.35h, Service Speed: Medium [COLLABORATIVE]
+  Task 3: [Tugboat1, Tugboat7, Tugboat9] at 1.60h, Service Speed: Medium [COLLABORATIVE]
+  Task 4: [Tugboat8] at 2.69h, Service Speed: Medium
+  Task 5: [Tugboat3] at 2.70h, Service Speed: Medium
+  Task 6: [Tugboat7, Tugboat8] at 3.51h, Service Speed: Medium [COLLABORATIVE]
+  Task 7: [Tugboat3] at 4.28h, Service Speed: Medium
+  Task 8: [Tugboat9] at 4.35h, Service Speed: Medium
+  Task 9: [Tugboat8] at 4.90h, Service Speed: Medium
+  Task 10: [Tugboat7] at 5.58h, Service Speed: Medium
+  Task 11: [Tugboat9] at 6.17h, Service Speed: Medium
+  Task 12: [Tugboat8] at 6.88h, Service Speed: Medium
+  Task 13: [Tugboat3] at 7.29h, Service Speed: Medium
+  Task 14: [Tugboat7, Tugboat8, Tugboat9] at 8.21h, Service Speed: Slow [COLLABORATIVE]
+  Task 15: [Tugboat5] at 8.20h, Service Speed: Medium
+  Task 16: [Tugboat3] at 9.32h, Service Speed: Medium
+  Task 17: [Tugboat1] at 9.30h, Service Speed: Medium
+  Task 18: [Tugboat5] at 10.05h, Service Speed: Medium
+  Task 19: [Tugboat3] at 10.72h, Service Speed: Slow
+  Task 20: [Tugboat1] at 10.98h, Service Speed: Medium
+  Task 21: [Tugboat5] at 11.86h, Service Speed: Medium
+  Task 23: [Tugboat5] at 12.77h, Service Speed: Medium
+  Task 24: [Tugboat1] at 13.18h, Service Speed: Medium
+  Task 32: [Tugboat2] at 17.55h, Service Speed: Medium
+  Task 33: [Tugboat4] at 18.10h, Service Speed: Medium
+  Task 34: [Tugboat2] at 19.00h, Service Speed: Medium
+  Task 35: [Tugboat5] at 19.20h, Service Speed: Slow
+  Task 37: [Tugboat4] at 20.30h, Service Speed: Medium
+  Task 40: [Tugboat4] at 22.53h, Service Speed: Medium
+================================================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 1248899.9763479752
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[2], transit_speeds_to=[1], transit_speeds_from=[1], task_id=32, start_time=17.55, service_speed=1)	dynamic_bottleneck_balancing_7f2a
+1	AppendTaskOperator(tugboat_ids=[4], transit_speeds_to=[1], transit_speeds_from=[1], task_id=33, start_time=18.1, service_speed=1)	dynamic_bottleneck_balancing_7f2a
+2	AppendTaskOperator(tugboat_ids=[3], transit_speeds_to=[1], transit_speeds_from=[1], task_id=5, start_time=2.7, service_speed=1)	dynamic_bottleneck_balancing_7f2a
+3	AppendTaskOperator(tugboat_ids=[5, 8], transit_speeds_to=[2, 2], transit_speeds_from=[1, 1], task_id=2, start_time=1.3506783024861226, service_speed=1)	dynamic_bottleneck_balancing_7f2a
+4	AppendTaskOperator(tugboat_ids=[1, 7, 9], transit_speeds_to=[2, 2, 2], transit_speeds_from=[1, 1, 1], task_id=3, start_time=1.6, service_speed=1)	dynamic_bottleneck_balancing_7f2a
+5	AppendTaskOperator(tugboat_ids=[8], transit_speeds_to=[1], transit_speeds_from=[1], task_id=4, start_time=2.6911419470492057, service_speed=1)	dynamic_bottleneck_balancing_7f2a
+6	AppendTaskOperator(tugboat_ids=[7, 8], transit_speeds_to=[1, 1], transit_speeds_from=[1, 1], task_id=6, start_time=3.5132657147342816, service_speed=1)	dynamic_bottleneck_balancing_7f2a
+7	AppendTaskOperator(tugboat_ids=[3], transit_speeds_to=[1], transit_speeds_from=[1], task_id=7, start_time=4.280616642864987, service_speed=1)	dynamic_bottleneck_balancing_7f2a
+8	AppendTaskOperator(tugboat_ids=[8], transit_speeds_to=[1], transit_speeds_from=[1], task_id=9, start_time=4.9, service_speed=1)	dynamic_bottleneck_balancing_7f2a
+9	AppendTaskOperator(tugboat_ids=[7], transit_speeds_to=[1], transit_speeds_from=[1], task_id=10, start_time=5.582413659401752, service_speed=1)	dynamic_bottleneck_balancing_7f2a
+10	AppendTaskOperator(tugboat_ids=[9], transit_speeds_to=[1], transit_speeds_from=[1], task_id=8, start_time=4.35, service_speed=1)	dynamic_bottleneck_balancing_7f2a
+11	AppendTaskOperator(tugboat_ids=[9], transit_speeds_to=[1], transit_speeds_from=[1], task_id=11, start_time=6.170890453566929, service_speed=1)	dynamic_bottleneck_balancing_7f2a
+12	AppendTaskOperator(tugboat_ids=[8], transit_speeds_to=[1], transit_speeds_from=[1], task_id=12, start_time=6.880645991169481, service_speed=1)	dynamic_bottleneck_balancing_7f2a
+13	AppendTaskOperator(tugboat_ids=[3], transit_speeds_to=[1], transit_speeds_from=[1], task_id=13, start_time=7.28668495319608, service_speed=1)	dynamic_bottleneck_balancing_7f2a
+14	AppendTaskOperator(tugboat_ids=[7, 8, 9], transit_speeds_to=[1, 1, 1], transit_speeds_from=[1, 1, 1], task_id=14, start_time=8.206690742300596, service_speed=0)	dynamic_bottleneck_balancing_7f2a
+15	AppendTaskOperator(tugboat_ids=[3], transit_speeds_to=[1], transit_speeds_from=[1], task_id=16, start_time=9.318012829115329, service_speed=1)	dynamic_bottleneck_balancing_7f2a
+16	AppendTaskOperator(tugboat_ids=[1], transit_speeds_to=[1], transit_speeds_from=[1], task_id=17, start_time=9.3, service_speed=1)	dynamic_bottleneck_balancing_7f2a
+17	AppendTaskOperator(tugboat_ids=[5], transit_speeds_to=[1], transit_speeds_from=[1], task_id=15, start_time=8.2, service_speed=1)	dynamic_bottleneck_balancing_7f2a
+18	AppendTaskOperator(tugboat_ids=[5], transit_speeds_to=[1], transit_speeds_from=[1], task_id=18, start_time=10.050257262083822, service_speed=1)	dynamic_bottleneck_balancing_7f2a
+19	AppendTaskOperator(tugboat_ids=[3], transit_speeds_to=[0], transit_speeds_from=[1], task_id=19, start_time=10.71547424827264, service_speed=0)	dynamic_bottleneck_balancing_7f2a
+20	AppendTaskOperator(tugboat_ids=[1], transit_speeds_to=[1], transit_speeds_from=[1], task_id=20, start_time=10.984862092407798, service_speed=1)	dynamic_bottleneck_balancing_7f2a
+21	AppendTaskOperator(tugboat_ids=[5], transit_speeds_to=[1], transit_speeds_from=[1], task_id=21, start_time=11.860087356336235, service_speed=1)	dynamic_bottleneck_balancing_7f2a
+22	AppendTaskOperator(tugboat_ids=[5], transit_speeds_to=[1], transit_speeds_from=[1], task_id=23, start_time=12.769901523486652, service_speed=1)	dynamic_bottleneck_balancing_7f2a
+23	AppendTaskOperator(tugboat_ids=[1], transit_speeds_to=[1], transit_speeds_from=[1], task_id=24, start_time=13.180005053180013, service_speed=1)	dynamic_bottleneck_balancing_7f2a
+24	AppendTaskOperator(tugboat_ids=[2], transit_speeds_to=[1], transit_speeds_from=[1], task_id=34, start_time=19.002693246919, service_speed=1)	dynamic_bottleneck_balancing_7f2a
+25	AppendTaskOperator(tugboat_ids=[5], transit_speeds_to=[0], transit_speeds_from=[1], task_id=35, start_time=19.2, service_speed=0)	dynamic_bottleneck_balancing_7f2a
+26	AppendTaskOperator(tugboat_ids=[4], transit_speeds_to=[1], transit_speeds_from=[1], task_id=37, start_time=20.3, service_speed=1)	dynamic_bottleneck_balancing_7f2a
+27	AppendTaskOperator(tugboat_ids=[4], transit_speeds_to=[1], transit_speeds_from=[1], task_id=40, start_time=22.530273664305792, service_speed=1)	dynamic_bottleneck_balancing_7f2a
+28	None	dynamic_bottleneck_balancing_7f2a
+29	None	dynamic_bottleneck_balancing_7f2a
+30	None	dynamic_bottleneck_balancing_7f2a
+31	None	dynamic_bottleneck_balancing_7f2a
+32	None	dynamic_bottleneck_balancing_7f2a
+33	None	dynamic_bottleneck_balancing_7f2a
+34	None	dynamic_bottleneck_balancing_7f2a
+35	None	dynamic_bottleneck_balancing_7f2a
+36	None	dynamic_bottleneck_balancing_7f2a
+37	None	dynamic_bottleneck_balancing_7f2a
+38	None	dynamic_bottleneck_balancing_7f2a
+39	None	dynamic_bottleneck_balancing_7f2a
+40	None	dynamic_bottleneck_balancing_7f2a

@@ -1,0 +1,49 @@
+-data: src\problems\mtrsp\instances\M_15_6_v2.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task11 -> Depot
+  Tugboat 1: Depot -> Task7 -> Task12 -> Task15 -> Depot
+  Tugboat 2: Depot -> Task3 -> Task5 -> Task8 -> Task9 -> Depot
+  Tugboat 3: Depot -> Task1 -> Task4 -> Task5 -> Task8 -> Task9 -> Depot
+  Tugboat 4: Depot -> Task6 -> Task10 -> Task13 -> Task14 -> Depot
+  Tugboat 5: Depot -> Task11 -> Depot
+
+Task Assignments:
+  Task 1: Served by [Tugboat3] at 1.72h
+  Task 3: Served by [Tugboat2] at 3.43h
+  Task 4: Served by [Tugboat3] at 4.90h
+  Task 5: Served by [Tugboat2, Tugboat3] at 8.33h [COLLABORATIVE]
+  Task 6: Served by [Tugboat4] at 7.83h
+  Task 7: Served by [Tugboat1] at 9.30h
+  Task 8: Served by [Tugboat2, Tugboat3] at 11.08h [COLLABORATIVE]
+  Task 9: Served by [Tugboat2, Tugboat3] at 13.65h [COLLABORATIVE]
+  Task 10: Served by [Tugboat4] at 13.70h
+  Task 11: Served by [Tugboat0, Tugboat5] at 15.17h [COLLABORATIVE]
+  Task 12: Served by [Tugboat1] at 16.63h
+  Task 13: Served by [Tugboat4] at 18.74h
+  Task 14: Served by [Tugboat4] at 20.29h
+  Task 15: Served by [Tugboat1] at 21.03h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 40076.3386148
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[1], task_id=7, start_time=9.3)	robust_dynamic_scheduling_v9b2
+1	AppendTaskOperator(tugboat_ids=[1], task_id=12, start_time=16.63)	robust_dynamic_scheduling_v9b2
+2	AppendTaskOperator(tugboat_ids=[4], task_id=6, start_time=7.83)	robust_dynamic_scheduling_v9b2
+3	AppendTaskOperator(tugboat_ids=[1], task_id=15, start_time=21.03)	robust_dynamic_scheduling_v9b2
+4	AppendTaskOperator(tugboat_ids=[4], task_id=10, start_time=13.7)	robust_dynamic_scheduling_v9b2
+5	AppendTaskOperator(tugboat_ids=[3], task_id=1, start_time=1.7153)	robust_dynamic_scheduling_v9b2
+6	AppendTaskOperator(tugboat_ids=[3], task_id=4, start_time=4.9)	robust_dynamic_scheduling_v9b2
+7	AppendTaskOperator(tugboat_ids=[2], task_id=3, start_time=3.43)	robust_dynamic_scheduling_v9b2
+8	AppendTaskOperator(tugboat_ids=[4], task_id=13, start_time=18.7441)	robust_dynamic_scheduling_v9b2
+9	AppendTaskOperator(tugboat_ids=[4], task_id=14, start_time=20.288700000000002)	robust_dynamic_scheduling_v9b2
+10	AppendTaskOperator(tugboat_ids=[0, 5], task_id=11, start_time=15.17)	robust_dynamic_scheduling_v9b2
+11	AppendTaskOperator(tugboat_ids=[2, 3], task_id=5, start_time=8.33)	robust_dynamic_scheduling_v9b2
+12	AppendTaskOperator(tugboat_ids=[2, 3], task_id=8, start_time=11.079899999999999)	robust_dynamic_scheduling_v9b2
+13	AppendTaskOperator(tugboat_ids=[2, 3], task_id=9, start_time=13.645399999999999)	robust_dynamic_scheduling_v9b2
+14	None	robust_dynamic_scheduling_v9b2
+15	None	robust_dynamic_scheduling_v9b2

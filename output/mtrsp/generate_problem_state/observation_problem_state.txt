@@ -1,0 +1,930 @@
+user
+I am working on Hyper-heuristics for Combinatorial Operation (CO) problem.
+
+Currently, I am working on mtrsp problem:
+# Multi-Tugboat Routing and Scheduling Problem (MTRSP)
+
+## Problem Description
+
+The Multi-Tugboat Routing and Scheduling Problem (MTRSP) is a vehicle routing problem with time windows where multiple tugboats must be optimally scheduled to serve a set of tasks (berthing and unberthing operations) in a port. Each task may require multiple tugboats working together and has specific time windows, horsepower requirements, and service durations. The goal is to maximize the number of completed tasks while minimizing total fuel consumption, subject to tugboat fuel capacity and operational constraints.
+
+---
+
+## Mathematical Model
+
+### Sets and Indices
+
+| Notation | Description |
+|----------|-------------|
+| $S$ | Set of tasks to be served, $s \in S$ |
+| $K$ | Set of available tugboats, $k \in K$ |
+| $0$ | Virtual start node (tugboat depot, departure point) |
+| $n+1$ | Virtual end node (tugboat depot, return point) |
+
+---
+
+### Parameters
+
+#### Task Parameters
+
+| Parameter | Description | Unit |
+|-----------|-------------|------|
+| $\Gamma_s$ | Number of tugboats required for task $s$ | vessels |
+| $H_s^{\min}$ | Minimum total horsepower required for task $s$ | kW |
+| $a_s$ | Earliest service start time for task $s$ | hours |
+| $b_s$ | Latest service start time for task $s$ | hours |
+| $T_s$ | Service duration of task $s$ | hours |
+| $\text{loc}_s^{\text{start}}$ | Entrance location of task $s$ | $(x_s^{\text{start}}, y_s^{\text{start}})$ |
+| $\text{loc}_s^{\text{end}}$ | Exit location of task $s$ | $(x_s^{\text{end}}, y_s^{\text{end}})$ |
+
+#### Tugboat Parameters
+
+| Parameter | Description | Unit |
+|-----------|-------------|------|
+| $HP_k$ | Horsepower of tugboat $k$ | kW |
+| $F_k^{\max}$ | Fuel capacity of tugboat $k$ | kg |
+| $\text{loc}^{\text{base}}$ | Tugboat depot location | $(x^{\text{base}}, y^{\text{base}})$ |
+| $\alpha_k$ | Fuel consumption rate during service for tugboat $k$ | kg/(kW·h) |
+| $\beta_k$ | Fuel consumption rate during travel for tugboat $k$ | kg/(kW·h) |
+
+#### Distance and Time Parameters
+
+**Distance** (representing the edge structure of tasks):
+
+$$
+\begin{align}
+d_{0,s} &= |\text{loc}^{\text{base}} - \text{loc}_s^{\text{start}}| \\
+d_{i,j} &= |\text{loc}_i^{\text{end}} - \text{loc}_j^{\text{start}}|, \quad \forall i,j \in S \\
+d_{s,n+1} &= |\text{loc}_s^{\text{end}} - \text{loc}^{\text{base}}|
+\end{align}
+$$
+
+**Travel time**:
+
+$$
+t_{ij} = \frac{d_{ij}}{v}, \quad v = 10 \text{ knots (economic speed)}
+$$
+
+#### Other Parameters
+
+| Parameter | Description | Typical Value |
+|-----------|-------------|---------------|
+| $M$ | Sufficiently large constant | 1000 |
+| $T^{\max}$ | Planning horizon end time | 24 hours |
+| $W$ | Penalty weight for uncompleted tasks | 10000 |
+
+---
+
+### Decision Variables
+
+| Variable | Type | Description |
+|----------|------|-------------|
+| $x_{ijk}$ | Binary | = 1 if tugboat $k$ travels directly from node $i$ to node $j$; 0 otherwise |
+| $\tau_s$ | Continuous | Service start time of task $s$ (hours) |
+| $y_{sk}$ | Binary | = 1 if tugboat $k$ serves task $s$; 0 otherwise |
+| $z_s$ | Binary | = 1 if task $s$ is selected for execution; 0 otherwise |
+
+---
+
+## Objective Function
+
+$$
+\min Z = Z_{\text{fuel}} + W \times Z_{\text{penalty}}
+$$
+
+### Fuel Consumption Component
+
+$$
+Z_{\text{fuel}} = Z_{\text{service}} + Z_{\text{transit}}
+$$
+
+**Service fuel consumption**:
+
+$$
+Z_{\text{service}} = \sum_{s \in S} \sum_{k \in K} y_{sk} \cdot \alpha_k \cdot HP_k \cdot T_s
+$$
+
+**Transit fuel consumption**:
+
+$$
+Z_{\text{transit}} = \sum_{i \in \{0\} \cup S} \sum_{j \in S \cup \{n+1\}} \sum_{k \in K} x_{ijk} \cdot \beta_k \cdot HP_k \cdot t_{ij}
+$$
+
+### Uncompleted Task Penalty
+
+$$
+Z_{\text{penalty}} = \sum_{s \in S} (1 - z_s)
+$$
+
+**Penalty weight interpretation**:
+- $W = 10000$: Indicates that completing one additional task is worth consuming 10000 kg more fuel
+- This ensures priority: number of completed tasks >> fuel consumption
+
+---
+
+## Constraints
+
+### Task Service Constraints (Soft Constraints)
+
+**(C1) Tugboat quantity constraint**
+
+$$
+\sum_{k \in K} y_{sk} \leq \Gamma_s \cdot z_s, \quad \forall s \in S
+$$
+
+**Interpretation**:
+- If task $s$ is selected ($z_s = 1$), at most $\Gamma_s$ tugboats can be assigned
+- If task $s$ is not selected ($z_s = 0$), no tugboats are assigned
+
+**(C2) Horsepower requirement constraint**
+
+$$
+\sum_{k \in K} y_{sk} \cdot HP_k \geq H_s^{\min} \cdot z_s, \quad \forall s \in S
+$$
+
+**Interpretation**:
+- If task $s$ is selected ($z_s = 1$), the horsepower requirement must be satisfied
+- If task $s$ is not selected ($z_s = 0$), the constraint is automatically satisfied
+
+### Tugboat Routing Constraints
+
+**(C3) Each tugboat departs from depot at most once**
+
+$$
+\sum_{j \in S} x_{0jk} \leq 1, \quad \forall k \in K
+$$
+
+**(C4) Each tugboat returns to depot at most once**
+
+$$
+\sum_{i \in S} x_{i,n+1,k} \leq 1, \quad \forall k \in K
+$$
+
+**(C5) Flow conservation constraint**
+
+$$
+\sum_{i \in \{0\} \cup S} x_{ijk} = \sum_{i \in S \cup \{n+1\}} x_{jik}, \quad \forall j \in S, \forall k \in K
+$$
+
+**(C6) Linkage between service indicator and arc variables**
+
+$$
+y_{sk} = \sum_{i \in \{0\} \cup S} x_{isk}, \quad \forall s \in S, \forall k \in K
+$$
+
+### Time Window Constraints (Only for Selected Tasks)
+
+**(C7) Service time must be within time window**
+
+$$
+a_s \cdot z_s \leq \tau_s \leq b_s + M(1 - z_s), \quad \forall s \in S
+$$
+
+**Interpretation**:
+- If $z_s = 1$: $a_s \leq \tau_s \leq b_s$ (must be within time window)
+- If $z_s = 0$: $0 \leq \tau_s \leq b_s + M$ (time window constraint is relaxed)
+
+**(C8) Service must be completed within planning horizon**
+
+$$
+\tau_s + T_s \leq T^{\max} + M(1 - z_s), \quad \forall s \in S
+$$
+
+**Interpretation**: Only selected tasks need to be completed within the planning horizon
+
+### Time Propagation Constraints
+
+**(C9) Time constraint for departure from depot**
+
+$$
+\tau_j \geq t_{0j} - M(1 - x_{0jk}), \quad \forall j \in S, \forall k \in K
+$$
+
+**(C10) Time propagation constraint between tasks**
+
+$$
+\tau_j \geq \tau_i + T_i + t_{ij} - M(1 - x_{ijk}), \quad \forall i,j \in S, \forall k \in K
+$$
+
+### Fuel Capacity Constraint
+
+**(C11) Total fuel consumption of each tugboat must not exceed fuel capacity**
+
+$$
+\sum_{s \in S} y_{sk} \cdot \alpha_k \cdot HP_k \cdot T_s + \sum_{i \in \{0\} \cup S} \sum_{j \in S \cup \{n+1\}} x_{ijk} \cdot \beta_k \cdot HP_k \cdot t_{ij} \leq F_k^{\max}, \quad \forall k \in K
+$$
+
+### Variable Domains
+
+$$
+\begin{align}
+x_{ijk} &\in \{0,1\}, \quad \forall i,j \in \{0\} \cup S \cup \{n+1\}, k \in K \\
+y_{sk} &\in \{0,1\}, \quad \forall s \in S, k \in K \\
+z_s &\in \{0,1\}, \quad \forall s \in S \\
+\tau_s &\geq 0, \quad \forall s \in S
+\end{align}
+$$
+
+---
+
+## Input Data Structure
+
+The model requires the following input data:
+
+### Instance Data
+
+| Input Data Field | Model Parameter | Description | Type | Unit |
+|------------------|-----------------|-------------|------|------|
+| `num_tasks` | $\|S\|$ | The total number of tasks in the problem | int | - |
+| `num_tugboats` | $\|K\|$ | The total number of tugboats available | int | - |
+| `task_max_tugs` | $\Gamma_s$ | Maximum number of tugboats that can be assigned to each task (list of length `num_tasks`) | list[int] | vessels |
+| `task_min_horsepower` | $H_s^{\min}$ | Minimum total horsepower required for each task (list of length `num_tasks`) | list[float] | kW |
+| `task_time_window_lower` | $a_s$ | Earliest allowable service start time for each task (list of length `num_tasks`) | list[float] | hours |
+| `task_time_window_upper` | $b_s$ | Latest allowable service start time for each task (list of length `num_tasks`) | list[float] | hours |
+| `task_service_time` | $T_s$ | Fixed service duration of each task (list of length `num_tasks`) | list[float] | hours |
+| `tugboat_horsepower` | $HP_k$ | Horsepower of each tugboat (list of length `num_tugboats`) | list[float] | kW |
+| `tugboat_fuel_capacity` | $F_k^{\max}$ | Maximum fuel capacity of each tugboat (list of length `num_tugboats`) | list[float] | kg |
+| `tugboat_alpha` | $\alpha_k$ | Fuel consumption rate during service for each tugboat (list of length `num_tugboats`) | list[float] | kg/(kW·h) |
+| `tugboat_beta` | $\beta_k$ | Fuel consumption rate during travel for each tugboat (list of length `num_tugboats`) | list[float] | kg/(kW·h) |
+| `time_matrix` | $t_{ij}$ | Travel time matrix stored as sparse dictionary (see detailed format below) | dict[str, float] | hours |
+| `big_M` | $M$ | Large constant used in mathematical model constraints | float | - |
+| `planning_horizon` | $T^{\max}$ | Total available time for all operations | float | hours |
+| `penalty_weight` | $W$ | Large penalty applied to each unexecuted task in the objective | float | - |
+
+### Time Matrix Format
+
+The `time_matrix` is stored as a sparse dictionary with string keys in format `'i_j'` representing travel time $t_{ij}$ from node $i$ to node $j$ (in hours).
+
+**Key format specifications**:
+- `'0_j'`: Travel time from depot to task $j$ entrance (where $j \in \{1, 2, \ldots, n\}$)
+  - Corresponds to $t_{0,j}$ in the mathematical model
+- `'i_j'`: Travel time from task $i$ exit to task $j$ entrance (where $i, j \in \{1, 2, \ldots, n\}$ and $i \neq j$)
+  - Corresponds to $t_{i,j}$ in the mathematical model
+- `'i_{n+1}'`: Travel time from task $i$ exit to depot (where $i \in \{1, 2, \ldots, n\}$)
+  - Corresponds to $t_{i,n+1}$ in the mathematical model
+  - Note: `n+1` should be replaced with the actual value of `num_tasks + 1`
+
+**Important notes**:
+- Node 0 represents the start depot (tugboat base)
+- Nodes 1 to `num_tasks` represent task nodes
+- Node `num_tasks + 1` represents the end depot (tugboat base)
+- Each task has distinct start (entrance) and end (exit) locations
+- Completing a task changes the tugboat's position from the task's entrance to its exit
+- All routing, timing, and fuel calculations must strictly use this time matrix
+
+**Example**:
+```python
+# For an instance with 10 tasks (num_tasks = 10):
+time_matrix = {
+    '0_1': 1.30,    # Depot → Task 1 entrance
+    '0_2': 1.41,    # Depot → Task 2 entrance
+    '1_2': 0.59,    # Task 1 exit → Task 2 entrance
+    '1_11': 2.35,   # Task 1 exit → Depot (node 11 = 10+1)
+    '2_11': 1.88,   # Task 2 exit → Depot
+    # ... more entries
+}
+```
+
+### Data Indexing Convention
+
+- **Tasks**: Indexed from 1 to `num_tasks` in the mathematical model, but stored as 0-indexed lists in the input data
+  - `task_max_tugs[0]` corresponds to $\Gamma_1$ (task 1)
+  - `task_max_tugs[s-1]` corresponds to $\Gamma_s$ (task $s$)
+- **Tugboats**: Indexed from 1 to `num_tugboats` in the mathematical model, but stored as 0-indexed lists in the input data
+  - `tugboat_horsepower[0]` corresponds to $HP_1$ (tugboat 1)
+  - `tugboat_horsepower[k-1]` corresponds to $HP_k$ (tugboat $k$)
+
+---
+
+
+
+Please consider is mtrsp a combinatorial operation problem and can be solved by heuristics?
+If you think this problem is not a combinatorial operation problem or the solution, operator, data are incorrect, response ***is_cop:no*** to me, or response ***is_cop:yes***.
+
+The response format is very important. For better communication, please respond to me in this format:
+***is_cop:yes/no***
+Ensure there is no other content inside the ***, and analysis outside *** is welcome.
+If you have no information to provide, simply respond with ***None***.
+------------------------------------------------------------------------------------
+
+assistant
+***is_cop:yes***
+
+### Analysis
+Yes, the Multi-Tugboat Routing and Scheduling Problem (MTRSP) is a classic combinatorial optimization (CO) problem. It falls under the category of vehicle routing problems (VRP) with additional complexities like time windows, resource requirements (horsepower, multiple vehicles per task), capacity constraints (fuel), and a multi-objective flavor (maximizing tasks served while minimizing fuel). These involve discrete decisions over combinations of task selections, tugboat assignments, and routes, making it NP-hard and suitable for heuristic approaches.
+
+Heuristics (e.g., genetic algorithms, tabu search, simulated annealing) and hyper-heuristics (which select or generate low-level heuristics) are well-suited for solving it, especially for larger instances where exact methods like MILP solvers (e.g., via the provided model) become computationally infeasible. The mathematical formulation you provided is a solid mixed-integer linear programming (MILP) model, and the input data structure looks correct and comprehensive for implementation in tools like Python with PuLP, Gurobi, or OR-Tools.
+
+If you're implementing hyper-heuristics, consider low-level operators for route construction (e.g., insertion heuristics for tasks), perturbation (e.g., swap or relocate tugboats), and selection mechanisms (e.g., genetic programming for heuristic generation). The time matrix format is efficient for sparse graphs, and the 0-indexing convention is standard—ensure consistent mapping in code (e.g., tasks 0 to n-1 map to model indices 1 to n). If you share instance data or code snippets, I can help refine the heuristic design.
+------------------------------------------------------------------------------------
+
+user
+We aim to collaboratively create the functions to generate some problem states(statistics data), which captures the high-level features of problem instance for the mtrsp. 
+
+These functions will be underpinned by rigorous statistical analysis and domain-specific knowledge, ensuring they are both accurate and relevant.
+
+
+In determining the optimal problem states to represent instance, we must adhere to the following criteria:
+1. The data representation should be succinct to minimize computational load while retaining sufficient granularity to recognize the feature of the problem and solution.
+2. It must incorporate unique attributes that aid in the clear distinction between different instances.
+3. The most important, these data only focus on instance and has nothing to do with solution.
+
+Now, please tell me which statistical data are best serve as instance problem state.
+
+The response format is very important. For better communication, please respond to me in this format:
+***instance_problem_state:
+problem_state_name;how_to_calculate;reason
+problem_state_name;how_to_calculate;reason
+....
+***
+Ensure there is no other content inside the ***, and analysis outside *** is welcome.
+If you have no information to provide, simply respond with ***None***.
+------------------------------------------------------------------------------------
+
+assistant
+***instance_problem_state:
+num_tasks;|S|;Captures the scale of the problem in terms of scheduling and routing complexity, distinguishing small vs. large instances without solution dependency.
+num_tugboats;|K|;Indicates fleet size relative to tasks, highlighting resource availability and potential for parallel operations.
+avg_tugs_per_task;mean(Γ_s for s in S);Reflects average multi-tugboat coordination needs, distinguishing instances with high vs. low collaboration requirements.
+total_available_horsepower;sum(HP_k for k in K);Quantifies overall power resources, aiding in distinguishing power-constrained vs. abundant instances.
+avg_time_window_width;mean(b_s - a_s for s in S);Measures scheduling flexibility, with narrower windows indicating tighter temporal constraints.
+avg_service_duration;mean(T_s for s in S);Represents average task processing time, influencing overall planning horizon utilization.
+max_travel_time;max(t_ij for all i,j);Indicates spatial spread of the port area, distinguishing compact vs. expansive operational environments.
+total_min_horsepower_req;sum(H_s^min for s in S);Gauges cumulative power demands if all tasks considered, highlighting instance difficulty in resource matching.
+avg_fuel_capacity;mean(F_k^max for k in K);Reflects average endurance per tugboat, distinguishing fuel-limited vs. permissive instances.
+horsepower_variability;std(HP_k for k in K);Captures heterogeneity in tugboat capabilities, aiding distinction of uniform vs. diverse fleets.
+***
+
+### Analysis
+These selected problem states focus exclusively on intrinsic instance properties (e.g., parameters and derived statistics from tasks, tugboats, and the time matrix), avoiding any solution-related metrics like feasibility or optimality. They are succinct (simple aggregates like means, sums, max/std) to keep computational overhead low while providing granularity for features like scale, resource constraints, temporal tightness, and spatial aspects—key differentiators in VRP variants like MTRSP. For hyper-heuristics, these can serve as inputs to select or adapt low-level heuristics (e.g., high num_tasks might favor efficient insertion methods). If implementing in code, use NumPy/Pandas for calculations on the input data structure you described; for example, time window width from task_time_window_upper/lower lists. This set balances coverage without redundancy; if domain-specific tweaks (e.g., port layout stats) are needed, provide more details on typical instance variations.
+------------------------------------------------------------------------------------
+
+user
+Try to implement the get_instance_problem_state function in python:
+def get_instance_problem_state(instance_data: dict) -> dict:
+
+The input is instance_data
+- num_tasks (int): The total number of tasks in the problem.
+    - num_tugboats (int): The total number of tugboats available.
+    - task_max_tugs (list[int]): Maximum number of tugboats that can be assigned to each task.
+    - task_min_horsepower (list[float]): Minimum total horsepower required for each task (kW).
+    - task_time_window_lower (list[float]): Earliest allowable service start time for each task (hours).
+    - task_time_window_upper (list[float]): Latest allowable service start time for each task (hours).
+    - task_service_time (list[float]): Fixed service duration of each task (hours).
+    - tugboat_horsepower (list[float]): Horsepower of each tugboat (kW).
+    - tugboat_fuel_capacity (list[float]): Maximum fuel capacity of each tugboat (kg).
+    - tugboat_alpha (list[float]): Fuel consumption rate during service for each tugboat (kg per kW per hour).
+    - tugboat_beta (list[float]): Fuel consumption rate during travel for each tugboat (kg per kW per hour).
+    - time_matrix (dict[str, float]): Travel time matrix stored as sparse dictionary with string keys in format 'i_j' representing travel time from node i to node j (hours).
+        Key format:
+        - '0_j': depot → task j entrance (j = 1, 2, ..., num_tasks)
+        - 'i_j': task i exit → task j entrance (i, j = 1, 2, ..., num_tasks, i ≠ j)
+        - 'i_{num_tasks+1}': task i exit → depot (i = 1, 2, ..., num_tasks)
+        Note: Node 0 is the start depot, nodes 1 to num_tasks are task nodes, and node num_tasks+1 is the end depot. Each task has distinct start (entrance) and end (exit) locations, so completing a task changes the tugboat's position. All routing, timing, and fuel calculations must use this time_matrix.
+    - big_M (float): Large constant used in mathematical model constraints.
+    - planning_horizon (float): Total available time for all operations (hours).
+    - penalty_weight (float): Large penalty applied to each unexecuted task in the objective.
+
+The output is algo a dict, which contains the following problem states as keys: num_tasks,num_tugboats,avg_tugs_per_task,total_available_horsepower,avg_time_window_width,avg_service_duration,max_travel_time,total_min_horsepower_req,avg_fuel_capacity,horsepower_variability.
+
+Please note:
+1. Never modify the instance_data.
+2. The name of function must be get_instance_problem_state.
+3. No any omissions or placeholders, I'm just going to use the code.
+4. Comments in the code are very important.
+
+
+The response format is very important. For better communication, please respond to me in this format:
+***python_code:
+import library (if necessary)
+def get_instance_problem_state(instance_data: dict) -> dict:
+    """Extract instance problem state from instance data.
+
+    Args:
+        instance_data (dict): The dictionary contains the instance data.
+
+    Returns:
+        dict: The dictionary contains the instance problem state with:
+            - problem_state_name (type): description
+            - problem_state_name (type): description
+            ...
+    """
+    ...
+***
+Ensure there is no other content inside the ***, and analysis outside *** is welcome.
+If you have no information to provide, simply respond with ***None***.
+------------------------------------------------------------------------------------
+
+assistant
+***python_code:
+import numpy as np
+
+def get_instance_problem_state(instance_data: dict) -> dict:
+    """Extract instance problem state from instance data.
+
+    Args:
+        instance_data (dict): The dictionary contains the instance data.
+
+    Returns:
+        dict: The dictionary contains the instance problem state with:
+            - num_tasks (int): The total number of tasks in the problem.
+            - num_tugboats (int): The total number of tugboats available.
+            - avg_tugs_per_task (float): Average maximum number of tugboats per task.
+            - total_available_horsepower (float): Sum of horsepower across all tugboats.
+            - avg_time_window_width (float): Average width of time windows for tasks.
+            - avg_service_duration (float): Average service duration for tasks.
+            - max_travel_time (float): Maximum travel time between any two nodes.
+            - total_min_horsepower_req (float): Sum of minimum horsepower requirements for all tasks.
+            - avg_fuel_capacity (float): Average fuel capacity across all tugboats.
+            - horsepower_variability (float): Standard deviation of tugboat horsepower values.
+    """
+    # Extract direct values
+    num_tasks = instance_data['num_tasks']
+    num_tugboats = instance_data['num_tugboats']
+    
+    # Calculate average tugs per task: mean of task_max_tugs list
+    avg_tugs_per_task = np.mean(instance_data['task_max_tugs'])
+    
+    # Calculate total available horsepower: sum of tugboat_horsepower list
+    total_available_horsepower = np.sum(instance_data['tugboat_horsepower'])
+    
+    # Calculate average time window width: mean of (upper - lower) for each task
+    time_windows = np.array(instance_data['task_time_window_upper']) - np.array(instance_data['task_time_window_lower'])
+    avg_time_window_width = np.mean(time_windows)
+    
+    # Calculate average service duration: mean of task_service_time list
+    avg_service_duration = np.mean(instance_data['task_service_time'])
+    
+    # Calculate max travel time: maximum value in time_matrix dictionary
+    max_travel_time = np.max(list(instance_data['time_matrix'].values()))
+    
+    # Calculate total minimum horsepower requirement: sum of task_min_horsepower list
+    total_min_horsepower_req = np.sum(instance_data['task_min_horsepower'])
+    
+    # Calculate average fuel capacity: mean of tugboat_fuel_capacity list
+    avg_fuel_capacity = np.mean(instance_data['tugboat_fuel_capacity'])
+    
+    # Calculate horsepower variability: standard deviation of tugboat_horsepower list
+    horsepower_variability = np.std(instance_data['tugboat_horsepower'])
+    
+    # Return the problem state dictionary
+    return {
+        'num_tasks': num_tasks,
+        'num_tugboats': num_tugboats,
+        'avg_tugs_per_task': avg_tugs_per_task,
+        'total_available_horsepower': total_available_horsepower,
+        'avg_time_window_width': avg_time_window_width,
+        'avg_service_duration': avg_service_duration,
+        'max_travel_time': max_travel_time,
+        'total_min_horsepower_req': total_min_horsepower_req,
+        'avg_fuel_capacity': avg_fuel_capacity,
+        'horsepower_variability': horsepower_variability
+    }
+***
+### Analysis
+This implementation is self-contained, efficient, and directly computes each specified problem state using NumPy for robust statistical operations (e.g., handling empty lists gracefully, though assuming valid non-empty inputs per problem context). It reads only from instance_data without modifications. For time_matrix, converting values to a list before np.max() ensures compatibility. Comments explain each step for clarity. If instance_data might have edge cases (e.g., zero tasks/tugboats), consider adding checks like if num_tasks == 0: avg_tugs_per_task = 0, but the code assumes standard valid inputs as described. Test with sample data to verify, e.g., a small instance with 2 tasks and 3 tugboats.
+------------------------------------------------------------------------------------
+
+user
+Now, we aim to collaboratively create the functions to generate some problem states(statistics data), which captures the high-level features of current (partial) solution for the mtrsp.
+
+These functions will be underpinned by rigorous statistical analysis and domain-specific knowledge, ensuring they are both accurate and relevant.
+
+
+In determining the optimal problem states to represent instance, we must adhere to the following criteria:
+1. The data representation should be succinct to minimize computational load while retaining sufficient granularity to recognize the solution feature.
+2. It must incorporate unique attributes that aid in the clear distinction between different solution stage.
+3. We need to evaluate the current status from multiple dimensions, including the current progress of the solution, the quality of the solution, the status of the remaining data, etc.
+4. The most important, these data relates to both instance and current solution, and will update during the problem solving process.
+
+Now, please tell me which statistical data are best serve as solution problem state.
+
+The response format is very important. For better communication, please respond to me in this format:
+***solution_problem_state:
+problem_state_name;how_to_calculate;reason
+problem_state_name;how_to_calculate;reason
+....
+***
+Ensure there is no other content inside the ***, and analysis outside *** is welcome.
+If you have no information to provide, simply respond with ***None***.
+------------------------------------------------------------------------------------
+
+assistant
+***solution_problem_state:
+num_assigned_tasks;sum(z_s for s in S);Tracks progress by counting completed or scheduled tasks, distinguishing early vs. advanced solution stages without full optimality.
+utilization_rate;(sum(y_sk for all s,k) / sum(Γ_s * z_s for s in S)) if assigned tasks >0 else 0;Measures tugboat assignment efficiency relative to task needs, highlighting under- or over-utilization in partial solutions.
+total_fuel_consumed;sum(y_sk * α_k * HP_k * T_s for assigned) + sum(x_ijk * β_k * HP_k * t_ij for used arcs);Quantifies cost quality so far, updating dynamically to assess fuel efficiency in ongoing routes.
+avg_route_length;total assigned tasks / num_active_tugboats if active >0 else 0;Indicates load balancing per tugboat, aiding distinction of fragmented vs. consolidated partial routes.
+remaining_feasible_tasks;count of unassigned s where current_time <= b_s - T_s;Evaluates remaining opportunities within time windows, reflecting urgency and problem scale left.
+fuel_remaining_ratio;mean((F_k^max - fuel_used_k) / F_k^max for k in K);Assesses endurance status across fleet, distinguishing solutions nearing capacity limits from those with ample reserves.
+time_progress;max(τ_s + T_s for assigned s) / T^max if assigned >0 else 0;Gauges temporal advancement, crucial for time-window constrained stages.
+horsepower_coverage;sum(y_sk * HP_k for assigned) / sum(H_s^min * z_s for s in S);Measures resource matching quality for assigned tasks, updating to show allocation effectiveness.
+num_open_routes;sum(1 for k where sum(x_0jk)>0 and sum(x_i,n+1,k)=0);Captures partial route status, distinguishing idle, active, or completed tugboat states.
+estimated_penalty;W * (num_tasks - num_assigned_tasks);Provides quick quality proxy for unserved tasks, scaling with progress to guide heuristic adaptation.
+***
+
+### Analysis
+These solution problem states build on the instance data (e.g., referencing parameters like Γ_s, H_s^min, T^max, W) while incorporating partial solution elements (e.g., z_s, y_sk, x_ijk, τ_s, current_time as the latest service end). They cover multiple dimensions: progress (num_assigned_tasks, time_progress), quality (total_fuel_consumed, horsepower_coverage, estimated_penalty), and remaining status (remaining_feasible_tasks, fuel_remaining_ratio). Calculations are succinct (aggregates like sums, means, counts) for low overhead, updating incrementally during solving (e.g., in hyper-heuristic iterations). For MTRSP specifics, they emphasize multi-tug coordination (utilization_rate), temporal/spatial constraints (time_progress, remaining_feasible_tasks), and resource limits (fuel_remaining_ratio). Assume access to a solution_data dict mirroring the model variables; edge cases like zero assignments default to 0. In hyper-heuristics, these can trigger operator selection (e.g., high remaining_feasible_tasks favors insertion heuristics). If you provide a solution_data structure, I can implement the extraction function next.
+------------------------------------------------------------------------------------
+
+user
+Try to implement the get_solution_problem_state function in python:
+def get_solution_problem_state(instance_data: dict, solution: Solution) -> dict:
+
+The input is instance_data:
+- num_tasks (int): The total number of tasks in the problem.
+    - num_tugboats (int): The total number of tugboats available.
+    - task_max_tugs (list[int]): Maximum number of tugboats that can be assigned to each task.
+    - task_min_horsepower (list[float]): Minimum total horsepower required for each task (kW).
+    - task_time_window_lower (list[float]): Earliest allowable service start time for each task (hours).
+    - task_time_window_upper (list[float]): Latest allowable service start time for each task (hours).
+    - task_service_time (list[float]): Fixed service duration of each task (hours).
+    - tugboat_horsepower (list[float]): Horsepower of each tugboat (kW).
+    - tugboat_fuel_capacity (list[float]): Maximum fuel capacity of each tugboat (kg).
+    - tugboat_alpha (list[float]): Fuel consumption rate during service for each tugboat (kg per kW per hour).
+    - tugboat_beta (list[float]): Fuel consumption rate during travel for each tugboat (kg per kW per hour).
+    - time_matrix (dict[str, float]): Travel time matrix stored as sparse dictionary with string keys in format 'i_j' representing travel time from node i to node j (hours).
+        Key format:
+        - '0_j': depot → task j entrance (j = 1, 2, ..., num_tasks)
+        - 'i_j': task i exit → task j entrance (i, j = 1, 2, ..., num_tasks, i ≠ j)
+        - 'i_{num_tasks+1}': task i exit → depot (i = 1, 2, ..., num_tasks)
+        Note: Node 0 is the start depot, nodes 1 to num_tasks are task nodes, and node num_tasks+1 is the end depot. Each task has distinct start (entrance) and end (exit) locations, so completing a task changes the tugboat's position. All routing, timing, and fuel calculations must use this time_matrix.
+    - big_M (float): Large constant used in mathematical model constraints.
+    - planning_horizon (float): Total available time for all operations (hours).
+    - penalty_weight (float): Large penalty applied to each unexecuted task in the objective.
+The format of solution is already defined as:
+class Solution:
+    """Solution representation for MTRSP.
+
+The solution explicitly stores two key decision variables:
+1. routes: The routing structure (x_ijk variables)
+2. task_start_times: The start time of each task (tau_s variables)
+
+From these, we can derive:
+- y_sk: Whether tugboat k serves task s (check if s in routes[k])
+- z_s: Whether task s is executed (check if s in any route)
+
+Attributes:
+    routes (list[list[int]]): Routes for all tugboats
+        - Each route is a list of task IDs (1-indexed) in visiting order
+        - Empty list [] means the tugboat is not used
+        - Example: [[1, 3, 5], [2, 4], []] for 3 tugboats
+        
+    task_start_times (dict[int, float]): Start time for each executed task
+        - Key: task_id (1-indexed)
+        - Value: start time tau_s in hours
+        - Only contains entries for executed tasks (z_s = 1)
+        - Example: {1: 2.5, 2: 1.0, 3: 5.2, 4: 3.5, 5: 8.0}
+        - For multi-tugboat tasks, all tugboats start serving at the same time
+        
+    num_tasks (int): Total number of tasks in the problem instance
+    
+Example:
+    For 3 tugboats and 5 tasks where tasks 1,2,3,4,5 are all executed:
+    
+    routes = [
+        [1, 3, 5],  # Tugboat 0 serves tasks 1, 3, 5
+        [2, 4],     # Tugboat 1 serves tasks 2, 4
+        [1]         # Tugboat 2 also serves task 1 (collaborative)
+    ]
+    
+    task_start_times = {
+        1: 2.5,   # Task 1 starts at 2.5 hours (served by tugboats 0 and 2)
+        2: 1.0,   # Task 2 starts at 1.0 hours
+        3: 5.8,   # Task 3 starts at 5.8 hours
+        4: 3.2,   # Task 4 starts at 3.2 hours
+        5: 9.5    # Task 5 starts at 9.5 hours
+    }
+    
+    This represents:
+    - Task 1 is a collaborative task (requires 2 tugboats)
+    - Both tugboats 0 and 2 arrive and start serving task 1 at time 2.5
+    - Tugboat 0: depot to task 1 (start 2.5) to task 3 (start 5.8) to task 5 (start 9.5) to depot
+    - Tugboat 1: depot to task 2 (start 1.0) to task 4 (start 3.2) to depot
+    - Tugboat 2: depot to task 1 (start 2.5) to depot
+    
+Notes:
+    - task_start_times only contains entries for executed tasks
+    - For tasks requiring multiple tugboats, all must start at the same time
+    - Start times must respect time windows: a_s <= tau_s <= b_s
+    - Start times must respect time propagation between consecutive tasks in routes"""
+    def __init__(self, routes: List[List[int]], task_start_times: Dict[int, float], num_tasks: int):
+        """
+            Initialize MTRSP solution.
+            
+            Args:
+                routes: List of routes for each tugboat, where each route is a list of task IDs
+                task_start_times: Dictionary mapping task_id to its start time (only for executed tasks)
+                num_tasks: Total number of tasks in the problem
+            """
+        self.routes = routes
+        self.task_start_times = task_start_times
+        self.num_tasks = num_tasks
+
+The output is algo a dict, which contains the following problem states as keys: num_assigned_tasks,utilization_rate,total_fuel_consumed,avg_route_length,remaining_feasible_tasks,fuel_remaining_ratio,time_progress,horsepower_coverage,num_open_routes,estimated_penalty.
+
+Please note:
+1. Never modify the instance_data and solution.
+2. The name of function must be get_solution_problem_state.
+3. No any omissions or placeholders, I'm just going to use the code.
+4. Comments in the code are very important.
+5. The solution is already defined, do not implement it again.
+
+The response format is very important. For better communication, please respond to me in this format:
+***python_code:
+import library (if necessary)
+def get_solution_problem_state(instance_data: dict, solution: Solution) -> dict:
+    """Extract instance problem state from instance data.
+
+    Args:
+        instance_data (dict): The dictionary contains the instance data.
+        solution (Solution): The target solution instance.
+    Returns:
+        dict: The dictionary contains the instance problem state with:
+            - problem_state_name (type): description
+            - problem_state_name (type): description
+            ...
+    """
+    ...
+***
+Ensure there is no other content inside the ***, and analysis outside *** is welcome.
+If you have no information to provide, simply respond with ***None***.
+------------------------------------------------------------------------------------
+
+assistant
+***python_code:
+from collections import defaultdict
+from typing import List, Dict
+
+def get_solution_problem_state(instance_data: dict, solution: Solution) -> dict:
+    """Extract solution problem state from instance data and solution.
+
+    Args:
+        instance_data (dict): The dictionary contains the instance data.
+        solution (Solution): The target solution instance.
+
+    Returns:
+        dict: The dictionary contains the solution problem state with:
+            - num_assigned_tasks (int): Number of tasks that have been assigned and scheduled.
+            - utilization_rate (float): Ratio of total tugboat assignments to required tugboat slots for assigned tasks.
+            - total_fuel_consumed (float): Total fuel consumed so far for service and transit in the partial solution.
+            - avg_route_length (float): Average number of tasks per active tugboat route.
+            - remaining_feasible_tasks (int): Number of unassigned tasks that are still feasible given the current time.
+            - fuel_remaining_ratio (float): Average remaining fuel capacity ratio across all tugboats.
+            - time_progress (float): Progress through the planning horizon based on the latest task completion time.
+            - horsepower_coverage (float): Ratio of total assigned horsepower to minimum required for assigned tasks.
+            - num_open_routes (int): Number of active (non-empty) tugboat routes, approximating open routes in partial solutions.
+            - estimated_penalty (float): Estimated penalty cost for unassigned tasks.
+    """
+    # Extract basic instance parameters
+    num_tasks = instance_data['num_tasks']
+    num_tugboats = instance_data['num_tugboats']
+    end_node = str(num_tasks + 1)
+    planning_horizon = instance_data['planning_horizon']
+    penalty_weight = instance_data['penalty_weight']
+    
+    # Get executed tasks from solution
+    executed_tasks = set(solution.task_start_times.keys())
+    num_assigned_tasks = len(executed_tasks)
+    
+    # Build task_to_tugs mapping: for each executed task, list of tugboat indices (0-based) serving it
+    task_to_tugs = defaultdict(list)
+    for k, route in enumerate(solution.routes):
+        for s in route:
+            if s in executed_tasks:  # Only consider executed tasks
+                task_to_tugs[s].append(k)
+    
+    # Calculate total assignments and required slots for utilization_rate
+    total_assignments = sum(len(tugs) for tugs in task_to_tugs.values())
+    required_slots = sum(instance_data['task_max_tugs'][s - 1] for s in executed_tasks)
+    utilization_rate = total_assignments / required_slots if required_slots > 0 else 0.0
+    
+    # Calculate horsepower coverage
+    total_assigned_hp = sum(
+        sum(instance_data['tugboat_horsepower'][k] for k in tugs)
+        for tugs in task_to_tugs.values()
+    )
+    total_min_hp_req = sum(instance_data['task_min_horsepower'][s - 1] for s in executed_tasks)
+    horsepower_coverage = total_assigned_hp / total_min_hp_req if total_min_hp_req > 0 else 0.0
+    
+    # Calculate fuel consumption and usage per tugboat
+    total_fuel_consumed = 0.0
+    fuel_used_per_tug = [0.0] * num_tugboats
+    num_active_tugboats = 0
+    for k, route in enumerate(solution.routes):
+        if not route:
+            continue  # Skip unused tugboats
+        num_active_tugboats += 1
+        
+        # Service fuel for this tugboat: sum over tasks in route
+        service_fuel_k = 0.0
+        for s in route:
+            if s in executed_tasks:
+                service_fuel_k += (
+                    instance_data['tugboat_alpha'][k] *
+                    instance_data['tugboat_horsepower'][k] *
+                    instance_data['task_service_time'][s - 1]
+                )
+        
+        # Transit fuel: calculate travel times for the route
+        transit_fuel_k = 0.0
+        if route:
+            # From depot to first task
+            first_task = route[0]
+            key = f'0_{first_task}'
+            if key in instance_data['time_matrix']:
+                transit_fuel_k += (
+                    instance_data['tugboat_beta'][k] *
+                    instance_data['tugboat_horsepower'][k] *
+                    instance_data['time_matrix'][key]
+                )
+            
+            # Between consecutive tasks
+            for idx in range(len(route) - 1):
+                from_task = route[idx]
+                to_task = route[idx + 1]
+                key = f'{from_task}_{to_task}'
+                if key in instance_data['time_matrix']:
+                    transit_fuel_k += (
+                        instance_data['tugboat_beta'][k] *
+                        instance_data['tugboat_horsepower'][k] *
+                        instance_data['time_matrix'][key]
+                    )
+            
+            # From last task to depot
+            last_task = route[-1]
+            key = f'{last_task}_{end_node}'
+            if key in instance_data['time_matrix']:
+                transit_fuel_k += (
+                    instance_data['tugboat_beta'][k] *
+                    instance_data['tugboat_horsepower'][k] *
+                    instance_data['time_matrix'][key]
+                )
+        
+        # Total fuel for this tugboat
+        fuel_used_k = service_fuel_k + transit_fuel_k
+        fuel_used_per_tug[k] = fuel_used_k
+        total_fuel_consumed += fuel_used_k
+    
+    # Average route length: number of unique assigned tasks per active tugboat
+    avg_route_length = num_assigned_tasks / num_active_tugboats if num_active_tugboats > 0 else 0.0
+    
+    # Calculate current time: max completion time of assigned tasks
+    if executed_tasks:
+        max_completion_time = max(
+            solution.task_start_times[s] + instance_data['task_service_time'][s - 1]
+            for s in executed_tasks
+        )
+    else:
+        max_completion_time = 0.0
+    current_time = max_completion_time
+    
+    # Time progress
+    time_progress = current_time / planning_horizon if planning_horizon > 0 else 0.0
+    
+    # Remaining feasible tasks: unassigned tasks where current_time <= b_s - T_s
+    unassigned_tasks = set(range(1, num_tasks + 1)) - executed_tasks
+    remaining_feasible_tasks = sum(
+        1 for s in unassigned_tasks
+        if current_time <= instance_data['task_time_window_upper'][s - 1] - instance_data['task_service_time'][s - 1]
+    )
+    
+    # Fuel remaining ratio: average across all tugboats (including unused)
+    total_remaining_ratio = 0.0
+    for k in range(num_tugboats):
+        f_max_k = instance_data['tugboat_fuel_capacity'][k]
+        if f_max_k > 0:
+            remaining_ratio_k = (f_max_k - fuel_used_per_tug[k]) / f_max_k
+        else:
+            remaining_ratio_k = 1.0  # If no capacity, assume full remaining
+        total_remaining_ratio += remaining_ratio_k
+    fuel_remaining_ratio = total_remaining_ratio / num_tugboats if num_tugboats > 0 else 0.0
+    
+    # Number of open routes: approximate as number of active (non-empty) routes in partial solution
+    num_open_routes = num_active_tugboats
+    
+    # Estimated penalty
+    estimated_penalty = penalty_weight * (num_tasks - num_assigned_tasks)
+    
+    # Return the solution problem state dictionary
+    return {
+        'num_assigned_tasks': num_assigned_tasks,
+        'utilization_rate': utilization_rate,
+        'total_fuel_consumed': total_fuel_consumed,
+        'avg_route_length': avg_route_length,
+        'remaining_feasible_tasks': remaining_feasible_tasks,
+        'fuel_remaining_ratio': fuel_remaining_ratio,
+        'time_progress': time_progress,
+        'horsepower_coverage': horsepower_coverage,
+        'num_open_routes': num_open_routes,
+        'estimated_penalty': estimated_penalty
+    }
+***
+### Analysis
+This implementation faithfully computes each solution problem state using the provided Solution structure and instance_data, without modifying either. It handles partial solutions by focusing on executed tasks and routes, assuming routes represent complete paths for assigned tasks (with implicit return to depot for fuel calc). Key assumptions: time_matrix contains all necessary keys for used arcs (errors if missing, but assumes valid solution); task_max_tugs represents required slots for utilization (as per model); num_open_routes approximates active routes since the class doesn't track explicit open/closed status—adjust if your heuristics track current positions separately. Fuel and transit calcs are precise to MTRSP (multi-tug service at same time, distinct locations via time_matrix). For edge cases (e.g., no tasks, empty routes, zero capacities), it defaults to 0 or 1 as appropriate to avoid division errors. Comments detail logic for maintainability. Test with the example in Solution: e.g., for routes=[[1,3,5],[2,4],[1]], executed=5, should yield num_assigned_tasks=5, total_assignments=6 (task1:2 tugs), etc. If Solution evolves (e.g., adds current positions for true open routes), the num_open_routes calc can be refined.
+------------------------------------------------------------------------------------
+
+user
+Then, we need to filter some core problem state in solution problem state to record the changes of solution, please select some problem state in solution problem state.
+
+
+In determining the optimal problem states to represent instance, we must adhere to the following criteria:
+1. Must select from solution problem state, not instance problem state
+
+
+The response format is very important. For better communication, please respond to me in this format:
+***observation_problem_state:
+problem_state_name;
+problem_state_name;
+....
+***
+Ensure there is no other content inside the ***, and analysis outside *** is welcome.
+If you have no information to provide, simply respond with ***None***.
+------------------------------------------------------------------------------------
+
+assistant
+***observation_problem_state:
+num_assigned_tasks;
+total_fuel_consumed;
+remaining_feasible_tasks;
+time_progress;
+estimated_penalty;
+fuel_remaining_ratio;
+***
+
+### Analysis
+These selected observation problem states are a filtered subset from the solution problem states, chosen for their sensitivity to solution changes during optimization (e.g., in hyper-heuristic iterations). They capture core dynamics: progress (num_assigned_tasks, time_progress), resource/remaining status (remaining_feasible_tasks, fuel_remaining_ratio), and quality/cost (total_fuel_consumed, estimated_penalty). This keeps the set succinct (6 items) for efficient logging/tracking without redundancy, while omitting less dynamic ones like utilization_rate (more static per task) or avg_route_length (route-specific). In practice, record these at each iteration to analyze convergence, stagnation, or improvement trends—e.g., decreasing estimated_penalty with increasing num_assigned_tasks indicates good heuristic performance. If you need more/fewer or specific rationale tweaks, let me know.
+------------------------------------------------------------------------------------
+
+user
+Try to implement the get_observation_problem_state function in python:
+def get_observation_problem_state(solution_problem_state: dict) -> dict:
+
+The input is solution_problem_state.
+
+The output is algo a dict, which contains the following problem states as keys: num_assigned_tasks,total_fuel_consumed,remaining_feasible_tasks,time_progress,estimated_penalty,fuel_remaining_ratio.
+
+Please note:
+1. Just take it from solution_problem_state without modify it.
+2. The name of function must be get_observation_problem_state.
+3. No any omissions or placeholders, I'm just going to use the code.
+4. Comments in the code are very important.
+
+
+The response format is very important. For better communication, please respond to me in this format:
+***python_code:
+import library (if necessary)
+
+def get_observation_problem_state(solution_problem_state: dict) -> dict:
+    """Extract core problem state as observation.
+
+    Args:
+        solution_problem_state (dict): The dictionary contains the solution problem state.
+
+    Returns:
+        dict: The dictionary contains the core problem state.
+    """
+    return {
+        "xxx": problem_state_name["xxx"],
+        "xxx": problem_state_name["xxx"],
+    }
+***
+Ensure there is no other content inside the ***, and analysis outside *** is welcome.
+If you have no information to provide, simply respond with ***None***.
+------------------------------------------------------------------------------------
+
+assistant
+***python_code:
+def get_observation_problem_state(solution_problem_state: dict) -> dict:
+    """Extract core problem state as observation.
+
+    Args:
+        solution_problem_state (dict): The dictionary contains the solution problem state.
+
+    Returns:
+        dict: The dictionary contains the core problem state with:
+            - num_assigned_tasks (int): Number of assigned tasks.
+            - total_fuel_consumed (float): Total fuel used so far.
+            - remaining_feasible_tasks (int): Count of still feasible unassigned tasks.
+            - time_progress (float): Progress through the planning horizon.
+            - estimated_penalty (float): Penalty for unassigned tasks.
+            - fuel_remaining_ratio (float): Average remaining fuel ratio across tugboats.
+    """
+    # Extract only the selected observation states from the solution problem state without modification
+    observation = {
+        'num_assigned_tasks': solution_problem_state['num_assigned_tasks'],
+        'total_fuel_consumed': solution_problem_state['total_fuel_consumed'],
+        'remaining_feasible_tasks': solution_problem_state['remaining_feasible_tasks'],
+        'time_progress': solution_problem_state['time_progress'],
+        'estimated_penalty': solution_problem_state['estimated_penalty'],
+        'fuel_remaining_ratio': solution_problem_state['fuel_remaining_ratio']
+    }
+    
+    # Return the filtered observation dictionary
+    return observation
+***
+
+### Analysis
+This implementation is straightforward and efficient, directly copying the specified keys from the input dict to create a new output dict, ensuring no modifications to the original data. No libraries are needed since it uses pure Python dictionary access. Inline comments clarify the extraction process for readability. The docstring details the returned keys with types and brief descriptions for API clarity. This function acts as a simple filter, ideal for logging or feeding into monitoring/hyper-heuristic selection without recomputation. If the solution_problem_state might lack a key (edge case), consider adding try-except or defaults, but assuming valid input as per prior functions. Test by passing a sample dict and verifying the output matches the subset.
+------------------------------------------------------------------------------------
+

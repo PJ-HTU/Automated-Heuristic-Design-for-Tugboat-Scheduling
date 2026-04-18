@@ -1,0 +1,33 @@
+-data: output\mtrsp\data\test_data\M_10_3_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task2 -> Task5 -> Task6 -> Task8 -> Depot
+  Tugboat 1: Depot -> Task2 -> Task3 -> Task6 -> Depot
+  Tugboat 2: Depot -> Task5 -> Task9 -> Depot
+
+Task Assignments:
+  Task 2: Served by [Tugboat0, Tugboat1] at 2.70h [COLLABORATIVE]
+  Task 3: Served by [Tugboat1] at 4.90h
+  Task 5: Served by [Tugboat0, Tugboat2] at 9.30h [COLLABORATIVE]
+  Task 6: Served by [Tugboat0, Tugboat1] at 13.27h [COLLABORATIVE]
+  Task 8: Served by [Tugboat0] at 15.90h
+  Task 9: Served by [Tugboat2] at 18.10h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 53573.0415612
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0, 1], task_id=2, start_time=2.7)	synergy_refined_v2_m9l1
+1	AppendTaskOperator(tugboat_ids=[0, 2], task_id=5, start_time=9.3)	synergy_refined_v2_m9l1
+2	AppendTaskOperator(tugboat_ids=[1], task_id=3, start_time=4.9)	synergy_refined_v2_m9l1
+3	AppendTaskOperator(tugboat_ids=[0, 1], task_id=6, start_time=13.271600000000001)	synergy_refined_v2_m9l1
+4	AppendTaskOperator(tugboat_ids=[2], task_id=9, start_time=18.1)	synergy_refined_v2_m9l1
+5	AppendTaskOperator(tugboat_ids=[0], task_id=8, start_time=15.9)	synergy_refined_v2_m9l1
+6	None	synergy_refined_v2_m9l1
+7	None	synergy_refined_v2_m9l1
+8	None	synergy_refined_v2_m9l1
+9	None	synergy_refined_v2_m9l1
+10	None	synergy_refined_v2_m9l1

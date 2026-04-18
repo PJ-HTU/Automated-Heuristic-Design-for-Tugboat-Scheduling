@@ -1,0 +1,44 @@
+-data: output\mtrsp\data\test_data\M_20_5_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task16 -> Task18 -> Depot
+  Tugboat 1: Depot -> Task20 -> Depot
+  Tugboat 2: Depot -> Task19 -> Depot
+  Tugboat 3: Depot -> Task19 -> Depot
+  Tugboat 4: Depot -> Task1 -> Task16 -> Task18 -> Depot
+
+Task Assignments:
+  Task 1: Served by [Tugboat4] at 1.58h
+  Task 16: Served by [Tugboat0, Tugboat4] at 17.00h [COLLABORATIVE]
+  Task 18: Served by [Tugboat0, Tugboat4] at 20.16h [COLLABORATIVE]
+  Task 19: Served by [Tugboat2, Tugboat3] at 20.30h [COLLABORATIVE]
+  Task 20: Served by [Tugboat1] at 21.40h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 167802.7942083
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[1], task_id=20, start_time=21.4)	temporal_bottleneck_proximity_v2k9
+1	AppendTaskOperator(tugboat_ids=[2, 3], task_id=19, start_time=20.3)	temporal_bottleneck_proximity_v2k9
+2	AppendTaskOperator(tugboat_ids=[4], task_id=1, start_time=1.5769)	temporal_bottleneck_proximity_v2k9
+3	AppendTaskOperator(tugboat_ids=[0, 4], task_id=16, start_time=17.0)	temporal_bottleneck_proximity_v2k9
+4	AppendTaskOperator(tugboat_ids=[0, 4], task_id=18, start_time=20.1609)	temporal_bottleneck_proximity_v2k9
+5	None	temporal_bottleneck_proximity_v2k9
+6	None	temporal_bottleneck_proximity_v2k9
+7	None	temporal_bottleneck_proximity_v2k9
+8	None	temporal_bottleneck_proximity_v2k9
+9	None	temporal_bottleneck_proximity_v2k9
+10	None	temporal_bottleneck_proximity_v2k9
+11	None	temporal_bottleneck_proximity_v2k9
+12	None	temporal_bottleneck_proximity_v2k9
+13	None	temporal_bottleneck_proximity_v2k9
+14	None	temporal_bottleneck_proximity_v2k9
+15	None	temporal_bottleneck_proximity_v2k9
+16	None	temporal_bottleneck_proximity_v2k9
+17	None	temporal_bottleneck_proximity_v2k9
+18	None	temporal_bottleneck_proximity_v2k9
+19	None	temporal_bottleneck_proximity_v2k9
+20	None	temporal_bottleneck_proximity_v2k9

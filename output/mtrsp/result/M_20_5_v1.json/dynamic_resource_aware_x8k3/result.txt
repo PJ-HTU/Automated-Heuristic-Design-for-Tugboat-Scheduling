@@ -1,0 +1,46 @@
+-data: output\mtrsp\data\test_data\M_20_5_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task6 -> Task18 -> Depot
+  Tugboat 1: Depot -> Task14 -> Task17 -> Depot
+  Tugboat 2: Depot -> Task16 -> Task19 -> Depot
+  Tugboat 3: Depot -> Task11 -> Task16 -> Task19 -> Depot
+  Tugboat 4: Depot -> Task18 -> Depot
+
+Task Assignments:
+  Task 6: Served by [Tugboat0] at 6.00h
+  Task 11: Served by [Tugboat3] at 11.50h
+  Task 14: Served by [Tugboat1] at 14.80h
+  Task 16: Served by [Tugboat2, Tugboat3] at 17.00h [COLLABORATIVE]
+  Task 17: Served by [Tugboat1] at 18.16h
+  Task 18: Served by [Tugboat0, Tugboat4] at 19.20h [COLLABORATIVE]
+  Task 19: Served by [Tugboat2, Tugboat3] at 20.55h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 149902.0090541
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0], task_id=6, start_time=6.0)	dynamic_resource_aware_x8k3
+1	AppendTaskOperator(tugboat_ids=[0, 4], task_id=18, start_time=19.2)	dynamic_resource_aware_x8k3
+2	AppendTaskOperator(tugboat_ids=[3], task_id=11, start_time=11.5)	dynamic_resource_aware_x8k3
+3	AppendTaskOperator(tugboat_ids=[2, 3], task_id=16, start_time=17.0)	dynamic_resource_aware_x8k3
+4	AppendTaskOperator(tugboat_ids=[2, 3], task_id=19, start_time=20.5521)	dynamic_resource_aware_x8k3
+5	AppendTaskOperator(tugboat_ids=[1], task_id=14, start_time=14.8)	dynamic_resource_aware_x8k3
+6	AppendTaskOperator(tugboat_ids=[1], task_id=17, start_time=18.1612)	dynamic_resource_aware_x8k3
+7	None	dynamic_resource_aware_x8k3
+8	None	dynamic_resource_aware_x8k3
+9	None	dynamic_resource_aware_x8k3
+10	None	dynamic_resource_aware_x8k3
+11	None	dynamic_resource_aware_x8k3
+12	None	dynamic_resource_aware_x8k3
+13	None	dynamic_resource_aware_x8k3
+14	None	dynamic_resource_aware_x8k3
+15	None	dynamic_resource_aware_x8k3
+16	None	dynamic_resource_aware_x8k3
+17	None	dynamic_resource_aware_x8k3
+18	None	dynamic_resource_aware_x8k3
+19	None	dynamic_resource_aware_x8k3
+20	None	dynamic_resource_aware_x8k3

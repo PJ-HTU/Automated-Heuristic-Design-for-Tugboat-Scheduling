@@ -1,0 +1,46 @@
+-data: src\problems\mtrsp\instances\X_15_6_v2.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task2 -> Task6 -> Task14 -> Depot
+  Tugboat 1: Depot -> Task11 -> Task12 -> Depot
+  Tugboat 2: Depot -> Task10 -> Depot
+  Tugboat 3: Depot -> Task8 -> Task13 -> Depot
+  Tugboat 4: Depot -> Task1 -> Task7 -> Depot
+  Tugboat 5: Depot -> Task4 -> Depot
+
+Task Assignments:
+  Task 1: Served by [Tugboat4] at 0.92h
+  Task 2: Served by [Tugboat0] at 1.97h
+  Task 4: Served by [Tugboat5] at 4.90h
+  Task 6: Served by [Tugboat0] at 7.83h
+  Task 7: Served by [Tugboat4] at 9.30h
+  Task 8: Served by [Tugboat3] at 10.77h
+  Task 10: Served by [Tugboat2] at 13.70h
+  Task 11: Served by [Tugboat1] at 15.17h
+  Task 12: Served by [Tugboat1] at 17.22h
+  Task 13: Served by [Tugboat3] at 18.10h
+  Task 14: Served by [Tugboat0] at 19.57h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 61672.9200847
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[1], task_id=11, start_time=15.17)	regret_two_insertion_a9f2
+1	AppendTaskOperator(tugboat_ids=[1], task_id=12, start_time=17.2247)	regret_two_insertion_a9f2
+2	AppendTaskOperator(tugboat_ids=[3], task_id=8, start_time=10.77)	regret_two_insertion_a9f2
+3	AppendTaskOperator(tugboat_ids=[3], task_id=13, start_time=18.1)	regret_two_insertion_a9f2
+4	AppendTaskOperator(tugboat_ids=[0], task_id=2, start_time=1.97)	regret_two_insertion_a9f2
+5	AppendTaskOperator(tugboat_ids=[5], task_id=4, start_time=4.9)	regret_two_insertion_a9f2
+6	AppendTaskOperator(tugboat_ids=[0], task_id=6, start_time=7.83)	regret_two_insertion_a9f2
+7	AppendTaskOperator(tugboat_ids=[0], task_id=14, start_time=19.57)	regret_two_insertion_a9f2
+8	AppendTaskOperator(tugboat_ids=[2], task_id=10, start_time=13.7)	regret_two_insertion_a9f2
+9	AppendTaskOperator(tugboat_ids=[4], task_id=1, start_time=0.9216)	regret_two_insertion_a9f2
+10	AppendTaskOperator(tugboat_ids=[4], task_id=7, start_time=9.3)	regret_two_insertion_a9f2
+11	None	regret_two_insertion_a9f2
+12	None	regret_two_insertion_a9f2
+13	None	regret_two_insertion_a9f2
+14	None	regret_two_insertion_a9f2
+15	None	regret_two_insertion_a9f2

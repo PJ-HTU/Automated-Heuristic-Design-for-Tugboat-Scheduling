@@ -1,0 +1,44 @@
+-data: output\mtrsp\data\test_data\X_20_5_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task2 -> Task4 -> Task12 -> Task19 -> Depot
+  Tugboat 1: Depot -> Task2 -> Task4 -> Task12 -> Task16 -> Depot
+  Tugboat 2: Depot -> Task2 -> Task4 -> Task12 -> Task19 -> Depot
+  Tugboat 3: Depot -> Task2 -> Task4 -> Task12 -> Task19 -> Depot
+  Tugboat 4: Depot -> Task16 -> Depot
+
+Task Assignments:
+  Task 2: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 1.61h [COLLABORATIVE]
+  Task 4: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 3.80h [COLLABORATIVE]
+  Task 12: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 12.60h [COLLABORATIVE]
+  Task 16: Served by [Tugboat1, Tugboat4] at 17.00h [COLLABORATIVE]
+  Task 19: Served by [Tugboat0, Tugboat2, Tugboat3] at 20.30h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 183890.0554486
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0, 1, 2, 3], task_id=2, start_time=1.6099)	greedy_slack_collaborative_v4x44
+1	AppendTaskOperator(tugboat_ids=[0, 1, 2, 3], task_id=4, start_time=3.8)	greedy_slack_collaborative_v4x44
+2	AppendTaskOperator(tugboat_ids=[0, 1, 2, 3], task_id=12, start_time=12.6)	greedy_slack_collaborative_v4x44
+3	AppendTaskOperator(tugboat_ids=[0, 2, 3], task_id=19, start_time=20.3)	greedy_slack_collaborative_v4x44
+4	AppendTaskOperator(tugboat_ids=[1, 4], task_id=16, start_time=17.0)	greedy_slack_collaborative_v4x44
+5	None	greedy_slack_collaborative_v4x44
+6	None	greedy_slack_collaborative_v4x44
+7	None	greedy_slack_collaborative_v4x44
+8	None	greedy_slack_collaborative_v4x44
+9	None	greedy_slack_collaborative_v4x44
+10	None	greedy_slack_collaborative_v4x44
+11	None	greedy_slack_collaborative_v4x44
+12	None	greedy_slack_collaborative_v4x44
+13	None	greedy_slack_collaborative_v4x44
+14	None	greedy_slack_collaborative_v4x44
+15	None	greedy_slack_collaborative_v4x44
+16	None	greedy_slack_collaborative_v4x44
+17	None	greedy_slack_collaborative_v4x44
+18	None	greedy_slack_collaborative_v4x44
+19	None	greedy_slack_collaborative_v4x44
+20	None	greedy_slack_collaborative_v4x44

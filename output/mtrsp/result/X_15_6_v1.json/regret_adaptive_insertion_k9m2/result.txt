@@ -1,0 +1,37 @@
+-data: src\problems\mtrsp\instances\X_15_6_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task5 -> Task7 -> Depot
+  Tugboat 1: Not used
+  Tugboat 2: Not used
+  Tugboat 3: Not used
+  Tugboat 4: Not used
+  Tugboat 5: Not used
+
+Task Assignments:
+  Task 5: Served by [Tugboat0] at 6.37h
+  Task 7: Served by [Tugboat0] at 9.30h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 132622.96843
+-trajectory:
+operation_id	operator	heuristic
+0	InsertTaskOperator(tugboat_ids=[0], positions=[0], task_id=7, start_time=9.3)	regret_adaptive_insertion_k9m2
+1	InsertTaskOperator(tugboat_ids=[0], positions=[0], task_id=5, start_time=6.37)	regret_adaptive_insertion_k9m2
+2	None	regret_adaptive_insertion_k9m2
+3	None	regret_adaptive_insertion_k9m2
+4	None	regret_adaptive_insertion_k9m2
+5	None	regret_adaptive_insertion_k9m2
+6	None	regret_adaptive_insertion_k9m2
+7	None	regret_adaptive_insertion_k9m2
+8	None	regret_adaptive_insertion_k9m2
+9	None	regret_adaptive_insertion_k9m2
+10	None	regret_adaptive_insertion_k9m2
+11	None	regret_adaptive_insertion_k9m2
+12	None	regret_adaptive_insertion_k9m2
+13	None	regret_adaptive_insertion_k9m2
+14	None	regret_adaptive_insertion_k9m2
+15	None	regret_adaptive_insertion_k9m2

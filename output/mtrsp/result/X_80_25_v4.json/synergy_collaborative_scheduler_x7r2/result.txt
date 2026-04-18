@@ -1,0 +1,168 @@
+-data: src\problems\mtrsp\instances\X_80_25_v4.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task1 -> Task11 -> Task30 -> Task39 -> Task59 -> Task69 -> Depot
+  Tugboat 1: Depot -> Task1 -> Task13 -> Task29 -> Task48 -> Task61 -> Task71 -> Depot
+  Tugboat 2: Depot -> Task2 -> Task15 -> Task31 -> Task47 -> Task62 -> Task70 -> Depot
+  Tugboat 3: Depot -> Task5 -> Task19 -> Task34 -> Task50 -> Task58 -> Task79 -> Depot
+  Tugboat 4: Depot -> Task7 -> Task24 -> Task41 -> Task46 -> Task67 -> Depot
+  Tugboat 5: Depot -> Task8 -> Task23 -> Task32 -> Task63 -> Task75 -> Depot
+  Tugboat 6: Depot -> Task10 -> Task25 -> Task33 -> Task54 -> Task68 -> Depot
+  Tugboat 7: Depot -> Task14 -> Task27 -> Task65 -> Depot
+  Tugboat 8: Depot -> Task16 -> Task35 -> Task44 -> Depot
+  Tugboat 9: Depot -> Task17 -> Task74 -> Depot
+  Tugboat 10: Depot -> Task18 -> Task36 -> Depot
+  Tugboat 11: Depot -> Task22 -> Depot
+  Tugboat 12: Not used
+  Tugboat 13: Not used
+  Tugboat 14: Not used
+  Tugboat 15: Not used
+  Tugboat 16: Not used
+  Tugboat 17: Not used
+  Tugboat 18: Not used
+  Tugboat 19: Not used
+  Tugboat 20: Not used
+  Tugboat 21: Not used
+  Tugboat 22: Not used
+  Tugboat 23: Not used
+  Tugboat 24: Not used
+
+Task Assignments:
+  Task 1: Served by [Tugboat0, Tugboat1] at 0.84h [COLLABORATIVE]
+  Task 2: Served by [Tugboat2] at 1.84h
+  Task 5: Served by [Tugboat3] at 2.41h
+  Task 7: Served by [Tugboat4] at 2.98h
+  Task 8: Served by [Tugboat5] at 3.28h
+  Task 10: Served by [Tugboat6] at 2.98h
+  Task 11: Served by [Tugboat0] at 4.35h
+  Task 13: Served by [Tugboat1] at 4.68h
+  Task 14: Served by [Tugboat7] at 4.08h
+  Task 15: Served by [Tugboat2] at 5.68h
+  Task 16: Served by [Tugboat8] at 4.62h
+  Task 17: Served by [Tugboat9] at 4.90h
+  Task 18: Served by [Tugboat10] at 5.18h
+  Task 19: Served by [Tugboat3] at 6.31h
+  Task 22: Served by [Tugboat11] at 6.28h
+  Task 23: Served by [Tugboat5] at 7.21h
+  Task 24: Served by [Tugboat4] at 8.08h
+  Task 25: Served by [Tugboat6] at 7.34h
+  Task 27: Served by [Tugboat7] at 9.11h
+  Task 29: Served by [Tugboat1] at 9.69h
+  Task 30: Served by [Tugboat0] at 8.48h
+  Task 31: Served by [Tugboat2] at 8.75h
+  Task 32: Served by [Tugboat5] at 10.49h
+  Task 33: Served by [Tugboat6] at 9.69h
+  Task 34: Served by [Tugboat3] at 9.77h
+  Task 35: Served by [Tugboat8] at 9.85h
+  Task 36: Served by [Tugboat10] at 10.12h
+  Task 39: Served by [Tugboat0] at 11.65h
+  Task 41: Served by [Tugboat4] at 11.50h
+  Task 44: Served by [Tugboat8] at 13.52h
+  Task 46: Served by [Tugboat4] at 13.80h
+  Task 47: Served by [Tugboat2] at 13.63h
+  Task 48: Served by [Tugboat1] at 14.68h
+  Task 50: Served by [Tugboat3] at 13.98h
+  Task 54: Served by [Tugboat6] at 15.29h
+  Task 58: Served by [Tugboat3] at 16.97h
+  Task 59: Served by [Tugboat0] at 16.45h
+  Task 61: Served by [Tugboat1] at 17.43h
+  Task 62: Served by [Tugboat2] at 17.58h
+  Task 63: Served by [Tugboat5] at 18.51h
+  Task 65: Served by [Tugboat7] at 18.10h
+  Task 67: Served by [Tugboat4] at 20.01h
+  Task 68: Served by [Tugboat6] at 18.93h
+  Task 69: Served by [Tugboat0] at 19.20h
+  Task 70: Served by [Tugboat2] at 20.39h
+  Task 71: Served by [Tugboat1] at 20.84h
+  Task 74: Served by [Tugboat9] at 20.58h
+  Task 75: Served by [Tugboat5] at 21.08h
+  Task 79: Served by [Tugboat3] at 20.73h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 434752.41924400005
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0, 1], task_id=1, start_time=0.8438)	synergy_collaborative_scheduler_x7r2
+1	AppendTaskOperator(tugboat_ids=[2], task_id=2, start_time=1.8376)	synergy_collaborative_scheduler_x7r2
+2	AppendTaskOperator(tugboat_ids=[3], task_id=5, start_time=2.4057)	synergy_collaborative_scheduler_x7r2
+3	AppendTaskOperator(tugboat_ids=[4], task_id=7, start_time=2.9796)	synergy_collaborative_scheduler_x7r2
+4	AppendTaskOperator(tugboat_ids=[5], task_id=8, start_time=3.2815)	synergy_collaborative_scheduler_x7r2
+5	AppendTaskOperator(tugboat_ids=[6], task_id=10, start_time=2.98)	synergy_collaborative_scheduler_x7r2
+6	AppendTaskOperator(tugboat_ids=[0], task_id=11, start_time=4.3457)	synergy_collaborative_scheduler_x7r2
+7	AppendTaskOperator(tugboat_ids=[1], task_id=13, start_time=4.6823999999999995)	synergy_collaborative_scheduler_x7r2
+8	AppendTaskOperator(tugboat_ids=[7], task_id=14, start_time=4.08)	synergy_collaborative_scheduler_x7r2
+9	AppendTaskOperator(tugboat_ids=[2], task_id=15, start_time=5.6751)	synergy_collaborative_scheduler_x7r2
+10	AppendTaskOperator(tugboat_ids=[8], task_id=16, start_time=4.62)	synergy_collaborative_scheduler_x7r2
+11	AppendTaskOperator(tugboat_ids=[9], task_id=17, start_time=4.9)	synergy_collaborative_scheduler_x7r2
+12	AppendTaskOperator(tugboat_ids=[10], task_id=18, start_time=5.18)	synergy_collaborative_scheduler_x7r2
+13	AppendTaskOperator(tugboat_ids=[3], task_id=19, start_time=6.3134)	synergy_collaborative_scheduler_x7r2
+14	AppendTaskOperator(tugboat_ids=[11], task_id=22, start_time=6.28)	synergy_collaborative_scheduler_x7r2
+15	AppendTaskOperator(tugboat_ids=[5], task_id=23, start_time=7.2092)	synergy_collaborative_scheduler_x7r2
+16	AppendTaskOperator(tugboat_ids=[4], task_id=24, start_time=8.0761)	synergy_collaborative_scheduler_x7r2
+17	AppendTaskOperator(tugboat_ids=[6], task_id=25, start_time=7.3448)	synergy_collaborative_scheduler_x7r2
+18	AppendTaskOperator(tugboat_ids=[7], task_id=27, start_time=9.1069)	synergy_collaborative_scheduler_x7r2
+19	AppendTaskOperator(tugboat_ids=[1], task_id=29, start_time=9.6922)	synergy_collaborative_scheduler_x7r2
+20	AppendTaskOperator(tugboat_ids=[0], task_id=30, start_time=8.48)	synergy_collaborative_scheduler_x7r2
+21	AppendTaskOperator(tugboat_ids=[2], task_id=31, start_time=8.75)	synergy_collaborative_scheduler_x7r2
+22	AppendTaskOperator(tugboat_ids=[5], task_id=32, start_time=10.4903)	synergy_collaborative_scheduler_x7r2
+23	AppendTaskOperator(tugboat_ids=[6], task_id=33, start_time=9.686700000000002)	synergy_collaborative_scheduler_x7r2
+24	AppendTaskOperator(tugboat_ids=[3], task_id=34, start_time=9.7674)	synergy_collaborative_scheduler_x7r2
+25	AppendTaskOperator(tugboat_ids=[8], task_id=35, start_time=9.85)	synergy_collaborative_scheduler_x7r2
+26	AppendTaskOperator(tugboat_ids=[10], task_id=36, start_time=10.12)	synergy_collaborative_scheduler_x7r2
+27	AppendTaskOperator(tugboat_ids=[0], task_id=39, start_time=11.652000000000001)	synergy_collaborative_scheduler_x7r2
+28	AppendTaskOperator(tugboat_ids=[4], task_id=41, start_time=11.5)	synergy_collaborative_scheduler_x7r2
+29	AppendTaskOperator(tugboat_ids=[8], task_id=44, start_time=13.5174)	synergy_collaborative_scheduler_x7r2
+30	AppendTaskOperator(tugboat_ids=[4], task_id=46, start_time=13.7986)	synergy_collaborative_scheduler_x7r2
+31	AppendTaskOperator(tugboat_ids=[2], task_id=47, start_time=13.6321)	synergy_collaborative_scheduler_x7r2
+32	AppendTaskOperator(tugboat_ids=[1], task_id=48, start_time=14.676099999999998)	synergy_collaborative_scheduler_x7r2
+33	AppendTaskOperator(tugboat_ids=[3], task_id=50, start_time=13.98)	synergy_collaborative_scheduler_x7r2
+34	AppendTaskOperator(tugboat_ids=[6], task_id=54, start_time=15.294000000000002)	synergy_collaborative_scheduler_x7r2
+35	AppendTaskOperator(tugboat_ids=[3], task_id=58, start_time=16.9659)	synergy_collaborative_scheduler_x7r2
+36	AppendTaskOperator(tugboat_ids=[0], task_id=59, start_time=16.45)	synergy_collaborative_scheduler_x7r2
+37	AppendTaskOperator(tugboat_ids=[1], task_id=61, start_time=17.432599999999997)	synergy_collaborative_scheduler_x7r2
+38	AppendTaskOperator(tugboat_ids=[2], task_id=62, start_time=17.5767)	synergy_collaborative_scheduler_x7r2
+39	AppendTaskOperator(tugboat_ids=[5], task_id=63, start_time=18.5064)	synergy_collaborative_scheduler_x7r2
+40	AppendTaskOperator(tugboat_ids=[7], task_id=65, start_time=18.1)	synergy_collaborative_scheduler_x7r2
+41	AppendTaskOperator(tugboat_ids=[4], task_id=67, start_time=20.0085)	synergy_collaborative_scheduler_x7r2
+42	AppendTaskOperator(tugboat_ids=[6], task_id=68, start_time=18.93)	synergy_collaborative_scheduler_x7r2
+43	AppendTaskOperator(tugboat_ids=[0], task_id=69, start_time=19.2)	synergy_collaborative_scheduler_x7r2
+44	AppendTaskOperator(tugboat_ids=[2], task_id=70, start_time=20.394999999999996)	synergy_collaborative_scheduler_x7r2
+45	AppendTaskOperator(tugboat_ids=[1], task_id=71, start_time=20.842999999999996)	synergy_collaborative_scheduler_x7r2
+46	AppendTaskOperator(tugboat_ids=[9], task_id=74, start_time=20.58)	synergy_collaborative_scheduler_x7r2
+47	AppendTaskOperator(tugboat_ids=[5], task_id=75, start_time=21.0815)	synergy_collaborative_scheduler_x7r2
+48	AppendTaskOperator(tugboat_ids=[3], task_id=79, start_time=20.73)	synergy_collaborative_scheduler_x7r2
+49	None	synergy_collaborative_scheduler_x7r2
+50	None	synergy_collaborative_scheduler_x7r2
+51	None	synergy_collaborative_scheduler_x7r2
+52	None	synergy_collaborative_scheduler_x7r2
+53	None	synergy_collaborative_scheduler_x7r2
+54	None	synergy_collaborative_scheduler_x7r2
+55	None	synergy_collaborative_scheduler_x7r2
+56	None	synergy_collaborative_scheduler_x7r2
+57	None	synergy_collaborative_scheduler_x7r2
+58	None	synergy_collaborative_scheduler_x7r2
+59	None	synergy_collaborative_scheduler_x7r2
+60	None	synergy_collaborative_scheduler_x7r2
+61	None	synergy_collaborative_scheduler_x7r2
+62	None	synergy_collaborative_scheduler_x7r2
+63	None	synergy_collaborative_scheduler_x7r2
+64	None	synergy_collaborative_scheduler_x7r2
+65	None	synergy_collaborative_scheduler_x7r2
+66	None	synergy_collaborative_scheduler_x7r2
+67	None	synergy_collaborative_scheduler_x7r2
+68	None	synergy_collaborative_scheduler_x7r2
+69	None	synergy_collaborative_scheduler_x7r2
+70	None	synergy_collaborative_scheduler_x7r2
+71	None	synergy_collaborative_scheduler_x7r2
+72	None	synergy_collaborative_scheduler_x7r2
+73	None	synergy_collaborative_scheduler_x7r2
+74	None	synergy_collaborative_scheduler_x7r2
+75	None	synergy_collaborative_scheduler_x7r2
+76	None	synergy_collaborative_scheduler_x7r2
+77	None	synergy_collaborative_scheduler_x7r2
+78	None	synergy_collaborative_scheduler_x7r2
+79	None	synergy_collaborative_scheduler_x7r2
+80	None	synergy_collaborative_scheduler_x7r2

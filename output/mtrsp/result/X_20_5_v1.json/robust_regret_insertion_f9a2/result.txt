@@ -1,0 +1,49 @@
+-data: output\mtrsp\data\test_data\X_20_5_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task1 -> Task7 -> Task9 -> Task14 -> Task17 -> Depot
+  Tugboat 1: Depot -> Task1 -> Task7 -> Task14 -> Task17 -> Depot
+  Tugboat 2: Depot -> Task3 -> Task5 -> Task16 -> Depot
+  Tugboat 3: Depot -> Task3 -> Task5 -> Task16 -> Depot
+  Tugboat 4: Depot -> Task10 -> Task15 -> Depot
+
+Task Assignments:
+  Task 1: Served by [Tugboat0, Tugboat1] at 1.62h [COLLABORATIVE]
+  Task 3: Served by [Tugboat2, Tugboat3] at 2.70h [COLLABORATIVE]
+  Task 5: Served by [Tugboat2, Tugboat3] at 5.32h [COLLABORATIVE]
+  Task 7: Served by [Tugboat0, Tugboat1] at 7.10h [COLLABORATIVE]
+  Task 9: Served by [Tugboat0] at 10.41h
+  Task 10: Served by [Tugboat4] at 10.40h
+  Task 14: Served by [Tugboat0, Tugboat1] at 14.80h [COLLABORATIVE]
+  Task 15: Served by [Tugboat4] at 15.90h
+  Task 16: Served by [Tugboat2, Tugboat3] at 17.00h [COLLABORATIVE]
+  Task 17: Served by [Tugboat0, Tugboat1] at 18.63h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 141760.41548660002
+-trajectory:
+operation_id	operator	heuristic
+0	InsertTaskOperator(tugboat_ids=[0, 1], positions=[0, 0], task_id=1, start_time=1.6192)	robust_regret_insertion_f9a2
+1	InsertTaskOperator(tugboat_ids=[2, 3], positions=[0, 0], task_id=3, start_time=2.7)	robust_regret_insertion_f9a2
+2	InsertTaskOperator(tugboat_ids=[4], positions=[0], task_id=15, start_time=15.9)	robust_regret_insertion_f9a2
+3	InsertTaskOperator(tugboat_ids=[4], positions=[0], task_id=10, start_time=10.4)	robust_regret_insertion_f9a2
+4	InsertTaskOperator(tugboat_ids=[2, 3], positions=[1, 1], task_id=5, start_time=5.3165000000000004)	robust_regret_insertion_f9a2
+5	InsertTaskOperator(tugboat_ids=[0, 1], positions=[1, 1], task_id=7, start_time=7.1)	robust_regret_insertion_f9a2
+6	InsertTaskOperator(tugboat_ids=[0], positions=[2], task_id=9, start_time=10.4147)	robust_regret_insertion_f9a2
+7	InsertTaskOperator(tugboat_ids=[0, 1], positions=[3, 2], task_id=14, start_time=14.8)	robust_regret_insertion_f9a2
+8	InsertTaskOperator(tugboat_ids=[2, 3], positions=[2, 2], task_id=16, start_time=17.0)	robust_regret_insertion_f9a2
+9	InsertTaskOperator(tugboat_ids=[0, 1], positions=[4, 3], task_id=17, start_time=18.627000000000002)	robust_regret_insertion_f9a2
+10	None	robust_regret_insertion_f9a2
+11	None	robust_regret_insertion_f9a2
+12	None	robust_regret_insertion_f9a2
+13	None	robust_regret_insertion_f9a2
+14	None	robust_regret_insertion_f9a2
+15	None	robust_regret_insertion_f9a2
+16	None	robust_regret_insertion_f9a2
+17	None	robust_regret_insertion_f9a2
+18	None	robust_regret_insertion_f9a2
+19	None	robust_regret_insertion_f9a2
+20	None	robust_regret_insertion_f9a2

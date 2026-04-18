@@ -1,0 +1,43 @@
+-data: output\mtrsp\data\test_data\X_20_5_v2.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task7 -> Task15 -> Task20 -> Depot
+  Tugboat 1: Depot -> Task4 -> Task15 -> Task20 -> Depot
+  Tugboat 2: Depot -> Task7 -> Depot
+  Tugboat 3: Not used
+  Tugboat 4: Depot -> Task7 -> Task15 -> Depot
+
+Task Assignments:
+  Task 4: Served by [Tugboat1] at 3.80h
+  Task 7: Served by [Tugboat0, Tugboat2, Tugboat4] at 7.10h [COLLABORATIVE]
+  Task 15: Served by [Tugboat0, Tugboat1, Tugboat4] at 15.90h [COLLABORATIVE]
+  Task 20: Served by [Tugboat0, Tugboat1] at 20.64h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 183048.3397317
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0, 2, 4], task_id=7, start_time=7.1)	fuel_optimized_early_pack_m3r8
+1	AppendTaskOperator(tugboat_ids=[1], task_id=4, start_time=3.8)	fuel_optimized_early_pack_m3r8
+2	AppendTaskOperator(tugboat_ids=[0, 1, 4], task_id=15, start_time=15.9)	fuel_optimized_early_pack_m3r8
+3	AppendTaskOperator(tugboat_ids=[0, 1], task_id=20, start_time=20.64)	fuel_optimized_early_pack_m3r8
+4	None	fuel_optimized_early_pack_m3r8
+5	None	fuel_optimized_early_pack_m3r8
+6	None	fuel_optimized_early_pack_m3r8
+7	None	fuel_optimized_early_pack_m3r8
+8	None	fuel_optimized_early_pack_m3r8
+9	None	fuel_optimized_early_pack_m3r8
+10	None	fuel_optimized_early_pack_m3r8
+11	None	fuel_optimized_early_pack_m3r8
+12	None	fuel_optimized_early_pack_m3r8
+13	None	fuel_optimized_early_pack_m3r8
+14	None	fuel_optimized_early_pack_m3r8
+15	None	fuel_optimized_early_pack_m3r8
+16	None	fuel_optimized_early_pack_m3r8
+17	None	fuel_optimized_early_pack_m3r8
+18	None	fuel_optimized_early_pack_m3r8
+19	None	fuel_optimized_early_pack_m3r8
+20	None	fuel_optimized_early_pack_m3r8

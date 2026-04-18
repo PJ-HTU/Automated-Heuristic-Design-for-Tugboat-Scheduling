@@ -1,0 +1,84 @@
+-data: src\problems\mtrsp_vs\instances_model2_vs\VS_X_40_10_v3.json
+-current_solution:
+MTRSP-VS Solution:
+================================================================================
+Tugboat Routes (with transit speeds):
+  Tugboat 0: Not used
+  Tugboat 1: Not used
+  Tugboat 2: Depot -[Fast]-> Task2 -[Fast]-> Task5 -[Fast]-> Task9 -[Medium]-> Task13 -[Medium]-> Task18 -[Fast]-> Task21 -[Slow]-> Depot
+  Tugboat 3: Depot -[Fast]-> Task3 -[Fast]-> Task6 -[Medium]-> Task10 -[Fast]-> Task14 -[Slow]-> Task19 -[Slow]-> Depot
+  Tugboat 4: Depot -[Fast]-> Task2 -[Fast]-> Task6 -[Fast]-> Task8 -[Medium]-> Task12 -[Slow]-> Task15 -[Fast]-> Task20 -[Slow]-> Depot
+  Tugboat 5: Depot -[Fast]-> Task3 -[Medium]-> Task11 -[Fast]-> Task14 -[Slow]-> Depot
+  Tugboat 6: Not used
+  Tugboat 7: Depot -[Medium]-> Task4 -[Slow]-> Task16 -[Slow]-> Depot
+  Tugboat 8: Depot -[Fast]-> Task3 -[Medium]-> Task7 -[Fast]-> Task14 -[Fast]-> Task17 -[Slow]-> Depot
+  Tugboat 9: Not used
+
+Task Assignments (with service speeds and start times):
+  Task 2: [Tugboat2, Tugboat4] at 1.35h, Service Speed: Slow [COLLABORATIVE]
+  Task 3: [Tugboat3, Tugboat5, Tugboat8] at 1.60h, Service Speed: Slow [COLLABORATIVE]
+  Task 4: [Tugboat7] at 2.15h, Service Speed: Slow
+  Task 5: [Tugboat2] at 3.21h, Service Speed: Slow
+  Task 6: [Tugboat3, Tugboat4] at 3.49h, Service Speed: Slow [COLLABORATIVE]
+  Task 7: [Tugboat8] at 4.21h, Service Speed: Slow
+  Task 8: [Tugboat4] at 4.82h, Service Speed: Slow
+  Task 9: [Tugboat2] at 5.44h, Service Speed: Slow
+  Task 10: [Tugboat3] at 5.98h, Service Speed: Slow
+  Task 11: [Tugboat5] at 6.00h, Service Speed: Slow
+  Task 12: [Tugboat4] at 7.02h, Service Speed: Slow
+  Task 13: [Tugboat2] at 7.50h, Service Speed: Slow
+  Task 14: [Tugboat3, Tugboat5, Tugboat8] at 7.88h, Service Speed: Slow [COLLABORATIVE]
+  Task 15: [Tugboat4] at 8.76h, Service Speed: Slow
+  Task 16: [Tugboat7] at 8.75h, Service Speed: Slow
+  Task 17: [Tugboat8] at 9.73h, Service Speed: Slow
+  Task 18: [Tugboat2] at 10.02h, Service Speed: Slow
+  Task 19: [Tugboat3] at 10.46h, Service Speed: Slow
+  Task 20: [Tugboat4] at 11.52h, Service Speed: Slow
+  Task 21: [Tugboat2] at 11.79h, Service Speed: Slow
+================================================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 2034013.826910996
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[2, 4], transit_speeds_to=[2, 2], transit_speeds_from=[0, 0], task_id=2, start_time=1.3506783024861226, service_speed=0)	timewindow_regret_fuel_optimized_a7b2
+1	AppendTaskOperator(tugboat_ids=[3, 5, 8], transit_speeds_to=[2, 2, 2], transit_speeds_from=[0, 0, 0], task_id=3, start_time=1.6, service_speed=0)	timewindow_regret_fuel_optimized_a7b2
+2	AppendTaskOperator(tugboat_ids=[7], transit_speeds_to=[1], transit_speeds_from=[0], task_id=4, start_time=2.15, service_speed=0)	timewindow_regret_fuel_optimized_a7b2
+3	AppendTaskOperator(tugboat_ids=[2], transit_speeds_to=[2], transit_speeds_from=[0], task_id=5, start_time=3.2078026651314255, service_speed=0)	timewindow_regret_fuel_optimized_a7b2
+4	AppendTaskOperator(tugboat_ids=[3, 4], transit_speeds_to=[2, 2], transit_speeds_from=[0, 0], task_id=6, start_time=3.4900181827974937, service_speed=0)	timewindow_regret_fuel_optimized_a7b2
+5	AppendTaskOperator(tugboat_ids=[8], transit_speeds_to=[1], transit_speeds_from=[0], task_id=7, start_time=4.2056108707917765, service_speed=0)	timewindow_regret_fuel_optimized_a7b2
+6	AppendTaskOperator(tugboat_ids=[4], transit_speeds_to=[2], transit_speeds_from=[0], task_id=8, start_time=4.823890397676061, service_speed=0)	timewindow_regret_fuel_optimized_a7b2
+7	AppendTaskOperator(tugboat_ids=[2], transit_speeds_to=[2], transit_speeds_from=[0], task_id=9, start_time=5.439116560568127, service_speed=0)	timewindow_regret_fuel_optimized_a7b2
+8	AppendTaskOperator(tugboat_ids=[3], transit_speeds_to=[1], transit_speeds_from=[0], task_id=10, start_time=5.983166127464965, service_speed=0)	timewindow_regret_fuel_optimized_a7b2
+9	AppendTaskOperator(tugboat_ids=[5], transit_speeds_to=[1], transit_speeds_from=[0], task_id=11, start_time=6.0, service_speed=0)	timewindow_regret_fuel_optimized_a7b2
+10	AppendTaskOperator(tugboat_ids=[4], transit_speeds_to=[1], transit_speeds_from=[0], task_id=12, start_time=7.021815940643141, service_speed=0)	timewindow_regret_fuel_optimized_a7b2
+11	AppendTaskOperator(tugboat_ids=[2], transit_speeds_to=[1], transit_speeds_from=[0], task_id=13, start_time=7.503960656506597, service_speed=0)	timewindow_regret_fuel_optimized_a7b2
+12	AppendTaskOperator(tugboat_ids=[3, 5, 8], transit_speeds_to=[2, 2, 2], transit_speeds_from=[0, 0, 0], task_id=14, start_time=7.877238258368573, service_speed=0)	timewindow_regret_fuel_optimized_a7b2
+13	AppendTaskOperator(tugboat_ids=[4], transit_speeds_to=[0], transit_speeds_from=[0], task_id=15, start_time=8.760765380479825, service_speed=0)	timewindow_regret_fuel_optimized_a7b2
+14	AppendTaskOperator(tugboat_ids=[7], transit_speeds_to=[0], transit_speeds_from=[0], task_id=16, start_time=8.75, service_speed=0)	timewindow_regret_fuel_optimized_a7b2
+15	AppendTaskOperator(tugboat_ids=[2], transit_speeds_to=[1], transit_speeds_from=[0], task_id=18, start_time=10.016885950797636, service_speed=0)	timewindow_regret_fuel_optimized_a7b2
+16	AppendTaskOperator(tugboat_ids=[3], transit_speeds_to=[0], transit_speeds_from=[0], task_id=19, start_time=10.463631040342412, service_speed=0)	timewindow_regret_fuel_optimized_a7b2
+17	AppendTaskOperator(tugboat_ids=[8], transit_speeds_to=[2], transit_speeds_from=[0], task_id=17, start_time=9.730093711767967, service_speed=0)	timewindow_regret_fuel_optimized_a7b2
+18	AppendTaskOperator(tugboat_ids=[4], transit_speeds_to=[2], transit_speeds_from=[0], task_id=20, start_time=11.523139741791235, service_speed=0)	timewindow_regret_fuel_optimized_a7b2
+19	AppendTaskOperator(tugboat_ids=[2], transit_speeds_to=[2], transit_speeds_from=[0], task_id=21, start_time=11.793439346965911, service_speed=0)	timewindow_regret_fuel_optimized_a7b2
+20	None	timewindow_regret_fuel_optimized_a7b2
+21	None	timewindow_regret_fuel_optimized_a7b2
+22	None	timewindow_regret_fuel_optimized_a7b2
+23	None	timewindow_regret_fuel_optimized_a7b2
+24	None	timewindow_regret_fuel_optimized_a7b2
+25	None	timewindow_regret_fuel_optimized_a7b2
+26	None	timewindow_regret_fuel_optimized_a7b2
+27	None	timewindow_regret_fuel_optimized_a7b2
+28	None	timewindow_regret_fuel_optimized_a7b2
+29	None	timewindow_regret_fuel_optimized_a7b2
+30	None	timewindow_regret_fuel_optimized_a7b2
+31	None	timewindow_regret_fuel_optimized_a7b2
+32	None	timewindow_regret_fuel_optimized_a7b2
+33	None	timewindow_regret_fuel_optimized_a7b2
+34	None	timewindow_regret_fuel_optimized_a7b2
+35	None	timewindow_regret_fuel_optimized_a7b2
+36	None	timewindow_regret_fuel_optimized_a7b2
+37	None	timewindow_regret_fuel_optimized_a7b2
+38	None	timewindow_regret_fuel_optimized_a7b2
+39	None	timewindow_regret_fuel_optimized_a7b2
+40	None	timewindow_regret_fuel_optimized_a7b2

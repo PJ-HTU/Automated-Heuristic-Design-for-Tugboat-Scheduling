@@ -1,0 +1,48 @@
+-data: output\mtrsp\data\test_data\X_20_5_v2.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task1 -> Task7 -> Task11 -> Task15 -> Depot
+  Tugboat 1: Depot -> Task1 -> Task4 -> Task9 -> Task11 -> Task15 -> Depot
+  Tugboat 2: Depot -> Task3 -> Task7 -> Task11 -> Task14 -> Depot
+  Tugboat 3: Depot -> Task3 -> Task7 -> Task11 -> Task14 -> Depot
+  Tugboat 4: Depot -> Task1 -> Task8 -> Task15 -> Depot
+
+Task Assignments:
+  Task 1: Served by [Tugboat0, Tugboat1, Tugboat4] at 1.99h [COLLABORATIVE]
+  Task 3: Served by [Tugboat2, Tugboat3] at 2.70h [COLLABORATIVE]
+  Task 4: Served by [Tugboat1] at 4.09h
+  Task 7: Served by [Tugboat0, Tugboat2, Tugboat3] at 7.10h [COLLABORATIVE]
+  Task 8: Served by [Tugboat4] at 8.20h
+  Task 9: Served by [Tugboat1] at 9.45h
+  Task 11: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 11.89h [COLLABORATIVE]
+  Task 14: Served by [Tugboat2, Tugboat3] at 15.69h [COLLABORATIVE]
+  Task 15: Served by [Tugboat0, Tugboat1, Tugboat4] at 17.24h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 159960.9097182
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0, 1, 4], task_id=1, start_time=1.9913)	fleet_bottleneck_aware_synchronizer_k8r2
+1	AppendTaskOperator(tugboat_ids=[2, 3], task_id=3, start_time=2.7)	fleet_bottleneck_aware_synchronizer_k8r2
+2	AppendTaskOperator(tugboat_ids=[1], task_id=4, start_time=4.0937)	fleet_bottleneck_aware_synchronizer_k8r2
+3	AppendTaskOperator(tugboat_ids=[0, 2, 3], task_id=7, start_time=7.1)	fleet_bottleneck_aware_synchronizer_k8r2
+4	AppendTaskOperator(tugboat_ids=[4], task_id=8, start_time=8.2)	fleet_bottleneck_aware_synchronizer_k8r2
+5	AppendTaskOperator(tugboat_ids=[1], task_id=9, start_time=9.448699999999999)	fleet_bottleneck_aware_synchronizer_k8r2
+6	AppendTaskOperator(tugboat_ids=[0, 1, 2, 3], task_id=11, start_time=11.8904)	fleet_bottleneck_aware_synchronizer_k8r2
+7	AppendTaskOperator(tugboat_ids=[0, 1, 4], task_id=15, start_time=17.2407)	fleet_bottleneck_aware_synchronizer_k8r2
+8	AppendTaskOperator(tugboat_ids=[2, 3], task_id=14, start_time=15.6854)	fleet_bottleneck_aware_synchronizer_k8r2
+9	None	fleet_bottleneck_aware_synchronizer_k8r2
+10	None	fleet_bottleneck_aware_synchronizer_k8r2
+11	None	fleet_bottleneck_aware_synchronizer_k8r2
+12	None	fleet_bottleneck_aware_synchronizer_k8r2
+13	None	fleet_bottleneck_aware_synchronizer_k8r2
+14	None	fleet_bottleneck_aware_synchronizer_k8r2
+15	None	fleet_bottleneck_aware_synchronizer_k8r2
+16	None	fleet_bottleneck_aware_synchronizer_k8r2
+17	None	fleet_bottleneck_aware_synchronizer_k8r2
+18	None	fleet_bottleneck_aware_synchronizer_k8r2
+19	None	fleet_bottleneck_aware_synchronizer_k8r2
+20	None	fleet_bottleneck_aware_synchronizer_k8r2

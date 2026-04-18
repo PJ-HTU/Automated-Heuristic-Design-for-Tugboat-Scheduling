@@ -1,0 +1,43 @@
+-data: src\problems\mtrsp\instances\X_15_6_v2.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task15 -> Depot
+  Tugboat 1: Depot -> Task9 -> Task12 -> Task14 -> Depot
+  Tugboat 2: Depot -> Task9 -> Task13 -> Depot
+  Tugboat 3: Depot -> Task15 -> Depot
+  Tugboat 4: Depot -> Task8 -> Task11 -> Depot
+  Tugboat 5: Depot -> Task9 -> Task10 -> Depot
+
+Task Assignments:
+  Task 8: Served by [Tugboat4] at 10.77h
+  Task 9: Served by [Tugboat1, Tugboat2, Tugboat5] at 12.23h [COLLABORATIVE]
+  Task 10: Served by [Tugboat5] at 14.40h
+  Task 11: Served by [Tugboat4] at 16.57h
+  Task 12: Served by [Tugboat1] at 16.63h
+  Task 13: Served by [Tugboat2] at 18.10h
+  Task 14: Served by [Tugboat1] at 19.57h
+  Task 15: Served by [Tugboat0, Tugboat3] at 20.64h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 94255.6604162
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0, 3], task_id=15, start_time=20.64)	temporal_bottleneck_proactive_resource_v4n1
+1	AppendTaskOperator(tugboat_ids=[1, 2, 5], task_id=9, start_time=12.23)	temporal_bottleneck_proactive_resource_v4n1
+2	AppendTaskOperator(tugboat_ids=[4], task_id=8, start_time=10.77)	temporal_bottleneck_proactive_resource_v4n1
+3	AppendTaskOperator(tugboat_ids=[1], task_id=12, start_time=16.63)	temporal_bottleneck_proactive_resource_v4n1
+4	AppendTaskOperator(tugboat_ids=[5], task_id=10, start_time=14.404900000000001)	temporal_bottleneck_proactive_resource_v4n1
+5	AppendTaskOperator(tugboat_ids=[2], task_id=13, start_time=18.1)	temporal_bottleneck_proactive_resource_v4n1
+6	AppendTaskOperator(tugboat_ids=[1], task_id=14, start_time=19.57)	temporal_bottleneck_proactive_resource_v4n1
+7	AppendTaskOperator(tugboat_ids=[4], task_id=11, start_time=16.5735)	temporal_bottleneck_proactive_resource_v4n1
+8	None	temporal_bottleneck_proactive_resource_v4n1
+9	None	temporal_bottleneck_proactive_resource_v4n1
+10	None	temporal_bottleneck_proactive_resource_v4n1
+11	None	temporal_bottleneck_proactive_resource_v4n1
+12	None	temporal_bottleneck_proactive_resource_v4n1
+13	None	temporal_bottleneck_proactive_resource_v4n1
+14	None	temporal_bottleneck_proactive_resource_v4n1
+15	None	temporal_bottleneck_proactive_resource_v4n1

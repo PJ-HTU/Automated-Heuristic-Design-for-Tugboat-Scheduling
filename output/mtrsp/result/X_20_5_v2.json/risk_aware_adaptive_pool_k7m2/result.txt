@@ -1,0 +1,50 @@
+-data: output\mtrsp\data\test_data\X_20_5_v2.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task1 -> Task5 -> Task10 -> Task13 -> Task18 -> Depot
+  Tugboat 1: Depot -> Task1 -> Task5 -> Task10 -> Task13 -> Task18 -> Depot
+  Tugboat 2: Depot -> Task2 -> Task5 -> Task10 -> Task13 -> Task17 -> Depot
+  Tugboat 3: Depot -> Task9 -> Task14 -> Task17 -> Depot
+  Tugboat 4: Depot -> Task1 -> Task4 -> Task8 -> Task14 -> Task18 -> Depot
+
+Task Assignments:
+  Task 1: Served by [Tugboat0, Tugboat1, Tugboat4] at 1.99h [COLLABORATIVE]
+  Task 2: Served by [Tugboat2] at 1.96h
+  Task 4: Served by [Tugboat4] at 4.09h
+  Task 5: Served by [Tugboat0, Tugboat1, Tugboat2] at 6.04h [COLLABORATIVE]
+  Task 8: Served by [Tugboat4] at 8.79h
+  Task 9: Served by [Tugboat3] at 9.30h
+  Task 10: Served by [Tugboat0, Tugboat1, Tugboat2] at 10.40h [COLLABORATIVE]
+  Task 13: Served by [Tugboat0, Tugboat1, Tugboat2] at 13.70h [COLLABORATIVE]
+  Task 14: Served by [Tugboat3, Tugboat4] at 14.80h [COLLABORATIVE]
+  Task 17: Served by [Tugboat2, Tugboat3] at 18.13h [COLLABORATIVE]
+  Task 18: Served by [Tugboat0, Tugboat1, Tugboat4] at 19.27h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 142562.780546
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0, 1, 4], task_id=1, start_time=1.9913)	risk_aware_adaptive_pool_k7m2
+1	AppendTaskOperator(tugboat_ids=[2], task_id=2, start_time=1.964)	risk_aware_adaptive_pool_k7m2
+2	AppendTaskOperator(tugboat_ids=[0, 1, 2], task_id=5, start_time=6.0367)	risk_aware_adaptive_pool_k7m2
+3	AppendTaskOperator(tugboat_ids=[4], task_id=4, start_time=4.0937)	risk_aware_adaptive_pool_k7m2
+4	AppendTaskOperator(tugboat_ids=[0, 1, 2], task_id=10, start_time=10.4)	risk_aware_adaptive_pool_k7m2
+5	AppendTaskOperator(tugboat_ids=[3], task_id=9, start_time=9.3)	risk_aware_adaptive_pool_k7m2
+6	AppendTaskOperator(tugboat_ids=[4], task_id=8, start_time=8.7876)	risk_aware_adaptive_pool_k7m2
+7	AppendTaskOperator(tugboat_ids=[0, 1, 2], task_id=13, start_time=13.7)	risk_aware_adaptive_pool_k7m2
+8	AppendTaskOperator(tugboat_ids=[3, 4], task_id=14, start_time=14.8)	risk_aware_adaptive_pool_k7m2
+9	AppendTaskOperator(tugboat_ids=[0, 1, 4], task_id=18, start_time=19.268900000000002)	risk_aware_adaptive_pool_k7m2
+10	AppendTaskOperator(tugboat_ids=[2, 3], task_id=17, start_time=18.13)	risk_aware_adaptive_pool_k7m2
+11	None	risk_aware_adaptive_pool_k7m2
+12	None	risk_aware_adaptive_pool_k7m2
+13	None	risk_aware_adaptive_pool_k7m2
+14	None	risk_aware_adaptive_pool_k7m2
+15	None	risk_aware_adaptive_pool_k7m2
+16	None	risk_aware_adaptive_pool_k7m2
+17	None	risk_aware_adaptive_pool_k7m2
+18	None	risk_aware_adaptive_pool_k7m2
+19	None	risk_aware_adaptive_pool_k7m2
+20	None	risk_aware_adaptive_pool_k7m2

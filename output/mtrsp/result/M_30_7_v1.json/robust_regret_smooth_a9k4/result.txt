@@ -1,0 +1,60 @@
+-data: output\mtrsp\data\test_data\M_30_7_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task30 -> Depot
+  Tugboat 1: Depot -> Task1 -> Task4 -> Task7 -> Task13 -> Task19 -> Task22 -> Task27 -> Depot
+  Tugboat 2: Depot -> Task28 -> Depot
+  Tugboat 3: Depot -> Task28 -> Depot
+  Tugboat 4: Depot -> Task30 -> Depot
+  Tugboat 5: Depot -> Task30 -> Depot
+  Tugboat 6: Depot -> Task28 -> Depot
+
+Task Assignments:
+  Task 1: Served by [Tugboat1] at 0.80h
+  Task 4: Served by [Tugboat1] at 4.57h
+  Task 7: Served by [Tugboat1] at 7.24h
+  Task 13: Served by [Tugboat1] at 11.80h
+  Task 19: Served by [Tugboat1] at 15.90h
+  Task 22: Served by [Tugboat1] at 18.37h
+  Task 27: Served by [Tugboat1] at 21.10h
+  Task 28: Served by [Tugboat2, Tugboat3, Tugboat6] at 20.30h [COLLABORATIVE]
+  Task 30: Served by [Tugboat0, Tugboat4, Tugboat5] at 21.43h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 243028.6547219
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0, 4, 5], task_id=30, start_time=21.43)	robust_regret_smooth_a9k4
+1	AppendTaskOperator(tugboat_ids=[2, 3, 6], task_id=28, start_time=20.3)	robust_regret_smooth_a9k4
+2	AppendTaskOperator(tugboat_ids=[1], task_id=1, start_time=0.8037)	robust_regret_smooth_a9k4
+3	AppendTaskOperator(tugboat_ids=[1], task_id=4, start_time=4.5722000000000005)	robust_regret_smooth_a9k4
+4	AppendTaskOperator(tugboat_ids=[1], task_id=7, start_time=7.2371)	robust_regret_smooth_a9k4
+5	AppendTaskOperator(tugboat_ids=[1], task_id=13, start_time=11.7972)	robust_regret_smooth_a9k4
+6	AppendTaskOperator(tugboat_ids=[1], task_id=19, start_time=15.904399999999999)	robust_regret_smooth_a9k4
+7	AppendTaskOperator(tugboat_ids=[1], task_id=22, start_time=18.370299999999997)	robust_regret_smooth_a9k4
+8	AppendTaskOperator(tugboat_ids=[1], task_id=27, start_time=21.097299999999997)	robust_regret_smooth_a9k4
+9	None	robust_regret_smooth_a9k4
+10	None	robust_regret_smooth_a9k4
+11	None	robust_regret_smooth_a9k4
+12	None	robust_regret_smooth_a9k4
+13	None	robust_regret_smooth_a9k4
+14	None	robust_regret_smooth_a9k4
+15	None	robust_regret_smooth_a9k4
+16	None	robust_regret_smooth_a9k4
+17	None	robust_regret_smooth_a9k4
+18	None	robust_regret_smooth_a9k4
+19	None	robust_regret_smooth_a9k4
+20	None	robust_regret_smooth_a9k4
+21	None	robust_regret_smooth_a9k4
+22	None	robust_regret_smooth_a9k4
+23	None	robust_regret_smooth_a9k4
+24	None	robust_regret_smooth_a9k4
+25	None	robust_regret_smooth_a9k4
+26	None	robust_regret_smooth_a9k4
+27	None	robust_regret_smooth_a9k4
+28	None	robust_regret_smooth_a9k4
+29	None	robust_regret_smooth_a9k4
+30	None	robust_regret_smooth_a9k4

@@ -1,0 +1,66 @@
+-data: output\mtrsp\data\test_data\X_30_7_v2.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task2 -> Task12 -> Task16 -> Task21 -> Task24 -> Depot
+  Tugboat 1: Depot -> Task2 -> Task9 -> Task15 -> Task26 -> Depot
+  Tugboat 2: Depot -> Task2 -> Task9 -> Task15 -> Task25 -> Depot
+  Tugboat 3: Depot -> Task3 -> Task6 -> Task12 -> Task17 -> Task20 -> Task22 -> Task26 -> Depot
+  Tugboat 4: Depot -> Task3 -> Task6 -> Task12 -> Task17 -> Task22 -> Depot
+  Tugboat 5: Depot -> Task3 -> Task6 -> Task12 -> Task22 -> Task26 -> Depot
+  Tugboat 6: Depot -> Task9 -> Task15 -> Task23 -> Depot
+
+Task Assignments:
+  Task 2: Served by [Tugboat0, Tugboat1, Tugboat2] at 1.93h [COLLABORATIVE]
+  Task 3: Served by [Tugboat3, Tugboat4, Tugboat5] at 2.20h [COLLABORATIVE]
+  Task 6: Served by [Tugboat3, Tugboat4, Tugboat5] at 5.20h [COLLABORATIVE]
+  Task 9: Served by [Tugboat1, Tugboat2, Tugboat6] at 6.37h [COLLABORATIVE]
+  Task 12: Served by [Tugboat0, Tugboat3, Tugboat4, Tugboat5] at 8.57h [COLLABORATIVE]
+  Task 15: Served by [Tugboat1, Tugboat2, Tugboat6] at 10.77h [COLLABORATIVE]
+  Task 16: Served by [Tugboat0] at 11.50h
+  Task 17: Served by [Tugboat3, Tugboat4] at 12.36h [COLLABORATIVE]
+  Task 20: Served by [Tugboat3] at 14.43h
+  Task 21: Served by [Tugboat0] at 15.17h
+  Task 22: Served by [Tugboat3, Tugboat4, Tugboat5] at 16.99h [COLLABORATIVE]
+  Task 23: Served by [Tugboat6] at 16.96h
+  Task 24: Served by [Tugboat0] at 18.21h
+  Task 25: Served by [Tugboat2] at 18.10h
+  Task 26: Served by [Tugboat1, Tugboat3, Tugboat5] at 19.69h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 217458.7709151
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0, 1, 2], task_id=2, start_time=1.9349)	adaptive_resource_matching_v3n8
+1	AppendTaskOperator(tugboat_ids=[3, 4, 5], task_id=3, start_time=2.1972)	adaptive_resource_matching_v3n8
+2	AppendTaskOperator(tugboat_ids=[3, 4, 5], task_id=6, start_time=5.1992)	adaptive_resource_matching_v3n8
+3	AppendTaskOperator(tugboat_ids=[0, 3, 4, 5], task_id=12, start_time=8.57)	adaptive_resource_matching_v3n8
+4	AppendTaskOperator(tugboat_ids=[0], task_id=16, start_time=11.5)	adaptive_resource_matching_v3n8
+5	AppendTaskOperator(tugboat_ids=[0], task_id=21, start_time=15.17)	adaptive_resource_matching_v3n8
+6	AppendTaskOperator(tugboat_ids=[3, 4], task_id=17, start_time=12.3636)	adaptive_resource_matching_v3n8
+7	AppendTaskOperator(tugboat_ids=[3], task_id=20, start_time=14.43)	adaptive_resource_matching_v3n8
+8	AppendTaskOperator(tugboat_ids=[3, 4, 5], task_id=22, start_time=16.9869)	adaptive_resource_matching_v3n8
+9	AppendTaskOperator(tugboat_ids=[0], task_id=24, start_time=18.2115)	adaptive_resource_matching_v3n8
+10	AppendTaskOperator(tugboat_ids=[1, 2, 6], task_id=9, start_time=6.37)	adaptive_resource_matching_v3n8
+11	AppendTaskOperator(tugboat_ids=[1, 2, 6], task_id=15, start_time=10.77)	adaptive_resource_matching_v3n8
+12	AppendTaskOperator(tugboat_ids=[1, 3, 5], task_id=26, start_time=19.692899999999998)	adaptive_resource_matching_v3n8
+13	AppendTaskOperator(tugboat_ids=[2], task_id=25, start_time=18.1)	adaptive_resource_matching_v3n8
+14	AppendTaskOperator(tugboat_ids=[6], task_id=23, start_time=16.9604)	adaptive_resource_matching_v3n8
+15	None	adaptive_resource_matching_v3n8
+16	None	adaptive_resource_matching_v3n8
+17	None	adaptive_resource_matching_v3n8
+18	None	adaptive_resource_matching_v3n8
+19	None	adaptive_resource_matching_v3n8
+20	None	adaptive_resource_matching_v3n8
+21	None	adaptive_resource_matching_v3n8
+22	None	adaptive_resource_matching_v3n8
+23	None	adaptive_resource_matching_v3n8
+24	None	adaptive_resource_matching_v3n8
+25	None	adaptive_resource_matching_v3n8
+26	None	adaptive_resource_matching_v3n8
+27	None	adaptive_resource_matching_v3n8
+28	None	adaptive_resource_matching_v3n8
+29	None	adaptive_resource_matching_v3n8
+30	None	adaptive_resource_matching_v3n8

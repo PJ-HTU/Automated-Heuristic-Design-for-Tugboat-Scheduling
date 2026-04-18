@@ -1,0 +1,45 @@
+-data: output\mtrsp\data\test_data\X_20_5_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task18 -> Depot
+  Tugboat 1: Depot -> Task4 -> Task18 -> Depot
+  Tugboat 2: Depot -> Task4 -> Task16 -> Task19 -> Depot
+  Tugboat 3: Depot -> Task4 -> Task16 -> Task19 -> Depot
+  Tugboat 4: Depot -> Task4 -> Task10 -> Task15 -> Task19 -> Depot
+
+Task Assignments:
+  Task 4: Served by [Tugboat1, Tugboat2, Tugboat3, Tugboat4] at 3.80h [COLLABORATIVE]
+  Task 10: Served by [Tugboat4] at 10.40h
+  Task 15: Served by [Tugboat4] at 15.90h
+  Task 16: Served by [Tugboat2, Tugboat3] at 17.00h [COLLABORATIVE]
+  Task 18: Served by [Tugboat0, Tugboat1] at 19.20h [COLLABORATIVE]
+  Task 19: Served by [Tugboat2, Tugboat3, Tugboat4] at 21.79h [COLLABORATIVE]
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 174842.7068608
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[1, 2, 3, 4], task_id=4, start_time=3.8)	synergy_greedy_regret_v7x2
+1	AppendTaskOperator(tugboat_ids=[0, 1], task_id=18, start_time=19.2)	synergy_greedy_regret_v7x2
+2	AppendTaskOperator(tugboat_ids=[2, 3], task_id=16, start_time=17.0)	synergy_greedy_regret_v7x2
+3	AppendTaskOperator(tugboat_ids=[4], task_id=10, start_time=10.4)	synergy_greedy_regret_v7x2
+4	AppendTaskOperator(tugboat_ids=[4], task_id=15, start_time=15.9)	synergy_greedy_regret_v7x2
+5	AppendTaskOperator(tugboat_ids=[2, 3, 4], task_id=19, start_time=21.7946)	synergy_greedy_regret_v7x2
+6	None	synergy_greedy_regret_v7x2
+7	None	synergy_greedy_regret_v7x2
+8	None	synergy_greedy_regret_v7x2
+9	None	synergy_greedy_regret_v7x2
+10	None	synergy_greedy_regret_v7x2
+11	None	synergy_greedy_regret_v7x2
+12	None	synergy_greedy_regret_v7x2
+13	None	synergy_greedy_regret_v7x2
+14	None	synergy_greedy_regret_v7x2
+15	None	synergy_greedy_regret_v7x2
+16	None	synergy_greedy_regret_v7x2
+17	None	synergy_greedy_regret_v7x2
+18	None	synergy_greedy_regret_v7x2
+19	None	synergy_greedy_regret_v7x2
+20	None	synergy_greedy_regret_v7x2

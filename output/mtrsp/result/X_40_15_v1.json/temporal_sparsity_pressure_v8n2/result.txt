@@ -1,0 +1,94 @@
+-data: src\problems\mtrsp\instances\X_40_15_v1.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task4 -> Task20 -> Task39 -> Depot
+  Tugboat 1: Depot -> Task19 -> Task21 -> Task28 -> Task40 -> Depot
+  Tugboat 2: Depot -> Task2 -> Task37 -> Depot
+  Tugboat 3: Depot -> Task30 -> Depot
+  Tugboat 4: Depot -> Task30 -> Depot
+  Tugboat 5: Depot -> Task1 -> Task15 -> Task26 -> Task35 -> Depot
+  Tugboat 6: Depot -> Task23 -> Task36 -> Depot
+  Tugboat 7: Depot -> Task24 -> Task39 -> Depot
+  Tugboat 8: Depot -> Task4 -> Task20 -> Task25 -> Task27 -> Task35 -> Depot
+  Tugboat 9: Depot -> Task2 -> Task37 -> Depot
+  Tugboat 10: Depot -> Task19 -> Task21 -> Task28 -> Task38 -> Depot
+  Tugboat 11: Depot -> Task24 -> Task31 -> Depot
+  Tugboat 12: Depot -> Task2 -> Task15 -> Task22 -> Task32 -> Depot
+  Tugboat 13: Depot -> Task23 -> Task33 -> Depot
+  Tugboat 14: Depot -> Task23 -> Task34 -> Depot
+
+Task Assignments:
+  Task 1: Served by [Tugboat5] at 1.45h
+  Task 2: Served by [Tugboat2, Tugboat9, Tugboat12] at 1.83h [COLLABORATIVE]
+  Task 4: Served by [Tugboat0, Tugboat8] at 2.36h [COLLABORATIVE]
+  Task 15: Served by [Tugboat5, Tugboat12] at 8.20h [COLLABORATIVE]
+  Task 19: Served by [Tugboat1, Tugboat10] at 10.40h [COLLABORATIVE]
+  Task 20: Served by [Tugboat0, Tugboat8] at 10.95h [COLLABORATIVE]
+  Task 21: Served by [Tugboat1, Tugboat10] at 12.97h [COLLABORATIVE]
+  Task 22: Served by [Tugboat12] at 13.23h
+  Task 23: Served by [Tugboat6, Tugboat13, Tugboat14] at 12.60h [COLLABORATIVE]
+  Task 24: Served by [Tugboat7, Tugboat11] at 13.15h [COLLABORATIVE]
+  Task 25: Served by [Tugboat8] at 13.70h
+  Task 26: Served by [Tugboat5] at 14.25h
+  Task 27: Served by [Tugboat8] at 15.40h
+  Task 28: Served by [Tugboat1, Tugboat10] at 16.57h [COLLABORATIVE]
+  Task 30: Served by [Tugboat3, Tugboat4] at 16.45h [COLLABORATIVE]
+  Task 31: Served by [Tugboat11] at 17.03h
+  Task 32: Served by [Tugboat12] at 17.65h
+  Task 33: Served by [Tugboat13] at 18.10h
+  Task 34: Served by [Tugboat14] at 18.65h
+  Task 35: Served by [Tugboat5, Tugboat8] at 19.20h [COLLABORATIVE]
+  Task 36: Served by [Tugboat6] at 19.75h
+  Task 37: Served by [Tugboat2, Tugboat9] at 20.30h [COLLABORATIVE]
+  Task 38: Served by [Tugboat10] at 20.85h
+  Task 39: Served by [Tugboat0, Tugboat7] at 21.04h [COLLABORATIVE]
+  Task 40: Served by [Tugboat1] at 20.50h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 245068.45744459998
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[6, 13, 14], task_id=23, start_time=12.6)	temporal_sparsity_pressure_v8n2
+1	AppendTaskOperator(tugboat_ids=[2, 9, 12], task_id=2, start_time=1.8258)	temporal_sparsity_pressure_v8n2
+2	AppendTaskOperator(tugboat_ids=[1, 10], task_id=19, start_time=10.4)	temporal_sparsity_pressure_v8n2
+3	AppendTaskOperator(tugboat_ids=[3, 4], task_id=30, start_time=16.45)	temporal_sparsity_pressure_v8n2
+4	AppendTaskOperator(tugboat_ids=[0, 8], task_id=4, start_time=2.3607)	temporal_sparsity_pressure_v8n2
+5	AppendTaskOperator(tugboat_ids=[7, 11], task_id=24, start_time=13.15)	temporal_sparsity_pressure_v8n2
+6	AppendTaskOperator(tugboat_ids=[5], task_id=1, start_time=1.452)	temporal_sparsity_pressure_v8n2
+7	AppendTaskOperator(tugboat_ids=[5, 12], task_id=15, start_time=8.2)	temporal_sparsity_pressure_v8n2
+8	AppendTaskOperator(tugboat_ids=[2, 9], task_id=37, start_time=20.3)	temporal_sparsity_pressure_v8n2
+9	AppendTaskOperator(tugboat_ids=[0, 8], task_id=20, start_time=10.95)	temporal_sparsity_pressure_v8n2
+10	AppendTaskOperator(tugboat_ids=[1, 10], task_id=21, start_time=12.9682)	temporal_sparsity_pressure_v8n2
+11	AppendTaskOperator(tugboat_ids=[5], task_id=26, start_time=14.25)	temporal_sparsity_pressure_v8n2
+12	AppendTaskOperator(tugboat_ids=[12], task_id=22, start_time=13.232299999999999)	temporal_sparsity_pressure_v8n2
+13	AppendTaskOperator(tugboat_ids=[8], task_id=25, start_time=13.7)	temporal_sparsity_pressure_v8n2
+14	AppendTaskOperator(tugboat_ids=[0, 7], task_id=39, start_time=21.04)	temporal_sparsity_pressure_v8n2
+15	AppendTaskOperator(tugboat_ids=[1, 10], task_id=28, start_time=16.5702)	temporal_sparsity_pressure_v8n2
+16	AppendTaskOperator(tugboat_ids=[8], task_id=27, start_time=15.395199999999999)	temporal_sparsity_pressure_v8n2
+17	AppendTaskOperator(tugboat_ids=[11], task_id=31, start_time=17.0329)	temporal_sparsity_pressure_v8n2
+18	AppendTaskOperator(tugboat_ids=[12], task_id=32, start_time=17.653)	temporal_sparsity_pressure_v8n2
+19	AppendTaskOperator(tugboat_ids=[6], task_id=36, start_time=19.75)	temporal_sparsity_pressure_v8n2
+20	AppendTaskOperator(tugboat_ids=[13], task_id=33, start_time=18.1)	temporal_sparsity_pressure_v8n2
+21	AppendTaskOperator(tugboat_ids=[14], task_id=34, start_time=18.65)	temporal_sparsity_pressure_v8n2
+22	AppendTaskOperator(tugboat_ids=[5, 8], task_id=35, start_time=19.2)	temporal_sparsity_pressure_v8n2
+23	AppendTaskOperator(tugboat_ids=[1], task_id=40, start_time=20.5)	temporal_sparsity_pressure_v8n2
+24	AppendTaskOperator(tugboat_ids=[10], task_id=38, start_time=20.85)	temporal_sparsity_pressure_v8n2
+25	None	temporal_sparsity_pressure_v8n2
+26	None	temporal_sparsity_pressure_v8n2
+27	None	temporal_sparsity_pressure_v8n2
+28	None	temporal_sparsity_pressure_v8n2
+29	None	temporal_sparsity_pressure_v8n2
+30	None	temporal_sparsity_pressure_v8n2
+31	None	temporal_sparsity_pressure_v8n2
+32	None	temporal_sparsity_pressure_v8n2
+33	None	temporal_sparsity_pressure_v8n2
+34	None	temporal_sparsity_pressure_v8n2
+35	None	temporal_sparsity_pressure_v8n2
+36	None	temporal_sparsity_pressure_v8n2
+37	None	temporal_sparsity_pressure_v8n2
+38	None	temporal_sparsity_pressure_v8n2
+39	None	temporal_sparsity_pressure_v8n2
+40	None	temporal_sparsity_pressure_v8n2

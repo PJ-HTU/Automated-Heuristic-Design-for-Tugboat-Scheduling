@@ -1,0 +1,48 @@
+-data: output\mtrsp\data\test_data\M_20_5_v2.json
+-current_solution:
+MTRSP Solution:
+============================================================
+Tugboat Routes:
+  Tugboat 0: Depot -> Task1 -> Task19 -> Depot
+  Tugboat 1: Depot -> Task16 -> Task19 -> Depot
+  Tugboat 2: Depot -> Task1 -> Task19 -> Depot
+  Tugboat 3: Depot -> Task18 -> Task19 -> Depot
+  Tugboat 4: Depot -> Task1 -> Task4 -> Task7 -> Task11 -> Task15 -> Task20 -> Depot
+
+Task Assignments:
+  Task 1: Served by [Tugboat0, Tugboat2, Tugboat4] at 0.50h [COLLABORATIVE]
+  Task 4: Served by [Tugboat4] at 4.54h
+  Task 7: Served by [Tugboat4] at 9.54h
+  Task 11: Served by [Tugboat4] at 13.47h
+  Task 15: Served by [Tugboat4] at 17.19h
+  Task 16: Served by [Tugboat1] at 17.00h
+  Task 18: Served by [Tugboat3] at 19.20h
+  Task 19: Served by [Tugboat0, Tugboat1, Tugboat2, Tugboat3] at 22.47h [COLLABORATIVE]
+  Task 20: Served by [Tugboat4] at 21.89h
+============================================================
+-is_complete_solution: True
+-is_valid_solution: True
+-total_cost: 134978.8793518
+-trajectory:
+operation_id	operator	heuristic
+0	AppendTaskOperator(tugboat_ids=[0, 2, 4], task_id=1, start_time=0.5)	stable_regret_adapt_p8w3
+1	AppendTaskOperator(tugboat_ids=[3], task_id=18, start_time=19.2)	stable_regret_adapt_p8w3
+2	AppendTaskOperator(tugboat_ids=[1], task_id=16, start_time=17.0)	stable_regret_adapt_p8w3
+3	AppendTaskOperator(tugboat_ids=[4], task_id=4, start_time=4.5408)	stable_regret_adapt_p8w3
+4	AppendTaskOperator(tugboat_ids=[0, 1, 2, 3], task_id=19, start_time=22.4719)	stable_regret_adapt_p8w3
+5	AppendTaskOperator(tugboat_ids=[4], task_id=7, start_time=9.540700000000001)	stable_regret_adapt_p8w3
+6	AppendTaskOperator(tugboat_ids=[4], task_id=11, start_time=13.468)	stable_regret_adapt_p8w3
+7	AppendTaskOperator(tugboat_ids=[4], task_id=15, start_time=17.1916)	stable_regret_adapt_p8w3
+8	AppendTaskOperator(tugboat_ids=[4], task_id=20, start_time=21.8929)	stable_regret_adapt_p8w3
+9	None	stable_regret_adapt_p8w3
+10	None	stable_regret_adapt_p8w3
+11	None	stable_regret_adapt_p8w3
+12	None	stable_regret_adapt_p8w3
+13	None	stable_regret_adapt_p8w3
+14	None	stable_regret_adapt_p8w3
+15	None	stable_regret_adapt_p8w3
+16	None	stable_regret_adapt_p8w3
+17	None	stable_regret_adapt_p8w3
+18	None	stable_regret_adapt_p8w3
+19	None	stable_regret_adapt_p8w3
+20	None	stable_regret_adapt_p8w3
