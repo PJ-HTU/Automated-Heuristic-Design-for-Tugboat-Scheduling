@@ -286,13 +286,13 @@ DACHE/
 │
 ├── output/
 │   ├── llm\_config/                        # LLM configuration files (JSON)
-│   └── {problem}/                         # One directory per problem variant
+│   ├── mtrsp/                             # MTRSP outputs
+│   ├── mtrsp\_vs/                          # MTRSP-VS outputs
+│   └── mtrsp\_mb/                          # MTRSP-MD outputs (multi-depot)
 │       ├── data/
 │       │   ├── test\_data/                 # Test instances (E\_10\_2\_v1.json, ...)
 │       │   └── smoke\_data/               # Small instances for validation
-│       ├── generate\_problem\_state/        # P outputs: problem\_state.py
-│       ├── generate\_action\_space/         # O outputs: action\_space.py
-│       ├── generate\_tool\_library/         # D outputs: tool\_library.py
+│       ├── generate\_problem\_state/        # P outputs: problem\_state.py and logs
 │       ├── generate\_heuristic/            # H outputs: generated heuristic .py files
 │       └── result/                        # Evaluation results per instance
 │
@@ -321,15 +321,23 @@ Key dependencies:
 
 ### LLM Configuration
 
-Configure your LLM in `output/llm\_config/`. Example configuration (`azure\_gpt\_4o-claude.json`):
+Configure your LLM in `output/llm\_config/`. Example configuration:
 
 ```json
 {
-    "model": "claude-sonnet-4-5",
+    "type": "api\_model",
+    "url": "https://openrouter.ai/api/v1/chat/completions",
     "api\_key": "YOUR\_API\_KEY",
-    "output\_dir": "output/mtrsp/generate\_heuristic"
+    "model": "google/gemini-3-flash-preview",
+    "temperature": 0.7,
+    "top-p": 0.95,
+    "max\_tokens": 3200,
+    "max\_attempts": 50,
+    "sleep\_time": 10
 }
 ```
+
+Supported model endpoints: OpenRouter, Anthropic (Claude), OpenAI, Azure OpenAI, DeepSeek. Set `"url"` to the corresponding API endpoint and `"model"` to the model identifier.
 
 \---
 
