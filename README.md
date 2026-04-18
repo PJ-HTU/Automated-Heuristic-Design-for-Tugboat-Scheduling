@@ -1,7 +1,5 @@
 # Automated Heuristic Design for Tugboat Scheduling: A Decomposition-Based LLM Evolution Framework
 
-> \*\*Model-Aware Code Evolution: LLM-Driven Automated Heuristic Design for Tugboat Scheduling Problem Families\*\*
-
 This repository contains the official implementation of the **DACHE** framework, a two-stage LLM-driven framework for automated heuristic design on novel combinatorial optimization problems.
 
 \---
