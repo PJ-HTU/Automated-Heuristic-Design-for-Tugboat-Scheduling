@@ -1,20 +1,16 @@
-We aim to collaboratively create the functions to generate some problem states(statistics data), which captures the high-level features of problem instance for the {problem}. 
+The objective is to design a set of functions that generate statistical descriptors of problem instances (i.e., instance-level state representations). These descriptors should capture the high-level structural characteristics of a given {problem}, independent of any solution process. The design of these functions should be grounded in rigorous statistical principles and domain-specific insights, ensuring both validity and relevance.
 
-These functions will be underpinned by rigorous statistical analysis and domain-specific knowledge, ensuring they are both accurate and relevant.
+When selecting appropriate instance-level states, the following criteria must be satisfied:
 
+1. The representation should be compact to reduce computational overhead, while still preserving sufficient detail to characterise the problem structure.
+2. The selected statistics should reflect distinctive properties that enable effective differentiation between heterogeneous instances.
+3. Most importantly, all descriptors must depend solely on the problem instance itself and must not incorporate any information derived from solutions or algorithmic performance.
 
-In determining the optimal problem states to represent instance, we must adhere to the following criteria:
-1. The data representation should be succinct to minimize computational load while retaining sufficient granularity to recognize the feature of the problem and solution.
-2. It must incorporate unique attributes that aid in the clear distinction between different instances.
-3. The most important, these data only focus on instance and has nothing to do with solution.
+Now, please identify the most appropriate statistical descriptors to represent the instance-level problem state. The response format is strictly required as follows:
 
-Now, please tell me which statistical data are best serve as instance problem state.
-
-The response format is very important. For better communication, please respond to me in this format:
 ***instance_problem_state:
 problem_state_name;how_to_calculate;reason
 problem_state_name;how_to_calculate;reason
 ....
 ***
-Ensure there is no other content inside the ***, and analysis outside *** is welcome.
-If you have no information to provide, simply respond with ***None***.
+Ensure that no additional content is included within the *** block. Any explanation or analysis should be provided outside the block. If no suitable descriptors can be identified, please return ***None***.
